@@ -68,10 +68,11 @@
   "address": "2625 S. Greeley St.",
   "instagram": "amara.studios",
   "website": "https://amara-studios.com",
-  "note": "Hide House, Suite 100",
+  "note": "Hide House, Suite 100; Instagram silent since Nov. 2024 (checked Nov. 28, 2026)",
   "lat": 42.99652,
   "lon": -87.90935,
-  "facebook": "p/Amara-Studios-100092530181770"
+  "facebook": "p/Amara-Studios-100092530181770",
+  "verify": true
  },
  {
   "name": "Anodyne Coffee Bay View",
@@ -1967,7 +1968,8 @@
   "lon": -87.88944,
   "instagram": "ormsonsupply",
   "website": "https://ormsonsupply.com",
-  "facebook": "ormson.supply"
+  "facebook": "ormson.supply",
+  "social_note": "Nov. 28, 2026: ormsonsupply.com redirects to a placeholder page; Facebook and Instagram are active"
  },
  {
   "name": "Ortiz Bros. Barber Shop",
@@ -2003,7 +2005,8 @@
    "alt": "Paloma Taco and Tequila's storefront windows",
    "credit": "Sophie Bolich / Urban Milwaukee",
    "credit_url": "https://urbanmilwaukee.com/2024/04/18/paloma-opens-bay-view-restaurant/"
-  }
+  },
+  "social_note": "Nov. 28, 2026: @palomabayview now shows the name \"Pattie Ford\"; confirm the handle"
  },
  {
   "name": "Palomino",

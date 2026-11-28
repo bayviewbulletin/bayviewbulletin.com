@@ -1,5 +1,5 @@
 {
- "_about": "Instagram rotation (Ben, Nov. 28, 2026: option 1, rotate thirds). Signed out of every Instagram account, the daily run opens the 'flyer' accounts every day plus one third of the directory's other Instagram handles (scripts/ig_rotation.py), one normal page load each, 20-30 seconds apart, stopping at the first login wall or warning. 'missed' = accounts not reached last time; they go right after the flyer accounts next run. 'daily_cap' limits the day's list (80 = about 45 minutes).",
+ "_about": "Instagram rotation (Ben, Nov. 28, 2026: option 1, rotate thirds). Signed out of every Instagram account, the daily run opens the 'flyer' accounts every day plus one third of the directory's other Instagram handles (scripts/ig_rotation.py), one normal page load each, 20-30 seconds apart, stopping at the first login wall or warning. 'missed' = accounts not reached last time; they go right after the flyer accounts next run. 'daily_cap' limits the day's list (80 = about 45 minutes). Frequent posters (Ben, Nov. 28): accounts whose last visit counted 'frequent_posts_7d' (3) or more posts in the prior 7 days are checked daily; 'activity' is updated on every visit with --record, so they drop back to the rotation when they slow down.",
  "flyer": [
   "cactusclubmke",
   "clubgaribaldi",
@@ -21,6 +21,285 @@
   "_bvna"
  ],
  "missed": [],
- "last_run": null,
- "daily_cap": 80
+ "last_run": {
+  "date": "2026-11-28",
+  "stopped_after": null,
+  "missed": 0
+ },
+ "daily_cap": 80,
+ "frequent_posts_7d": 3,
+ "activity": {
+  "cactusclubmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 11
+  },
+  "clubgaribaldi": {
+   "checked": "2026-11-28",
+   "posts_7d": 4
+  },
+  "thesugarmaple": {
+   "checked": "2026-11-28",
+   "posts_7d": 3
+  },
+  "healiumhotyoga": {
+   "checked": "2026-11-28",
+   "posts_7d": 12
+  },
+  "componentbeer": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "torzalabrewingcompany": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "outpost_coop": {
+   "checked": "2026-11-28",
+   "posts_7d": 6
+  },
+  "puddlershall": {
+   "checked": "2026-11-28",
+   "posts_7d": 3
+  },
+  "lostwhalemke": {
+   "checked": "2026-11-28",
+   "posts_7d": 4
+  },
+  "delaware_house": {
+   "checked": "2026-11-28",
+   "posts_7d": 10
+  },
+  "avalontheater": {
+   "checked": "2026-11-28",
+   "posts_7d": 3
+  },
+  "fiberfeverco": {
+   "checked": "2026-11-28",
+   "posts_7d": 5
+  },
+  "wiggleroommke": {
+   "checked": "2026-11-28",
+   "posts_7d": 9
+  },
+  "strange.scene.mke": {
+   "checked": "2026-11-28",
+   "posts_7d": 4
+  },
+  "shopchippysmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 4
+  },
+  "happydoughlucky": {
+   "checked": "2026-11-28",
+   "posts_7d": 5
+  },
+  "vendettacoffeebar": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "_bvna": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "acmerecords": {
+   "checked": "2026-11-28",
+   "posts_7d": 5
+  },
+  "amara.studios": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "astraeasalon": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "babesicecream": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "bay_view_chiro": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "bayviewhistoricalsociety": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "bcmodernmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 6
+  },
+  "blackbird_bar": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "breathe.bmtw": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "burnhearts": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "cachecider": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "caseracafebakery_mke": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "clementinestavernmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "communitybarkbayview": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "creamcitycrossfit": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "eggandflourmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 3
+  },
+  "esterev.mke": {
+   "checked": "2026-11-28",
+   "posts_7d": 4
+  },
+  "front_room_studios": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "goodkindbayview": {
+   "checked": "2026-11-28",
+   "posts_7d": 6
+  },
+  "gtomke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "hificafemke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "ianspizzamke": {
+   "checked": "2026-11-28",
+   "posts_7d": 9
+  },
+  "jashersorganicteahouse": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "kinnmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "lakeexpressferry": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "lionstoothmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 5
+  },
+  "macspetdepotbarkery": {
+   "checked": "2026-11-28",
+   "posts_7d": 4
+  },
+  "milwaukeecommunityacupuncture": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "mkemindbodywellness": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "musebnb": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "nonfictionwine": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "palomabayview": {
+   "checked": "2026-11-28",
+   "posts_7d": 2
+  },
+  "pinkagavemke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "rethoughtrealestate": {
+   "checked": "2026-11-28",
+   "posts_7d": 7
+  },
+  "rileysbarandburger": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "roomservice.bayview": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "rushmorrecords": {
+   "checked": "2026-11-28",
+   "posts_7d": 2
+  },
+  "semolinamke": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "shopursa": {
+   "checked": "2026-11-28",
+   "posts_7d": 5
+  },
+  "skalpx_mke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "solidstatetattoo": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "southshoreyachtclub": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "supermoonbeerco": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "tasharaejewelry": {
+   "checked": "2026-11-28",
+   "posts_7d": 3
+  },
+  "tenutasbayview": {
+   "checked": "2026-11-28",
+   "posts_7d": 2
+  },
+  "threebrothersmke": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "trailerparktavern": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "voyager_mke": {
+   "checked": "2026-11-28",
+   "posts_7d": 1
+  },
+  "wismcc": {
+   "checked": "2026-11-28",
+   "posts_7d": 0
+  },
+  "ormsonsupply": {
+   "checked": "2026-11-28",
+   "posts_7d": 5
+  }
+ }
 }

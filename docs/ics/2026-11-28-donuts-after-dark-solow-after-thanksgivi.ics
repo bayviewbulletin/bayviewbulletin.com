@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Donuts After Dark: Solow after-Thanksgiving jam session
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-28-donuts-after-dark-solow-after-thanksgivi@bayviewbulletin.com
+DTSTAMP:20261128T184150Z
+DTSTART;TZID=America/Chicago:20261128T200000
+DTEND;TZID=America/Chicago:20261128T220000
+SUMMARY:Donuts After Dark: Solow after-Thanksgiving jam session
+LOCATION:Happy Dough Lucky\, 2691 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:DJ Solow spins a late-night after-Thanksgiving set at the donut shop\, 8 p.m. to 1 a.m.\; free\, 21+. https://www.instagram.com/p/DgRLCS9TuK3/ (via The Bay View Bulletin)
+URL:https://www.instagram.com/p/DgRLCS9TuK3/
+END:VEVENT
+END:VCALENDAR

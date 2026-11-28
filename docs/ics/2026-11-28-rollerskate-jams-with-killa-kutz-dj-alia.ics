@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-28-rollerskate-jams-with-killa-kutz-dj-alia@bayviewbulletin.com
-DTSTAMP:20261128T175137Z
+DTSTAMP:20261128T184150Z
 DTSTART;TZID=America/Chicago:20261128T200000
 DTEND;TZID=America/Chicago:20261128T220000
 SUMMARY:Rollerskate Jams with Killa Kutz + DJ Alias
 LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:A roller-skate jams DJ night with Killa Kutz and DJ Alias. https://wiggleroommke.com/event/rollerskate-jams-w-killa-kutz-dj-alias/ (via The Bay View Bulletin)
-URL:https://wiggleroommke.com/event/rollerskate-jams-w-killa-kutz-dj-alias/
+DESCRIPTION:A roller-skate jams DJ night with Killa Kutz and DJ Alias. https://www.instagram.com/p/DgSymc6CnEW/ (via The Bay View Bulletin)
+URL:https://www.instagram.com/p/DgSymc6CnEW/
 END:VEVENT
 END:VCALENDAR
