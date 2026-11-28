@@ -1,5 +1,5 @@
 """Make the Bulletin's social profile images: static/social/profile.png (1080x1080, circle-safe)
-and static/social/fb-cover.png (1640x624, Facebook Page cover; key content in the center safe zone).
+and static/social/fb-cover.png (1640x924, Facebook Page cover; key content in the desktop center band).
 Run after a branding change: python3 scripts/make_social.py
 """
 import sys
@@ -18,21 +18,24 @@ p = Image.open(io.BytesIO(subprocess.run(["rsvg-convert", "-w", "1080", "-h", "1
                                          capture_output=True, check=True).stdout)).convert("RGBA")
 p.convert("RGB").save(out / "profile.png")
 
-# Facebook cover: white paper, nameplate, double rule, tagline, promise, URL.
-# Everything sits in the top 60%: Facebook overlaps the profile circle on the bottom center (phones) or bottom left (desktop).
-W, H = 1640, 624
-c = Image.new("RGBA", (W, H), PAPER)
+# Facebook cover (Ben, Nov. 28: the old one was off-center with too much dead space). 1640x924, Meta's size that
+# shows whole on phones; desktop shows the center band (y 150-774). Scene art: static/social/cover-scene.svg (sky,
+# sunrise, the Hoan's tied arch from the logo mark, waves). Text sits left of the bridge and above the bottom-left
+# corner, where Facebook overlaps the profile picture.
+W, H = 1640, 924
+c = Image.open(io.BytesIO(subprocess.run(["rsvg-convert", "-w", str(W), "-h", str(H), str(out / "cover-scene.svg")],
+                                         capture_output=True, check=True).stdout)).convert("RGBA")
 d = ImageDraw.Draw(c)
-d.rectangle([0, 0, W // 2, 14], fill=LAKE)
-d.rectangle([W // 2, 0, W, 14], fill=WARM)
-plate = fit(d, "The Bay View Bulletin", "plate", 112, 1040)
+X = 110
+d.text((X + 2, 262), "M I L W A U K E E   \u00b7   B A Y   V I E W", font=font("sans_b", 24), fill="#F29A55", anchor="ls")
+plate = fit(d, "The Bay View Bulletin", "plate", 104, 760)
 tw = d.textlength("The Bay View Bulletin", font=plate)
-x = (W - tw) // 2
-d.text((W / 2, 150), "The Bay View Bulletin", font=plate, fill=INK, anchor="ms")
-d.line([(x, 176), (x + tw, 176)], fill=INK, width=3)
-d.line([(x, 184), (x + tw, 184)], fill=INK, width=1)
-d.text((W / 2, 238), "Bay View's morning paper", font=font("serif_i", 44), fill=MUTED, anchor="ms")
-d.text((W / 2, 300), "NEWS · EVENTS · NEIGHBORHOOD TALK · EVERY MORNING BY 6:30", font=font("sans_b", 27), fill=LAKE, anchor="ms")
-d.text((W / 2, 356), "bayviewbulletin.com", font=font("serif_b", 38), fill=WARM, anchor="ms")
+d.text((X, 362), "The Bay View Bulletin", font=plate, fill="#FFFFFF", anchor="ls")
+d.line([(X, 388), (X + tw, 388)], fill="#FFFFFF", width=4)
+d.line([(X, 398), (X + tw, 398)], fill="#FFFFFF", width=2)
+d.text((X, 456), "Bay View's morning paper", font=font("serif_i", 46), fill="#E8EFF6", anchor="ls")
+d.text((X, 516), "Free daily news, events and neighborhood talk,", font=font("sans_b", 30), fill="#FFFFFF", anchor="ls")
+d.text((X, 556), "every morning by 6:30", font=font("sans_b", 30), fill="#FFFFFF", anchor="ls")
+d.text((X, 618), "bayviewbulletin.com", font=font("serif_b", 40), fill="#F29A55", anchor="ls")
 c.convert("RGB").save(out / "fb-cover.png")
 print("wrote", out / "profile.png", out / "fb-cover.png")
