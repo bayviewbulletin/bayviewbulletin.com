@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "*/15 11-19 * * *"   # every 15 min, about 5 a.m.-2 p.m. Central, for Stories (Meta can't schedule them)
   workflow_dispatch:
+    inputs:
+      selftest:
+        description: 'Private self-test only (schedules a post 7 days out, then deletes it)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -25,7 +30,7 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-        run: python3 scripts/fb_publish.py
+        run: python3 scripts/fb_publish.py ${{ github.event.inputs.selftest == 'true' && '--selftest' || '' }}
       - name: Save the queue status
         if: always()
         run: |

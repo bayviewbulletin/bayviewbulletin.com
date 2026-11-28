@@ -61,11 +61,28 @@ def live(url):
         return False
 
 
+def selftest(page):
+    """Private end-to-end check: schedule a photo post 7 days out, then delete it. Nothing is ever visible."""
+    at = int((dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=7)).timestamp())
+    pid = upload_photo(page, "https://bayviewbulletin.com/og-default.png", True)
+    post = call(f"{page}/feed", message="Pages API self-test (deleted automatically)",
+                **{"attached_media[0]": json.dumps({"media_fbid": pid})},
+                published="false", scheduled_publish_time=str(at))["id"]
+    print(f"self-test: scheduled post created ({post})")
+    req = urllib.request.Request(f"{API}/{post}?access_token={urllib.parse.quote(os.environ['FB_PAGE_TOKEN'])}", method="DELETE")
+    with urllib.request.urlopen(req, timeout=60) as r:
+        print("self-test: deleted:", r.read().decode()[:100])
+    print("self-test: OK")
+    return 0
+
+
 def main():
     page, token = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
     if not (page and token):
         print("FB_PAGE_ID / FB_PAGE_TOKEN not set: Pages API publishing isn't set up yet. Nothing posted.")
         return 0
+    if "--selftest" in sys.argv:
+        return selftest(page)
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
     now = dt.datetime.now(dt.timezone.utc)
     q = [x for x in q if dt.datetime.fromisoformat(x["publish_at"]) > now - dt.timedelta(days=14)]
