@@ -367,7 +367,8 @@ def daily(d):
         slides.append(("story", {"title": s["title"], "dek": s.get("dek"), "image": si(s),
                                  "kicker": ("CITYWIDE · " if s.get("citywide") else "") + kk, "label_big": big, "color": col, "tint": tint}))
     if spot_slide:
-        img = next((g for g in [spot.get("image")] + spot.get("gallery", []) if photo_ok(g)), spot.get("image"))
+        img = spot["social_image"] if isinstance(spot.get("social_image"), dict) else next(
+            (g for g in [spot.get("image")] + spot.get("gallery", []) if photo_ok(g)), spot.get("image"))
         slides.append(("story", {"title": spot["title"].replace("Spotlight: ", ""), "dek": spot.get("dek"), "image": img,
                                  "kicker": "BUSINESS SPOTLIGHT", "label_big": "Spotlight", "color": WARM, "tint": WARM_SOFT, "more": f"{SITE}/spotlight"}))
     today = [e for e in d.get("events", []) if e["day"].startswith("Today")]

@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "2026-11-28",
+    "kind": "feed",
+    "publish_at": "2026-11-28T11:51:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-11-28/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-28/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-28/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-28/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-28/05.jpg"
+    ],
+    "caption": "Bay View in 60 seconds, Saturday (news for Milwaukee's Bay View neighborhood):\n→ A slight chance of a shower before 7 a.m., then mild with a high near 53 and a west wind.\n→ The Immaculate Conception Christmas tree lot on Russell Avenue is open 10 a.m.-4 p.m. Saturday and Sunday.\n→ Small Business Saturday: dozens of Bay View shops have specials and pop-ups today.\n→ Spotlight: Ormson Supply Co., the mid-century vintage shop on KK.\n→ Winter overnight parking rules start Tuesday, Dec. 1.\n\nThe full Bulletin is free every morning. The link is in our Page's intro.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-11-28-story-02",
+    "kind": "story",
+    "publish_at": "2026-11-28T11:51:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-11-28/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  }
+]
