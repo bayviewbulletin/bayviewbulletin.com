@@ -33,7 +33,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "content/social_queue.json"
-API = "https://graph.facebook.com/v25.0"
+API = "https://graph.facebook.com/v27.0"
 
 
 def call(path, **params):
