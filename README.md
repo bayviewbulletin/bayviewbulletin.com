@@ -1,4 +1,4 @@
-> **Social media, Nov. 27, 2026 (Ben):** the Bulletin is on **Facebook only** (facebook.com/thebayviewbulletin). Its Instagram account was permanently disabled on Nov. 27 and will not be replaced: never create, sign in to, link or mention a Bulletin Instagram account anywhere (site, slides, captions, docs). `content/social_schedule.json` one-off notes still apply; social_post.py prints "DO NOT POST TODAY" or a "SCHEDULE NOTE" when one applies.
+> **Social media, Nov. 27, 2026 (Ben):** the Bulletin is on **Facebook only** (facebook.com/thebayviewbulletin). Its Instagram account was permanently disabled on Nov. 27 and will not be replaced: never create, sign in to, link or mention a Bulletin Instagram account anywhere (site, slides, captions, docs). Instagram is read signed out only (see INSTAGRAM ROTATION). `content/social_schedule.json` one-off notes still apply; social_post.py prints "DO NOT POST TODAY" or a "SCHEDULE NOTE" when one applies.
 
 # The Bay View Bulletin
 
@@ -75,8 +75,12 @@ If Facebook in Ben's Chrome is acting as a different profile or Page (on Nov. 20
 - If the switch asks for a password, a code or any other sign-in step, stop, skip the feed and say so in the finish message. Never type credentials.
 - In the finish message, say that the profile was switched and which profile or Page Facebook had been on.
 
-## INSTAGRAM SWEEP: RETIRED (Nov. 27, 2026)
-The scripted Instagram profile sweep is gone (it is the likely reason the Bulletin's account was disabled). The daily run opens at most about 15 event-flyer venue accounts, signed out of every Instagram account, one normal page load at a time; rules in the daily run instructions. Handle fixes from Nov. 21 stay in the directory (Goodkind @goodkindbayview, McLaughlin & Hayes @mhhatmilmke; @bay_view_fitness and @gingerzmke removed).
+## INSTAGRAM ROTATION (Ben, Nov. 28, 2026; replaces the Nov. 27 flyer-only limit)
+The scripted pushState sweep (Nov. 25-27, signed in as the now-disabled @bayviewbulletin) stays retired. Instead, every directory business with an Instagram handle is checked every 3 days, **signed out of every Instagram account** (log out first; skip Instagram for the day if that fails):
+- `python3 scripts/ig_rotation.py <date>` prints today's list: the event-flyer accounts in `content/ig_rotation.json` every day, then any accounts missed last time, then one third of the directory's other handles (about 65-80 accounts, roughly 40-45 minutes).
+- Open each profile with the browser's navigate tool, one ordinary page load at a time, 20-30 seconds apart. No scripts that loop through profiles, no pushState jumps, no hashtag pages.
+- Stop at the first login wall, "Try again later" or suspicious-activity notice, then run `python3 scripts/ig_rotation.py <date> --stopped-after <last handle opened>` so the rest goes first next time. If the whole list was done, run `--finished`.
+- Handle fixes from Nov. 21 stay in the directory (Goodkind @goodkindbayview, McLaughlin & Hayes @mhhatmilmke; @bay_view_fitness and @gingerzmke removed).
 
 ## NOV. 25, 2026 UPDATES (Ben)
 - **Lead and thin days:** weather leads only when a story has `"urgent": true` (snow emergency, storm warning). Non-urgent weather and `"citywide"` stories never lead. A day file can set `"lead": {"kind": "buzz" | "spotlight" | "event" | "story", "title": "..."}`; without it, on days with no leadable story, build.py leads with the first confirmed Buzz item with a real (non-stock) photo, then the spotlight, then today's event with a flyer. The right column fills with a Buzz item and today's events when there are fewer than 3 side headlines, and the "Top news" ticker hides with fewer than 3 different headlines.

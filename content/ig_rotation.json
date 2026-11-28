@@ -1,0 +1,26 @@
+{
+ "_about": "Instagram rotation (Ben, Nov. 28, 2026: option 1, rotate thirds). Signed out of every Instagram account, the daily run opens the 'flyer' accounts every day plus one third of the directory's other Instagram handles (scripts/ig_rotation.py), one normal page load each, 20-30 seconds apart, stopping at the first login wall or warning. 'missed' = accounts not reached last time; they go right after the flyer accounts next run. 'daily_cap' limits the day's list (80 = about 45 minutes).",
+ "flyer": [
+  "cactusclubmke",
+  "clubgaribaldi",
+  "thesugarmaple",
+  "healiumhotyoga",
+  "componentbeer",
+  "torzalabrewingcompany",
+  "outpost_coop",
+  "puddlershall",
+  "lostwhalemke",
+  "delaware_house",
+  "avalontheater",
+  "fiberfeverco",
+  "wiggleroommke",
+  "strange.scene.mke",
+  "shopchippysmke",
+  "happydoughlucky",
+  "vendettacoffeebar",
+  "_bvna"
+ ],
+ "missed": [],
+ "last_run": null,
+ "daily_cap": 80
+}
