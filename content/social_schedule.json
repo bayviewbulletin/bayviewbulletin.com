@@ -46,6 +46,6 @@
       "note": "Post this AFTER the introduction carousel goes live at 7:00 a.m.. Today's one post is the weekend-picks carousel (it replaces both Thursday's skipped posts and today's daily carousel). If the day file has no 'weekend' field, the script falls back to the daily carousel."
     }
   },
-  "publisher": "business_suite",
-  "_publisher_about": "Nov. 27, 2026: 'business_suite' = the daily run posts through Business Suite in Ben's Chrome (old way). 'api' = the run only queues posts with scripts/social_queue.py and GitHub Actions publishes them through the Pages API (set once the FB_PAGE_ID / FB_PAGE_TOKEN secrets work). Reels stay in Business Suite either way for now."
+  "publisher": "api",
+  "_publisher_about": "Nov. 28, 2026: 'api' = the daily run only queues feed posts and Stories with scripts/social_queue.py, and GitHub Actions publishes them through Meta's Pages API (app 'Bay View Bulletin Poster', Page access: The Bay View Bulletin only; secrets FB_PAGE_ID and FB_PAGE_TOKEN; private self-test passed Nov. 28). Sunday Reels stay in Business Suite for now. 'business_suite' = the old browser way."
 }
