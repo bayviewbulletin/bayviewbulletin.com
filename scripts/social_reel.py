@@ -6,7 +6,9 @@ Reads the last 7 day files (Mon-Sun ending on <date>) and takes each day's lead 
 weekend picks' photos, using only photos allowed on social (social_post.photo_ok: the business's own, Wikimedia/public
 domain, agencies or the Bulletin). Never held items, Safety stories or unconfirmed Buzz. Writes review/social/<date>-reel/
 reel.mp4 (1080x1920, 30 fps, 15-30 s, silent audio track, kept under 3.7 MB for the upload), cover.jpg (the Reel cover) and caption.txt.
-Post it as a Reel to Facebook at about 6 p.m. Sunday (schedule it in Business Suite's Create reel composer).
+PAUSED (Ben, Nov. 28, 2026): posts are never made from his personal account or a browser, so Reels wait until
+scripts/fb_publish.py can publish them through the Pages API. While content/social_schedule.json weekly.sunday.how
+is "paused" this script prints a skip message and exits.
 The video carries a silent track; music is added in the composer's Edit > Audio step from Meta's licensed library
 (Ben, Nov. 27: an upbeat instrumental, no vocals). Instagram can't add music to a Reel after it's posted.
 """
@@ -54,6 +56,10 @@ def week_items(end):
 
 
 def main():
+    sched = json.loads((ROOT / "content/social_schedule.json").read_text())
+    if sched.get("weekly", {}).get("sunday", {}).get("how") == "paused":
+        print("skip: Sunday Reels are paused until Pages API Reels are built and tested (Ben, Nov. 28). No Reel today.")
+        return 0
     end = dt.date.fromisoformat(sys.argv[1])
     items = week_items(end)
     if len(items) < 4:

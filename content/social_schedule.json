@@ -1,41 +1,42 @@
 {
   "_about": "One-off overrides for the daily social post, read by scripts/social_post.py (Ben, Nov. 25, 2026). 'skip': no social post that day. 'override': what to post instead and the earliest time to post it. 'weekly' is the standing plan (Ben, Nov. 27); 'facebook_links' controls links in Facebook captions.",
   "weekly": {
-    "_about": "Ben approved Nov. 27, 2026 after a best-practices review. Times are Central. 'publish' = post right away; 'schedule' = schedule it in Business Suite's composer for that time.",
+    "_about": "Ben approved Nov. 27, 2026 after a best-practices review. Times are Central. Since Nov. 28 every post goes through the Pages API queue (scripts/social_queue.py); 'publish' = queued for that time, 'schedule' = queued ahead (Meta schedules it).",
     "daily": {
-      "what": "Bay View in 60 seconds carousel (social_post.py <date>) plus Stories story-01.jpg and story-02.jpg, each with a link (Facebook: Add link)",
+      "what": "Bay View in 60 seconds carousel (social_post.py <date>) plus Stories story-01.jpg and story-02.jpg (queued with --stories)",
       "time_weekday": "07:00-07:15",
       "time_weekend": "08:00",
-      "how": "publish at the time (schedule it if the run finishes earlier)"
+      "how": "queue for that time"
     },
     "tuesday": {
       "what": "Bay View then history carousel (--history)",
       "time": "12:00",
-      "how": "schedule"
+      "how": "queue for that time"
     },
     "wednesday": {
-      "what": "Business spotlight carousel (--spotlight), business @tagged in the caption",
+      "what": "Business spotlight carousel (--spotlight), business named in plain text (no @tags)",
       "time": "12:00",
-      "how": "schedule"
+      "how": "queue for that time"
     },
     "thursday": {
       "what": "Weekend picks carousel (--weekend)",
       "time": "11:00",
-      "how": "schedule"
+      "how": "queue for that time"
     },
     "friday": {
       "what": "On the market / open houses carousel (--realestate), only while a home or condo is live on the site",
       "time": "12:00",
-      "how": "schedule"
+      "how": "queue for that time"
     },
     "sunday": {
-      "what": "This week in Bay View Reel (scripts/social_reel.py <date>), upbeat instrumental added in the Reel composer's Audio step",
+      "what": "This week in Bay View Reel (scripts/social_reel.py <date>)",
       "time": "18:00",
-      "how": "schedule"
+      "how": "paused",
+      "paused": "Ben, Nov. 28: posts are never made from his personal account or any browser. Reels are paused until scripts/fb_publish.py can publish them through the Pages API and that has passed a private test. Until then, skip the Reel on Sundays and say so in the finish message."
     }
   },
   "facebook_links": "unknown",
-  "_facebook_links_about": "Meta limits many Pages to 2 link posts a month (Meta One). 'unknown' or 'limited': no links in Facebook captions or comments; readers use the website link in the Page intro. 'exempt' (only after Business Suite shows no limit for this Page): the run adds the link as the first comment on its own post (first_comment.txt). The daily run checks once and records the result here.",
+  "_facebook_links_about": "Meta limits many Pages to 2 link posts a month (Meta One). 'unknown' or 'limited': no links in Facebook captions or comments; readers use the website link in the Page intro. Stays 'unknown' (Nov. 28): the old one-time Business Suite check is dropped with browser posting, and the API publisher never adds link comments.",
   "skip": {
     "2026-11-26": "Thanksgiving: no social posts today. The Bulletin's introduction carousel is scheduled in Meta Business Suite for Fri. Nov. 27 at 7:00 a.m. so it is the account's first post. The website still publishes as usual."
   },
@@ -47,5 +48,7 @@
     }
   },
   "publisher": "api",
-  "_publisher_about": "Nov. 28, 2026: 'api' = the daily run only queues feed posts and Stories with scripts/social_queue.py, and GitHub Actions publishes them through Meta's Pages API (app 'Bay View Bulletin Poster', Page access: The Bay View Bulletin only; secrets FB_PAGE_ID and FB_PAGE_TOKEN; private self-test passed Nov. 28). Sunday Reels stay in Business Suite for now. 'business_suite' = the old browser way."
+  "_publisher_about": "Nov. 28, 2026: 'api' = the daily run only queues feed posts and Stories with scripts/social_queue.py, and GitHub Actions publishes them through Meta's Pages API (app 'Bay View Bulletin Poster', Page access: The Bay View Bulletin only; secrets FB_PAGE_ID and FB_PAGE_TOKEN; first live post Nov. 28). The old 'business_suite' browser way is retired (Ben, Nov. 28: never post from his personal account).",
+  "browser_posting": "never",
+  "_browser_posting_about": "Ben, Nov. 28, 2026: posts should never be made from his personal account. The daily run never posts, schedules or edits anything in Business Suite or facebook.com. If a queued post comes back 'error', report it; don't post it another way."
 }
