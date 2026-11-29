@@ -26,5 +26,29 @@
     "status": "published",
     "post_id": "1800806537642384",
     "done_at": "2026-11-28T17:53:27+00:00"
+  },
+  {
+    "id": "2026-11-29",
+    "kind": "feed",
+    "publish_at": "2026-11-29T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-11-29/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-29/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-29/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-29/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-11-29/05.jpg"
+    ],
+    "caption": "Bay View in 60 seconds, Sunday (news for Milwaukee's Bay View neighborhood):\n→ Rain likely until about 4 p.m., with a high near 45 and a light northwest wind.\n→ A bald eagle was spotted along the river Saturday morning, and neighbors are still talking about it.\n→ Wheel & Sprocket's pop-up Christmas tree lot is open off Robinson Avenue, noon to 6 p.m. today.\n→ Spotlight: Fiber Fever, the KK yarn shop with its own hand-dyed house yarn.\n→ Today is the last day to rake leaves into the street; winter overnight parking rules start Tuesday, Dec. 1.\n\nThe full Bulletin is free every morning. The link is in our Page's intro.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-11-29-story-02",
+    "kind": "story",
+    "publish_at": "2026-11-29T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-11-29/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
