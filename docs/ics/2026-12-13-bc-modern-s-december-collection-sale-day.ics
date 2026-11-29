@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BC Modern's November Collection sale
+X-WR-CALNAME:BC Modern's December collection sale, day two
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-bc-modern-s-november-collection-sale@bayviewbulletin.com
-DTSTAMP:20261129T030045Z
-DTSTART;TZID=America/Chicago:20261128T100000
-DTEND;TZID=America/Chicago:20261128T120000
-SUMMARY:BC Modern's November Collection sale
+UID:2026-12-13-bc-modern-s-december-collection-sale-day@bayviewbulletin.com
+DTSTAMP:20261129T111557Z
+DTSTART;TZID=America/Chicago:20261213T100000
+DTEND;TZID=America/Chicago:20261213T120000
+SUMMARY:BC Modern's December collection sale\, day two
 LOCATION:BC Modern\, 3116 S. Chase Ave.\, Milwaukee\, WI
-DESCRIPTION:The mid-century furniture shop's two-day collection sale\, 10 a.m. to 4 p.m. Saturday and Sunday. https://www.instagram.com/bcmodernmke/reel/Dfs7ls6hufa/ (via The Bay View Bulletin)
-URL:https://www.instagram.com/bcmodernmke/reel/Dfs7ls6hufa/
+DESCRIPTION:Last day of the mid-century shop's December collection weekend\, 10 a.m. to 4 p.m. https://www.bcmodernmke.com/bc-modern-events (via The Bay View Bulletin)
+URL:https://www.bcmodernmke.com/bc-modern-events
 END:VEVENT
 END:VCALENDAR

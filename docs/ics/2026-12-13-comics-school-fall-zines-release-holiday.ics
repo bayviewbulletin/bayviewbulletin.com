@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Small Business Saturday at Lion's Tooth
+X-WR-CALNAME:Comics School Fall Zines Release + Holiday Party
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-small-business-saturday-at-lion-s-tooth@bayviewbulletin.com
-DTSTAMP:20261129T030045Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Small Business Saturday at Lion's Tooth
+UID:2026-12-13-comics-school-fall-zines-release-holiday@bayviewbulletin.com
+DTSTAMP:20261129T111557Z
+DTSTART;TZID=America/Chicago:20261213T140000
+DTEND;TZID=America/Chicago:20261213T160000
+SUMMARY:Comics School Fall Zines Release + Holiday Party
 LOCATION:Lion's Tooth\, 2421 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:The KK bookstore and art space marks Small Business Saturday\; open 10 a.m. to 6 p.m. https://www.lionstoothmke.com/events.html (via The Bay View Bulletin)
+DESCRIPTION:Lion's Tooth celebrates its fall comics school zines with a release and holiday party. https://www.lionstoothmke.com/events.html (via The Bay View Bulletin)
 URL:https://www.lionstoothmke.com/events.html
 END:VEVENT
 END:VCALENDAR

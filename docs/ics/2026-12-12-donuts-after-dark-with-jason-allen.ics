@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Donuts After Dark: Solow after-Thanksgiving jam session
+X-WR-CALNAME:Donuts After Dark with Jason Allen
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-donuts-after-dark-solow-after-thanksgivi@bayviewbulletin.com
-DTSTAMP:20261129T030045Z
-DTSTART;TZID=America/Chicago:20261128T200000
-DTEND;TZID=America/Chicago:20261128T220000
-SUMMARY:Donuts After Dark: Solow after-Thanksgiving jam session
+UID:2026-12-12-donuts-after-dark-with-jason-allen@bayviewbulletin.com
+DTSTAMP:20261129T111557Z
+DTSTART;TZID=America/Chicago:20261212T200000
+DTEND;TZID=America/Chicago:20261212T220000
+SUMMARY:Donuts After Dark with Jason Allen
 LOCATION:Happy Dough Lucky\, 2691 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:DJ Solow spins a late-night after-Thanksgiving set at the donut shop\, 8 p.m. to 1 a.m.\; free\, 21+. https://www.instagram.com/p/DgRLCS9TuK3/ (via The Bay View Bulletin)
+DESCRIPTION:Jason Allen takes the late-night Donuts After Dark DJ slot\, 8 p.m. to 1 a.m.\; free\, 21+. https://www.instagram.com/p/DgRLCS9TuK3/ (via The Bay View Bulletin)
 URL:https://www.instagram.com/p/DgRLCS9TuK3/
 END:VEVENT
 END:VCALENDAR

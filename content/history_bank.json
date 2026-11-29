@@ -6,40 +6,7 @@
   "notes": "anything the daily run should check before publishing (e.g. 'sources disagree on the year')",
   "banked": "YYYY-MM-DD the session banked it"
  },
- "dated": [
-  {
-   "run_on": "2026-11-29",
-   "banked": "2026-11-22",
-   "notes": "From the MPL archive (Milwaukee Journal, Aug. 26, 1929, p. 3). Names only the committee chair and association president (public roles); the private settlers in the photo caption are not named. Related to the Nov. 13 item on the village joining Milwaukee, but a different subject (the 1929 anniversary).",
-   "history": {
-    "year": 1929,
-    "date": "1929-08-25",
-    "match": "past",
-    "topic": "event",
-    "title": "Bay View throws itself a 50th birthday party, 1929",
-    "text": "In 1929, 42 years after Bay View joined Milwaukee, several thousand residents packed Humboldt Park to celebrate the 50th anniversary of the old village.",
-    "body": "Bay View had been part of Milwaukee for 42 years by 1929, but it hadn't stopped thinking of itself as a village. On Sunday, Aug. 25, 1929, several thousand residents gathered in Humboldt Park for a picnic marking the 50th anniversary of the village's founding in 1879, the Milwaukee Journal reported the next day under the headline \"Settlers Frolic at Bay View.\"\n\nThe Bay View Advancement Association sponsored the day. Early in the afternoon George S. Meredith, the picnic committee's chairman, and Henry H. Otjen, the association's president, gathered the old-timers in the park pavilion to register their names and the year each had arrived in Bay View. Those records were to be filed at the public library, and the Journal noted they included people who had come as far back as the years just after the Civil War, one of them over 90.\n\nThe rest of the day was a reunion. Picnickers brought their lunches, sang the old songs and caught up with friends, and the paper ran a photo of four of the oldest settlers seated in the park, including two of the three surviving trustees of the 1879 village board. A native son who had become a Standard Oil vice president in Chicago came home to speak.\n\nThat same community pride is why Bay View still has a historical society, a Beulah Brinton house museum and, every September, a street festival on KK.",
-    "source_name": "Milwaukee Journal, Aug. 26, 1929",
-    "source_url": "https://www.mpl.org/databases/all/66",
-    "links": [
-     {
-      "label": "Milwaukee Journal, Aug. 26, 1929, p. 3: \"Settlers Frolic at Bay View\" (MPL library card required)",
-      "url": "https://www.mpl.org/databases/all/66"
-     },
-     {
-      "label": "Bay View Historical Society",
-      "url": "https://bayviewhistoricalsociety.org/"
-     }
-    ],
-    "image": {
-     "src": "/photos/hist-settlers-picnic-1929.jpg",
-     "alt": "1929 Milwaukee Journal page showing a portrait of picnic chairman George Meredith beside a photo of elderly early settlers seated together in Humboldt Park",
-     "credit": "Milwaukee Journal, Aug. 26, 1929 (public domain), via Milwaukee Public Library",
-     "credit_url": "https://www.mpl.org/databases/all/66"
-    }
-   }
-  }
- ],
+ "dated": [],
  "spares": [],
  "used": [
   {
@@ -306,6 +273,39 @@
     ]
    },
    "used_on": "2026-11-28"
+  },
+  {
+   "run_on": "2026-11-29",
+   "banked": "2026-11-22",
+   "notes": "From the MPL archive (Milwaukee Journal, Aug. 26, 1929, p. 3). Names only the committee chair and association president (public roles); the private settlers in the photo caption are not named. Related to the Nov. 13 item on the village joining Milwaukee, but a different subject (the 1929 anniversary).",
+   "history": {
+    "year": 1929,
+    "date": "1929-08-25",
+    "match": "past",
+    "topic": "event",
+    "title": "Bay View throws itself a 50th birthday party, 1929",
+    "text": "In 1929, 42 years after Bay View joined Milwaukee, several thousand residents packed Humboldt Park to celebrate the 50th anniversary of the old village.",
+    "body": "Bay View had been part of Milwaukee for 42 years by 1929, but it hadn't stopped thinking of itself as a village. On Sunday, Aug. 25, 1929, several thousand residents gathered in Humboldt Park for a picnic marking the 50th anniversary of the village's founding in 1879, the Milwaukee Journal reported the next day under the headline \"Settlers Frolic at Bay View.\"\n\nThe Bay View Advancement Association sponsored the day. Early in the afternoon George S. Meredith, the picnic committee's chairman, and Henry H. Otjen, the association's president, gathered the old-timers in the park pavilion to register their names and the year each had arrived in Bay View. Those records were to be filed at the public library, and the Journal noted they included people who had come as far back as the years just after the Civil War, one of them over 90.\n\nThe rest of the day was a reunion. Picnickers brought their lunches, sang the old songs and caught up with friends, and the paper ran a photo of four of the oldest settlers seated in the park, including two of the three surviving trustees of the 1879 village board. A native son who had become a Standard Oil vice president in Chicago came home to speak.\n\nThat same community pride is why Bay View still has a historical society, a Beulah Brinton house museum and, every September, a street festival on KK.",
+    "source_name": "Milwaukee Journal, Aug. 26, 1929",
+    "source_url": "https://www.mpl.org/databases/all/66",
+    "links": [
+     {
+      "label": "Milwaukee Journal, Aug. 26, 1929, p. 3: \"Settlers Frolic at Bay View\" (MPL library card required)",
+      "url": "https://www.mpl.org/databases/all/66"
+     },
+     {
+      "label": "Bay View Historical Society",
+      "url": "https://bayviewhistoricalsociety.org/"
+     }
+    ],
+    "image": {
+     "src": "/photos/hist-settlers-picnic-1929.jpg",
+     "alt": "1929 Milwaukee Journal page showing a portrait of picnic chairman George Meredith beside a photo of elderly early settlers seated together in Humboldt Park",
+     "credit": "Milwaukee Journal, Aug. 26, 1929 (public domain), via Milwaukee Public Library",
+     "credit_url": "https://www.mpl.org/databases/all/66"
+    }
+   },
+   "used": "2026-11-29"
   }
  ]
 }
