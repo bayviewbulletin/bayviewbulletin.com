@@ -6,8 +6,420 @@
   "notes": "anything the daily run should check before publishing (e.g. 'sources disagree on the year')",
   "banked": "YYYY-MM-DD the session banked it"
  },
- "dated": [],
- "spares": [],
+ "dated": [
+  {
+   "run_on": "2026-11-30",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Launch date (Nov. 29, 1944) is from the Navy's Dictionary of American Naval Fighting Ships and matches Wikipedia. The Wisconsin Marine Historical Society says the Froemming firm dates to 1919 and the yard opened in 1942. It puts the yard 'just north of Becher and First'; the Naval Marine Archive says the north bank of the Kinnickinnic just west of S. 1st St. We did not pin down a street address, so 'now' is null. The image shows the Chatham, a Froemming-built sister ship. We found no free photo of the Codington itself. Wikimedia was rate-limiting downloads, so the saved file is only a 330 px thumbnail. Re-download the 750 px original from the Commons page if wanted. Ship sponsors (private people) are left out on purpose. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
+   "history": {
+    "year": 1944,
+    "date": "1944-11-29",
+    "match": "this week",
+    "topic": "business",
+    "title": "A Kinnickinnic River shipyard launches the Codington, 1944",
+    "text": "This week in 1944, the Froemming Brothers yard on the Kinnickinnic River launched the cargo ship Codington, one of 26 wartime ships built on Bay View's doorstep.",
+    "body": "On Nov. 29, 1944, a new cargo ship slid into the Kinnickinnic River from the Froemming Brothers shipyard on the river's north bank near South First Street. The Navy would name her the USS Codington (AK-173), after a county in South Dakota. She was one of 14 small C1-M-AV1 freighters the yard built under Maritime Commission contracts.\n\nFroemming Brothers was a Milwaukee construction company, started in 1919 by Ben Froemming and his brothers Walter and Herbert. It had never built a ship. Then Mayor Carl Zeidler called on local industry to bring shipbuilding back to the city, and in 1942 the company opened a yard of about 12 acres on the river. According to the Wisconsin Marine Historical Society, the yard was ready within 60 days of buying the land, and its first tug went into the water in July 1942.\n\nAt its peak the yard employed about 2,400 people working around the clock. By the end of 1945 it had turned out 26 vessels: eight seagoing tugs, four anti-submarine frigates and 14 cargo ships. One tug, the Sankaty Head, supported the Normandy landings in June 1944. The four frigates were later lent to the Soviet Navy.\n\nThe Codington was commissioned at Galveston, Texas, in July 1945 and spent the last months of the war and the months after it hauling cargo around the Philippines. She left Navy service in early 1946. Ben Froemming died in 1945, and the yard's last ship was christened the Ben Froemming that October. After the war the yard was sold to Wagner Iron Works.\n\nToday that bend of the Kinnickinnic is lined with marinas and boat businesses, and new riverfront development in the Harbor District is going up nearby.",
+    "now": null,
+    "source_name": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships: Codington",
+    "source_url": "https://history.navy.mil/research/histories/ship-histories/danfs/c/codington.html",
+    "links": [
+     {
+      "label": "Dictionary of American Naval Fighting Ships: Codington (AK-173)",
+      "url": "https://history.navy.mil/research/histories/ship-histories/danfs/c/codington.html"
+     },
+     {
+      "label": "Wisconsin Marine Historical Society: Froemming Brothers",
+      "url": "https://wmhs.org/?p=2828"
+     },
+     {
+      "label": "Wikipedia: Froemming Brothers",
+      "url": "https://en.wikipedia.org/wiki/Froemming_Brothers"
+     },
+     {
+      "label": "Naval Marine Archive: Froemming Bros. hull list",
+      "url": "https://navalmarinearchive.com/sbh/shipyards/emergencylarge/froemming.html"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-froemming-shipyard.jpg",
+     "alt": "A gray Navy cargo ship leaving a Pacific island port in 1945: the USS Chatham, a sister of the Codington, also built by Froemming Brothers in Milwaukee",
+     "credit": "U.S. Navy (public domain), via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:USS_Chatham_(AK-169).jpg"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-01",
+   "banked": "2026-11-29",
+   "notes": "Free sources. The Bay View specifics (Sept. 1 groundbreaking, track to the KK bridge, Lincoln Avenue barn, first cars Nov. 28, 1876, Feb. 1877 annual report) come from one source, the TMER&THS online chronology, which does not name its newspaper sources; chicagorailfan.com confirms the Cream City company dates (incorporated 1874, reorganized 1890, sold 1891) and that the last horsecars were replaced in 1894. The Nov. 28 entry says the cars ran to Lincoln Avenue, the north edge of Bay View; we don't claim they reached the mill that day. The photo is a Milwaukee City Railroad horsecar on another line (1890s), not the Bay View line; it is pre-1931 and public domain, but the Wisconsin Historical Society asks users to request permission, so re-check or swap if needed.",
+   "history": {
+    "year": 1876,
+    "date": "1876-11-28",
+    "match": "this week",
+    "topic": "event",
+    "title": "Horsecars reach Bay View's doorstep, 1876",
+    "text": "This week in 1876, the Cream City Railway ran its first horse-drawn cars from the East Side to Lincoln Avenue, putting Bay View within a streetcar ride of downtown.",
+    "body": "In the fall of 1876, Bay View was a young mill town several miles south of downtown, linked to the city mainly by Kinnickinnic Avenue. That began to change as the Cream City Railway, a horse-drawn street railway company formed in 1874, pushed a new line south toward the neighborhood.\n\nThe work moved fast, according to a chronology kept by the Milwaukee Electric Railway and Transit Historical Society. Crews broke ground on the south side extension on Sept. 1, 1876. By mid-October they had laid track to the Kinnickinnic River bridge and were building a car house and barn on Lincoln Avenue. On Nov. 28, 1876, the company ran its first cars from Farwell Avenue on the East Side to Lincoln Avenue, a trip of about five miles that ended at Bay View's northern edge.\n\nThe cars were pulled by animals, and they were slow. At its annual meeting in February 1877, the company reported 15 cars, 120 animals and about five and a half miles of track, with Bay View among its routes. Riders were not always pleased: by 1885 the chronology records Bay View residents complaining about Cream City service.\n\nHorses did not last. The company was reorganized in 1890 and sold the next year, and by 1894 the last horsecars in Milwaukee had been replaced by electric streetcars. Those streetcars ran until March 2, 1958, when the city's last line shut down.\n\nThe route the horsecars followed is still Bay View's main street. Buses now run up and down KK where the Cream City cars once rolled toward Lincoln Avenue.",
+    "now": null,
+    "source_name": "Milwaukee Electric Railway & Transit Historical Society, chronology of early transportation",
+    "source_url": "https://www.tmer.org/chronology-history-of-early-transportation",
+    "links": [
+     {
+      "label": "TMER&THS: Chronology of early transportation in Milwaukee",
+      "url": "https://www.tmer.org/chronology-history-of-early-transportation"
+     },
+     {
+      "label": "Chicago Railfan: Early street railways in Milwaukee",
+      "url": "https://chicagorailfan.com/bcmkehis.html"
+     },
+     {
+      "label": "Milwaukee Record: Remembering Milwaukee's first horse-powered streetcar system",
+      "url": "https://milwaukeerecord.com/city-life/remembering-milwaukees-first-horse-powered-streetcar-system/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-bay-view-horsecar-1876.jpg",
+     "alt": "A two-horse streetcar of the Milwaukee City Railroad Company, car 17, on a muddy street in the 1890s (a different line from the Bay View route)",
+     "credit": "Wisconsin Historical Society, WHI-6346 (public domain)",
+     "credit_url": "https://wisconsinhistory.org/Records/Image/IM6346"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-02",
+   "banked": "2026-11-29",
+   "notes": "Free sources. No exact date found, so match is 'any date'. Construction years 1921/1922/1923 are from the Wisconsin Historical Society inventory (HI232587). Sources disagree on when LaFayette production moved to Milwaukee: Wikipedia and American Auto History say 1922, the Indianapolis Motor Speedway Museum says January 1923. The body says so. 'Nash only until about 1930' is from WUWM (2022). The 2025 sale and 2027 job move are from Urban Milwaukee, May 21, 2025. Re-check whether Stellantis has already left before running. Wikimedia was rate-limiting downloads, so the saved image is only a 330 px thumbnail. The original is 502 px and can be re-downloaded from the Commons page. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
+   "history": {
+    "year": 1921,
+    "date": "1921",
+    "match": "any date",
+    "topic": "business",
+    "title": "When Bay View built cars: the LaFayette and Nash plant on Clement Avenue",
+    "text": "In 1921, a new factory went up on Clement Avenue to build the LaFayette, a luxury car. For a century after, the complex built, then stored and shipped, parts for Nash, AMC and Chrysler.",
+    "body": "Milwaukee is known for beer and machinery, but for a few years in the 1920s Bay View built cars. The oldest part of the factory complex at 3280 S. Clement Ave. went up in 1921, with additions in 1922 and 1923, according to the Wisconsin Historical Society's building inventory. It was built for LaFayette Motors, an upscale automaker founded in Indianapolis in 1919 and led by Kenosha auto maker Charles W. Nash.\n\nLaFayette sold V-8 cars at about $5,000, a luxury price at the time. Sources disagree on when production moved from Indianapolis to Milwaukee: most say 1922, while the Indianapolis Motor Speedway Museum says January 1923. Either way, a 1922 trade journal held up the Milwaukee plant as a model of its kind.\n\nThe luxury market was tough. Nash took full ownership in 1924 and soon dropped the LaFayette name. The plant built Nash cars until about 1930. Nash later became part of Nash-Kelvinator and then American Motors, and Chrysler bought AMC in 1987.\n\nCar building ended long ago, but the plant found a second life as a parts warehouse, most recently a Mopar distribution center for Chrysler and its successor, Stellantis. Its brick blocks and sawtooth-roofed sheds still stand, and a Nash collector told WUWM in 2022 that he believes they are the last intact Nash Motors factory.\n\nThat chapter is ending too. In 2025 Stellantis sold the 43.5-acre site to Milwaukee-based Phoenix Investors and announced that about 100 local jobs would move to a new parts hub in Michigan, set to open in 2027. The new owner has said it plans to keep the property industrial.",
+    "now": null,
+    "source_name": "Wisconsin Historical Society, Architecture and History Inventory: 3280 S. Clement Ave.",
+    "source_url": "https://wisconsinhistory.org/Records/Property/HI232587",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Nash/LaFayette Automotive Plant, 3280 S. Clement Ave.",
+      "url": "https://wisconsinhistory.org/Records/Property/HI232587"
+     },
+     {
+      "label": "WUWM, July 15, 2022: A century-old auto factory in Bay View",
+      "url": "https://www.wuwm.com/2022-07-15/milwaukees-contribution-to-auto-manufacturing-includes-a-century-old-factory-in-bay-view"
+     },
+     {
+      "label": "Urban Milwaukee, May 21, 2025: Milwaukee auto jobs will move to Detroit",
+      "url": "https://urbanmilwaukee.com/2025/05/21/milwaukee-auto-jobs-will-move-to-detroit/"
+     },
+     {
+      "label": "Wikipedia: LaFayette Motors",
+      "url": "https://en.wikipedia.org/wiki/LaFayette_Motors"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-lafayette-nash-plant.jpg",
+     "alt": "A 1921 magazine advertisement showing a LaFayette four-door coupe",
+     "credit": "LaFayette Motors advertisement, 1921 (public domain), via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:LaFayette_Four_Door_Coupe_1921.jpg"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-03",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Wikipedia (citing the 1987 Historic Preservation Commission study) says drilling began in October 1882 and reached about 1,500 feet 'later in January'; the year 1883 is implied, not stated, so the body avoids it. Landmark date differs: Wikipedia says 1980, the city says 1987; the body says 'in the 1980s.' The concrete monument is dated to the 1920s by Wikipedia but the city says the 2011-14 restoration returned it to its 1919 appearance; body avoids a year. The city's notice says strontium tops a federal lifetime advisory level, so the body mentions it neutrally. Image is a 2006 current photo (960 px wide, the largest size Wikimedia would serve us).",
+   "history": {
+    "year": 1882,
+    "date": "1882-10",
+    "match": "any date",
+    "topic": "place",
+    "title": "The Pryor Avenue Iron Well, Bay View's last public well",
+    "text": "In 1882 the young Village of Bay View began drilling a public well on Pryor Avenue. More than 140 years later, neighbors still stop to fill their jugs.",
+    "body": "In October 1882, the Village of Bay View, then a separate town just three years old, started drilling a public well on what is now the 1700 block of East Pryor Avenue, near Superior Street. The drill moved slowly through thick layers of glacial gravel and clay before reaching about 1,500 feet down that winter.\n\nThe effort paid off. The well tapped a pressurized aquifer, and water rose to the surface on its own. Village leaders hoped the flow would be strong enough to feed other wells and fire hydrants around town. At first the wellhead was nothing more than a pipe with spigots, open to anyone with a bucket.\n\nThe water's strong mineral content gave the well its name. Visitors notice a metallic tang and a faint whiff of sulfur, though the water runs clear. It comes from deep rock layers that are separate from Lake Michigan, which is why neighbors lined up at the well during the 1993 cryptosporidium outbreak that sickened people on city water.\n\nOver the years the pressure dropped. A pump was added, and in the 1980s an electric pump replaced it. Also in that decade, the city's Historic Preservation Commission protected the well as a historic structure. Between 2011 and 2014, volunteers, neighborhood groups and the Bay View Historical Society raised more than $10,000 to restore the concrete monument and the brick paving around it.\n\nToday it is the last public well in Milwaukee. The city still owns and tests it, and posts a notice that its strontium level is above a federal lifetime health advisory. The water keeps flowing all the same, a working piece of the old village.",
+    "now": null,
+    "source_name": "Milwaukee Water Works, Pryor Avenue Iron Well",
+    "source_url": "https://city.milwaukee.gov/water/customer/FAQs/additionalinfo/Pryor-Avenue-Iron-Well.htm",
+    "links": [
+     {
+      "label": "Milwaukee Water Works: Pryor Avenue Iron Well",
+      "url": "https://city.milwaukee.gov/water/customer/FAQs/additionalinfo/Pryor-Avenue-Iron-Well.htm"
+     },
+     {
+      "label": "Wikipedia: Pryor Avenue Iron Well",
+      "url": "https://en.wikipedia.org/wiki/Pryor_Avenue_Iron_Well"
+     },
+     {
+      "label": "Milwaukee Record: Pryor Avenue Iron Well has hydrated Bay View since 1882",
+      "url": "https://milwaukeerecord.com/city-life/mandatory-milwaukee-pryor-avenue-iron-well-has-hydrated-bay-view-since-1882/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-pryor-avenue-iron-well.jpg",
+     "alt": "The Pryor Avenue Iron Well, a concrete monument with water spouts on a Bay View sidewalk (current photo)",
+     "credit": "Sulfur / Wikimedia Commons (CC BY-SA 3.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Pryor_Avenue_Iron_Well.jpg"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-04",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Evergreen spare. Sources disagree on when the company took the Klement name: FundingUniverse says 1958, while Klement's own site and UW-Madison Meat Science say 1961. The body says 'a few years later'. The 1993 first live sausage race date is from Wikipedia (citing MLB.com). The Chase Ave. sale and lease through 2036 are from Urban Milwaukee, Sept. 7, 2026. The photo shows the sausages at Miller Park in 2012, when Klement's still sponsored the race.",
+   "history": {
+    "year": 1956,
+    "date": "1956",
+    "match": "any date",
+    "topic": "business",
+    "title": "Klement's: three brothers, one sausage stuffer and a famous race",
+    "text": "In 1956, three Klement brothers bought a tiny sausage maker on Lincoln Avenue. It grew into one of Milwaukee's best-known food brands and gave the Brewers their Racing Sausages.",
+    "body": "In 1956, brothers John, George and Ronald Klement bought the Badger Sausage Co., a small business on East Lincoln Avenue on Milwaukee's south side. According to UW-Madison's meat science program, it had one stuffing machine and three smokehouses. Their father, Frank, a European-trained sausage maker, helped develop recipes for the city's immigrant neighborhoods.\n\nThe company took the family name a few years later, and in the 1960s the Lincoln Avenue shop grew into a full-scale factory. In 1988 Klement's opened a plant and distribution center a few blocks away on Chase Avenue, then expanded it in 1998.\n\nKlement's best advertising ran on legs. Its sausages were sold at Milwaukee County Stadium, and in the early 1990s the Brewers' scoreboard started showing a cartoon race among a bratwurst, a Polish sausage and an Italian sausage. On June 27, 1993, the left field gate swung open and costumed sausages ran the first live race. It became a sixth-inning fixture, and the Racing Sausages are still running, though Johnsonville took over the ballpark sausage contract in 2021.\n\nThe Klement family sold the company in 2014, and Chicago-based Amylu Foods bought it in 2024. The original Lincoln Avenue factory was sold in 2023, and part of that site is planned for affordable housing.\n\nThe sausages are still made in Bay View, though. Production now runs at the Chase Avenue plant, at 2650 S. Chase Ave. The building changed hands again in September 2026, but Klement's holds a lease there through 2036.",
+    "now": {
+     "name": "Klement's Sausage",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Sept. 7, 2026",
+    "source_url": "https://urbanmilwaukee.com/2026/09/07/klements-sausage-factory-sold-for-13-million/",
+    "links": [
+     {
+      "label": "Urban Milwaukee, Sept. 7, 2026: Klement's sausage factory sold for $13 million",
+      "url": "https://urbanmilwaukee.com/2026/09/07/klements-sausage-factory-sold-for-13-million/"
+     },
+     {
+      "label": "UW-Madison Meat Science: John, George and Ronald Klement",
+      "url": "https://meatsciences.cals.wisc.edu/directory/john-george-ronald-klement/"
+     },
+     {
+      "label": "FundingUniverse: Klement's Sausage Company history",
+      "url": "https://www.fundinguniverse.com/company-histories/klement-s-sausage-company-history/"
+     },
+     {
+      "label": "Wikipedia: Sausage Race",
+      "url": "https://en.wikipedia.org/wiki/Sausage_Race"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-klements-sausage.jpg",
+     "alt": "Costumed racing sausages run along the warning track at Miller Park in 2012",
+     "credit": "Royalbroil / Wikimedia Commons (CC BY-SA 3.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Sausages_Racing_April_2012.jpg"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-05",
+   "banked": "2026-11-29",
+   "notes": "Free sources. The Dec. 5, 2001 landmark date is from the Bay View Historical Society's landmark list. Architect attribution varies: WHS lists Walter A. Holbrook and E. Townsend Mix Co.; OnMilwaukee says Mix's name alone is on the plans and the credit is debated, so the body says 'the firm of E. Townsend Mix.' WHS says the building served as a public school from 1890 to 2011; our directory lists Bay View Montessori School at 619 E. Dover St., and Wikipedia says it became Bay View Montessori's upper campus, so re-check the current use before running. Photo is a 2017 current photo (CC BY-SA 4.0).",
+   "history": {
+    "year": 2001,
+    "date": "2001-12-05",
+    "match": "this day",
+    "topic": "place",
+    "title": "Dover Street School: Bay View's 1889 schoolhouse and social center",
+    "text": "On this day in 2001, the Bay View Historical Society dedicated Dover Street School as a neighborhood landmark, honoring a building that has served Bay View since 1890.",
+    "body": "On Dec. 5, 2001, the Bay View Historical Society dedicated Dover Street School, 619 E. Dover St., as one of its neighborhood landmarks. It was the 11th landmark the society had named since it began the program in 1983.\n\nThe school was built in 1889 and 1890, and the year 1889 is still set into its brick front. Plans came from the office of E. Townsend Mix, one of Milwaukee's best-known architects, and the original building was a Queen Anne design with gables and dormers. For years it carried a plain district name, District 17 No. 1, before taking the Dover Street name in 1912. Additions followed in 1893 and 1909.\n\nIn June 1910 a fire destroyed the top floor and part of the second. Rather than restore the peaked roofline, the rebuilders filled in the third floor and gave the school the flat roof and boxy shape it has today.\n\nDover Street was more than a place for children. Starting in 1912 it was one of Milwaukee's first five social centers, opening its rooms on evenings and weekends for classes and recreation for adults as well as kids. For many years it was the only such center in Bay View. The idea, as Woodrow Wilson put it in 1911, was to make \"the schoolhouse the civic center of the community.\"\n\nMilwaukee Public Schools used the building as a school until 2011. In 2016 it was added to the State and National Registers of Historic Places. Today the old schoolhouse is home to Bay View Montessori School.",
+    "now": {
+     "name": "Bay View Montessori School",
+     "url": "/directory.html"
+    },
+    "source_name": "Bay View Historical Society, Landmark Dedications",
+    "source_url": "https://bayviewhistoricalsociety.org/landmark-dedications",
+    "links": [
+     {
+      "label": "Bay View Historical Society: Landmark dedications",
+      "url": "https://bayviewhistoricalsociety.org/landmark-dedications"
+     },
+     {
+      "label": "Wisconsin Historical Society: Dover Street School and Social Center (National Register)",
+      "url": "https://wisconsinhistory.org/Records/NationalRegister/NR2502"
+     },
+     {
+      "label": "OnMilwaukee: The disappeared Dover Street School",
+      "url": "https://onmilwaukee.com/articles/doverstdisappeared"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-dover-street-school.jpg",
+     "alt": "The three-story red brick Dover Street School with 1889 above its arched entrance, behind bare trees (current photo)",
+     "credit": "Freekee / Wikimedia Commons (CC BY-SA 4.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Dover_Street_School_front_1-Apr-17.jpg"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-06",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Sources differ on timing: the Encyclopedia of Milwaukee says residents were evicted in the 1910s and 1920s, Wikipedia says the area was condemned in 1914 and most residents left in the 1920s, while Port Milwaukee's own history dates the Common Council's condemnation order to July 7, 1913 (used here). The sewage plant is called completed in 1925 (MPL) and in operation since 1926 (Wikipedia/MMSD); the body says mid-1920s. Wikipedia says the last resident, removed in 1943, was a saloonkeeper; we don't name anyone. The Hoan Bridge over the island is left out on purpose (recently used subject). Both photos are 1936 Farm Security Administration pictures by Carl Mydans, public domain via the Library of Congress.",
+   "history": {
+    "year": 1913,
+    "date": "1913-07-07",
+    "match": "any date",
+    "topic": "place",
+    "title": "Jones Island's lost fishing village",
+    "text": "For half a century, Kashubian and German fishing families ran a village of their own on Jones Island, without deeds, until Milwaukee took the land for its harbor and sewage plant.",
+    "body": "Jones Island was once a marshy spit of sand where the rivers meet Lake Michigan, and long before Milwaukee existed it was a Potawatomi summer village. It took its name from Capt. James Monroe Jones, who opened a shipyard there in 1854. In 1857 the Army Corps of Engineers cut the 'straight cut' harbor entrance through the peninsula, the channel ships still use today.\n\nIn the 1870s, fishermen arrived from the Baltic coast: Kashubian Poles and Pomeranian Germans. They filled in the marsh, built small frame houses and net sheds, and turned the island into Milwaukee's main commercial fishing center. They never held deeds, though, and the city considered them squatters.\n\nThat left the village exposed when bigger interests wanted the land. Late in the 1800s the Illinois Steel Company, which ran the Bay View mill, challenged the fishermen's claims as it looked to expand its docks. Then Milwaukee decided the island was the place for a modern port. On July 7, 1913, the Common Council funded and ordered the condemnation of Jones Island. Families were moved out over the next decade-plus, with compensation for their homes, as the city built harbor facilities and a sewage treatment plant that opened in the mid-1920s.\n\nA few holdouts stayed for years. When a federal photographer visited in 1936, nets still hung on drying reels beside the water. The last resident was removed in 1943.\n\nToday Jones Island is Port Milwaukee and the Jones Island Water Reclamation Facility. A small green space, Kaszube's Park, was named a Milwaukee landmark in 1974 to remember the village that once stood there.",
+    "now": {
+     "name": "Jones Island Water Reclamation Facility (MMSD)",
+     "url": "/directory.html"
+    },
+    "source_name": "Encyclopedia of Milwaukee, \"Jones Island\" (Joseph B. Walzer)",
+    "source_url": "https://emke.uwm.edu/entry/jones-island/",
+    "links": [
+     {
+      "label": "Encyclopedia of Milwaukee: Jones Island",
+      "url": "https://emke.uwm.edu/entry/jones-island/"
+     },
+     {
+      "label": "Milwaukee Public Library (2022): A history of Jones Island",
+      "url": "https://mpl.org/blog/now/a-history-of-jones-island"
+     },
+     {
+      "label": "Port Milwaukee: History",
+      "url": "https://port.milwaukee.gov/Port-Mke/About-Port-Milwaukee/History"
+     },
+     {
+      "label": "Wikipedia: Jones Island, Milwaukee",
+      "url": "https://en.wikipedia.org/wiki/Jones_Island,_Milwaukee"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-jones-island-fishing-village.jpg",
+     "alt": "Fishing nets stretched on wooden drying reels on Jones Island in 1936, with harbor cranes and coal piles across the water",
+     "credit": "Carl Mydans, Farm Security Administration / Library of Congress (public domain)",
+     "credit_url": "https://www.loc.gov/pictures/item/2017761468/"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-jones-island-cottages-1936.jpg",
+      "alt": "A weathered wooden cottage with a picket fence on Jones Island in 1936",
+      "credit": "Carl Mydans, Farm Security Administration / Library of Congress (public domain)",
+      "credit_url": "https://www.loc.gov/pictures/item/2017761466/"
+     }
+    ]
+   }
+  }
+ ],
+ "spares": [
+  {
+   "run_on": null,
+   "banked": "2026-11-29",
+   "notes": "Free sources. No exact date found, so match is 'any date'. It fits the Advent season. Facts are from two Catholic Herald pieces (Aug. 4, 2011, and Aug. 5, 2026) and Atlas Obscura. The 2011 article puts the European Statuary & Art Co. at 1125 E. Potter Ave. and says the company is still at its original location. Neither source gives the year ES&A moved onto Potter Ave., so the body doesn't claim a year. IMAGE IS NULL: we found no freely licensed photo of the building, and Wisconsin Historical Society images need permission. The editor might take a current photo or ask the Stempers for a historic one. NO IMAGE YET: the homepage block requires one. Find a free current photo of the building (labeled current photo) before it runs.",
+   "history": {
+    "year": 1911,
+    "date": "1911",
+    "match": "any date",
+    "topic": "business",
+    "title": "T.H. Stemper Co.: a church supply house on Potter Avenue since 1911",
+    "text": "In 1911, a Milwaukee teacher and church organist bought a bankrupt statue maker, starting the family church-goods business that still runs from Potter Avenue in Bay View.",
+    "body": "This is the season when churches bring out Advent wreaths, candles and nativity figures, and some of those supplies come from a modest business on a Bay View side street. The T.H. Stemper Co., at 1125 E. Potter Ave., has been supplying churches for more than a century.\n\nIts roots go back to 1894, when Simon Rosenblatt started the European Statuary & Art Co., which made plaster statues and altars. By 1911 that company was bankrupt, and Thomas H. Stemper bought it. He was a teacher and church organist with no business experience. In 1913 he bought a struggling religious goods store, the H.E. Schwartz Co., and moved it into the building next door as the Milwaukee Church Supply Co. The two businesses were later combined under his name, and the T.H. Stemper Co. was incorporated in 1946.\n\nThe business stayed in the family. Thomas's son Daniel J. Stemper took sole ownership in 1968. When he died suddenly in 1980 at age 52, his widow, Jean, took over with help from their sons. A 1973 fire damaged part of the building, but the company stayed put. Over the decades it moved from making plaster statues to selling candles, vestments, chalices, communion wafers and church furniture. It also grew from a Catholic supplier into one serving many Christian denominations.\n\nToday the third generation of Stempers runs the company, and a fourth is learning the trade. Besides the Potter Avenue shop, it has a web store that ships to churches around the world and a second store in La Crosse, added when Noelke Church Goods joined in 2019. It also restores and replates worn chalices and other sacred vessels.",
+    "now": {
+     "name": "T.H. Stemper Co.",
+     "url": "/directory.html"
+    },
+    "source_name": "Catholic Herald, Aug. 4, 2011",
+    "source_url": "https://catholicherald.org/catholic-herald/general/three-generations-later/",
+    "links": [
+     {
+      "label": "Catholic Herald, Aug. 4, 2011: Three generations later",
+      "url": "https://catholicherald.org/catholic-herald/general/three-generations-later/"
+     },
+     {
+      "label": "Catholic Herald, 2026: Built on service, sustained by trust",
+      "url": "https://catholicherald.org/special-sections/built-on-service-sustained-by-trust/"
+     },
+     {
+      "label": "Atlas Obscura: T.H. Stemper Co.",
+      "url": "https://atlasobscura.com/places/t-h-stemper-co"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   }
+  },
+  {
+   "run_on": null,
+   "banked": "2026-11-29",
+   "notes": "Free sources. Urban Milwaukee (Michael Horne, July 28, 2017) gives the purchase as Dec. 22, 1978, for $78,000. OnMilwaukee (May 28, 2024) says December 1978 and that the Nords sold to Mike Romans and Michael West. That's why the body says Romans 'bought into' the tavern and doesn't claim he bought it alone. The sources also differ on small details: the Underberg/Unterberg spelling, L&M vs. L&N Tap, and a craft-beer focus starting in 1996 vs. about 1997. The 1922 raid is from OnMilwaukee only. Mike Romans is named as the longtime owner (public role). The tavern is just north of Morgan Ave., inside our area. IMAGE IS NULL: we found no free photo of the building (the Urban Milwaukee, OnMilwaukee and Busby's photos are copyrighted). The editor might take a current photo of Busby's. NO IMAGE YET: the homepage block requires one. Find a free current photo of the building (labeled current photo) before it runs. Best used in December (Romans bought in Dec. 22, 1978; the tease says 'In December 1978').",
+   "history": {
+    "year": 1978,
+    "date": "1978-12-22",
+    "match": "this month",
+    "topic": "business",
+    "title": "Romans' Pub: an 1885 roadhouse becomes a craft-beer landmark",
+    "text": "In December 1978, Mike Romans bought into an old roadhouse tavern on South Kinnickinnic Avenue. Over 45 years, Romans' Pub became one of Milwaukee's best-known beer bars.",
+    "body": "On Dec. 22, 1978, according to Urban Milwaukee's research in city records, Mike Romans bought the tavern building at 3475 S. Kinnickinnic Ave. for $78,000. OnMilwaukee's history of the building says he went in with a partner. Romans would run the bar, and live upstairs, for the next 45 years.\n\nThe building was already old. It went up around 1885 as a roadhouse and stagecoach stop on the road between Milwaukee and Chicago. During Prohibition the Trochta family ran it as a \"soft drink parlor,\" and OnMilwaukee reports that agents who raided it in 1922 found beer being brewed. After repeal, Katherine Trochta got a legal tavern permit in 1934, and her family kept the bar into the 1970s.\n\nRomans made it something different. Starting in the mid-1990s he switched the taps to imported and craft beer, years before most bars did. He added a British-style beer engine for cask ale and a hand-lettered tap list above one of the old arches. The bar turned up on national lists of the best beer bars, and its gruff \"Open, Not Welcome\" sign became part of the legend.\n\nRomans died in the summer of 2023, and the bar closed soon after. In May 2024 new owners reopened it as Busby's, named after their pit bull. They kept the old layout and the focus on good beer, and Bay View's south end still has a place to find something unusual on tap.",
+    "now": {
+     "name": "Busby's",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, July 28, 2017",
+    "source_url": "https://urbanmilwaukee.com/2017/07/28/bar-exam-romans-pub-was-old-speakeasy/",
+    "links": [
+     {
+      "label": "Urban Milwaukee, July 28, 2017: Romans' Pub was old speakeasy",
+      "url": "https://urbanmilwaukee.com/2017/07/28/bar-exam-romans-pub-was-old-speakeasy/"
+     },
+     {
+      "label": "OnMilwaukee, May 28, 2024: Urban Spelunking, Busby's and Romans' Pub",
+      "url": "https://onmilwaukee.com/articles/busbys-romans-pub-spelunking"
+     },
+     {
+      "label": "Milwaukee Record: Romans' Pub building to become Busby's",
+      "url": "https://milwaukeerecord.com/food-drink/romans-pub-building-to-become-new-bar-called-busbys/"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   }
+  },
+  {
+   "run_on": null,
+   "banked": "2026-11-29",
+   "notes": "Free sources. No December tie found, so this runs as an any-date item. Wisconsin Historical Society's Trowbridge Street School record says Tracy attended grade school there before World War I; Urban Milwaukee (Carl Baehr, 2019) puts his family on the 2800 block of S. Logan Ave. in his early teens; Milwaukee Magazine (2018) says the family lived in Bay View for a time and he went to the Theatre Comique on KK. None gives exact years, so the body avoids them. Trowbridge's build date is 1893 (WHS) or 1894 (OnMilwaukee); the body says 1893-94. Photo is a 1948 studio publicity portrait marked public domain on Commons. Image removed: we don't use downloaded portraits of famous people. Needs a free photo (e.g. Trowbridge Street School or Logan Avenue, labeled current photo) before it runs; the homepage block requires an image.",
+   "history": {
+    "year": 1900,
+    "date": "1900-04-05",
+    "match": "any date",
+    "topic": "person",
+    "title": "Before Hollywood, Spencer Tracy was a Bay View kid",
+    "text": "Spencer Tracy, born in Milwaukee in 1900, went to grade school at Trowbridge Street School and lived on Logan Avenue before he became the first actor to win back-to-back Best Actor Oscars.",
+    "body": "Long before Hollywood, Spencer Tracy was a restless Milwaukee boy whose family moved often. He was born in the city on April 5, 1900, and for part of his childhood home was Bay View.\n\nThe Tracys lived on the 2800 block of South Logan Avenue when Spencer was in his early teens, according to street historian Carl Baehr. The Wisconsin Historical Society's record for Trowbridge Street School, at 1943 E. Trowbridge St., notes that the future actor went to grade school there before World War I. The cream city brick schoolhouse, designed by Walter A. Holbrook and built in 1893-94, counts him as its most famous alumnus.\n\nTracy was not a model student. Biographers describe a hyperactive boy who skipped class but loved the movies, watching the same films again and again and acting out scenes for friends. While his family lived in Bay View, Milwaukee Magazine reports, he was a regular at the Theatre Comique on Kinnickinnic Avenue.\n\nHe later went to Marquette Academy, served in the Navy during World War I, studied at Ripon College and found his calling on stage. In Hollywood he became one of the great stars of the studio era, winning Best Actor Oscars for Captains Courageous (1937) and Boys Town (1938), the first actor to win the award two years running. He was nominated nine times in all.\n\nTrowbridge Street School, still standing and still teaching Bay View children, is the best place to picture the restless movie fan who once sat in its classrooms.",
+    "now": {
+     "name": "Trowbridge Street School",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Historical Society, Trowbridge Street School property record",
+    "source_url": "https://wisconsinhistory.org/Records/Property/HI27762",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Trowbridge Street School",
+      "url": "https://wisconsinhistory.org/Records/Property/HI27762"
+     },
+     {
+      "label": "Urban Milwaukee (Carl Baehr, 2019): Spencer Tracy lived on Logan Avenue",
+      "url": "https://urbanmilwaukee.com/?p=436316"
+     },
+     {
+      "label": "Milwaukee Magazine (2018): Milwaukee's Spencer Tracy",
+      "url": "https://www.milwaukeemag.com/milwaukee-spencer-tracy-crafted-one-of-hollywoods-greatest-legacies/"
+     },
+     {
+      "label": "OnMilwaukee (2011): Trowbridge Street School",
+      "url": "https://onmilwaukee.com/articles/trowbridgestreetschool"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   }
+  }
+ ],
  "used": [
   {
    "run_on": "2026-11-23",

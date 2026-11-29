@@ -1,6 +1,21 @@
 {
  "_about": "Archive research notes (Ben, Nov. 18, 2026), collected by the weekly history bank session from the MPL Journal/Sentinel archive and kept for later use. Facts and short summaries in our own words only, never copied article text. Cite the paper and date; links to archive pages are labeled '(MPL library card required)'.",
- "spotlight_backstory": [],
+ "spotlight_backstory": [
+  {
+   "business": "T.H. Stemper Co.",
+   "facts": "Roots in Simon Rosenblatt's European Statuary & Art Co. (1894). Thomas H. Stemper, a teacher and church organist, bought it out of bankruptcy in 1911 and added the Milwaukee Church Supply Co. in 1913; incorporated as T.H. Stemper Co. in 1946. Son Daniel took over in 1968; after his death in 1980 his widow Jean and their sons ran it. Survived a 1973 fire. Added a La Crosse store when Noelke Church Goods joined in 2019. Free sources.",
+   "source_name": "Catholic Herald, Aug. 4, 2011",
+   "source_url": "https://catholicherald.org/catholic-herald/general/three-generations-later/",
+   "added": "2026-11-29"
+  },
+  {
+   "business": "Klement's Sausage",
+   "facts": "Brothers John, George and Ronald Klement bought the small Badger Sausage Co. on E. Lincoln Ave. in 1956 (one stuffer, three smokehouses); renamed for the family a few years later (sources say 1958 or 1961). Chase Ave. plant opened 1988, expanded 1998. First live Racing Sausages race June 27, 1993. Family sold in 2014; Amylu Foods bought it in 2024; the Chase Ave. building sold in Sept. 2026 with Klement's leasing through 2036. Free sources.",
+   "source_name": "Urban Milwaukee, Sept. 7, 2026; UW-Madison Meat Science",
+   "source_url": "https://meatsciences.cals.wisc.edu/directory/john-george-ronald-klement/",
+   "added": "2026-11-29"
+  }
+ ],
  "spotlight_backstory_fields": {
   "business": "directory name",
   "facts": "short summary: when it opened, past owners, past locations, awards",
@@ -25,6 +40,22 @@
    "source_url": "https://www.mpl.org/databases/all/66",
    "image": "/photos/hist-club-garibaldi-1943-ad.jpg",
    "added": "2026-11-22"
+  },
+  {
+   "address": "3475 S. Kinnickinnic Ave.",
+   "now": "Busby's",
+   "then": "Built about 1885 as a roadhouse on the Milwaukee-Chicago road; Trochta family tavern from the Prohibition era into the 1970s; Romans' Pub from December 1978 for about 45 years (free sources)",
+   "source_name": "Urban Milwaukee, July 28, 2017; OnMilwaukee, May 28, 2024",
+   "source_url": "https://onmilwaukee.com/articles/busbys-romans-pub-spelunking",
+   "added": "2026-11-29"
+  },
+  {
+   "address": "619 E. Dover St.",
+   "now": "Bay View Montessori School",
+   "then": "Dover Street School, an 1889 public schoolhouse designed by the office of E. Townsend Mix; named a Bay View Historical Society landmark Dec. 5, 2001 (free sources)",
+   "source_name": "Bay View Historical Society landmark dedications; Wisconsin Historical Society",
+   "source_url": "https://bayviewhistoricalsociety.org/landmark-dedications",
+   "added": "2026-11-29"
   }
  ],
  "then_and_now_fields": {
@@ -68,6 +99,30 @@
    "source_name": "Milwaukee Record (2018)",
    "source_url": "https://milwaukeerecord.com/city-life/honor-service-love-remembering-the-life-and-heroics-of-milwaukees-lance-sijan/",
    "added": "2026-11-22"
+  },
+  {
+   "date": "11-28",
+   "year": "1876",
+   "what": "First Cream City Railway horsecars run to Lincoln Avenue, Bay View's north edge (free sources)",
+   "source_name": "Milwaukee Electric Railway & Transit Historical Society chronology",
+   "source_url": "https://www.tmer.org/chronology-history-of-early-transportation",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "12-05",
+   "year": "2001",
+   "what": "Dover Street School dedicated as a Bay View Historical Society landmark (free sources)",
+   "source_name": "Bay View Historical Society landmark dedications; Wisconsin Historical Society",
+   "source_url": "https://bayviewhistoricalsociety.org/landmark-dedications",
+   "added": "2026-11-29"
+  },
+  {
+   "date": "12-22",
+   "year": "1978",
+   "what": "Mike Romans buys the 3475 S. KK tavern that becomes Romans' Pub (now Busby's) (free sources)",
+   "source_name": "Urban Milwaukee, July 28, 2017",
+   "source_url": "https://urbanmilwaukee.com/2017/07/28/bar-exam-romans-pub-was-old-speakeasy/",
+   "added": "2026-11-29"
   }
  ],
  "anniversaries_fields": {
