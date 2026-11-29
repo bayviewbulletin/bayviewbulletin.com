@@ -1,5 +1,5 @@
 {
- "_about": "Instagram rotation (Ben, Nov. 28, 2026: option 1, rotate thirds). Signed out of every Instagram account, the daily run opens the 'flyer' accounts every day plus one third of the directory's other Instagram handles (scripts/ig_rotation.py), one normal page load each, 20-30 seconds apart, stopping at the first login wall or warning. 'missed' = accounts not reached last time; they go right after the flyer accounts next run. 'daily_cap' limits the day's list (80 = about 45 minutes). Frequent posters (Ben, Nov. 28): accounts whose last visit counted 'frequent_posts_7d' (3) or more posts in the prior 7 days are checked daily; 'activity' is updated on every visit with --record, so they drop back to the rotation when they slow down.",
+ "_about": "Instagram rotation (Ben, Nov. 28, 2026: option 1, rotate thirds). Signed out of every Instagram account, the daily run opens the 'flyer' accounts every day plus one third of the directory's other Instagram handles (scripts/ig_rotation.py), one normal page load each, 20-30 seconds apart, stopping at the first login wall or warning. 'missed' = accounts not reached last time; they go right after the flyer accounts next run. 'daily_cap' limits the day's list (80 = about 45 minutes). Frequent posters (Ben, Nov. 28): accounts whose last visit counted 'frequent_posts_7d' (3) or more posts in the prior 7 days are checked daily; 'activity' is updated on every visit with --record, so they drop back to the rotation when they slow down. Tiers (Ben, Nov. 29): 'skip' = accounts that can't be read signed out (21+ age gates), never listed; accounts quiet on 2 visits in a row, and accounts whose posts reliably also appear in the Facebook Pages feed ('fb_checked'/'fb_matched' from --fb, 'mirror_share' 0.8, 4+ visits, 6+ posts compared), are checked weekly. See the script's docstring.",
  "flyer": [
   "cactusclubmke",
   "clubgaribaldi",
@@ -78,283 +78,380 @@
  "activity": {
   "cactusclubmke": {
    "checked": "2026-11-29",
-   "posts_7d": 9
+   "posts_7d": 9,
+   "visits": 1
   },
   "clubgaribaldi": {
    "checked": "2026-11-29",
-   "posts_7d": 3
+   "posts_7d": 3,
+   "visits": 1
   },
   "thesugarmaple": {
    "checked": "2026-11-29",
-   "posts_7d": 3
+   "posts_7d": 3,
+   "visits": 1
   },
   "healiumhotyoga": {
    "checked": "2026-11-29",
-   "posts_7d": 10
+   "posts_7d": 10,
+   "visits": 1
   },
   "componentbeer": {
    "checked": "2026-11-29",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "torzalabrewingcompany": {
    "checked": "2026-11-29",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "outpost_coop": {
    "checked": "2026-11-29",
-   "posts_7d": 7
+   "posts_7d": 7,
+   "visits": 1
   },
   "puddlershall": {
    "checked": "2026-11-29",
-   "posts_7d": 2
+   "posts_7d": 2,
+   "visits": 1
   },
   "lostwhalemke": {
    "checked": "2026-11-29",
-   "posts_7d": 5
+   "posts_7d": 5,
+   "visits": 1
   },
   "delaware_house": {
    "checked": "2026-11-29",
-   "posts_7d": 6
+   "posts_7d": 6,
+   "visits": 1
   },
   "avalontheater": {
    "checked": "2026-11-29",
-   "posts_7d": 3
+   "posts_7d": 3,
+   "visits": 1
   },
   "fiberfeverco": {
    "checked": "2026-11-29",
-   "posts_7d": 6
+   "posts_7d": 6,
+   "visits": 1
   },
   "wiggleroommke": {
    "checked": "2026-11-29",
-   "posts_7d": 9
+   "posts_7d": 9,
+   "visits": 1
   },
   "strange.scene.mke": {
    "checked": "2026-11-29",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "shopchippysmke": {
    "checked": "2026-11-29",
-   "posts_7d": 4
+   "posts_7d": 4,
+   "visits": 1
   },
   "happydoughlucky": {
    "checked": "2026-11-29",
-   "posts_7d": 4
+   "posts_7d": 4,
+   "visits": 1
   },
   "vendettacoffeebar": {
    "checked": "2026-11-29",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "_bvna": {
    "checked": "2026-11-29",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "acmerecords": {
    "checked": "2026-11-29",
-   "posts_7d": 6
+   "posts_7d": 6,
+   "visits": 1
   },
   "amara.studios": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "astraeasalon": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "babesicecream": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "bay_view_chiro": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "bayviewhistoricalsociety": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "bcmodernmke": {
    "checked": "2026-11-29",
-   "posts_7d": 12
+   "posts_7d": 12,
+   "visits": 1
   },
   "blackbird_bar": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "breathe.bmtw": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "burnhearts": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "cachecider": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "caseracafebakery_mke": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "clementinestavernmke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "communitybarkbayview": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "creamcitycrossfit": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "eggandflourmke": {
    "checked": "2026-11-29",
-   "posts_7d": 3
+   "posts_7d": 3,
+   "visits": 1
   },
   "esterev.mke": {
    "checked": "2026-11-29",
-   "posts_7d": 4
+   "posts_7d": 4,
+   "visits": 1
   },
   "front_room_studios": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "goodkindbayview": {
    "checked": "2026-11-29",
-   "posts_7d": 6
+   "posts_7d": 6,
+   "visits": 1
   },
   "gtomke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "hificafemke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "ianspizzamke": {
    "checked": "2026-11-29",
-   "posts_7d": 4
+   "posts_7d": 4,
+   "visits": 1
   },
   "jashersorganicteahouse": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "kinnmke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "lakeexpressferry": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "lionstoothmke": {
    "checked": "2026-11-29",
-   "posts_7d": 3
+   "posts_7d": 3,
+   "visits": 1
   },
   "macspetdepotbarkery": {
    "checked": "2026-11-29",
-   "posts_7d": 4
+   "posts_7d": 4,
+   "visits": 1
   },
   "milwaukeecommunityacupuncture": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "mkemindbodywellness": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "musebnb": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "nonfictionwine": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "palomabayview": {
    "checked": "2026-11-28",
-   "posts_7d": 2
+   "posts_7d": 2,
+   "visits": 1
   },
   "pinkagavemke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "rethoughtrealestate": {
    "checked": "2026-11-29",
-   "posts_7d": 7
+   "posts_7d": 7,
+   "visits": 1
   },
   "rileysbarandburger": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "roomservice.bayview": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "rushmorrecords": {
    "checked": "2026-11-28",
-   "posts_7d": 2
+   "posts_7d": 2,
+   "visits": 1
   },
   "semolinamke": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "shopursa": {
    "checked": "2026-11-29",
-   "posts_7d": 5
+   "posts_7d": 5,
+   "visits": 1
   },
   "skalpx_mke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "solidstatetattoo": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "southshoreyachtclub": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "supermoonbeerco": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "tasharaejewelry": {
    "checked": "2026-11-29",
-   "posts_7d": 3
+   "posts_7d": 3,
+   "visits": 1
   },
   "tenutasbayview": {
    "checked": "2026-11-28",
-   "posts_7d": 2
+   "posts_7d": 2,
+   "visits": 1
   },
   "threebrothersmke": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "trailerparktavern": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "voyager_mke": {
    "checked": "2026-11-28",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   },
   "wismcc": {
    "checked": "2026-11-28",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "ormsonsupply": {
    "checked": "2026-11-29",
-   "posts_7d": 5
+   "posts_7d": 5,
+   "visits": 1
   },
   "aerialhippiemke": {
    "checked": "2026-11-29",
-   "posts_7d": 0
+   "posts_7d": 0,
+   "visits": 1,
+   "zero_streak": 1
   },
   "anodynecoffee": {
    "checked": "2026-11-29",
-   "posts_7d": 1
+   "posts_7d": 1,
+   "visits": 1
   }
- }
+ },
+ "skip": {
+  "atrandommke": "21+ restricted profile; Instagram asks to log in (2026-11-29)"
+ },
+ "mirror_share": 0.8
 }
