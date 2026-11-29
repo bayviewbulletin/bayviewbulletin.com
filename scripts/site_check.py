@@ -1,9 +1,12 @@
 """Checks the built site in docs/ (run by GitHub Actions after every push, or locally after build.py).
 
 Fails (exit 1) on: missing CNAME or a wrong domain in it, broken internal links or images, a story page without a photo,
-an unreadable feed.xml/sitemap.xml/events.ics. Warns on photos over 600 KB.
+an unreadable feed.xml/sitemap.xml/events.ics, and (from the Nov. 29, 2026 issue on) a story or Buzz item whose photo is a
+news outlet's (Ben, Nov. 28: never re-host news outlets' photos). Warns on photos over 600 KB and on Buzz photos taken from
+neighbors' Facebook posts (allowed only when the photo itself is the story).
 Usage: python3 scripts/site_check.py [docs]
 """
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -44,6 +47,27 @@ for path, where in sorted(missing.items()):
 for img in (D / "photos").glob("*.jpg"):
     if img.stat().st_size > 600_000:
         warnings.append(f"large photo {img.name}: {img.stat().st_size // 1000} KB")
+
+# Ben, Nov. 28, 2026 (legal review): never re-host a news outlet's photo; neighbors' Facebook photos only when the photo is the story.
+NEWS_OUTLETS = re.compile(r"urban milwaukee|onmilwaukee|milwaukee record|journal sentinel|jsonline|\bnns\b|neighborhood news service|spectrum news|"
+                          r"fox ?6|tmj ?4|wtmj|wisn|cbs ?58|wuwm|\bwpr\b|wisconsin public radio|shepherd express|milwaukee magazine|biztimes|"
+                          r"business journal|daily reporter|associated press|\bap photo|getty|reuters", re.I)
+ROOT = D.resolve().parent
+for f in sorted((ROOT / "content/issues").glob("*.json")):
+    if f.stem < "2026-11-29":
+        continue
+    day = json.loads(f.read_text())
+    items = [("story", s) for v in (day.get("sections") or {}).values() for s in (v or [])] + [("buzz", b) for b in day.get("buzz") or []]
+    for kind, x in items:
+        if x.get("hold"):
+            continue
+        name = x.get("title") or x.get("headline") or "?"
+        for img in [x.get("image") or {}] + list(x.get("gallery") or []):
+            cr = img.get("credit", "")
+            if NEWS_OUTLETS.search(cr) and not re.search(r"wikimedia|cc by|cc0|public domain", cr, re.I):
+                errors.append(f"{f.stem} {kind} '{name}': photo credited to a news outlet ({cr}); use the business's, agency's, Wikimedia or the editor's photo instead")
+        if kind == "buzz" and re.search(r"\(facebook\)|via bay view town hall|via bay view events", (x.get("image") or {}).get("credit", ""), re.I):
+            warnings.append(f"{f.stem} buzz '{name}': photo from a neighbor's Facebook post; keep it only if the photo itself is the story")
 
 print(f"Checked {len(pages)} pages.")
 for w in warnings:

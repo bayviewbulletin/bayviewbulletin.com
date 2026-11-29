@@ -8,6 +8,8 @@ ROOT = Path(__file__).parent
 import sys
 OUT = ROOT / ("preview_v2" if "--preview" in sys.argv else "docs")
 SITE = "https://bayviewbulletin.com"
+# Ben, Nov. 28: a plain contact email for corrections, legal notices and photo takedowns. Empty = not shown yet.
+CONTACT_EMAIL = ""
 TIPS = "https://docs.google.com/forms/d/e/1FAIpQLSfXNc2RsIhvMPCfcZ9CYb6QIx78RZSr2Ar3YzT5ik9xyPhi7Q/viewform"
 ASK = TIPS + "?usp=pp_url&entry.1019545553=Ask%20the%20Bulletin%3A%20"  # tip form prefilled for reader questions
 LISTING = TIPS + "?usp=pp_url&entry.1019545553=Listing%20submission%3A%20"  # Nov. 25: agents submit Bay View listings
@@ -510,7 +512,7 @@ def shell(title, body, d, active="Home", og=None, path="/", head=""):
 <nav class="sections" aria-label="Sections"><ul>{nav}</ul></nav>
 {TICKER}<div class="wrap">{body}</div>
 <footer><div class="wrap"><div class="foot-brand"><img src="/mark.svg" alt="" width="28" height="28"><span>The Bay View Bulletin</span><em>Bay View's morning paper</em></div>News, events and neighborhood talk, every morning by 6:30. No ads, no paywall.<br>Follow us on <a href="{FB_URL}">Facebook</a><br>Covering Bay View from the harbor and Jones Island to Holt and Morgan avenues, I-43 to the lake.<br>
-Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a></div></footer>
+Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a></div></footer>
 <script>(function(){{var n=document.querySelector('nav.sections ul');if(!n)return;function f(){{n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}}n.addEventListener('scroll',f,{{passive:true}});f();var o=n.querySelector('a.on');if(o&&o.offsetLeft+o.offsetWidth>n.clientWidth)n.scrollLeft=o.offsetLeft-20}})();</script><script>document.querySelectorAll('.chipwrap').forEach(function(w){{var c=w.querySelector('.chips'),b=w.querySelector('.chipnext');function f(){{c.classList.toggle('fits',c.scrollWidth<=c.clientWidth+4);c.classList.toggle('end',c.scrollLeft+c.clientWidth>=c.scrollWidth-4)}}c.addEventListener('scroll',f,{{passive:true}});window.addEventListener('resize',f);f();if(b)b.addEventListener('click',function(){{c.scrollBy({{left:c.clientWidth*0.8,behavior:'smooth'}})}})}});</script><script>document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('a[href]');if(a&&a.host&&a.host!==location.host){{a.target='_blank';a.rel='noopener'}}}},true);</script></body></html>""")
 
 
@@ -1073,9 +1075,10 @@ def build():
 <h2>Where we cover</h2>
 <p>Bay View as neighbors know it, from the harbor and Jones Island south to Holt and Morgan avenues, and from I-43 east to Lake Michigan. Citywide news runs only when it directly affects Bay View.</p>
 <h2>Our standards</h2>
-<p>We run news from the last 24 hours plus what's coming up, and we don't repeat stories. Safety coverage sticks to notable incidents, and we never name private individuals. Protests and rallies are listed neutrally, for any cause. Elected officials are covered for what they do for Bay View, never for campaigns. The daily business spotlight is never paid for and is limited to independent, locally owned businesses. The Bay View Buzz rounds up public posts and labels rumors as unconfirmed.</p>
+<p>We run news from the last 24 hours plus what's coming up, and we don't repeat stories. Safety coverage sticks to notable incidents, and we never name private individuals. Protests and rallies are listed neutrally, for any cause. Elected officials are covered for what they do for Bay View, never for campaigns. The daily business spotlight is never paid for and is limited to independent, locally owned businesses. The Bay View Buzz rounds up public posts and labels rumors as unconfirmed; unconfirmed claims that could hurt a business or a person are held back until we can check them.</p>
 <h2>Corrections</h2>
-<p>If we get something wrong, we fix it on the story with a note saying what changed, and list it on our <a href="/corrections.html">corrections page</a>. Photos come from the original source or free-licensed collections, always credited. If you own a photo and want it removed, tell us and it comes down.</p>
+<p>If we get something wrong, we fix it on the story with a note saying what changed, and list it on our <a href="/corrections.html">corrections page</a>. Photos come from the original source or free-licensed collections, always credited. If you own a photo and want it removed, tell us and it comes down the same day.{(' Email <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a> for corrections, photo takedowns and legal notices.') if CONTACT_EMAIL else ''}</p>
+<p>How we handle the little information we collect is on our <a href="/privacy.html">privacy page</a>.</p>
 <p>Follow the Bulletin on <a href="{FB_URL}">Facebook</a> for the day's top stories every morning.</p>
 <p><a class="btn" href="{TIPS}">Send a tip or a correction</a></p></div></article>"""
     # Nov. 17: the Buzz page shows the last 7 days; every day also gets its own archive page at /buzz/<date>.html.
@@ -1121,6 +1124,21 @@ def build():
         f'<h1 class="pagehead">Bay View history</h1><p class="pagedek">One story from Bay View&rsquo;s past every day: the shops, taverns, factories, people and places that made the neighborhood. Newest first.</p><div class="list">{hist_items or "<p>The first history story lands tomorrow morning.</p>"}</div>', d, "History", None, "/history.html"))
     (OUT / "schools.html").write_text(shell("School days off · The Bay View Bulletin", schools_page(d), d, ""))
     (OUT / "about.html").write_text(shell("About · The Bay View Bulletin", about, d, ""))
+    privacy = f"""<article class="story"><h1>Privacy</h1><div class="body">
+<p>The Bay View Bulletin collects as little as it can. Here is all of it.</p>
+<h2>Visiting the site</h2>
+<p>We count visits with <a href="https://www.goatcounter.com/">GoatCounter</a>, a privacy-friendly counter that uses no cookies and doesn't track you across other sites. It records the page you viewed, the site that sent you, your browser and screen size, and your approximate country or region. We see only totals, never who you are. We have no ads, no ad trackers and no social media tracking pixels.</p>
+<p>The Real Estate page's map loads map tiles from OpenStreetMap and the map code from unpkg.com, so those services see your IP address when you open that page, like any website you visit.</p>
+<h2>Tips, questions and listing submissions</h2>
+<p>Tips, "Ask the Bulletin" questions and listing submissions go through a Google Form, so Google's privacy policy also applies to them. Anything you type there, including your name or email if you give them, is seen only by the editor and the tools that help put the Bulletin together. We use it to check and report the tip. We never publish a tipster's name, email or phone number, never sell or share them, and never add you to a mailing list. We use a photo you send only if you chose the "yes" photo option.</p>
+<h2>People in the news</h2>
+<p>We report on public posts, public records and public events. We never name private individuals in crime stories, and in the Buzz we credit posters by first name and last initial or their public handle. If you're mentioned and want something reviewed, tell us{(' at <a href="mailto:' + CONTACT_EMAIL + '">' + CONTACT_EMAIL + '</a>') if CONTACT_EMAIL else ' through the <a href="' + TIPS + '">tip form</a>'} and the editor will look at it promptly.</p>
+<h2>Facebook</h2>
+<p>Our Facebook Page is run under Facebook's own rules and privacy policy. We don't collect anything about people who follow or view it beyond the totals Facebook shows every Page.</p>
+<h2>Changes</h2>
+<p>If this changes, we'll update this page. Last updated Nov. 28, 2026.</p>
+<p><a class="btn" href="{TIPS}">Contact the editor</a></p></div></article>"""
+    (OUT / "privacy.html").write_text(shell("Privacy · The Bay View Bulletin", privacy, d, "", None, "/privacy.html"))
     # search index + page
     idx = [{"t": s["title"], "d": dek(s), "u": s["url"], "k": s["section"], "dt": s["display_date"]} for s in recent]
     idx += [{"t": x["title"], "d": x.get("text", ""), "u": x["url"], "k": "History", "dt": str(x.get("year", ""))} for x in reversed(ALL_HISTORY)]
