@@ -8,48 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-11-30",
-   "banked": "2026-11-29",
-   "notes": "Free sources. Launch date (Nov. 29, 1944) is from the Navy's Dictionary of American Naval Fighting Ships and matches Wikipedia. The Wisconsin Marine Historical Society says the Froemming firm dates to 1919 and the yard opened in 1942. It puts the yard 'just north of Becher and First'; the Naval Marine Archive says the north bank of the Kinnickinnic just west of S. 1st St. We did not pin down a street address, so 'now' is null. The image shows the Chatham, a Froemming-built sister ship. We found no free photo of the Codington itself. Wikimedia was rate-limiting downloads, so the saved file is only a 330 px thumbnail. Re-download the 750 px original from the Commons page if wanted. Ship sponsors (private people) are left out on purpose. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
-   "history": {
-    "year": 1944,
-    "date": "1944-11-29",
-    "match": "this week",
-    "topic": "business",
-    "title": "A Kinnickinnic River shipyard launches the Codington, 1944",
-    "text": "This week in 1944, the Froemming Brothers yard on the Kinnickinnic River launched the cargo ship Codington, one of 26 wartime ships built on Bay View's doorstep.",
-    "body": "On Nov. 29, 1944, a new cargo ship slid into the Kinnickinnic River from the Froemming Brothers shipyard on the river's north bank near South First Street. The Navy would name her the USS Codington (AK-173), after a county in South Dakota. She was one of 14 small C1-M-AV1 freighters the yard built under Maritime Commission contracts.\n\nFroemming Brothers was a Milwaukee construction company, started in 1919 by Ben Froemming and his brothers Walter and Herbert. It had never built a ship. Then Mayor Carl Zeidler called on local industry to bring shipbuilding back to the city, and in 1942 the company opened a yard of about 12 acres on the river. According to the Wisconsin Marine Historical Society, the yard was ready within 60 days of buying the land, and its first tug went into the water in July 1942.\n\nAt its peak the yard employed about 2,400 people working around the clock. By the end of 1945 it had turned out 26 vessels: eight seagoing tugs, four anti-submarine frigates and 14 cargo ships. One tug, the Sankaty Head, supported the Normandy landings in June 1944. The four frigates were later lent to the Soviet Navy.\n\nThe Codington was commissioned at Galveston, Texas, in July 1945 and spent the last months of the war and the months after it hauling cargo around the Philippines. She left Navy service in early 1946. Ben Froemming died in 1945, and the yard's last ship was christened the Ben Froemming that October. After the war the yard was sold to Wagner Iron Works.\n\nToday that bend of the Kinnickinnic is lined with marinas and boat businesses, and new riverfront development in the Harbor District is going up nearby.",
-    "now": null,
-    "source_name": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships: Codington",
-    "source_url": "https://history.navy.mil/research/histories/ship-histories/danfs/c/codington.html",
-    "links": [
-     {
-      "label": "Dictionary of American Naval Fighting Ships: Codington (AK-173)",
-      "url": "https://history.navy.mil/research/histories/ship-histories/danfs/c/codington.html"
-     },
-     {
-      "label": "Wisconsin Marine Historical Society: Froemming Brothers",
-      "url": "https://wmhs.org/?p=2828"
-     },
-     {
-      "label": "Wikipedia: Froemming Brothers",
-      "url": "https://en.wikipedia.org/wiki/Froemming_Brothers"
-     },
-     {
-      "label": "Naval Marine Archive: Froemming Bros. hull list",
-      "url": "https://navalmarinearchive.com/sbh/shipyards/emergencylarge/froemming.html"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-froemming-shipyard.jpg",
-     "alt": "A gray Navy cargo ship leaving a Pacific island port in 1945: the USS Chatham, a sister of the Codington, also built by Froemming Brothers in Milwaukee",
-     "credit": "U.S. Navy (public domain), via Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:USS_Chatham_(AK-169).jpg"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-01",
    "banked": "2026-11-29",
    "notes": "Free sources. The Bay View specifics (Sept. 1 groundbreaking, track to the KK bridge, Lincoln Avenue barn, first cars Nov. 28, 1876, Feb. 1877 annual report) come from one source, the TMER&THS online chronology, which does not name its newspaper sources; chicagorailfan.com confirms the Cream City company dates (incorporated 1874, reorganized 1890, sold 1891) and that the last horsecars were replaced in 1894. The Nov. 28 entry says the cars ran to Lincoln Avenue, the north edge of Bay View; we don't claim they reached the mill that day. The photo is a Milwaukee City Railroad horsecar on another line (1890s), not the Bay View line; it is pre-1931 and public domain, but the Wisconsin Historical Society asks users to request permission, so re-check or swap if needed.",
@@ -718,6 +676,49 @@
     }
    },
    "used": "2026-11-29"
+  },
+  {
+   "run_on": "2026-11-30",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Launch date (Nov. 29, 1944) is from the Navy's Dictionary of American Naval Fighting Ships and matches Wikipedia. The Wisconsin Marine Historical Society says the Froemming firm dates to 1919 and the yard opened in 1942. It puts the yard 'just north of Becher and First'; the Naval Marine Archive says the north bank of the Kinnickinnic just west of S. 1st St. We did not pin down a street address, so 'now' is null. The image shows the Chatham, a Froemming-built sister ship. We found no free photo of the Codington itself. Wikimedia was rate-limiting downloads, so the saved file is only a 330 px thumbnail. Re-download the 750 px original from the Commons page if wanted. Ship sponsors (private people) are left out on purpose. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
+   "history": {
+    "year": 1944,
+    "date": "1944-11-29",
+    "match": "this week",
+    "topic": "business",
+    "title": "A Kinnickinnic River shipyard launches the Codington, 1944",
+    "text": "This week in 1944, the Froemming Brothers yard on the Kinnickinnic River launched the cargo ship Codington, one of 26 wartime ships built on Bay View's doorstep.",
+    "body": "On Nov. 29, 1944, a new cargo ship slid into the Kinnickinnic River from the Froemming Brothers shipyard on the river's north bank near South First Street. The Navy would name her the USS Codington (AK-173), after a county in South Dakota. She was one of 14 small C1-M-AV1 freighters the yard built under Maritime Commission contracts.\n\nFroemming Brothers was a Milwaukee construction company, started in 1919 by Ben Froemming and his brothers Walter and Herbert. It had never built a ship. Then Mayor Carl Zeidler called on local industry to bring shipbuilding back to the city, and in 1942 the company opened a yard of about 12 acres on the river. According to the Wisconsin Marine Historical Society, the yard was ready within 60 days of buying the land, and its first tug went into the water in July 1942.\n\nAt its peak the yard employed about 2,400 people working around the clock. By the end of 1945 it had turned out 26 vessels: eight seagoing tugs, four anti-submarine frigates and 14 cargo ships. One tug, the Sankaty Head, supported the Normandy landings in June 1944. The four frigates were later lent to the Soviet Navy.\n\nThe Codington was commissioned at Galveston, Texas, in July 1945 and spent the last months of the war and the months after it hauling cargo around the Philippines. She left Navy service in early 1946. Ben Froemming died in 1945, and the yard's last ship was christened the Ben Froemming that October. After the war the yard was sold to Wagner Iron Works.\n\nToday that bend of the Kinnickinnic is lined with marinas and boat businesses, and new riverfront development in the Harbor District is going up nearby.",
+    "now": null,
+    "source_name": "Naval History and Heritage Command, Dictionary of American Naval Fighting Ships: Codington",
+    "source_url": "https://history.navy.mil/research/histories/ship-histories/danfs/c/codington.html",
+    "links": [
+     {
+      "label": "Dictionary of American Naval Fighting Ships: Codington (AK-173)",
+      "url": "https://history.navy.mil/research/histories/ship-histories/danfs/c/codington.html"
+     },
+     {
+      "label": "Wisconsin Marine Historical Society: Froemming Brothers",
+      "url": "https://wmhs.org/?p=2828"
+     },
+     {
+      "label": "Wikipedia: Froemming Brothers",
+      "url": "https://en.wikipedia.org/wiki/Froemming_Brothers"
+     },
+     {
+      "label": "Naval Marine Archive: Froemming Bros. hull list",
+      "url": "https://navalmarinearchive.com/sbh/shipyards/emergencylarge/froemming.html"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-froemming-shipyard.jpg",
+     "alt": "A gray Navy cargo ship leaving a Pacific island port in 1945: the USS Chatham, a sister of the Codington, also built by Froemming Brothers in Milwaukee",
+     "credit": "U.S. Navy (public domain), via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:USS_Chatham_(AK-169).jpg"
+    },
+    "gallery": []
+   },
+   "ran": "2026-11-30"
   }
  ]
 }
