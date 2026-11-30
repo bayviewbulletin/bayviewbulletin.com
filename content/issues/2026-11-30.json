@@ -33,7 +33,7 @@
     },
     "social_image": {
      "src": "/photos/hist-llewellyn-library.jpg",
-     "credit": "Milwaukee Public Library",
+     "credit": "Milwaukee Public Library website",
      "credit_url": "https://www.mpl.org/blog/now/mpl-branch-history-bay-view"
     }
    }
@@ -142,6 +142,20 @@
    }
   },
   {
+   "kicker": "Santa watch",
+   "headline": "Brew-Jas's new 'artist' announces Santa, in crayon-style",
+   "body": "Brew-Jas joked that it hired a 21-year-old up-and-coming artist to take its social media to the next level, then posted a hand-scrawled red flyer: Santa is coming to the coffee house. The fine print is real: Santa visits the Howell Avenue shop on Saturday, Dec. 5, and the 13th Street location on Dec. 12, both from 1 to 3 p.m.",
+   "who": "Brew-Jas Coffee House",
+   "where": "Facebook and Instagram",
+   "source_url": "https://www.instagram.com/p/DgVvhENC_i3/",
+   "image": {
+    "src": "/photos/bz-brewjas-cafe.jpg",
+    "alt": "An iced drink with a Sally sticker in front of the Brew-Jas Coffee House sign and a Christmas tree",
+    "credit": "Brew-Jas Coffee House (@brewjascoffeemke) on Instagram",
+    "credit_url": "https://www.instagram.com/p/DgVNkWRi5hu/"
+   }
+  },
+  {
    "kicker": "Spotted",
    "headline": "A coyote takes a stroll through Bay View Park",
    "body": "A neighbor shared a sighting of a coyote at Bay View Park, and one commenter figured it was heading home to the woods along the lake. Coyotes are regulars along the lakefront parks; the usual advice is to keep pets close and give them space.",
@@ -181,6 +195,20 @@
     "alt": "Vintage dishes on display at BC Modern's November sale",
     "credit": "BC Modern (@bcmodernmke) on Instagram",
     "credit_url": "https://www.instagram.com/p/DgUx8RCh9Rn/"
+   }
+  },
+  {
+   "kicker": "Shop small",
+   "headline": "Cozy Collective adds Saturday morning hours for December",
+   "body": "The Potter Avenue maker shop posted its December hours: noon to 6 p.m. Sunday through Friday, and 10 a.m. to 6 p.m. on Saturdays. It will be closed Dec. 25, Dec. 31 and Jan. 1. Its flyer lists more than a dozen makers on the shelves, from Beth Eaton Pottery to hand-woven goods.",
+   "who": "Cozy Collective",
+   "where": "Instagram",
+   "source_url": "https://www.instagram.com/p/DgXKGF3oYwh/",
+   "image": {
+    "src": "/photos/bz-cozy-december.jpg",
+    "alt": "An illustrated flyer of the Cozy Collective storefront at 815 E. Potter Ave. with its December hours and list of makers",
+    "credit": "Cozy Collective (@cozy_collective_mke) on Instagram",
+    "credit_url": "https://www.instagram.com/p/DgXKGF3oYwh/"
    }
   }
  ],
@@ -528,6 +556,16 @@
    "kind": "Community",
    "desc": "The Bike Fed's festive group ride, with riders dressed as Santas, elves and reindeer; beginner-friendly, registration required.",
    "image": "/photos/ev-santa-cycle-rampage.jpg"
+  },
+  {
+   "day": "Sat. Dec. 5",
+   "when": "1-3 pm",
+   "title": "Santa visits Brew-Jas",
+   "where": "Brew-Jas Coffee House, 2721 S. Howell Ave.",
+   "link": "https://www.instagram.com/p/DgVvhENC_i3/",
+   "kind": "Family",
+   "desc": "Santa stops by the Howell Avenue coffee house for an afternoon visit; a second visit is Dec. 12 at the 13th Street shop.",
+   "image": "/photos/ev-brewjas-santa.jpg"
   },
   {
    "day": "Sat. Dec. 5",
