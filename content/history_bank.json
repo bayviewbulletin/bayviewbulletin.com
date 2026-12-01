@@ -8,44 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-01",
-   "banked": "2026-11-29",
-   "notes": "Free sources. The Bay View specifics (Sept. 1 groundbreaking, track to the KK bridge, Lincoln Avenue barn, first cars Nov. 28, 1876, Feb. 1877 annual report) come from one source, the TMER&THS online chronology, which does not name its newspaper sources; chicagorailfan.com confirms the Cream City company dates (incorporated 1874, reorganized 1890, sold 1891) and that the last horsecars were replaced in 1894. The Nov. 28 entry says the cars ran to Lincoln Avenue, the north edge of Bay View; we don't claim they reached the mill that day. The photo is a Milwaukee City Railroad horsecar on another line (1890s), not the Bay View line; it is pre-1931 and public domain, but the Wisconsin Historical Society asks users to request permission, so re-check or swap if needed.",
-   "history": {
-    "year": 1876,
-    "date": "1876-11-28",
-    "match": "this week",
-    "topic": "event",
-    "title": "Horsecars reach Bay View's doorstep, 1876",
-    "text": "This week in 1876, the Cream City Railway ran its first horse-drawn cars from the East Side to Lincoln Avenue, putting Bay View within a streetcar ride of downtown.",
-    "body": "In the fall of 1876, Bay View was a young mill town several miles south of downtown, linked to the city mainly by Kinnickinnic Avenue. That began to change as the Cream City Railway, a horse-drawn street railway company formed in 1874, pushed a new line south toward the neighborhood.\n\nThe work moved fast, according to a chronology kept by the Milwaukee Electric Railway and Transit Historical Society. Crews broke ground on the south side extension on Sept. 1, 1876. By mid-October they had laid track to the Kinnickinnic River bridge and were building a car house and barn on Lincoln Avenue. On Nov. 28, 1876, the company ran its first cars from Farwell Avenue on the East Side to Lincoln Avenue, a trip of about five miles that ended at Bay View's northern edge.\n\nThe cars were pulled by animals, and they were slow. At its annual meeting in February 1877, the company reported 15 cars, 120 animals and about five and a half miles of track, with Bay View among its routes. Riders were not always pleased: by 1885 the chronology records Bay View residents complaining about Cream City service.\n\nHorses did not last. The company was reorganized in 1890 and sold the next year, and by 1894 the last horsecars in Milwaukee had been replaced by electric streetcars. Those streetcars ran until March 2, 1958, when the city's last line shut down.\n\nThe route the horsecars followed is still Bay View's main street. Buses now run up and down KK where the Cream City cars once rolled toward Lincoln Avenue.",
-    "now": null,
-    "source_name": "Milwaukee Electric Railway & Transit Historical Society, chronology of early transportation",
-    "source_url": "https://www.tmer.org/chronology-history-of-early-transportation",
-    "links": [
-     {
-      "label": "TMER&THS: Chronology of early transportation in Milwaukee",
-      "url": "https://www.tmer.org/chronology-history-of-early-transportation"
-     },
-     {
-      "label": "Chicago Railfan: Early street railways in Milwaukee",
-      "url": "https://chicagorailfan.com/bcmkehis.html"
-     },
-     {
-      "label": "Milwaukee Record: Remembering Milwaukee's first horse-powered streetcar system",
-      "url": "https://milwaukeerecord.com/city-life/remembering-milwaukees-first-horse-powered-streetcar-system/"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-bay-view-horsecar-1876.jpg",
-     "alt": "A two-horse streetcar of the Milwaukee City Railroad Company, car 17, on a muddy street in the 1890s (a different line from the Bay View route)",
-     "credit": "Wisconsin Historical Society, WHI-6346 (public domain)",
-     "credit_url": "https://wisconsinhistory.org/Records/Image/IM6346"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-02",
    "banked": "2026-11-29",
    "notes": "Free sources. No exact date found, so match is 'any date'. Construction years 1921/1922/1923 are from the Wisconsin Historical Society inventory (HI232587). Sources disagree on when LaFayette production moved to Milwaukee: Wikipedia and American Auto History say 1922, the Indianapolis Motor Speedway Museum says January 1923. The body says so. 'Nash only until about 1930' is from WUWM (2022). The 2025 sale and 2027 job move are from Urban Milwaukee, May 21, 2025. Re-check whether Stellantis has already left before running. Wikimedia was rate-limiting downloads, so the saved image is only a 330 px thumbnail. The original is 502 px and can be re-downloaded from the Commons page. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
@@ -719,6 +681,45 @@
     "gallery": []
    },
    "ran": "2026-11-30"
+  },
+  {
+   "run_on": "2026-12-01",
+   "banked": "2026-11-29",
+   "notes": "Free sources. The Bay View specifics (Sept. 1 groundbreaking, track to the KK bridge, Lincoln Avenue barn, first cars Nov. 28, 1876, Feb. 1877 annual report) come from one source, the TMER&THS online chronology, which does not name its newspaper sources; chicagorailfan.com confirms the Cream City company dates (incorporated 1874, reorganized 1890, sold 1891) and that the last horsecars were replaced in 1894. The Nov. 28 entry says the cars ran to Lincoln Avenue, the north edge of Bay View; we don't claim they reached the mill that day. The photo is a Milwaukee City Railroad horsecar on another line (1890s), not the Bay View line; it is pre-1931 and public domain, but the Wisconsin Historical Society asks users to request permission, so re-check or swap if needed.",
+   "history": {
+    "year": 1876,
+    "date": "1876-11-28",
+    "match": "this week",
+    "topic": "event",
+    "title": "Horsecars reach Bay View's doorstep, 1876",
+    "text": "This week in 1876, the Cream City Railway ran its first horse-drawn cars from the East Side to Lincoln Avenue, putting Bay View within a streetcar ride of downtown.",
+    "body": "In the fall of 1876, Bay View was a young mill town several miles south of downtown, linked to the city mainly by Kinnickinnic Avenue. That began to change as the Cream City Railway, a horse-drawn street railway company formed in 1874, pushed a new line south toward the neighborhood.\n\nThe work moved fast, according to a chronology kept by the Milwaukee Electric Railway and Transit Historical Society. Crews broke ground on the south side extension on Sept. 1, 1876. By mid-October they had laid track to the Kinnickinnic River bridge and were building a car house and barn on Lincoln Avenue. On Nov. 28, 1876, the company ran its first cars from Farwell Avenue on the East Side to Lincoln Avenue, a trip of about five miles that ended at Bay View's northern edge.\n\nThe cars were pulled by animals, and they were slow. At its annual meeting in February 1877, the company reported 15 cars, 120 animals and about five and a half miles of track, with Bay View among its routes. Riders were not always pleased: by 1885 the chronology records Bay View residents complaining about Cream City service.\n\nHorses did not last. The company was reorganized in 1890 and sold the next year, and by 1894 the last horsecars in Milwaukee had been replaced by electric streetcars. Those streetcars ran until March 2, 1958, when the city's last line shut down.\n\nThe route the horsecars followed is still Bay View's main street. Buses now run up and down KK where the Cream City cars once rolled toward Lincoln Avenue.",
+    "now": null,
+    "source_name": "Milwaukee Electric Railway & Transit Historical Society, chronology of early transportation",
+    "source_url": "https://www.tmer.org/chronology-history-of-early-transportation",
+    "links": [
+     {
+      "label": "TMER&THS: Chronology of early transportation in Milwaukee",
+      "url": "https://www.tmer.org/chronology-history-of-early-transportation"
+     },
+     {
+      "label": "Chicago Railfan: Early street railways in Milwaukee",
+      "url": "https://chicagorailfan.com/bcmkehis.html"
+     },
+     {
+      "label": "Milwaukee Record: Remembering Milwaukee's first horse-powered streetcar system",
+      "url": "https://milwaukeerecord.com/city-life/remembering-milwaukees-first-horse-powered-streetcar-system/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-bay-view-horsecar-1876.jpg",
+     "alt": "A two-horse streetcar of the Milwaukee City Railroad Company, car 17, on a muddy street in the 1890s (a different line from the Bay View route)",
+     "credit": "Wisconsin Historical Society, WHI-6346 (public domain)",
+     "credit_url": "https://wisconsinhistory.org/Records/Image/IM6346"
+    },
+    "gallery": []
+   },
+   "ran": "2026-12-01"
   }
  ]
 }
