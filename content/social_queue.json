@@ -95,5 +95,50 @@
     "status": "published",
     "post_id": "1457824932588206",
     "done_at": "2026-11-30T14:23:07+00:00"
+  },
+  {
+    "id": "2026-12-01",
+    "kind": "feed",
+    "publish_at": "2026-12-01T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-01/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-01/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-01/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-01/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-01/05.jpg"
+    ],
+    "caption": "Old Llewellyn Library apartments clear the Plan Commission, now with 30 parking spaces\n\nBay View in 60 seconds, Tuesday (news for Milwaukee's Bay View neighborhood):\n→ Clear and cold this morning, then partly sunny with a high near 44 and a light south wind.\n→ Winter overnight parking rules are in effect: no parking on posted through streets and bus routes from 2 to 6 a.m.\n→ The Plan Commission backed rezoning the old Llewellyn Library for 25 apartments with 30 parking spaces.\n→ Today: a public forum on I-794 at UWM, a wine dinner at The Bridgewater and Japanese Jazz at The Wiggle Room.\n→ Spotlight: Honeypie, which baked more than 1,200 Thanksgiving pies.\n\nThe full Bulletin is free every morning. The link is in our Page's intro.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-01T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-01/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-01T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-01/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-01-history",
+    "kind": "feed",
+    "publish_at": "2026-12-01T12:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-01-history/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-01-history/02.jpg"
+    ],
+    "caption": "Bay View then: Horsecars reach Bay View's doorstep, 1876\n\nThis week in 1876, the Cream City Railway ran its first horse-drawn cars from the East Side to Lincoln Avenue, putting Bay View within a streetcar ride of downtown.\n\nThe whole story is on our History page. The link is in our Page's intro.",
+    "status": "queued"
   }
 ]

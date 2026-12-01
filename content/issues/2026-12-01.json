@@ -32,7 +32,12 @@
     },
     "also": [
      "city"
-    ]
+    ],
+    "social_image": {
+     "src": "/photos/hist-llewellyn-library.jpg",
+     "credit": "Milwaukee Public Library website",
+     "credit_url": "https://www.mpl.org/blog/now/mpl-branch-history-bay-view"
+    }
    }
   ],
   "spotlight": [
