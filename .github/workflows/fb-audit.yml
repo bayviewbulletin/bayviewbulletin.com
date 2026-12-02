@@ -1,0 +1,25 @@
+name: Facebook audit snapshot (read only)
+# Ben, Dec. 2, 2026: the monthly audit reads the Page through the Pages API only (no browser). GET requests only.
+# The snapshot is kept as a workflow artifact for 7 days (the repo is public; post-level numbers stay out of git).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 16 1 * *"   # the 1st of each month, about 10 a.m. Central, ahead of the monthly audit
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read the Page
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 scripts/fb_audit.py fb-audit.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fb-audit
+          path: fb-audit.json
+          retention-days: 7
