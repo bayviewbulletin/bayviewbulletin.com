@@ -214,7 +214,10 @@ def main():
             errors.append(f"{key}: {ex}")
 
     section("legistar", legistar, since)
-    ready = wait_for_tables([LIQUOR, MPROP, PERMITS], a.tries, a.pause)
+    # Dec. 2, 2026: wait only for the two tables that matter (liquor, MPROP). The building-permits
+    # table has sat empty on the portal for days, and waiting on it blocked the other two every morning.
+    ready = wait_for_tables([LIQUOR, MPROP], a.tries, a.pause)
+    ready.update(wait_for_tables([PERMITS], 1, 0))
     reloading = "city data portal still reloading after its nightly refresh; rerun scripts/records.py later in the run"
 
     if ready[LIQUOR]:
@@ -226,7 +229,7 @@ def main():
     else:
         section("sales", sales, today - dt.timedelta(days=max(a.days, 60)))
     if ready[MPROP] or ready[PERMITS]:
-        data["permits"] = []; errors.append(f"permits: {reloading} ({ready[PERMITS] or ready[MPROP]})")
+        data["permits"] = []; errors.append(f"permits: the city's building-permits table is empty on the portal; skipped ({ready[PERMITS] or ready[MPROP]})")
     else:
         try:
             addrs = d14_addresses()

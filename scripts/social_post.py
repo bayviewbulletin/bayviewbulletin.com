@@ -222,7 +222,9 @@ def cover(item, date_label, kick):
     kicker(dr, (M, y), kick, WARM)
     f, s, ls = fit_block(dr, item["title"], "serif_b", [62, 58, 54, 50, 46], W - 2 * M, 4)
     text_lines(dr, (M, y + 22), ls, f, s, INK, 1.16)
-    footer(dr, "Bay View's morning paper", item.get("footer", "Swipe for more"), arrow=item.get("footer") is None)
+    # Dec. 2, 2026: the site's address on the cover, not just the closing slide. Facebook has sent
+    # almost no visitors (captions carry no link), and most people never swipe to the last slide.
+    footer(dr, f"Free every morning: {SITE}", item.get("footer", "Swipe for more"), arrow=item.get("footer") is None)
     return im
 
 
@@ -673,10 +675,10 @@ def main():
     # Stories (Ben, Nov. 27): the cover, plus today's events on the daily post; post them to both Stories with a link sticker
     if "cover" in rendered:
         top = "TODAY IN BAY VIEW" if not (mode or re_mode or weekend_mode) else "NEW ON THE BULLETIN"
-        story_frame(rendered["cover"], top, "Tap the link for the full story").save(out / "story-01.jpg", quality=90)
+        story_frame(rendered["cover"], top, f"Read it free at {SITE}").save(out / "story-01.jpg", quality=90)
         paths.append(out / "story-01.jpg")
     if "events" in rendered and not (mode or re_mode or weekend_mode):
-        story_frame(rendered["events"], "THINGS TO DO TODAY", "Tap the link for every event").save(out / "story-02.jpg", quality=90)
+        story_frame(rendered["events"], "THINGS TO DO TODAY", f"Every event at {SITE}/events").save(out / "story-02.jpg", quality=90)
         paths.append(out / "story-02.jpg")
     missing = [sl[1].get("title") for sl in slides if sl[0] in ("cover", "story") and not sl[1].get("collage")
                and not photo_ok(sl[1].get("image"))]
