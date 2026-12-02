@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-02-public-works-committee-state-deals-for-r@bayviewbulletin.com
-DTSTAMP:20261202T150303Z
+DTSTAMP:20261202T152644Z
 DTSTART;TZID=America/Chicago:20261202T090000
 DTEND;TZID=America/Chicago:20261202T110000
 SUMMARY:Public Works Committee: state deals for rebuilding KK Avenue

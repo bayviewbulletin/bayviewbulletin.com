@@ -41,7 +41,7 @@ make_og.FONTS.setdefault("sans_sb", "source-sans-3/files/source-sans-3-latin-600
 
 W, H, M = 1080, 1350, 72
 PAPER, INK, MUTED, RULE, SOFT = "#FFFFFF", "#121212", "#5C6066", "#E3E1DC", "#F6F4EF"
-LAKE, WARM, LAKE_SOFT, WARM_SOFT, BUZZ, HOT = "#1F4E79", "#C9541F", "#E8EFF6", "#FBEDE3", "#FFE14D", "#D7261E"
+LAKE, WARM, LAKE_SOFT, WARM_SOFT, BUZZ, HOT = "#1F4E79", "#C4511D", "#E8EFF6", "#FBEDE3", "#FFE14D", "#D7261E"
 SITE = "bayviewbulletin.com"
 OK_PHOTO = re.compile(r"instagram|website|wikimedia|commons|cc by|cc0|public domain|bay view bulletin|department of transportation|city of milwaukee|milwaukee county", re.I)
 

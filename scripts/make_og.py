@@ -19,7 +19,7 @@ FONTS = {"plate": "playfair-display/files/playfair-display-latin-900-normal", "s
          "serif_b": "source-serif-4/files/source-serif-4-latin-700-normal", "sans_b": "source-sans-3/files/source-sans-3-latin-700-normal"}
 # Brand palette (see claude/bay-view-bulletin-brand.md)
 PAPER, INK, MUTED, RULE = "#FFFFFF", "#121212", "#5C6066", "#E3E1DC"
-LAKE, WARM, BUZZ, HOT = "#1F4E79", "#C9541F", "#FFE14D", "#D7261E"
+LAKE, WARM, BUZZ, HOT = "#1F4E79", "#C4511D", "#FFE14D", "#D7261E"
 
 PAGES = {
     "default": ("The Bay View Bulletin", "Bay View's morning paper", None),

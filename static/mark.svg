@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 <defs><clipPath id="r"><rect width="64" height="64" rx="13"/></clipPath></defs><g clip-path="url(#r)"><rect width="64" height="64" fill="#1F4E79"/>
-<circle cx="32" cy="41" r="13" fill="#C9541F"/>
+<circle cx="32" cy="41" r="13" fill="#C4511D"/>
 <rect x="0" y="41" width="64" height="23" fill="#1F4E79"/>
 <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
 <path d="M9 36 Q32 12 55 36" stroke-width="3.2"/>

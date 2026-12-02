@@ -3,7 +3,7 @@
      with heavier strokes so it reads at small avatar sizes. Art units match mark.svg (64-unit box), scaled 17.6x around (32,34). -->
 <rect width="1080" height="1080" fill="#1F4E79"/>
 <g transform="translate(540 540) scale(17.6) translate(-32 -34)">
-<circle cx="32" cy="41" r="13" fill="#C9541F"/>
+<circle cx="32" cy="41" r="13" fill="#C4511D"/>
 <rect x="-20" y="41" width="104" height="40" fill="#1F4E79"/>
 <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
 <path d="M9 36 Q32 12 55 36" stroke-width="3.6"/>
