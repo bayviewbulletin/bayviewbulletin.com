@@ -4,7 +4,8 @@
  "days": [
   "2026-11-29",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ],
  "pages": {
   "bc modern": {
@@ -21,15 +22,15 @@
   },
   "clarence street cabinet": {
    "name": "Clarence Street Cabinet",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "wheel and sprocket": {
    "name": "Wheel & Sprocket",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "catrina cafe": {
    "name": "Catrina Cafe MKE",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "lost whale": {
    "name": "Lost Whale",
@@ -49,19 +50,19 @@
   },
   "brew jas coffee house": {
    "name": "Brew-Jas Coffee House MKE",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "goodkind": {
    "name": "Goodkind",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "wisconsin bike fed": {
    "name": "Wisconsin Bike Fed",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "healium hot yoga": {
    "name": "Healium Hot Yoga",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "cache cider": {
    "name": "Cache Cider",
@@ -73,7 +74,7 @@
   },
   "cactus club": {
    "name": "Cactus Club",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "ursa": {
    "name": "URSA",
@@ -89,7 +90,7 @@
   },
   "afterglow": {
    "name": "Afterglow MKE",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "repertory theater": {
    "name": "Milwaukee Repertory Theater",
@@ -109,11 +110,11 @@
   },
   "rethought real estate": {
    "name": "ReThought Real Estate",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "gordo s bubble waffles": {
    "name": "Gordo’s Bubble Waffles",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "actandacre": {
    "name": "ActandAcre",
@@ -121,7 +122,7 @@
   },
   "senator chris larson": {
    "name": "Senator Chris Larson",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "golden honey pancakes and cafe": {
    "name": "Golden Honey Pancakes and Cafe",
@@ -129,7 +130,7 @@
   },
   "esterev": {
    "name": "EsterEv",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "groppi s food market": {
    "name": "Groppi's Food Market",
@@ -169,11 +170,11 @@
   },
   "gwen s moore": {
    "name": "Gwen S. Moore",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "lulu cafe and bar": {
    "name": "LuLu Cafe & Bar",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "vendetta coffee bar": {
    "name": "Vendetta Coffee Bar",
@@ -201,7 +202,7 @@
   },
   "calogero s": {
    "name": "Calogero's",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-02"
   },
   "south shore yacht club": {
    "name": "South Shore Yacht Club",
@@ -210,6 +211,58 @@
   "healium hiit": {
    "name": "Healium HIIT",
    "last_seen": "2026-12-01"
+  },
+  "omen alternative": {
+   "name": "OMEN Alternative",
+   "last_seen": "2026-12-02"
+  },
+  "torzala brewing company": {
+   "name": "Torzala Brewing Company",
+   "last_seen": "2026-12-02"
+  },
+  "neighborhood association": {
+   "name": "Bay View Neighborhood Association",
+   "last_seen": "2026-12-02"
+  },
+  "component brewing company": {
+   "name": "Component Brewing Company",
+   "last_seen": "2026-12-02"
+  },
+  "wild workouts and wellness": {
+   "name": "Wild Workouts and Wellness",
+   "last_seen": "2026-12-02"
+  },
+  "swan song tap to table": {
+   "name": "Swan Song / Tap to Table",
+   "last_seen": "2026-12-02"
+  },
+  "colectivo coffee": {
+   "name": "Colectivo Coffee",
+   "last_seen": "2026-12-02"
+  },
+  "community center": {
+   "name": "Bay View Community Center",
+   "last_seen": "2026-12-02"
+  },
+  "mothership": {
+   "name": "The Mothership",
+   "last_seen": "2026-12-02"
+  },
+  "patti s power plant": {
+   "name": "Patti's Power Plant",
+   "last_seen": "2026-12-02"
+  },
+  "blackbird bar": {
+   "name": "Blackbird Bar",
+   "last_seen": "2026-12-02"
+  },
+  "two brothers one mind": {
+   "name": "Two Brothers One Mind",
+   "last_seen": "2026-12-02"
+  },
+  "eagle park brewing company": {
+   "name": "Eagle Park Brewing Company",
+   "last_seen": "2026-12-02"
   }
  }
 }

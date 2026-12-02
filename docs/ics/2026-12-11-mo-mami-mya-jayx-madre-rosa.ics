@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mo Mami, Mya, Jayx + Madre Rosa
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-mo-mami-mya-jayx-madre-rosa@bayviewbulletin.com
+DTSTAMP:20261202T112005Z
+DTSTART;TZID=America/Chicago:20261211T210000
+DTEND;TZID=America/Chicago:20261211T230000
+SUMMARY:Mo Mami\, Mya\, Jayx + Madre Rosa
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:A DJ dance night with a $10-20 sliding scale\; half of ticket sales go to Comite sin Fronteras. 18+. https://www.cactusclubmilwaukee.com/events/mo-mami-%e2%88%99-mya-%e2%88%99-jayx-%e2%88%99-madre-rosa/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/mo-mami-%e2%88%99-mya-%e2%88%99-jayx-%e2%88%99-madre-rosa/
+END:VEVENT
+END:VCALENDAR

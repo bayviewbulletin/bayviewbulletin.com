@@ -8,48 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-02",
-   "banked": "2026-11-29",
-   "notes": "Free sources. No exact date found, so match is 'any date'. Construction years 1921/1922/1923 are from the Wisconsin Historical Society inventory (HI232587). Sources disagree on when LaFayette production moved to Milwaukee: Wikipedia and American Auto History say 1922, the Indianapolis Motor Speedway Museum says January 1923. The body says so. 'Nash only until about 1930' is from WUWM (2022). The 2025 sale and 2027 job move are from Urban Milwaukee, May 21, 2025. Re-check whether Stellantis has already left before running. Wikimedia was rate-limiting downloads, so the saved image is only a 330 px thumbnail. The original is 502 px and can be re-downloaded from the Commons page. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
-   "history": {
-    "year": 1921,
-    "date": "1921",
-    "match": "any date",
-    "topic": "business",
-    "title": "When Bay View built cars: the LaFayette and Nash plant on Clement Avenue",
-    "text": "In 1921, a new factory went up on Clement Avenue to build the LaFayette, a luxury car. For a century after, the complex built, then stored and shipped, parts for Nash, AMC and Chrysler.",
-    "body": "Milwaukee is known for beer and machinery, but for a few years in the 1920s Bay View built cars. The oldest part of the factory complex at 3280 S. Clement Ave. went up in 1921, with additions in 1922 and 1923, according to the Wisconsin Historical Society's building inventory. It was built for LaFayette Motors, an upscale automaker founded in Indianapolis in 1919 and led by Kenosha auto maker Charles W. Nash.\n\nLaFayette sold V-8 cars at about $5,000, a luxury price at the time. Sources disagree on when production moved from Indianapolis to Milwaukee: most say 1922, while the Indianapolis Motor Speedway Museum says January 1923. Either way, a 1922 trade journal held up the Milwaukee plant as a model of its kind.\n\nThe luxury market was tough. Nash took full ownership in 1924 and soon dropped the LaFayette name. The plant built Nash cars until about 1930. Nash later became part of Nash-Kelvinator and then American Motors, and Chrysler bought AMC in 1987.\n\nCar building ended long ago, but the plant found a second life as a parts warehouse, most recently a Mopar distribution center for Chrysler and its successor, Stellantis. Its brick blocks and sawtooth-roofed sheds still stand, and a Nash collector told WUWM in 2022 that he believes they are the last intact Nash Motors factory.\n\nThat chapter is ending too. In 2025 Stellantis sold the 43.5-acre site to Milwaukee-based Phoenix Investors and announced that about 100 local jobs would move to a new parts hub in Michigan, set to open in 2027. The new owner has said it plans to keep the property industrial.",
-    "now": null,
-    "source_name": "Wisconsin Historical Society, Architecture and History Inventory: 3280 S. Clement Ave.",
-    "source_url": "https://wisconsinhistory.org/Records/Property/HI232587",
-    "links": [
-     {
-      "label": "Wisconsin Historical Society: Nash/LaFayette Automotive Plant, 3280 S. Clement Ave.",
-      "url": "https://wisconsinhistory.org/Records/Property/HI232587"
-     },
-     {
-      "label": "WUWM, July 15, 2022: A century-old auto factory in Bay View",
-      "url": "https://www.wuwm.com/2022-07-15/milwaukees-contribution-to-auto-manufacturing-includes-a-century-old-factory-in-bay-view"
-     },
-     {
-      "label": "Urban Milwaukee, May 21, 2025: Milwaukee auto jobs will move to Detroit",
-      "url": "https://urbanmilwaukee.com/2025/05/21/milwaukee-auto-jobs-will-move-to-detroit/"
-     },
-     {
-      "label": "Wikipedia: LaFayette Motors",
-      "url": "https://en.wikipedia.org/wiki/LaFayette_Motors"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-lafayette-nash-plant.jpg",
-     "alt": "A 1921 magazine advertisement showing a LaFayette four-door coupe",
-     "credit": "LaFayette Motors advertisement, 1921 (public domain), via Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:LaFayette_Four_Door_Coupe_1921.jpg"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-03",
    "banked": "2026-11-29",
    "notes": "Free sources. Wikipedia (citing the 1987 Historic Preservation Commission study) says drilling began in October 1882 and reached about 1,500 feet 'later in January'; the year 1883 is implied, not stated, so the body avoids it. Landmark date differs: Wikipedia says 1980, the city says 1987; the body says 'in the 1980s.' The concrete monument is dated to the 1920s by Wikipedia but the city says the 2011-14 restoration returned it to its 1919 appearance; body avoids a year. The city's notice says strontium tops a federal lifetime advisory level, so the body mentions it neutrally. Image is a 2006 current photo (960 px wide, the largest size Wikimedia would serve us).",
@@ -720,6 +678,49 @@
     "gallery": []
    },
    "ran": "2026-12-01"
+  },
+  {
+   "run_on": "2026-12-02",
+   "banked": "2026-11-29",
+   "notes": "Free sources. No exact date found, so match is 'any date'. Construction years 1921/1922/1923 are from the Wisconsin Historical Society inventory (HI232587). Sources disagree on when LaFayette production moved to Milwaukee: Wikipedia and American Auto History say 1922, the Indianapolis Motor Speedway Museum says January 1923. The body says so. 'Nash only until about 1930' is from WUWM (2022). The 2025 sale and 2027 job move are from Urban Milwaukee, May 21, 2025. Re-check whether Stellantis has already left before running. Wikimedia was rate-limiting downloads, so the saved image is only a 330 px thumbnail. The original is 502 px and can be re-downloaded from the Commons page. Photo is only 330 px wide (Wikimedia rate limit); re-download the full-size file from the credit_url page if time allows.",
+   "history": {
+    "year": 1921,
+    "date": "1921",
+    "match": "any date",
+    "topic": "business",
+    "title": "When Bay View built cars: the LaFayette and Nash plant on Clement Avenue",
+    "text": "In 1921, a new factory went up on Clement Avenue to build the LaFayette, a luxury car. For a century after, the complex built, then stored and shipped, parts for Nash, AMC and Chrysler.",
+    "body": "Milwaukee is known for beer and machinery, but for a few years in the 1920s Bay View built cars. The oldest part of the factory complex at 3280 S. Clement Ave. went up in 1921, with additions in 1922 and 1923, according to the Wisconsin Historical Society's building inventory. It was built for LaFayette Motors, an upscale automaker founded in Indianapolis in 1919 and led by Kenosha auto maker Charles W. Nash.\n\nLaFayette sold V-8 cars at about $5,000, a luxury price at the time. Sources disagree on when production moved from Indianapolis to Milwaukee: most say 1922, while the Indianapolis Motor Speedway Museum says January 1923. Either way, a 1922 trade journal held up the Milwaukee plant as a model of its kind.\n\nThe luxury market was tough. Nash took full ownership in 1924 and soon dropped the LaFayette name. The plant built Nash cars until about 1930. Nash later became part of Nash-Kelvinator and then American Motors, and Chrysler bought AMC in 1987.\n\nCar building ended long ago, but the plant found a second life as a parts warehouse, most recently a Mopar distribution center for Chrysler and its successor, Stellantis. Its brick blocks and sawtooth-roofed sheds still stand, and a Nash collector told WUWM in 2022 that he believes they are the last intact Nash Motors factory.\n\nThat chapter is ending too. In 2025 Stellantis sold the 43.5-acre site to Milwaukee-based Phoenix Investors and announced that about 100 local jobs would move to a new parts hub in Michigan, set to open in 2027. The new owner has said it plans to keep the property industrial.",
+    "now": null,
+    "source_name": "Wisconsin Historical Society, Architecture and History Inventory: 3280 S. Clement Ave.",
+    "source_url": "https://wisconsinhistory.org/Records/Property/HI232587",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Nash/LaFayette Automotive Plant, 3280 S. Clement Ave.",
+      "url": "https://wisconsinhistory.org/Records/Property/HI232587"
+     },
+     {
+      "label": "WUWM, July 15, 2022: A century-old auto factory in Bay View",
+      "url": "https://www.wuwm.com/2022-07-15/milwaukees-contribution-to-auto-manufacturing-includes-a-century-old-factory-in-bay-view"
+     },
+     {
+      "label": "Urban Milwaukee, May 21, 2025: Milwaukee auto jobs will move to Detroit",
+      "url": "https://urbanmilwaukee.com/2025/05/21/milwaukee-auto-jobs-will-move-to-detroit/"
+     },
+     {
+      "label": "Wikipedia: LaFayette Motors",
+      "url": "https://en.wikipedia.org/wiki/LaFayette_Motors"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-lafayette-nash-plant.jpg",
+     "alt": "A 1921 magazine advertisement showing a LaFayette four-door coupe",
+     "credit": "LaFayette Motors advertisement, 1921 (public domain), via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:LaFayette_Four_Door_Coupe_1921.jpg"
+    },
+    "gallery": []
+   },
+   "ran": "2026-12-02"
   }
  ]
 }

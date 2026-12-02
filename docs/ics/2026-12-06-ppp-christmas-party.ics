@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Japanese Jazz
+X-WR-CALNAME:PPP Christmas Party
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-01-japanese-jazz@bayviewbulletin.com
-DTSTAMP:20261201T113100Z
-DTSTART;TZID=America/Chicago:20261201T190000
-DTEND;TZID=America/Chicago:20261201T210000
-SUMMARY:Japanese Jazz
-LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:A Japanese jazz night at Bay View's vinyl listening bar. 21+. https://wiggleroommke.com/event/japanese-jazz/ (via The Bay View Bulletin)
-URL:https://wiggleroommke.com/event/japanese-jazz/
+UID:2026-12-06-ppp-christmas-party@bayviewbulletin.com
+DTSTAMP:20261202T112005Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PPP Christmas Party
+LOCATION:Patti's Power Plant\, 2800 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:Patti's holiday party\, with Santa giving away prizes the bar says include a 65-inch TV and Packers gear. https://www.facebook.com/frankspowerplant (via The Bay View Bulletin)
+URL:https://www.facebook.com/frankspowerplant
 END:VEVENT
 END:VCALENDAR
