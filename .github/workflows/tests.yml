@@ -1,0 +1,22 @@
+name: Tests
+# Dec. 2026 maintenance: an offline pytest suite (tests/) that builds the site into a temporary copy and checks the
+# daily-run scripts with the network and the Facebook API mocked. It never posts anything and needs no secrets.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install test tools (build.py itself only needs Pillow beyond the standard library)
+        run: pip install pytest pillow
+      - name: Run the tests
+        run: python -m pytest -q tests
