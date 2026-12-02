@@ -39,6 +39,9 @@ def main():
                 out[key] = fn()
             except Exception as ex:  # noqa: BLE001
                 out["errors"][key] = str(ex)
+        # token health (Dec. 2): expiry and scopes only, never the token itself
+        try_("token", lambda: {k: v for k, v in get("debug_token", input_token=token)["data"].items()
+                               if k in ("is_valid", "expires_at", "data_access_expires_at", "scopes", "type")})
         try_("page", lambda: get(page, fields="name,username,about,description,category,website,link,fan_count,followers_count,"
                                            "verification_status,cover,picture{url}"))
         since = int((dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=60)).timestamp())
