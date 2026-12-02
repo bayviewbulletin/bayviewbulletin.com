@@ -21,6 +21,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 240   # the push run may wait up to 3 hours to publish the morning Stories on time (Dec. 2)
     steps:
       - uses: actions/checkout@v4
       - name: Wait for GitHub Pages to deploy the slides
@@ -36,5 +37,18 @@ jobs:
         run: |
           git config user.name "Bay View Bulletin"
           git config user.email "bayviewbulletin@users.noreply.github.com"
+          git add content/social_queue.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m "Facebook queue: update status [skip ci]" && git pull --rebase -q && git push; }
+      # Dec. 2, 2026: GitHub's 15-minute schedule really fires about every 2 hours, so the push run stays up
+      # (status already saved above) and publishes each Story due in the next 3 hours at its own time.
+      - name: Publish the morning Stories on time
+        if: github.event_name == 'push'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 scripts/fb_publish.py --wait-for-stories 180
+      - name: Save the queue status again
+        if: always() && github.event_name == 'push'
+        run: |
           git add content/social_queue.json 2>/dev/null || true
           git diff --cached --quiet || { git commit -m "Facebook queue: update status [skip ci]" && git pull --rebase -q && git push; }

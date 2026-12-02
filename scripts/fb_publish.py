@@ -27,6 +27,7 @@ import json
 import os
 import pathlib
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -86,6 +87,32 @@ def main():
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
     now = dt.datetime.now(dt.timezone.utc)
     q = [x for x in q if dt.datetime.fromisoformat(x["publish_at"]) > now - dt.timedelta(days=14)]
+    changed, failed = run_once(page, q, now)
+    # Dec. 2, 2026: GitHub's "every 15 minutes" schedule really fires about every 2 hours, so a 7:00 Story
+    # could sit until 9. With --wait-for-stories N (used by the push-triggered run), stay up and publish
+    # each queued Story at its own time when it is due within N minutes.
+    wait = 0
+    if "--wait-for-stories" in sys.argv:
+        wait = int(sys.argv[sys.argv.index("--wait-for-stories") + 1])
+    while wait:
+        now = dt.datetime.now(dt.timezone.utc)
+        due = sorted(dt.datetime.fromisoformat(x["publish_at"]) for x in q
+                     if x.get("status") == "queued" and x["kind"] == "story"
+                     and now < dt.datetime.fromisoformat(x["publish_at"]) <= now + dt.timedelta(minutes=wait))
+        if not due:
+            break
+        pause = (due[0] - now).total_seconds() + 5
+        print(f"waiting {int(pause)} s for the Story due at {due[0].isoformat()}")
+        time.sleep(pause)
+        c, f = run_once(page, q, dt.datetime.now(dt.timezone.utc))
+        changed, failed = changed or c, failed or f
+    if changed:
+        QUEUE.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n")
+    return 1 if failed else 0
+
+
+def run_once(page, q, now):
+    """One pass over the queue: schedule feed posts, publish Stories that are due. Returns (changed, failed)."""
     changed, failed = False, False
     for x in q:
         if x.get("status") != "queued":
@@ -119,9 +146,7 @@ def main():
         x["done_at"] = now.isoformat(timespec="seconds")
         changed = True
         print(f'{x["id"]} {x["kind"]}: {x["status"]} {x.get("post_id", x.get("error", ""))}')
-    if changed:
-        QUEUE.write_text(json.dumps(q, indent=2, ensure_ascii=False) + "\n")
-    return 1 if failed else 0
+    return changed, failed
 
 
 if __name__ == "__main__":
