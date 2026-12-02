@@ -69,6 +69,21 @@ for f in sorted((ROOT / "content/issues").glob("*.json")):
         if kind == "buzz" and re.search(r"\(facebook\)|via bay view town hall|via bay view events", (x.get("image") or {}).get("credit", ""), re.I):
             warnings.append(f"{f.stem} buzz '{name}': photo from a neighbor's Facebook post; keep it only if the photo itself is the story")
 
+# Dec. 2, 2026 audit: the newest issue's lead photo should be sharp on desktop (shown about 700-1000 px wide).
+_issues = sorted((ROOT / "content/issues").glob("*.json"))
+if _issues:
+    _d = json.loads(_issues[-1].read_text())
+    _src = ((_d.get("lead_image") or {}).get("src") or "")
+    _f = ROOT / "static" / _src.lstrip("/") if _src.startswith("/photos/") else None
+    if _f and _f.exists():
+        try:
+            from PIL import Image
+            _w = Image.open(_f).width
+            if _w < 1000:
+                warnings.append(f"{_issues[-1].stem} lead photo {_src} is only {_w} px wide; look for a sharper one (1000+ px)")
+        except Exception:  # noqa: BLE001
+            pass
+
 print(f"Checked {len(pages)} pages.")
 for w in warnings:
     print("WARNING:", w)

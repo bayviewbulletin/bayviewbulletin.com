@@ -6,8 +6,11 @@
 a{color:inherit;text-decoration:none}a:hover h2,a:hover h3,a:hover .hl{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--lake);outline-offset:2px}img{display:block;max-width:100%}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:100}.skip:focus{left:8px;top:8px}
+.sections .find a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+.story .body p a,.story .body li a{color:var(--lake);text-decoration:underline;text-underline-offset:2px}
 .plate{text-align:center;padding:18px 0 10px}.dateline{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-.plate .rule{border-top:3px double var(--ink);margin:10px 0 0}.plate h1{font:900 clamp(38px,6.4vw,68px)/1.05 var(--plate);margin:8px 0 2px;letter-spacing:-.01em}
+.plate .rule{border-top:3px double var(--ink);margin:10px 0 0}.plate h1{font:900 clamp(28px,8.6vw,68px)/1.05 var(--plate);margin:8px 0 2px;letter-spacing:-.01em}
 .plate .tag{font:italic 400 16px var(--serif);color:var(--muted);margin:0 0 10px}
 nav.sections{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);white-space:nowrap}nav.sections ul{overflow-x:auto;scrollbar-width:none}nav.sections ul::-webkit-scrollbar{display:none}
 nav.sections ul{list-style:none;margin:0 auto;padding:0 20px;max-width:1140px;display:flex;gap:26px;justify-content:center;align-items:stretch}

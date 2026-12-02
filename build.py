@@ -203,7 +203,7 @@ def ev_thumb(ev, today, cls="", used=None):
         if src in used and not ev.get("image"):
             src = next((u for u in ALT_FALLBACKS if u not in used), src)
         used.add(src)
-    return f'<img src="{e(src)}" alt="{e(alt)}" loading="lazy"{(" class=" + chr(34) + cls + chr(34)) if cls else ""}>'
+    return f'<img src="{e(src)}" alt="{e(alt)}" loading="lazy" sizes="200px"{(" class=" + chr(34) + cls + chr(34)) if cls else ""}>'
 
 
 
@@ -349,8 +349,11 @@ CSS = """
 a{color:inherit;text-decoration:none}a:hover h2,a:hover h3,a:hover .hl{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--lake);outline-offset:2px}img{display:block;max-width:100%}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:100}.skip:focus{left:8px;top:8px}
+.sections .find a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px}
+.story .body p a,.story .body li a{color:var(--lake);text-decoration:underline;text-underline-offset:2px}
 .plate{text-align:center;padding:18px 0 10px}.dateline{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-.plate .rule{border-top:3px double var(--ink);margin:10px 0 0}.plate h1{font:900 clamp(38px,6.4vw,68px)/1.05 var(--plate);margin:8px 0 2px;letter-spacing:-.01em}
+.plate .rule{border-top:3px double var(--ink);margin:10px 0 0}.plate h1{font:900 clamp(28px,8.6vw,68px)/1.05 var(--plate);margin:8px 0 2px;letter-spacing:-.01em}
 .plate .tag{font:italic 400 16px var(--serif);color:var(--muted);margin:0 0 10px}
 nav.sections{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);white-space:nowrap}nav.sections ul{overflow-x:auto;scrollbar-width:none}nav.sections ul::-webkit-scrollbar{display:none}
 nav.sections ul{list-style:none;margin:0 auto;padding:0 20px;max-width:1140px;display:flex;gap:26px;justify-content:center;align-items:stretch}
@@ -508,10 +511,11 @@ def shell(title, body, d, active="Home", og=None, path="/", head=""):
     nav += f'<li class="find"><a href="/search.html" aria-label="Search" title="Search"{" class=on" if active == "Search" else ""}>{SEARCH_ICON}</a></li>'
     return ext_links(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>{meta}{FONTS}<link rel="stylesheet" href="/assets/v2.css"><script data-goatcounter="https://bayviewbulletin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="plate wrap"><div class="dateline"><span>{e(d['display_date'])}</span><a href="/" aria-label="The Bay View Bulletin home"><img class="mk" src="/mark.svg" alt="" width="26" height="26"></a><span>Bay View, Milwaukee</span></div>
 <div class="rule"></div><h1><a href="/">The Bay View Bulletin</a></h1><p class="tag">Bay View's morning paper</p></header>
 <nav class="sections" aria-label="Sections"><ul>{nav}</ul></nav>
-{TICKER}<div class="wrap">{body}</div>
+{TICKER}<main id="main" class="wrap">{body}</main>
 <footer><div class="wrap"><div class="foot-brand"><img src="/mark.svg" alt="" width="28" height="28"><span>The Bay View Bulletin</span><em>Bay View's morning paper</em></div>News, events and neighborhood talk, every morning by 6:30. No ads, no paywall.<br>Follow us on <a href="{FB_URL}">Facebook</a><br>Covering Bay View from the harbor and Jones Island to Holt and Morgan avenues, I-43 to the lake.<br>
 Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a></div></footer>
 <script>(function(){{var n=document.querySelector('nav.sections ul');if(!n)return;function f(){{n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}}n.addEventListener('scroll',f,{{passive:true}});f();var o=n.querySelector('a.on');if(o&&o.offsetLeft+o.offsetWidth>n.clientWidth)n.scrollLeft=o.offsetLeft-20}})();</script><script>document.querySelectorAll('.chipwrap').forEach(function(w){{var c=w.querySelector('.chips'),b=w.querySelector('.chipnext');function f(){{c.classList.toggle('fits',c.scrollWidth<=c.clientWidth+4);c.classList.toggle('end',c.scrollLeft+c.clientWidth>=c.scrollWidth-4)}}c.addEventListener('scroll',f,{{passive:true}});window.addEventListener('resize',f);f();if(b)b.addEventListener('click',function(){{c.scrollBy({{left:c.clientWidth*0.8,behavior:'smooth'}})}})}});</script><script>document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('a[href]');if(a&&a.host&&a.host!==location.host){{a.target='_blank';a.rel='noopener'}}}},true);</script></body></html>""")
@@ -638,8 +642,22 @@ def paras(text):
         if not p:
             continue
         lines = [l.strip() for l in p.split("\n") if l.strip()]
-        if lines and all(l.startswith("- ") for l in lines):
-            out.append("<ul>" + "".join(f"<li>{e(l[2:])}</li>" for l in lines) + "</ul>")
+        if lines and any(l.startswith("- ") for l in lines):
+            # Dec. 2, 2026 audit: a lead-in line followed by "- " bullets used to render as one run-on paragraph
+            buf, items = [], []
+            for l in lines:
+                if l.startswith("- "):
+                    if buf:
+                        out.append(f"<p>{e(' '.join(buf))}</p>"); buf = []
+                    items.append(l[2:])
+                else:
+                    if items:
+                        out.append("<ul>" + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul>"); items = []
+                    buf.append(l)
+            if buf:
+                out.append(f"<p>{e(' '.join(buf))}</p>")
+            if items:
+                out.append("<ul>" + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul>")
         else:
             out.append(f"<p>{e(p)}</p>")
     return "".join(out)
@@ -926,7 +944,11 @@ def build_one(d, newest):
     (OUT / "issues" / f'{d["date"]}.html').write_text(shell("The Bay View Bulletin · " + d["display_date"], home, d))
     if not newest:
         return
-    (OUT / "index.html").write_text(shell("The Bay View Bulletin · Bay View's morning paper", home, d, "Home", {"title": "The Bay View Bulletin · " + d["display_date"], "desc": lead["title"]}, "/"))
+    _home_ld = ld({"@context": "https://schema.org", "@graph": [  # Dec. 2 audit: homepage structured data
+        {"@type": "WebSite", "name": "The Bay View Bulletin", "url": SITE + "/",
+         "potentialAction": {"@type": "SearchAction", "target": SITE + "/search.html?q={search_term_string}", "query-input": "required name=search_term_string"}},
+        dict(PUBLISHER)]})
+    (OUT / "index.html").write_text(shell("The Bay View Bulletin · Bay View's morning paper", home, d, "Home", {"title": "The Bay View Bulletin · " + d["display_date"], "desc": lead["title"]}, "/", _home_ld))
 
     # events
     cal, cur = [], None
@@ -967,7 +989,7 @@ fb.addEventListener('click',function(){S.f=!S.f;apply()});
 function fromHash(){S={k:'',w:'',f:false};decodeURIComponent(location.hash.slice(1)).split('/').forEach(function(p){if(!p)return;if(p==='free')S.f=true;else if(wb.some(function(b){return b.dataset.w===p}))S.w=p;else if(kb.some(function(b){return b.dataset.k===p}))S.k=p});apply()}
 window.addEventListener('hashchange',fromHash);if(location.hash)fromHash();})();
 </script>"""
-    (OUT / "events.html").write_text(shell("Events · The Bay View Bulletin", f'<h1 class="pagehead">Events in Bay View</h1><p class="pagedek">Shows, family time, markets and meetings, today and ahead. <a href="/weekend.html" style="color:var(--lake);font-weight:600">This weekend&rsquo;s guide</a> · <a href="webcal://bayviewbulletin.com/events.ics" style="color:var(--lake);font-weight:600">Subscribe to this calendar</a> (or add <a href="/events.ics" style="color:var(--lake)">bayviewbulletin.com/events.ics</a> to Google Calendar under "From URL").</p>{filt}{"".join(cal)}{filt_js}', d, "Events", None, "/events.html", events_ld(d["events"], day)))
+    (OUT / "events.html").write_text(shell("Events · The Bay View Bulletin", f'<h1 class="pagehead">Events in Bay View</h1><p class="pagedek">Shows, family time, markets and meetings, today and ahead. <a href="/weekend.html" style="color:var(--lake);font-weight:600">This weekend&rsquo;s guide</a> · <a href="webcal://bayviewbulletin.com/events.ics" style="color:var(--lake);font-weight:600">Subscribe to this calendar</a> (or add <a href="/events.ics" style="color:var(--lake)">bayviewbulletin.com/events.ics</a> to Google Calendar under "From URL").</p>{filt}{"".join(cal)}{filt_js}', d, "Events", {"desc": "Shows, markets, family time and public meetings in Milwaukee's Bay View, today and the next two weeks."}, "/events.html", events_ld(d["events"], day)))
 
     # milwaukee
     # The Milwaukee section was retired Nov. 12, 2026 (citywide news that affects Bay View now runs in the topic blocks).
@@ -1100,7 +1122,8 @@ def build():
         (OUT / "buzz" / f'{dd["date"]}.html').write_text(shell(f'The Bay View Buzz, {dd["display_date"]} · The Bay View Bulletin',
             bz_page(bz_section(dd, items), '<p class="bzarch">' + " · ".join(nav_) + "</p>"), d, "Buzz", {"title": "The Bay View Buzz · " + dd["display_date"], "desc": items[0]["headline"]}))
     (OUT / "buzz.html").write_text(shell("The Bay View Buzz · The Bay View Bulletin",
-        bz_page(bz_html or "<p>Quiet out there. Check back tomorrow.</p>", arch_links), d, "Buzz"))
+        bz_page(bz_html or "<p>Quiet out there. Check back tomorrow.</p>", arch_links), d, "Buzz",
+        {"desc": "The Bay View Buzz: what neighbors are posting about Bay View businesses, events and oddities."}, "/buzz.html"))
     spots = [x for x in reversed(ALL_STORIES) if x["key"] == "spotlight"]
     if spots:
         cur, past = spots[0], spots[1:]
@@ -1116,7 +1139,7 @@ def build():
                 + f'<span class="kicker">{e(x["display_date"])}</span><h3>{e(x["title"].replace("Spotlight: ", ""))}</h3></a>' for x in past) + "</div>"
     else:
         sp = '<h1 class="pagehead">Business spotlight</h1><p class="pagedek">The first spotlight lands tomorrow morning.</p>'
-    (OUT / "spotlight.html").write_text(shell("Business spotlight · The Bay View Bulletin", sp, d, "Spotlight"))
+    (OUT / "spotlight.html").write_text(shell("Business spotlight · The Bay View Bulletin", sp, d, "Spotlight", {"desc": "A different independent Bay View business every day: who runs it, what's there and what's new."}, "/spotlight.html"))
     hist_items = "".join(f'<a href="{x["url"]}">' + (f'<img src="{e(x["image"]["src"])}" alt="" loading="lazy" style="float:right;width:120px;height:90px;object-fit:cover;margin:0 0 8px 14px">' if x.get("image") else "")
                          + f'<span class="kicker">{e(x.get("year"))} · Posted {e(x["display_date"])}</span><h3>{e(x["title"])}</h3><p>{e(x.get("text", ""))}</p><div style="clear:both"></div></a>' for x in reversed(ALL_HISTORY))
     (OUT / "history.html").write_text(shell("Bay View history · The Bay View Bulletin",
@@ -1320,6 +1343,8 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
         tag, name = m.group(0), m.group(1)
         if name not in have_sm or "srcset=" in tag:
             return tag
+        if "sizes=" in tag:  # Dec. 2 audit: thumbnails say how small they are, so phones fetch the 640 px copy
+            return tag[:-1] + f' srcset="/photos/sm/{name} 640w, /photos/{name} {have_sm[name]}w">'
         return tag[:-1] + f' srcset="/photos/sm/{name} 640w, /photos/{name} {have_sm[name]}w" sizes="(max-width: 700px) 100vw, 700px">'
     for f in OUT.rglob("*.html"):
         h = f.read_text()
@@ -1354,7 +1379,8 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
         rel = "/" + str(f.relative_to(OUT)).replace("index.html", "")
         if rel in ("/404.html", "/map.html", "/milwaukee.html") or "http-equiv=\"refresh\"" in f.read_text()[:600]:
             continue
-        urls.append(f"<url><loc>{SITE}{e(rel)}</loc></url>")
+        _m = re.search(r"(\d{4}-\d\d-\d\d)", rel)  # Dec. 2 audit: lastmod for every URL
+        urls.append(f"<url><loc>{SITE}{e(rel)}</loc><lastmod>{_m.group(1) if _m else d['date']}</lastmod></url>")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(urls) + "</urlset>")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /map.html\nDisallow: /milwaukee.html\n\nSitemap: {SITE}/sitemap.xml\n")
     print("built", OUT, len(issues), "issue(s)")
