@@ -35,8 +35,8 @@
       "paused": "Ben, Nov. 28: posts are never made from his personal account or any browser. Reels are paused until scripts/fb_publish.py can publish them through the Pages API and that has passed a private test. Until then, skip the Reel on Sundays and say so in the finish message."
     }
   },
-  "facebook_links": "unknown",
-  "_facebook_links_about": "Meta limits many Pages to 2 link posts a month (Meta One). 'unknown' or 'limited': no links in Facebook captions or comments; readers use the website link in the Page intro. Stays 'unknown' (Nov. 28): the old one-time Business Suite check is dropped with browser posting, and the API publisher never adds link comments.",
+  "facebook_links": "plain",
+  "_facebook_links_about": "Meta limits many Pages to 2 link posts a month. Ben, Dec. 2, 2026: 'plain' = every caption ends with the site address typed as plain text (no link attachment), and the run may also queue up to 2 real link posts a month (scripts/social_queue.py --link; logged in 'link_posts') for the biggest Bay View stories. If Meta ever says the Page hit its link limit or a typed address gets flagged, set this back to 'unknown' (no address) and tell Ben. 'exempt' (link in the first comment) is unused.",
   "skip": {
     "2026-11-26": "Thanksgiving: no social posts today. The Bulletin's introduction carousel is scheduled in Meta Business Suite for Fri. Nov. 27 at 7:00 a.m. so it is the account's first post. The website still publishes as usual."
   },
@@ -50,5 +50,11 @@
   "publisher": "api",
   "_publisher_about": "Nov. 28, 2026: 'api' = the daily run only queues feed posts and Stories with scripts/social_queue.py, and GitHub Actions publishes them through Meta's Pages API (app 'Bay View Bulletin Poster', Page access: The Bay View Bulletin only; secrets FB_PAGE_ID and FB_PAGE_TOKEN; first live post Nov. 28). The old 'business_suite' browser way is retired (Ben, Nov. 28: never post from his personal account).",
   "browser_posting": "never",
-  "_browser_posting_about": "Ben, Nov. 28, 2026: posts should never be made from his personal account. The daily run never posts, schedules or edits anything in Business Suite or facebook.com. If a queued post comes back 'error', report it; don't post it another way."
+  "_browser_posting_about": "Ben, Nov. 28, 2026: posts should never be made from his personal account. The daily run never posts, schedules or edits anything in Business Suite or facebook.com. If a queued post comes back 'error', report it; don't post it another way.",
+  "link_posts": [
+    {
+      "date": "2026-12-02",
+      "url": "https://bayviewbulletin.com/story/2026-12-02-bay-view-cleans-up-in-the-shepherd-express-best-of-milwaukee.html"
+    }
+  ]
 }

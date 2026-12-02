@@ -589,11 +589,16 @@ def realestate(d):
 
 def fb_link_line(lead_in="The full Bulletin is free every morning."):
     """Facebook links (Ben, Nov. 27): Meta limits many Pages to 2 link posts a month. content/social_schedule.json
-    "facebook_links": "exempt" puts the link in the first comment (written to first_comment.txt); otherwise no link at all,
+    "facebook_links": "exempt" puts the link in the first comment (written to first_comment.txt); "plain" (Ben, Dec. 2) types
+    the address as plain text in the caption; otherwise no link at all,
     and readers use the website link in the Page's intro (and the URL on the closing slide)."""
     sf = ROOT / "content/social_schedule.json"
     mode = (json.loads(sf.read_text()).get("facebook_links") if sf.exists() else None) or "unknown"
-    return (f"{lead_in} Link in the first comment." if mode == "exempt" else f"{lead_in} The link is in our Page's intro."), mode
+    if mode == "exempt":
+        return f"{lead_in} Link in the first comment.", mode
+    if mode == "plain":  # Ben, Dec. 2, 2026: type the address as plain text (no link attachment)
+        return f"{lead_in} Read it at {SITE}.", mode
+    return f"{lead_in} The link is in our Page's intro.", mode
 
 
 def captions(d, weekend_mode, re_mode=False, mode=None):

@@ -4,7 +4,7 @@
 Every directory business with an Instagram handle is checked every 3 days, signed out of every
 Instagram account, one ordinary page load at a time:
   - the event-flyer accounts (content/ig_rotation.json "flyer") every day;
-  - frequent posters every day (Ben, Nov. 28): any account whose last visit counted 3+ posts in the
+  - frequent posters every day (Ben, Nov. 28): any account whose last visit counted 5+ posts (Dec. 2; was 3+) in the
     previous 7 days ("activity" in content/ig_rotation.json, re-measured on every visit, so an account
     that slows down drops back into the rotation on its own);
   - the rest of the directory's handles split into 3 fixed groups (sorted by handle), one group a day;

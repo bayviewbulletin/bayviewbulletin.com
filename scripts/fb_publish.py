@@ -132,6 +132,13 @@ def run_once(page, q, now):
                     p.update(published="false", scheduled_publish_time=str(int(at.timestamp())))
                 x["post_id"] = call(f"{page}/feed", **p)["id"]
                 x["status"] = "scheduled" if sched else "published"
+            elif x["kind"] == "link":  # Ben, Dec. 2, 2026: at most 2 a month (social_queue.py enforces it)
+                sched = at - now > dt.timedelta(minutes=11)
+                p = {"message": x["caption"], "link": x["link"]}
+                if sched:
+                    p.update(published="false", scheduled_publish_time=str(int(at.timestamp())))
+                x["post_id"] = call(f"{page}/feed", **p)["id"]
+                x["status"] = "scheduled" if sched else "published"
             elif x["kind"] == "story":
                 if at > now:
                     continue

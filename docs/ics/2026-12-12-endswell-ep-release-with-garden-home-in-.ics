@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-12-endswell-ep-release-with-garden-home-in-@bayviewbulletin.com
-DTSTAMP:20261202T112309Z
+DTSTAMP:20261202T133339Z
 DTSTART;TZID=America/Chicago:20261212T183000
 DTEND;TZID=America/Chicago:20261212T203000
 SUMMARY:Endswell EP release with Garden Home\, In Shining Armour + Frantic Repair
