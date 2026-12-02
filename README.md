@@ -16,6 +16,33 @@ Bay View's morning paper: bayviewbulletin.com
 
 Run `python3 build.py` after adding an issue, then commit and push.
 
+## Repo map (Dec. 2026)
+- `build.py`: builds the whole site from `content/` and `static/` into `docs/` (served by GitHub Pages). `--preview` writes `preview_v2/` instead (git-ignored).
+- `content/`: the data (issues, directory, history, listings, guides, social queue and schedule, Instagram rotation, and so on). `static/`: photos, icons, link-preview images and the Facebook slides in `static/fb/`, copied into `docs/` as is. `docs/`: the built site; never edit it by hand.
+- `scripts/` (all run as `python3 scripts/<name>.py ...`):
+  - `check_repeats.py`: flags stories, Buzz items and events that repeat earlier days (before every publish).
+  - `site_check.py`: checks the built `docs/` (CNAME, internal links and images, feed/sitemap/ics, story photos, news-outlet photo credits).
+  - `post_check.py`: post-publish check of the live site (see POST-PUBLISH CHECK).
+  - `records.py`: public-records leads (Legistar, District 14 liquor licenses, MPROP sales, building permits).
+  - `weather.py`: the NWS weather tile and alerts.
+  - `traffic.py`: yesterday's GoatCounter traffic (needs GOATCOUNTER_TOKEN).
+  - `site_events.py`: reads every directory website for schema.org events and dated lines.
+  - `fetch_image.py`: saves a photo from an Instagram post, a web page's og:image or a direct image URL to `static/photos/`.
+  - `geocode_listings.py`: adds lat/lon to real estate listings (U.S. Census geocoder).
+  - `ig_rotation.py`: the day's signed-out Instagram check list and its records (see INSTAGRAM ROTATION).
+  - `fb_feed.py`: logs the Facebook Pages-feed page names seen each morning and reports directory pages that never show up.
+  - `social_post.py`: makes the Facebook carousel, Story frames and caption (`--weekend`, `--history`, `--spotlight`, `--realestate`).
+  - `social_queue.py`: queues slides, Stories and (at most 2 a month) link posts for the Pages API.
+  - `fb_publish.py`: publishes the queue through Meta's Pages API; run only by `.github/workflows/facebook.yml`.
+  - `social_reel.py`: the Sunday Reel (paused; prints a skip message).
+  - `make_og.py`: the 1200x630 link-preview images. `make_social.py`: the Facebook profile picture and cover.
+- `.github/workflows/`: `facebook.yml` (Pages API publisher), `site-check.yml` (site_check on every push to main), `uptime.yml` (hourly uptime and freshness), `tests.yml` (the test suite).
+- `tests/`: the offline test suite (below).
+- `review/` (git-ignored): held items and social slides for editor review; never published.
+
+## Tests
+`python3 -m pytest -q tests` (needs `pip install pytest pillow`; about 20 seconds). It runs offline, never posts anything and never writes to the real `content/` or `docs/`: it builds the site into a temporary copy and runs site_check.py and check_repeats.py on it, checks that social_queue.py refuses a third link post in a month (on temporary files), runs fb_publish.py's queue pass with the Graph API mocked (feed, link and story posts, never scheduled twice), checks that the Instagram list is the same for a given date, and checks records.py's table-readiness logic with the city portal mocked (empty permits table skipped, liquor and MPROP still run). GitHub Actions runs it on every push and pull request (`.github/workflows/tests.yml`). When you change a script's behavior on purpose, update its test in the same commit.
+
 Story fields (optional): `correction` (text shown as a Correction note on the story and listed on /corrections.html), `correction_type: "update"` to label it Update instead, `updated` (YYYY-MM-DD, used as dateModified).
 
 Site basics written by build.py (Nov. 17): 404.html, feed.xml (RSS), sitemap.xml, robots.txt, NewsArticle structured data on story pages, Event structured data on events.html.
