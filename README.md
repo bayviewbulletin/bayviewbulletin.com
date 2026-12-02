@@ -29,6 +29,10 @@ Content features (Nov. 17): `content/explainers.json` holds evergreen explainers
 
 Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scripts/site_check.py` (run after build; also runs in GitHub Actions on every push), `.github/workflows/uptime.yml` (hourly: site up, HTTPS valid for 14+ days, today's edition published after 7 a.m. Central). build.py writes 640 px phone copies of photos to /photos/sm/ with srcset. The private admin dashboard lives on claude.ai, not in this public repo.
 
+## DEC. 2, 2026 FIXES
+- **Public records:** `scripts/records.py` now waits only for the liquor-license and MPROP tables. The city's building-permits table has sat empty on the data portal since late November, and waiting on it made the liquor and sales sections come back empty every morning. Permits are checked once and skipped if empty.
+- **Social slides:** the cover slide's footer reads "Free every morning: bayviewbulletin.com", and the Story frames say "Read it free at bayviewbulletin.com" / "Every event at bayviewbulletin.com/events" (the Pages API can't add link stickers, so "Tap the link" was wrong). GoatCounter showed Facebook sending almost no visitors (1-2 clicks Nov. 13-Dec. 2), so the address now appears where people actually look.
+
 ## POST-PUBLISH CHECK (daily-run duty; Ben, Nov. 18, 2026)
 This step is part of the daily task. It runs right after the push in BUILD & PUBLISH and before the finish message, and it overrides the older rules noted below.
 
