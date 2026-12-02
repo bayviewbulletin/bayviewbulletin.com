@@ -2,7 +2,7 @@
 
 Usage:
   python3 scripts/social_queue.py <slides dir> <publish_at> [--stories]
-    <slides dir>  a folder written by social_post.py or social_intro.py, e.g. review/social/2026-11-28
+    <slides dir>  a folder written by social_post.py, e.g. review/social/2026-11-28
     <publish_at>  Central local time, e.g. 2026-11-28T07:00
     --stories     also queue story-01.jpg / story-02.jpg (if present) as Facebook Stories at the same time
   python3 scripts/social_queue.py --link <url> <publish_at> "<message>"
