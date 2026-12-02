@@ -32,6 +32,10 @@ Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scrip
 ## DEC. 2, 2026 FIXES
 - **Public records:** `scripts/records.py` now waits only for the liquor-license and MPROP tables. The city's building-permits table has sat empty on the data portal since late November, and waiting on it made the liquor and sales sections come back empty every morning. Permits are checked once and skipped if empty.
 - **Social slides:** the cover slide's footer reads "Free every morning: bayviewbulletin.com", and the Story frames say "Read it free at bayviewbulletin.com" / "Every event at bayviewbulletin.com/events" (the Pages API can't add link stickers, so "Tap the link" was wrong). GoatCounter showed Facebook sending almost no visitors (1-2 clicks Nov. 13-Dec. 2), so the address now appears where people actually look.
+- **Facebook captions and link posts (Ben chose "both"):** `content/social_schedule.json` "facebook_links" is "plain", so captions end with the address typed as plain text. Up to 2 real link posts a calendar month for the biggest stories: `python3 scripts/social_queue.py --link <story URL> <YYYY-MM-DDTHH:MM> "<message>"` (refuses a third; logged in "link_posts"; fb_publish.py posts kind "link" with the `link` field). First one: Dec. 2, Best of Milwaukee, 4:30 p.m.
+- **Stories on time:** GitHub's 15-minute cron really fires about every 2 hours. The push-triggered "Facebook posts" run now saves the queue, then runs `fb_publish.py --wait-for-stories 180`, staying up to publish each Story due within 3 hours at its own time (job timeout 240 minutes).
+- **Instagram:** "frequent_posts_7d" is 5 (was 3), so fewer accounts are checked every day.
+- **Thin-day features (Ben):** "From the records" short stories when the records turn up something real, and a Friday "New on KK this week" roundup in "openings" (`"weekly": "newonkk"`). Rules in the daily-run reference doc, DEC. 2 UPDATES.
 
 ## POST-PUBLISH CHECK (daily-run duty; Ben, Nov. 18, 2026)
 This step is part of the daily task. It runs right after the push in BUILD & PUBLISH and before the finish message, and it overrides the older rules noted below.
