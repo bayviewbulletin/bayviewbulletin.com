@@ -8,17 +8,19 @@ Runs in GitHub Actions (.github/workflows/facebook.yml) with two repository secr
   FB_PAGE_TOKEN  a long-lived Page access token (pages_manage_posts, pages_read_engagement)
 Without them it prints a note and exits 0, so nothing breaks before setup.
 
-Queue: content/social_queue.json, a list of entries the daily run appends:
-  {"id": "2026-11-28", "kind": "feed" | "story", "publish_at": "2026-11-28T07:00:00-06:00",
-   "images": ["https://bayviewbulletin.com/social/2026-11-28/01.jpg", ...], "caption": "...",
-   "status": "queued"}
-Images must already be live on the site (the daily run copies slides to docs/social/<id>/ and pushes first).
+Queue: content/social_queue.json, a list of entries scripts/social_queue.py appends:
+  {"id": "2026-11-28", "kind": "feed" | "story" | "link", "publish_at": "2026-11-28T07:00:00-06:00",
+   "images": ["https://bayviewbulletin.com/fb/2026-11-28/01.jpg", ...], "caption": "...",
+   "status": "queued"}            (a "link" entry has no images and a "link" field instead)
+Images must already be live on the site (social_queue.py copies slides to static/fb/<id>/, which build.py
+publishes at /fb/<id>/, and the daily run pushes first).
 
 feed:  published now if publish_at is under 11 minutes away, otherwise scheduled with scheduled_publish_time
        (Meta allows 10 minutes to 30 days ahead). Photos are uploaded unpublished with temporary=true, then
        attached to one multi-photo post.
+link:  a link post (at most 2 a month, enforced by social_queue.py --link), scheduled or published like feed.
 story: Meta can't schedule Stories, so a story is published by the first workflow run at or after publish_at
-       (one image per story, via /photo_stories).
+       (one image per story, via /photo_stories; --wait-for-stories N stays up for Stories due within N minutes).
 Each entry gets status "scheduled" / "published" / "error" plus post_id or error, written back to the queue.
 Entries older than 14 days are dropped. Never posts the same entry twice.
 """

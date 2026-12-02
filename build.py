@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Bay View Bulletin v2 layout prototype: front page + story pages + events + Milwaukee.
-Reads the same content/issues/*.json; writes preview_v2/ (not published)."""
+"""The Bay View Bulletin site builder (layout v2, live since Nov. 12, 2026).
+Reads content/issues/*.json and the other content/*.json files and writes the whole site to docs/
+(published by GitHub Pages). `python3 build.py --preview` writes preview_v2/ instead (git-ignored)."""
 import html, json, re, shutil, math, datetime as dt
 from pathlib import Path
 
@@ -783,7 +784,6 @@ def build_one(d, newest):
             _w[2] = "Today: " + _w[2][0].lower() + _w[2][1:]
     utils[0] = tuple(_w)
     util_html = "".join((f'<a class="util {c}" href="{e(h)}">' if h else f'<div class="util {c}">') + f'<span class="k">{k}</span><span class="v">{e(v)}</span><span class="s">{e(s_)}</span>' + ("</a>" if h else "</div>") for k, v, s_, c, h in utils)
-    tick = [s for s in stories if s["key"] == "openings"] or []
     # Headline ticker: the day's most important news, in story order (top section first), each linking to its story.
 
     tops = [s for s in rest if s["key"] == "top"]; side_items = (tops + [s for s in rest if s["key"] not in ("top", "spotlight")])[:max(3, len(tops))]
@@ -899,7 +899,6 @@ def build_one(d, newest):
     re_html = (f'<section class="onmkt"><h2><span>On the market</span><a href="/real-estate.html">All Bay View listings →</a></h2>'
                f'<div class="rgrid">{"".join(re_card(it, d["date"], True) for it in _show)}</div>'
                f'<p class="rsum">{_n_active} home{"s" if _n_active != 1 else ""} for sale and {_n_comm} commercial space{"s" if _n_comm != 1 else ""} on our list. Listings link to the listing agent or broker. <a href="/submit-listing.html">Agents: submit a listing</a>.</p></section>') if (_show and _n_active > 0) else ""  # Ben, Nov. 26: hidden until there's at least one home for sale
-    mke = d.get("milwaukee", [])
     h = d.get("history")
     hurl = history_page(d) if h else ""
     hist = (f'<section class="block"><h2>Bay View history<a href="/history.html" style="float:right;font:600 14px var(--sans);color:var(--lake)">All history →</a></h2><div class="hist"><div><a href="{hurl}"><img src="{e(h["image"]["src"])}" alt="{e(h["image"]["alt"])}"></a><div class="cap">{e(h["image"]["credit"])}</div></div>'

@@ -1,4 +1,4 @@
-"""Make the day's Facebook post (Facebook only since Nov. 27, 2026): a branded 4:5 carousel (1080x1350 slides) and two captions.
+"""Make the day's Facebook post (Facebook only since Nov. 27, 2026): a branded 4:5 carousel (1080x1350 slides) and its caption.
 
     python3 scripts/social_post.py 2026-11-25            # morning post (every day)
     python3 scripts/social_post.py 2026-11-26 --weekend  # Thursday weekend-guide post
@@ -6,9 +6,9 @@
     python3 scripts/social_post.py 2026-12-01 --history     # Tuesday "Bay View then" post
     python3 scripts/social_post.py 2026-12-02 --spotlight   # Wednesday business spotlight post
 Every run also writes story-01.jpg (cover) and story-02.jpg (today's events) as 1080x1920 Facebook Stories.
-Weekly Reel (Sundays): scripts/social_reel.py.
+Weekly Reel (Sundays): scripts/social_reel.py (paused since Nov. 28).
 Weekly plan (Ben, Nov. 27, 2026): daily carousel 7:00-7:15 a.m. (8 a.m. Sat/Sun) + Stories; Tue history; Wed spotlight;
-Thu weekend (about 11 a.m.); Fri real estate (about noon, only while a home or condo is live on the site); Sun Reel (6 p.m.).
+Thu weekend (about 11 a.m.); Fri real estate (about noon, only while a home or condo is live on the site); Sun Reel (paused).
 
 Writes review/social/<stem>/01.jpg, 02.jpg, ... (upload them in order as one post) and review/social/<stem>/caption.txt
 (the FACEBOOK caption). <stem> is the date, plus "-weekend".
@@ -602,42 +602,38 @@ def fb_link_line(lead_in="The full Bulletin is free every morning."):
 
 
 def captions(d, weekend_mode, re_mode=False, mode=None):
+    """The Facebook caption for the post (the Instagram caption was dropped with the account, Nov. 27, 2026)."""
     fbl, _ = fb_link_line()
     if mode == "history":
         h = d["history"]
         body = f'Bay View then: {h["title"]}\n\n{h.get("text", "").strip()}'
-        return (body + "\n\n" + fb_link_line("The whole story is on our History page.")[0],
-                body + "\n\nThe whole story is on our History page at bayviewbulletin.com.\n\n#BayView #BayViewMKE #MilwaukeeHistory #MKE")
+        return body + "\n\n" + fb_link_line("The whole story is on our History page.")[0]
     if mode == "spotlight":
         spot = next(s for k, s in stories(d) if k == "spotlight")
         name = spot["title"].replace("Spotlight: ", "")
         b = dir_entry(name) or {}
         tag = ""  # Ben, Nov. 27: no Bulletin Instagram, so the business is named in plain text
         body = f'Business spotlight: {name}{tag}, {b.get("address", "Bay View").rstrip(".")}.\n\n{(spot.get("dek") or "").strip()}'
-        return (body + "\n\n" + fb_link_line("The full spotlight is on our site.")[0],
-                body + "\n\nThe full spotlight is at bayviewbulletin.com.\n\n#BayView #BayViewMKE #ShopLocalMKE #MKE")
+        return body + "\n\n" + fb_link_line("The full spotlight is on our site.")[0]
     if re_mode:
         items, _ = re_items(d["date"])
         lines = [f'{it["address"]}: {re_facts(it)} (listing: {it.get("listed_by", "")})' for it in items]
         body = "On the market in Bay View this week:\n\n" + "\n".join(f"{i}. {x}" for i, x in enumerate(lines, 1))
-        return (body + "\n\n" + fb_link_line("Details and links to each listing agent are on our Real Estate page.")[0] + "\nAgents: send us your Bay View listings and open houses.",
-                body + "\n\nDetails and links to each listing agent are at bayviewbulletin.com.\n\n#BayView #BayViewMKE #MilwaukeeRealEstate #MKE")
+        return body + "\n\n" + fb_link_line("Details and links to each listing agent are on our Real Estate page.")[0] + "\nAgents: send us your Bay View listings and open houses."
     if weekend_mode:
         w = d.get("weekend") or {}
         evs = {e["title"].lower(): e for e in d.get("events", [])}
         lines = [f'{e["day"].replace("Today, ", "")}, {e["when"]}: {e["title"]} ({e["where"].split(",")[0]})'
                  for pk in w.get("picks", [])[:5] if (e := evs.get(pk["title"].lower()))]
         body = (w.get("intro") or "Our picks for the weekend in Bay View.").strip() + "\n\n" + "\n".join(f"{i}. {x}" for i, x in enumerate(lines, 1))
-        return (body + "\n\n" + fb_link_line("Every event this weekend is on our site.")[0],
-                body + "\n\nEvery event this weekend is at bayviewbulletin.com.\n\n#BayView #BayViewMKE #MilwaukeeEvents #MKE")
+        return body + "\n\n" + fb_link_line("Every event this weekend is on our site.")[0]
     held = {s["title"] for sec in d["sections"].values() for s in sec if s.get("hold")}
     safety = {s["title"] for k, sec in d["sections"].items() for s in sec if k == "safety" or s.get("tag") == "Safety"}
     unconf = {b["headline"] for b in d.get("buzz", []) if b.get("unconfirmed") or b.get("hold")}
     items = [b["text"] for b in d.get("briefing") or [] if not any(x and x.lower()[:40] in b["text"].lower() for x in held | safety | unconf)]
     lead = next((s["title"] for k, s in stories(d) if k != "spotlight"), None)
     body = ((lead + "\n\n") if lead else "") + f"Bay View in 60 seconds, {d['display_date'].split(',')[0]} (news for Milwaukee's Bay View neighborhood):\n" + "\n".join(f"→ {x}" for x in items[:5])
-    return (body + "\n\n" + fbl,
-            body + "\n\nSwipe for the details. The full Bulletin is free every morning at bayviewbulletin.com.\n\n#BayView #BayViewMKE #Milwaukee #MKE")
+    return body + "\n\n" + fbl
 
 
 def main():
@@ -677,7 +673,8 @@ def main():
         im.convert("RGB").save(paths[-1], quality=92, subsampling=0, optimize=True)
     paths.append(out / f"{total:02d}.jpg")
     cta(inside, total).convert("RGB").save(paths[-1], quality=92, subsampling=0, optimize=True)
-    # Stories (Ben, Nov. 27): the cover, plus today's events on the daily post; post them to both Stories with a link sticker
+    # Stories (Ben, Nov. 27): the cover, plus today's events on the daily post, queued as Facebook Stories
+    # (the Pages API can't add link stickers, so the frames carry the address as text; Dec. 2)
     if "cover" in rendered:
         top = "TODAY IN BAY VIEW" if not (mode or re_mode or weekend_mode) else "NEW ON THE BULLETIN"
         story_frame(rendered["cover"], top, f"Read it free at {SITE}").save(out / "story-01.jpg", quality=90)
@@ -690,7 +687,7 @@ def main():
     if missing and not re_mode:  # (history and spotlight slides use the same rule)
         print("NEEDS PHOTO (Ben, Nov. 26: always source photos; add a \"social_image\" {src, credit, credit_url} from the business's own"
               " Instagram/website, its directory photo or Wikimedia, then rerun):\n  - " + "\n  - ".join(missing))
-    fb, ig = captions(d, weekend_mode, re_mode, mode)
+    fb = captions(d, weekend_mode, re_mode, mode)
     (out / "caption.txt").write_text("=== FACEBOOK ===\n" + fb + "\n")  # Facebook only since Nov. 27, 2026
     if fb_link_line()[1] == "exempt":
         page = {"history": "history.html", "spotlight": "spotlight.html"}.get(mode) or ("real-estate.html" if re_mode else "weekend.html" if weekend_mode else "")

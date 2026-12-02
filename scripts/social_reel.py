@@ -9,8 +9,7 @@ reel.mp4 (1080x1920, 30 fps, 15-30 s, silent audio track, kept under 3.7 MB for 
 PAUSED (Ben, Nov. 28, 2026): posts are never made from his personal account or a browser, so Reels wait until
 scripts/fb_publish.py can publish them through the Pages API. While content/social_schedule.json weekly.sunday.how
 is "paused" this script prints a skip message and exits.
-The video carries a silent track; music is added in the composer's Edit > Audio step from Meta's licensed library
-(Ben, Nov. 27: an upbeat instrumental, no vocals). Instagram can't add music to a Reel after it's posted.
+The video carries a silent track (Ben, Nov. 27: music, when Reels return, is an upbeat instrumental, no vocals).
 """
 import datetime as dt
 import json
@@ -24,8 +23,8 @@ from social_post import ROOT, W, cover, cta, photo_ok, si, stories, story_frame,
 
 SEC = 2.6   # seconds per photo
 FADE = 0.5
-# Claude in Chrome's file_upload takes at most 3.8 MB per call (found Nov. 27: a 16 s Reel at CRF 20 was 6.4 MB),
-# so the bitrate is set from the length to land near VIDEO_BUDGET_MB.
+# The bitrate is set from the length to land near VIDEO_BUDGET_MB (Nov. 27: a 16 s Reel at CRF 20 was 6.4 MB;
+# the 3.7 MB cap dates from the retired browser upload and is kept until Reels go through the Pages API).
 VIDEO_BUDGET_MB = 3.2
 MAX_MB = 3.7
 
