@@ -148,5 +148,54 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122103702369562745",
     "done_at": "2026-12-01T11:33:05+00:00"
+  },
+  {
+    "id": "2026-12-02",
+    "kind": "feed",
+    "publish_at": "2026-12-02T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-02/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02/06.jpg"
+    ],
+    "caption": "Bay View cleans up in the Shepherd Express Best of Milwaukee 2026 readers' poll\n\nBay View in 60 seconds, Wednesday (news for Milwaukee's Bay View neighborhood):\n→ Patchy fog early, then mostly sunny with a high near 54 and a light south wind.\n→ Bay View businesses won a long list of Shepherd Express Best of Milwaukee 2026 categories, from Cactus Club to Honeypie.\n→ A $3 million plan would extend the Riverwalk from Becher Street to the Lincoln Playfields.\n→ Today: Public Works takes up KK Avenue funding deals at City Hall, trivia at Component and a record spin at The Wiggle Room.\n→ Spotlight: Chippy's, the KK toy shop just named the city's best new store.\n\nThe full Bulletin is free every morning. The link is in our Page's intro.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-02-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-02T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-02/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-02-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-02T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-02/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-02-spotlight",
+    "kind": "feed",
+    "publish_at": "2026-12-02T12:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-02-spotlight/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02-spotlight/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02-spotlight/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02-spotlight/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-02-spotlight/05.jpg"
+    ],
+    "caption": "Business spotlight: Chippy's, 2481 S. Kinnickinnic Ave.\n\nThe KK toy shop next to the Avalon, named Milwaukee's best new store of 2026 this morning\n\nThe full spotlight is on our site. The link is in our Page's intro.",
+    "status": "queued"
   }
 ]
