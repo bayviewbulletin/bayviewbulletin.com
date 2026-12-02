@@ -42,19 +42,38 @@ def main():
         try_("page", lambda: get(page, fields="name,username,about,description,category,website,link,fan_count,followers_count,"
                                            "verification_status,cover,picture{url}"))
         since = int((dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=60)).timestamp())
-        try_("posts", lambda: get(f"{page}/posts", since=since, limit=100,
-                                  fields="id,created_time,message,permalink_url,status_type,attachments{media_type,type,url},"
-                                         "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares")["data"])
-        try_("page_insights", lambda: get(f"{page}/insights", period="day", since=since,
-                                          metric="page_impressions_unique,page_post_engagements,page_follows,page_views_total")["data"])
-        posts = out.get("posts") or []
-        ins = {}
-        for p in posts[:40]:
+        # Reading the Page's feed needs pages_read_user_content, which the posting token doesn't have (Dec. 2, 2026),
+        # so read our own posts by the post ids fb_publish.py saved in the queue.
+        import pathlib
+        q = json.loads((pathlib.Path(__file__).resolve().parent.parent / "content/social_queue.json").read_text())
+        ids = [x for x in q if x.get("post_id") and x.get("status") in ("published", "scheduled") and x["kind"] != "story"]
+        posts, ins = [], {}
+        for x in ids:
+            pid = x["post_id"]
             try:
-                ins[p["id"]] = get(f'{p["id"]}/insights', metric="post_impressions_unique,post_clicks,post_reactions_by_type_total")["data"]
+                p = get(pid, fields="created_time,message,permalink_url,is_published,"
+                                    "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares")
+                p["queue_id"], p["kind"] = x["id"], x["kind"]
+                posts.append(p)
             except Exception as ex:  # noqa: BLE001
-                ins[p["id"]] = {"error": str(ex)[:200]}
-        out["post_insights"] = ins
+                posts.append({"id": pid, "queue_id": x["id"], "error": str(ex)[:200]})
+                continue
+            got = {}
+            for m in ("post_impressions_unique", "post_clicks", "post_media_view", "post_total_media_view_unique", "post_reactions_by_type_total"):
+                try:
+                    got[m] = get(f"{pid}/insights", metric=m)["data"][0]["values"][0]["value"]
+                except Exception as ex:  # noqa: BLE001
+                    got[m] = "n/a: " + str(ex)[:80]
+            ins[pid] = got
+        out["posts"], out["post_insights"] = posts, ins
+        pins = {}
+        for m in ("page_follows", "page_daily_follows_unique", "page_impressions_unique", "page_views_total", "page_post_engagements",
+                  "page_media_view", "page_total_media_view_unique"):
+            try:
+                pins[m] = [(v["end_time"][:10], v["value"]) for v in get(f"{page}/insights", metric=m, period="day", since=since)["data"][0]["values"]]
+            except Exception as ex:  # noqa: BLE001
+                pins[m] = "n/a: " + str(ex)[:120]
+        out["page_insights"] = pins
     path = sys.argv[1] if len(sys.argv) > 1 else "fb-audit.json"
     with open(path, "w") as f:
         json.dump(out, f, indent=1, ensure_ascii=False)
