@@ -10,7 +10,7 @@ import sys
 OUT = ROOT / ("preview_v2" if "--preview" in sys.argv else "docs")
 SITE = "https://bayviewbulletin.com"
 # Ben, Nov. 28: a plain contact email for corrections, legal notices and photo takedowns. Empty = not shown yet.
-CONTACT_EMAIL = ""
+CONTACT_EMAIL = ""  # Dec. 3, 2026 (Ben chose editor@bayviewbulletin.com, a Squarespace forward): set it once the forward works; it then shows on About, Privacy and in the footer
 TIPS = "https://docs.google.com/forms/d/e/1FAIpQLSfXNc2RsIhvMPCfcZ9CYb6QIx78RZSr2Ar3YzT5ik9xyPhi7Q/viewform"
 ASK = TIPS + "?usp=pp_url&entry.1019545553=Ask%20the%20Bulletin%3A%20"  # tip form prefilled for reader questions
 LISTING = TIPS + "?usp=pp_url&entry.1019545553=Listing%20submission%3A%20"  # Nov. 25: agents submit Bay View listings
@@ -203,7 +203,7 @@ def ev_thumb(ev, today, cls="", used=None):
         if src in used and not ev.get("image"):
             src = next((u for u in ALT_FALLBACKS if u not in used), src)
         used.add(src)
-    return f'<img src="{e(src)}" alt="{e(alt)}" loading="lazy" sizes="200px"{(" class=" + chr(34) + cls + chr(34)) if cls else ""}>'
+    return f'<img src="{e(src)}" alt="{e(alt)}" loading="lazy" sizes="(max-width: 700px) 110px, 200px"{(" class=" + chr(34) + cls + chr(34)) if cls else ""}>'
 
 
 
@@ -251,6 +251,25 @@ def ld(obj):
 
 def abs_url(u):
     return u if not u or u.startswith("http") else SITE + u
+
+
+_OG_CARDS = {"spotlight": "spotlight", "safety": "safety", "food": "food", "drink": "food", "city hall": "city", "school": "schools", "history": "history", "event": "events", "buzz": "buzz"}
+
+
+def og_img(src, section=""):
+    """Link-preview image. Dec. 3, 2026 (Ben): a photo under 1000 px wide makes Facebook show a small square,
+    so the preview uses the 1200x630 section card (or the default card) instead; the page keeps its photo."""
+    if src and src.startswith("/photos/"):
+        try:
+            from PIL import Image as _I
+            with _I.open(ROOT / "static" / src.lstrip("/")) as _im:
+                if _im.width < 1000:
+                    sec = (section or "").lower()
+                    card = next((v for k, v in _OG_CARDS.items() if k in sec), "")
+                    return SITE + (f"/og/{card}.png" if card else "/og-default.png")
+        except Exception:
+            pass
+    return abs_url(src)
 
 
 FB_URL = "https://www.facebook.com/thebayviewbulletin"  # the Bulletin's own Page (username set Nov. 27; was profile.php?id=61596882362012)
@@ -342,9 +361,9 @@ def sunrise_sunset(day, lat=42.99, lon=-87.89, tz=-6):
 
 
 CSS = """
-:root{--paper:#FFFFFF;--ink:#121212;--muted:#5C6066;--rule:#E3E1DC;--soft:#F6F4EF;--lake:#1F4E79;--lake-soft:#E8EFF6;--warm:#C4511D;--warm-soft:#FBEDE3;--buzz:#FFE14D;--buzz-ink:#111111;--buzz-muted:#4A4A4A;--hot:#D7261E;--on-color:#FFFFFF;
+:root{--paper:#FFFFFF;--ink:#121212;--muted:#5C6066;--rule:#E3E1DC;--soft:#F6F4EF;--lake:#1F4E79;--lake-soft:#E8EFF6;--warm:#C4511D;--warm-ink:#B04718;--warm-soft:#FBEDE3;--buzz:#FFE14D;--buzz-ink:#111111;--buzz-muted:#4A4A4A;--hot:#D7261E;--on-color:#FFFFFF;
 --serif:"Source Serif 4",Georgia,serif;--plate:"Playfair Display",Georgia,serif;--sans:"Source Sans 3","Helvetica Neue",Arial,sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--paper:#111315;--ink:#ECEAE4;--muted:#A1A6AD;--rule:#2A2E33;--soft:#1A1D21;--lake:#8DBDE3;--lake-soft:#17232F;--warm:#F29A55;--warm-soft:#2B1E16;color-scheme:dark}}
+@media (prefers-color-scheme:dark){:root{--paper:#111315;--ink:#ECEAE4;--muted:#A1A6AD;--rule:#2A2E33;--soft:#1A1D21;--lake:#8DBDE3;--lake-soft:#17232F;--warm:#F29A55;--warm-ink:#F29A55;--warm-soft:#2B1E16;color-scheme:dark}}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--sans)}
 a{color:inherit;text-decoration:none}a:hover h2,a:hover h3,a:hover .hl{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:3px solid var(--lake);outline-offset:2px}img{display:block;max-width:100%}
@@ -358,7 +377,7 @@ a:focus-visible{outline:3px solid var(--lake);outline-offset:2px}img{display:blo
 nav.sections{border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);white-space:nowrap}nav.sections ul{overflow-x:auto;scrollbar-width:none}nav.sections ul::-webkit-scrollbar{display:none}
 nav.sections ul{list-style:none;margin:0 auto;padding:0 20px;max-width:1140px;display:flex;gap:26px;justify-content:center;align-items:stretch}
 nav.sections a{display:inline-flex;align-items:center;height:100%;padding:11px 0;font:600 15px var(--sans)}nav.sections a.on{box-shadow:inset 0 -3px var(--lake)}
-nav.sections li.find{border-left:1px solid var(--rule);padding-left:22px;margin-left:-4px}nav.sections li.find a{color:var(--muted)}nav.sections li.find a:hover,nav.sections li.find a.on{color:var(--ink)}
+nav.sections li.find{border-left:1px solid var(--rule);padding-left:22px;margin-left:-4px}@media(max-width:700px){nav.sections li.find{order:-1;border-left:0;margin-left:0;padding-left:0;border-right:1px solid var(--rule);padding-right:12px}}nav.sections li.find a{color:var(--muted)}nav.sections li.find a:hover,nav.sections li.find a.on{color:var(--ink)}
 @media(max-width:700px){nav.sections ul{justify-content:flex-start;gap:22px;padding-right:20px}
 nav.sections ul{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}
 nav.sections ul.end{-webkit-mask-image:none;mask-image:none}}
@@ -404,12 +423,12 @@ nav.sections ul.end{-webkit-mask-image:none;mask-image:none}}
 .meta{font-size:13px;color:var(--muted);margin-top:6px}
 .side{display:grid;align-content:start}.side a{padding:12px 0;border-bottom:1px solid var(--rule);display:block}.side a:first-child{padding-top:0}
 .side h3{font:700 19px/1.25 var(--serif);margin:2px 0 4px;text-wrap:balance}.side p{margin:0;font-size:15px;color:var(--muted)}
-.spotband{margin:26px 0;padding-top:10px;border-top:4px solid var(--warm)}.spotband>h2{font:800 20px var(--serif);margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline}.spotband>h2 a{font:600 14px var(--sans);color:var(--warm)}@media(min-width:821px){.spotband .spotc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}.spotband .spotc h3{margin-top:0}}.greet{font:17px/1.5 var(--serif);margin:16px 0 14px;max-width:820px}.greet .upd{font:600 13px var(--sans);color:var(--muted);white-space:nowrap}.followbox.fb-low{display:none}@media(max-width:700px){.followbox.fb-low{display:flex;margin:14px 0 18px}.followbox.fb-top{display:none}.greet{font-size:14px;line-height:1.4;margin:10px 0}}.followbox{margin:-8px 0 22px;padding:10px 14px;border:1px solid var(--rule);font:600 15px var(--sans);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.followbox span{color:var(--muted);font-weight:500}.followbox a{color:var(--lake);padding:6px 0}.tipstrip{display:block;margin:22px 0 0;padding:12px 16px;background:var(--warm-soft);border-left:4px solid var(--warm);color:var(--ink);text-decoration:none;font:16px/1.45 var(--serif)}.tipstrip b{font-family:var(--sans)}.tipstrip span{color:var(--warm);font:700 15px var(--sans)}.homesearch{margin:26px 0 6px;padding-top:14px;border-top:1px solid var(--rule)}.homesearch label{display:block;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}.homesearch div{display:flex;gap:8px;max-width:560px}.homesearch input{flex:1;min-width:0;font:400 17px var(--sans);padding:10px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}.homesearch button{font:700 15px var(--sans);padding:0 16px;border:0;border-radius:4px;background:var(--ink);color:var(--paper);cursor:pointer}@media(min-width:821px){.topics>.topic:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.topics>.topic:only-child>h2{grid-column:1/-1}.topics>.topic:only-child .row:nth-last-child(2){border-bottom:0}}.brief.b-low{display:none}@media(max-width:700px){.brief.b-top{display:none}.brief.b-low{display:block;margin-top:18px}}.chipwrap{position:relative}.chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}.chips.end,.chips.fits{-webkit-mask-image:none;mask-image:none}.chipnext{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:700 18px var(--sans);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}.chips.end+.chipnext,.chips.fits+.chipnext{display:none}.ticker .track{animation-delay:2.5s}.brief{margin:0 0 22px;padding:12px 16px 10px;border-left:4px solid var(--lake);background:var(--lake-soft)}.brief h2{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:var(--lake)}.brief ul{margin:0;padding-left:18px}.brief li{font:16px/1.45 var(--serif);margin:3px 0}.brief li a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.brief li a:hover{text-decoration-color:var(--lake)}
+.spotband{margin:26px 0;padding-top:10px;border-top:4px solid var(--warm)}.spotband>h2{font:800 20px var(--serif);margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline}.spotband>h2 a{font:600 14px var(--sans);color:var(--warm)}@media(min-width:821px){.spotband .spotc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}.spotband .spotc h3{margin-top:0}}.greet{font:17px/1.5 var(--serif);margin:16px 0 14px;max-width:820px}.greet .upd{font:600 13px var(--sans);color:var(--muted);white-space:nowrap}.followbox.fb-low{display:none}@media(max-width:700px){.followbox.fb-low{display:flex;margin:14px 0 18px}.followbox.fb-top{display:none}.greet{font-size:14px;line-height:1.4;margin:10px 0}}.followbox{margin:-8px 0 22px;padding:10px 14px;border:1px solid var(--rule);font:600 15px var(--sans);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.followbox span{color:var(--muted);font-weight:500}.followbox a{color:var(--lake);padding:6px 0}.tipstrip{display:block;margin:22px 0 0;padding:12px 16px;background:var(--warm-soft);border-left:4px solid var(--warm);color:var(--ink);text-decoration:none;font:16px/1.45 var(--serif)}.tipstrip b{font-family:var(--sans)}.tipstrip span{color:var(--warm-ink);font:700 15px var(--sans)}.homesearch{margin:26px 0 6px;padding-top:14px;border-top:1px solid var(--rule)}.homesearch label{display:block;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}.homesearch div{display:flex;gap:8px;max-width:560px}.homesearch input{flex:1;min-width:0;font:400 17px var(--sans);padding:10px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}.homesearch button{font:700 15px var(--sans);padding:0 16px;border:0;border-radius:4px;background:var(--ink);color:var(--paper);cursor:pointer}@media(min-width:821px){.topics>.topic:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.topics>.topic:only-child>h2{grid-column:1/-1}.topics>.topic:only-child .row:nth-last-child(2){border-bottom:0}}.brief.b-low{display:none}@media(max-width:700px){.brief.b-top{display:none}.brief.b-low{display:block;margin-top:18px}}.chipwrap{position:relative}.chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}.chips.end,.chips.fits{-webkit-mask-image:none;mask-image:none}.chipnext{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:700 18px var(--sans);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}.chips.end+.chipnext,.chips.fits+.chipnext{display:none}.ticker .track{animation-delay:2.5s}.brief{margin:0 0 22px;padding:12px 16px 10px;border-left:4px solid var(--lake);background:var(--lake-soft)}.brief h2{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:var(--lake)}.brief ul{margin:0;padding-left:18px}.brief li{font:16px/1.45 var(--serif);margin:3px 0}.brief li a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.brief li a:hover{text-decoration-color:var(--lake)}
 .lead.textlead figure{float:right;width:40%;margin:6px 0 10px 18px}.lead.textlead img{aspect-ratio:4/3}.lead.textlead::after{content:"";display:block;clear:both}@media(max-width:520px){.lead.textlead figure{width:42%;margin-left:12px}.lead.textlead h2{font-size:26px}}
 .tonight.weekend{border-top-color:var(--lake);background:var(--lake-soft)}.tonight.weekend h2 a{color:var(--lake)}.chip .d{display:block;font:700 12px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .tonight{margin:22px 0;padding:14px 16px;background:var(--warm-soft);border-top:4px solid var(--warm);border-radius:0 0 4px 4px}
 .tonight h2{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;display:flex;justify-content:space-between}
-.tonight h2 a{color:var(--warm);font-weight:600;letter-spacing:0;text-transform:none;font-size:14px}
+.tonight h2 a{color:var(--warm-ink);font-weight:600;letter-spacing:0;text-transform:none;font-size:14px}
 .chips{display:flex;gap:10px;overflow-x:auto;padding-bottom:2px}.chip{flex:0 0 auto;background:var(--paper);border:1px solid var(--rule);border-radius:4px;width:200px;overflow:hidden}.chip img{width:100%;height:110px;object-fit:cover;background:var(--soft)}.chip .in{padding:8px 12px 10px;display:grid;gap:2px}
 .chip .t{font:700 13px var(--sans);color:var(--warm)}.chip .n{font:700 15px/1.25 var(--serif);display:block}.chip .w{font-size:13px;color:var(--muted)}
 .block{padding:22px 0;border-top:1px solid var(--ink)}.block>h2{font:800 22px var(--serif);margin:0 0 14px;display:flex;justify-content:space-between;align-items:baseline}
@@ -453,11 +472,17 @@ footer a{color:var(--lake)}
 .rmkt{display:flex;flex-wrap:wrap;gap:12px 28px;padding:14px 16px;margin:10px 0;background:var(--lake-soft);border-left:4px solid var(--lake)}.rmkt div{display:flex;flex-direction:column}.rmkt b{font:900 26px var(--plate);color:var(--lake)}.rmkt span{font:600 13px var(--sans);color:var(--muted)}.rmkt p{flex-basis:100%;margin:0;font:13px var(--sans);color:var(--muted)}
 .remap-wrap{margin:14px 0 4px}#remap{height:380px;border:1px solid var(--rule);z-index:0}@media(max-width:600px){#remap{height:300px}}.remap-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px;font:13px var(--sans);color:var(--muted)}.remap-key .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule)}.dot.r{background:#1F4E79}.dot.c{background:#C4511D}.leaflet-popup-content{font:14px/1.4 var(--sans)}
 /* Nov. 25: guides, openings tracker, City Hall this week */
-.guidetease{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:14px 0 4px;padding:12px 16px;border:1px solid var(--rule);border-left:4px solid var(--warm);background:var(--warm-soft);color:var(--ink);text-decoration:none}.guidetease .k{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--on-color);background:var(--warm);padding:3px 7px;border-radius:2px}.guidetease b{font:700 19px/1.3 var(--serif)}.guidetease .go{font:600 14px var(--sans);color:var(--warm);margin-left:auto}.ocstrip{margin:18px 0 0;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--lake)}.ocstrip h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;font:800 18px var(--serif)}.ocstrip h2 a{font:600 14px var(--sans);color:var(--lake)}.ocstrip ul{list-style:none;margin:0;padding:0}.ocstrip li{padding:5px 0;font:16px/1.4 var(--serif)}.ocstrip li span{color:var(--muted);font-size:15px}.ocstrip b,.ocrow b{display:inline-block;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:2px;margin-right:6px;color:var(--on-color);background:var(--lake)}.ocstrip b.closed,.ocrow b.closed,.ocstrip b.seasonal,.ocrow b.seasonal{background:var(--muted)}.ocstrip b.coming,.ocrow b.coming,.ocstrip b.closing,.ocrow b.closing{background:var(--warm)}.ocrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}.ocrow b{justify-self:start;height:fit-content}.ocrow h3{font:700 19px/1.3 var(--serif);margin:0}.ocrow h3 a{color:inherit}.ocrow .w{font:600 13px var(--sans);color:var(--muted);margin:2px 0}.ocrow p{margin:2px 0 0}.ocrow .src{color:var(--muted);font-size:14px}@media(max-width:520px){.ocrow{grid-template-columns:1fr;gap:4px}}.chw{display:block;margin:14px 0 20px;padding:14px 16px;border:1px solid var(--rule);border-left:4px solid var(--lake);background:var(--lake-soft);color:var(--ink);text-decoration:none}.chw h3{font:700 21px/1.25 var(--serif);margin:2px 0 4px}.chw p{margin:0;color:var(--muted)}.story .body ul{margin:0 0 14px;padding-left:22px}.story .body li{margin:0 0 6px}.gsec{margin:26px 0 0}.gsec>h2{font:800 22px var(--serif);margin:0 0 6px;padding-top:10px;border-top:4px solid var(--warm)}.gitem{padding:12px 0;border-bottom:1px solid var(--rule)}.gitem h3{font:700 19px/1.3 var(--serif);margin:0}.gitem h3 a{color:inherit}.gitem .gwhen{font:700 13px var(--sans);color:var(--warm);margin:3px 0}.gitem p{margin:2px 0 0}.gitem .meta{font:13px var(--sans);color:var(--muted);margin-top:4px}.gitem .meta a{color:var(--lake)}
+.guidetease{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:14px 0 4px;padding:12px 16px;border:1px solid var(--rule);border-left:4px solid var(--warm);background:var(--warm-soft);color:var(--ink);text-decoration:none}.guidetease .k{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--on-color);background:var(--warm);padding:3px 7px;border-radius:2px}.guidetease b{font:700 19px/1.3 var(--serif)}.guidetease .go{font:600 14px var(--sans);color:var(--warm-ink);margin-left:auto}.ocstrip{margin:18px 0 0;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--lake)}.ocstrip h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;font:800 18px var(--serif)}.ocstrip h2 a{font:600 14px var(--sans);color:var(--lake)}.ocstrip ul{list-style:none;margin:0;padding:0}.ocstrip li{padding:5px 0;font:16px/1.4 var(--serif)}.ocstrip li span{color:var(--muted);font-size:15px}.ocstrip b,.ocrow b{display:inline-block;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:2px;margin-right:6px;color:var(--on-color);background:var(--lake)}.ocstrip b.closed,.ocrow b.closed,.ocstrip b.seasonal,.ocrow b.seasonal{background:var(--muted)}.ocstrip b.coming,.ocrow b.coming,.ocstrip b.closing,.ocrow b.closing{background:var(--warm)}.ocrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}.ocrow b{justify-self:start;height:fit-content}.ocrow h3{font:700 19px/1.3 var(--serif);margin:0}.ocrow h3 a{color:inherit}.ocrow .w{font:600 13px var(--sans);color:var(--muted);margin:2px 0}.ocrow p{margin:2px 0 0}.ocrow .src{color:var(--muted);font-size:14px}@media(max-width:520px){.ocrow{grid-template-columns:1fr;gap:4px}}.chw{display:block;margin:14px 0 20px;padding:14px 16px;border:1px solid var(--rule);border-left:4px solid var(--lake);background:var(--lake-soft);color:var(--ink);text-decoration:none}.chw h3{font:700 21px/1.25 var(--serif);margin:2px 0 4px}.chw p{margin:0;color:var(--muted)}.story .body ul{margin:0 0 14px;padding-left:22px}.story .body li{margin:0 0 6px}.gsec{margin:26px 0 0}.gsec>h2{font:800 22px var(--serif);margin:0 0 6px;padding-top:10px;border-top:4px solid var(--warm)}.gitem{padding:12px 0;border-bottom:1px solid var(--rule)}.gitem h3{font:700 19px/1.3 var(--serif);margin:0}.gitem h3 a{color:inherit}.gitem .gwhen{font:700 13px var(--sans);color:var(--warm);margin:3px 0}.gitem p{margin:2px 0 0}.gitem .meta{font:13px var(--sans);color:var(--muted);margin-top:4px}.gitem .meta a{color:var(--lake)}
 .dateline .mk{width:26px;height:26px;display:block}.foot-brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;margin-bottom:8px;font:700 15px var(--sans);color:var(--ink)}.foot-brand img{width:28px;height:28px}.foot-brand em{font:italic 400 15px var(--serif);color:var(--muted)}
 """
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700;8..60,800&display=swap" rel="stylesheet">')
+# Dec. 3, 2026 (Ben): fonts are self-hosted from static/fonts/ (OFL, from Fontsource), so there's no render-blocking Google Fonts request.
+FONTS = '<link rel="preload" href="/fonts/playfair-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>'
+_UR = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+FONT_FACES = (
+    f'@font-face{{font-family:"Playfair Display";font-style:normal;font-weight:900;font-display:swap;src:url(/fonts/playfair-display-latin-900-normal.woff2) format("woff2");unicode-range:{_UR}}}'
+    f'@font-face{{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4-latin-opsz-normal.woff2) format("woff2");unicode-range:{_UR}}}'
+    f'@font-face{{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4-latin-opsz-italic.woff2) format("woff2");unicode-range:{_UR}}}'
+    + "".join(f'@font-face{{font-family:"Source Sans 3";font-style:normal;font-weight:{w};font-display:swap;src:url(/fonts/source-sans-3-latin-{w}-normal.woff2) format("woff2");unicode-range:{_UR}}}' for w in (400, 600, 700)))
 
 
 
@@ -516,7 +541,7 @@ def shell(title, body, d, active="Home", og=None, path="/", head=""):
 <div class="rule"></div><h1><a href="/">The Bay View Bulletin</a></h1><p class="tag">Bay View's morning paper</p></header>
 <nav class="sections" aria-label="Sections"><ul>{nav}</ul></nav>
 {TICKER}<main id="main" class="wrap">{body}</main>
-<footer><div class="wrap"><div class="foot-brand"><img src="/mark.svg" alt="" width="28" height="28"><span>The Bay View Bulletin</span><em>Bay View's morning paper</em></div>News, events and neighborhood talk, every morning by 6:30. No ads, no paywall.<br>Follow us on <a href="{FB_URL}">Facebook</a><br>Covering Bay View from the harbor and Jones Island to Holt and Morgan avenues, I-43 to the lake.<br>
+<footer><div class="wrap"><div class="foot-brand"><img src="/mark.svg" alt="" width="28" height="28"><span>The Bay View Bulletin</span><em>Bay View's morning paper</em></div>News, events and neighborhood talk, every morning by 6:30. No ads, no paywall.<br>Follow us on <a href="{FB_URL}">Facebook</a><br>{("Email the editor: <a href=" + chr(34) + "mailto:" + CONTACT_EMAIL + chr(34) + ">" + CONTACT_EMAIL + "</a><br>") if CONTACT_EMAIL else ""}Covering Bay View from the harbor and Jones Island to Holt and Morgan avenues, I-43 to the lake.<br>
 Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a></div></footer>
 <script>(function(){{var n=document.querySelector('nav.sections ul');if(!n)return;function f(){{n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}}n.addEventListener('scroll',f,{{passive:true}});f();var o=n.querySelector('a.on');if(o&&o.offsetLeft+o.offsetWidth>n.clientWidth)n.scrollLeft=o.offsetLeft-20}})();</script><script>document.querySelectorAll('.chipwrap').forEach(function(w){{var c=w.querySelector('.chips'),b=w.querySelector('.chipnext');function f(){{c.classList.toggle('fits',c.scrollWidth<=c.clientWidth+4);c.classList.toggle('end',c.scrollLeft+c.clientWidth>=c.scrollWidth-4)}}c.addEventListener('scroll',f,{{passive:true}});window.addEventListener('resize',f);f();if(b)b.addEventListener('click',function(){{c.scrollBy({{left:c.clientWidth*0.8,behavior:'smooth'}})}})}});</script><script>document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('a[href]');if(a&&a.host&&a.host!==location.host){{a.target='_blank';a.rel='noopener'}}}},true);</script></body></html>""")
 
@@ -706,7 +731,7 @@ def history_page(d):
             f'<div class="body">{paras(h.get("body") or h.get("text"))}</div>{nowh}{gallery_html(h)}{links_html(dict(h, title=title))}{src}'
             f'<p class="pagedek" style="margin-top:22px"><a href="/history.html" style="color:var(--lake)">More Bay View history →</a></p></article>')
     (OUT / "history").mkdir(exist_ok=True)
-    (OUT / url.lstrip("/")).write_text(shell(title + " · Bay View history · The Bay View Bulletin", body, d, "", {"title": title, "desc": h.get("text", "")[:200], "image": abs_url(img.get("src")), "type": "article"}, url))
+    (OUT / url.lstrip("/")).write_text(shell(title + " · Bay View history · The Bay View Bulletin", body, d, "", {"title": title, "desc": h.get("text", "")[:200], "image": og_img(img.get("src"), "history"), "type": "article"}, url))
     ALL_HISTORY.append(dict(h, title=title, url=url, issue_date=d["date"], display_date=d["display_date"]))
     return url
 
@@ -776,7 +801,7 @@ def build_one(d, newest):
         _xbox = f'<a class="xbox" href="/explainer/{_x["slug"]}.html"><span class="kicker">Background · Explainer</span><b>{e(_x["title"])} →</b></a>' if _x else ""
         body = (f'<article class="story"><span class="kicker">{"Ask the Bulletin · " if s.get("ask") else ""}{e(s["section"])}{" · Citywide" if s.get("citywide") else ""} · {e(d["display_date"])}</span><h1>{e(s["title"])}</h1>{img}'
                 f'<div class="body">{paras(s.get("body"))}</div>{_xbox}' + (f'<p class="corr"><strong>{"Update" if s.get("correction_type") == "update" else "Correction"}:</strong> {e(s["correction"])}</p>' if s.get("correction") else "") + f'{gallery_html(s)}{links_html(s)}{src}<section class="more side"><h2>More from Bay View today</h2>{others}</section></article>')
-        (OUT / s["url"].lstrip("/")).write_text(shell(s["title"] + " · The Bay View Bulletin", body, d, "", {"title": s["title"], "desc": dek(s), "image": abs_url((s.get("image") or {}).get("src")), "type": "article"}, s["url"], story_ld(s, d)))
+        (OUT / s["url"].lstrip("/")).write_text(shell(s["title"] + " · The Bay View Bulletin", body, d, "", {"title": s["title"], "desc": dek(s), "image": og_img((s.get("image") or {}).get("src"), s.get("section", "")), "type": "article"}, s["url"], story_ld(s, d)))
 
     # utilities
     rise, sset = sunrise_sunset(day)
@@ -934,8 +959,9 @@ def build_one(d, newest):
                 f'<span>send us a tip →</span></a>')
     search_html = ('<form class="homesearch" action="/search.html" role="search"><label for="hs">Search the Bulletin</label>'
                    '<div><input id="hs" name="q" type="search" placeholder="Try: pizza, Cactus Club, parking, MPS"><button type="submit">Search</button></div></form>')
-    _now = dt.datetime.now(__import__("zoneinfo").ZoneInfo("America/Chicago"))
-    _upd = (f'Updated {_now.strftime("%-I:%M %p").lower().replace("am", "a.m.").replace("pm", "p.m.")}' if _now.date().isoformat() == d["date"] else "")
+    # Dec. 3, 2026 (Ben): "Updated" is the edition's publish time, written by the daily run as "updated_at"
+    # (e.g. "5:20 a.m."; changed only for a later content fix), never the build time.
+    _upd = f'Updated {d["updated_at"]}' if d.get("updated_at") else ""
     greet_html = (f'<p class="greet">{e(d.get("greeting", ""))}' + (f' <span class="upd">{_upd}</span>' if _upd else "") + '</p>') if d.get("greeting") else ""
     home = (f'{greet_html}<div class="utils">{util_html}</div>{brief_html.replace(chr(60) + "section class=" + chr(34) + "brief" + chr(34), chr(60) + "section class=" + chr(34) + "brief b-top" + chr(34), 1)}'
             f'<section class="front"><a class="{lead_cls}" href="{lead["url"]}">{lead_img}<span class="kicker">{e(lead["section"])}</span><h2>{e(lead["title"])}</h2><p>{e(dek(lead))}</p><div class="meta">{e(lead.get("meta") or srcmeta(lead))}</div></a>'
@@ -1014,7 +1040,7 @@ def build():
     (OUT / "story").mkdir(parents=True)
     (OUT / "section").mkdir()
     (OUT / "assets").mkdir()
-    (OUT / "assets/v2.css").write_text(CSS)
+    (OUT / "assets/v2.css").write_text(FONT_FACES + CSS)
     (OUT / "CNAME").write_text("bayviewbulletin.com\n")
     (OUT / ".nojekyll").write_text("")
     for f in (ROOT / "static").iterdir():
@@ -1341,12 +1367,19 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     sm.mkdir(exist_ok=True)
     from PIL import Image as _Img
     have_sm = {}
+    # Dec. 3, 2026 (Ben): a 360 px tier in photos/th/ for 64-128 px thumbnails (event rows, lists, galleries; 3x phones).
+    th = OUT / "photos" / "th"
+    th.mkdir(exist_ok=True)
+    have_th = {}
     for f in (OUT / "photos").glob("*.jpg"):
         try:
             im = _Img.open(f)
-            if im.width <= 700:
-                continue
             w0 = im.width
+            if w0 > 480:
+                im.convert("RGB").resize((360, round(im.height * 360 / w0)), _Img.LANCZOS).save(th / f.name, "JPEG", quality=72, optimize=True, progressive=True)
+                have_th[f.name] = w0
+            if w0 <= 700:
+                continue
             im = im.convert("RGB").resize((640, round(im.height * 640 / im.width)), _Img.LANCZOS)
             im.save(sm / f.name, "JPEG", quality=74, optimize=True, progressive=True)
             have_sm[f.name] = w0
@@ -1354,11 +1387,14 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
             pass
     def _srcset(m):
         tag, name = m.group(0), m.group(1)
-        if name not in have_sm or "srcset=" in tag:
+        if "srcset=" in tag or (name not in have_sm and name not in have_th):
             return tag
-        if "sizes=" in tag:  # Dec. 2 audit: thumbnails say how small they are, so phones fetch the 640 px copy
-            return tag[:-1] + f' srcset="/photos/sm/{name} 640w, /photos/{name} {have_sm[name]}w">'
-        return tag[:-1] + f' srcset="/photos/sm/{name} 640w, /photos/{name} {have_sm[name]}w" sizes="(max-width: 700px) 100vw, 700px">'
+        parts = ([f"/photos/th/{name} 360w"] if name in have_th else []) + ([f"/photos/sm/{name} 640w"] if name in have_sm else []) + [f"/photos/{name} {have_sm.get(name) or have_th[name]}w"]
+        if "sizes=" in tag:  # Dec. 2 audit: thumbnails say how small they are, so phones fetch a small copy
+            return tag[:-1] + f' srcset="{", ".join(parts)}">'
+        if name not in have_sm:  # 480-700 px photos shown large: the original is already small enough
+            return tag
+        return tag[:-1] + f' srcset="{", ".join(parts)}" sizes="(max-width: 700px) 100vw, 700px">'
     for f in OUT.rglob("*.html"):
         h = f.read_text()
         h2 = re.sub(r'<img\b[^>]*?src="/photos/([^"/]+\.jpg)"[^>]*>', _srcset, h)
