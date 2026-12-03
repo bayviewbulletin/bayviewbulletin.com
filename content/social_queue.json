@@ -243,7 +243,9 @@
       "https://bayviewbulletin.com/fb/2026-12-03/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "error",
+    "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 02-Dec-26 10:00:00 PST. The current time is Thursday, 03-Dec-26 05:11:31 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"AUIWADvXzR0IzyaQ75K4A87\"}}",
+    "done_at": "2026-12-03T13:11:30+00:00"
   },
   {
     "id": "2026-12-03-story-02",
@@ -253,7 +255,9 @@
       "https://bayviewbulletin.com/fb/2026-12-03/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "error",
+    "error": "{\"error\":{\"message\":\"Error validating access token: Session has expired on Wednesday, 02-Dec-26 10:00:00 PST. The current time is Thursday, 03-Dec-26 05:11:32 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":463,\"fbtrace_id\":\"ALx93wJf7G5IS9JcktVMEmA\"}}",
+    "done_at": "2026-12-03T13:11:30+00:00"
   },
   {
     "id": "2026-12-03-weekend",
