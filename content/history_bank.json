@@ -8,44 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-03",
-   "banked": "2026-11-29",
-   "notes": "Free sources. Wikipedia (citing the 1987 Historic Preservation Commission study) says drilling began in October 1882 and reached about 1,500 feet 'later in January'; the year 1883 is implied, not stated, so the body avoids it. Landmark date differs: Wikipedia says 1980, the city says 1987; the body says 'in the 1980s.' The concrete monument is dated to the 1920s by Wikipedia but the city says the 2011-14 restoration returned it to its 1919 appearance; body avoids a year. The city's notice says strontium tops a federal lifetime advisory level, so the body mentions it neutrally. Image is a 2006 current photo (960 px wide, the largest size Wikimedia would serve us).",
-   "history": {
-    "year": 1882,
-    "date": "1882-10",
-    "match": "any date",
-    "topic": "place",
-    "title": "The Pryor Avenue Iron Well, Bay View's last public well",
-    "text": "In 1882 the young Village of Bay View began drilling a public well on Pryor Avenue. More than 140 years later, neighbors still stop to fill their jugs.",
-    "body": "In October 1882, the Village of Bay View, then a separate town just three years old, started drilling a public well on what is now the 1700 block of East Pryor Avenue, near Superior Street. The drill moved slowly through thick layers of glacial gravel and clay before reaching about 1,500 feet down that winter.\n\nThe effort paid off. The well tapped a pressurized aquifer, and water rose to the surface on its own. Village leaders hoped the flow would be strong enough to feed other wells and fire hydrants around town. At first the wellhead was nothing more than a pipe with spigots, open to anyone with a bucket.\n\nThe water's strong mineral content gave the well its name. Visitors notice a metallic tang and a faint whiff of sulfur, though the water runs clear. It comes from deep rock layers that are separate from Lake Michigan, which is why neighbors lined up at the well during the 1993 cryptosporidium outbreak that sickened people on city water.\n\nOver the years the pressure dropped. A pump was added, and in the 1980s an electric pump replaced it. Also in that decade, the city's Historic Preservation Commission protected the well as a historic structure. Between 2011 and 2014, volunteers, neighborhood groups and the Bay View Historical Society raised more than $10,000 to restore the concrete monument and the brick paving around it.\n\nToday it is the last public well in Milwaukee. The city still owns and tests it, and posts a notice that its strontium level is above a federal lifetime health advisory. The water keeps flowing all the same, a working piece of the old village.",
-    "now": null,
-    "source_name": "Milwaukee Water Works, Pryor Avenue Iron Well",
-    "source_url": "https://city.milwaukee.gov/water/customer/FAQs/additionalinfo/Pryor-Avenue-Iron-Well.htm",
-    "links": [
-     {
-      "label": "Milwaukee Water Works: Pryor Avenue Iron Well",
-      "url": "https://city.milwaukee.gov/water/customer/FAQs/additionalinfo/Pryor-Avenue-Iron-Well.htm"
-     },
-     {
-      "label": "Wikipedia: Pryor Avenue Iron Well",
-      "url": "https://en.wikipedia.org/wiki/Pryor_Avenue_Iron_Well"
-     },
-     {
-      "label": "Milwaukee Record: Pryor Avenue Iron Well has hydrated Bay View since 1882",
-      "url": "https://milwaukeerecord.com/city-life/mandatory-milwaukee-pryor-avenue-iron-well-has-hydrated-bay-view-since-1882/"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-pryor-avenue-iron-well.jpg",
-     "alt": "The Pryor Avenue Iron Well, a concrete monument with water spouts on a Bay View sidewalk (current photo)",
-     "credit": "Sulfur / Wikimedia Commons (CC BY-SA 3.0)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Pryor_Avenue_Iron_Well.jpg"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-04",
    "banked": "2026-11-29",
    "notes": "Free sources. Evergreen spare. Sources disagree on when the company took the Klement name: FundingUniverse says 1958, while Klement's own site and UW-Madison Meat Science say 1961. The body says 'a few years later'. The 1993 first live sausage race date is from Wikipedia (citing MLB.com). The Chase Ave. sale and lease through 2036 are from Urban Milwaukee, Sept. 7, 2026. The photo shows the sausages at Miller Park in 2012, when Klement's still sponsored the race.",
@@ -721,6 +683,45 @@
     "gallery": []
    },
    "ran": "2026-12-02"
+  },
+  {
+   "run_on": "2026-12-03",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Wikipedia (citing the 1987 Historic Preservation Commission study) says drilling began in October 1882 and reached about 1,500 feet 'later in January'; the year 1883 is implied, not stated, so the body avoids it. Landmark date differs: Wikipedia says 1980, the city says 1987; the body says 'in the 1980s.' The concrete monument is dated to the 1920s by Wikipedia but the city says the 2011-14 restoration returned it to its 1919 appearance; body avoids a year. The city's notice says strontium tops a federal lifetime advisory level, so the body mentions it neutrally. Image is a 2006 current photo (960 px wide, the largest size Wikimedia would serve us).",
+   "history": {
+    "year": 1882,
+    "date": "1882-10",
+    "match": "any date",
+    "topic": "place",
+    "title": "The Pryor Avenue Iron Well, Bay View's last public well",
+    "text": "In 1882 the young Village of Bay View began drilling a public well on Pryor Avenue. More than 140 years later, neighbors still stop to fill their jugs.",
+    "body": "In October 1882, the Village of Bay View, then a separate town just three years old, started drilling a public well on what is now the 1700 block of East Pryor Avenue, near Superior Street. The drill moved slowly through thick layers of glacial gravel and clay before reaching about 1,500 feet down that winter.\n\nThe effort paid off. The well tapped a pressurized aquifer, and water rose to the surface on its own. Village leaders hoped the flow would be strong enough to feed other wells and fire hydrants around town. At first the wellhead was nothing more than a pipe with spigots, open to anyone with a bucket.\n\nThe water's strong mineral content gave the well its name. Visitors notice a metallic tang and a faint whiff of sulfur, though the water runs clear. It comes from deep rock layers that are separate from Lake Michigan, which is why neighbors lined up at the well during the 1993 cryptosporidium outbreak that sickened people on city water.\n\nOver the years the pressure dropped. A pump was added, and in the 1980s an electric pump replaced it. Also in that decade, the city's Historic Preservation Commission protected the well as a historic structure. Between 2011 and 2014, volunteers, neighborhood groups and the Bay View Historical Society raised more than $10,000 to restore the concrete monument and the brick paving around it.\n\nToday it is the last public well in Milwaukee. The city still owns and tests it, and posts a notice that its strontium level is above a federal lifetime health advisory. The water keeps flowing all the same, a working piece of the old village.",
+    "now": null,
+    "source_name": "Milwaukee Water Works, Pryor Avenue Iron Well",
+    "source_url": "https://city.milwaukee.gov/water/customer/FAQs/additionalinfo/Pryor-Avenue-Iron-Well.htm",
+    "links": [
+     {
+      "label": "Milwaukee Water Works: Pryor Avenue Iron Well",
+      "url": "https://city.milwaukee.gov/water/customer/FAQs/additionalinfo/Pryor-Avenue-Iron-Well.htm"
+     },
+     {
+      "label": "Wikipedia: Pryor Avenue Iron Well",
+      "url": "https://en.wikipedia.org/wiki/Pryor_Avenue_Iron_Well"
+     },
+     {
+      "label": "Milwaukee Record: Pryor Avenue Iron Well has hydrated Bay View since 1882",
+      "url": "https://milwaukeerecord.com/city-life/mandatory-milwaukee-pryor-avenue-iron-well-has-hydrated-bay-view-since-1882/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-pryor-avenue-iron-well.jpg",
+     "alt": "The Pryor Avenue Iron Well, a concrete monument with water spouts on a Bay View sidewalk (current photo)",
+     "credit": "Sulfur / Wikimedia Commons (CC BY-SA 3.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Pryor_Avenue_Iron_Well.jpg"
+    },
+    "gallery": []
+   },
+   "ran": "2026-12-03"
   }
  ]
 }
