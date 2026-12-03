@@ -244,8 +244,10 @@
       "https://bayviewbulletin.com/fb/2026-12-03/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued",
-    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail)."
+    "status": "published",
+    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail).",
+    "post_id": "1166501692434363",
+    "done_at": "2026-12-03T14:45:05+00:00"
   },
   {
     "id": "2026-12-03-story-02",
@@ -255,8 +257,10 @@
       "https://bayviewbulletin.com/fb/2026-12-03/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued",
-    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail)."
+    "status": "published",
+    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail).",
+    "post_id": "2386493948819576",
+    "done_at": "2026-12-03T14:45:05+00:00"
   },
   {
     "id": "2026-12-03-weekend",
