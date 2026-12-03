@@ -110,7 +110,12 @@ def main():
     lst, group, n = todays_list(day, cfg)
     if "--stopped-after" in args:
         h = norm(args[args.index("--stopped-after") + 1])
-        cfg["missed"] = lst[lst.index(h) + 1:] if h in lst else lst
+        if h not in lst:
+            # e.g. the handle was just marked --restricted (skipped), so it dropped off today's list.
+            # Don't silently mark the whole list as missed; run --stopped-after BEFORE --restricted.
+            sys.exit(f"@{h} is not on today's list (already skipped?). Nothing changed: run --stopped-after "
+                     "before --restricted, or name the last listed handle you opened.")
+        cfg["missed"] = lst[lst.index(h) + 1:]
         cfg["last_run"] = {"date": day.isoformat(), "stopped_after": h, "missed": len(cfg["missed"])}
         json.dump(cfg, open(CFG, "w"), indent=1)
         print(f"Recorded: stopped after @{h}; {len(cfg['missed'])} account(s) go first next time.")

@@ -754,7 +754,8 @@
   "lat": 42.9941,
   "lon": -87.89335,
   "instagram": "classicslicepizza",
-  "website": "https://classicslice.com"
+  "website": "https://classicslice.com",
+  "links_checked": 1
  },
  {
   "name": "Clementines",
@@ -880,7 +881,8 @@
   "lat": 42.99688,
   "lon": -87.89894,
   "instagram": "cozy_collective_mke",
-  "note": "Formerly Beth Eaton Pottery (renamed; Ben, Nov. 14). Wed.-Sun. 12-6; makers include @betheatonpottery"
+  "note": "Formerly Beth Eaton Pottery (renamed; Ben, Nov. 14). Wed.-Sun. 12-6; makers include @betheatonpottery",
+  "links_checked": 1
  },
  {
   "name": "Crafty Cow",
@@ -994,7 +996,8 @@
   "address": "2273 S. Howell Ave.",
   "lat": 43.00313,
   "lon": -87.90506,
-  "instagram": "eggandflourmke"
+  "instagram": "eggandflourmke",
+  "links_checked": 1
  },
  {
   "name": "Ela Mari Boutique",

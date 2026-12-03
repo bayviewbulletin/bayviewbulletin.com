@@ -21,21 +21,6 @@
   "_bvna"
  ],
  "missed": [
-  "wheelandsprocket",
-  "wywopets",
-  "17thwardmke",
-  "axolotl_cafemke",
-  "bay.street.tattoo.co",
-  "bayviewcentermke",
-  "bayviewquickmart",
-  "botanas2mexican",
-  "bridgewatermke",
-  "buttahandbiscuit",
-  "calogerosmke",
-  "classicslicepizza",
-  "community_vetclinic",
-  "craftycowwi",
-  "eagleparkbrewing",
   "erth_cbd",
   "freyasalon",
   "goldenhoney_pancakescafe",
@@ -69,36 +54,36 @@
  ],
  "last_run": {
   "date": "2026-12-03",
-  "stopped_after": "tippecanoe_herbs",
-  "missed": 45
+  "stopped_after": "eagleparkbrewing",
+  "missed": 30
  },
  "daily_cap": 80,
  "frequent_posts_7d": 5,
  "activity": {
   "cactusclubmke": {
-   "checked": "2026-12-02",
-   "posts_7d": 12,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 11,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 6,
    "fb_matched": 2
   },
   "clubgaribaldi": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 1,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "thesugarmaple": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 7,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "healiumhotyoga": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 12,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 7,
    "fb_matched": 3
@@ -110,83 +95,83 @@
    "zero_streak": 2
   },
   "torzalabrewingcompany": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 1,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 1,
    "fb_matched": 1
   },
   "outpost_coop": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 6,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 1,
    "fb_matched": 0
   },
   "puddlershall": {
-   "checked": "2026-12-02",
-   "posts_7d": 2,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 1,
+   "visits": 5,
    "zero_streak": 0
   },
   "lostwhalemke": {
-   "checked": "2026-12-02",
-   "posts_7d": 5,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 4,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 1,
    "fb_matched": 1
   },
   "delaware_house": {
-   "checked": "2026-12-02",
-   "posts_7d": 9,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 10,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 3,
    "fb_matched": 0
   },
   "avalontheater": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 1,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "fiberfeverco": {
-   "checked": "2026-12-02",
-   "posts_7d": 4,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 5,
+   "visits": 5,
    "zero_streak": 0
   },
   "wiggleroommke": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 7,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "strange.scene.mke": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 6,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "shopchippysmke": {
-   "checked": "2026-12-02",
-   "posts_7d": 4,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 3,
+   "visits": 5,
    "zero_streak": 0
   },
   "happydoughlucky": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 5,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "vendettacoffeebar": {
-   "checked": "2026-12-02",
-   "posts_7d": 1,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 2,
+   "visits": 5,
    "zero_streak": 0
   },
   "_bvna": {
@@ -196,9 +181,9 @@
    "zero_streak": 2
   },
   "acmerecords": {
-   "checked": "2026-12-02",
-   "posts_7d": 5,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 6,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 1,
    "fb_matched": 1
@@ -233,9 +218,9 @@
    "zero_streak": 1
   },
   "bcmodernmke": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 11,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 2,
    "fb_matched": 2
@@ -303,9 +288,9 @@
    "visits": 1
   },
   "goodkindbayview": {
-   "checked": "2026-12-02",
-   "posts_7d": 6,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 7,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 2,
    "fb_matched": 2
@@ -323,9 +308,9 @@
    "zero_streak": 1
   },
   "ianspizzamke": {
-   "checked": "2026-12-02",
-   "posts_7d": 5,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 6,
+   "visits": 5,
    "zero_streak": 0
   },
   "jashersorganicteahouse": {
@@ -346,9 +331,9 @@
    "zero_streak": 1
   },
   "lionstoothmke": {
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 6,
-   "visits": 4,
+   "visits": 5,
    "zero_streak": 0
   },
   "macspetdepotbarkery": {
@@ -390,9 +375,9 @@
    "zero_streak": 1
   },
   "rethoughtrealestate": {
-   "checked": "2026-12-02",
-   "posts_7d": 8,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 11,
+   "visits": 5,
    "zero_streak": 0
   },
   "rileysbarandburger": {
@@ -417,9 +402,9 @@
    "visits": 1
   },
   "shopursa": {
-   "checked": "2026-12-02",
-   "posts_7d": 5,
-   "visits": 4,
+   "checked": "2026-12-03",
+   "posts_7d": 6,
+   "visits": 5,
    "zero_streak": 0,
    "fb_checked": 1,
    "fb_matched": 1
@@ -532,10 +517,10 @@
    "posts_7d": 0
   },
   "brewjascoffeemke": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 7,
+   "checked": "2026-12-03",
+   "posts_7d": 8,
    "fb_checked": 3,
    "fb_matched": 3
   },
@@ -552,10 +537,10 @@
    "posts_7d": 4
   },
   "catrinacafemke": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 8,
+   "checked": "2026-12-03",
+   "posts_7d": 12,
    "fb_checked": 3,
    "fb_matched": 1
   },
@@ -566,10 +551,10 @@
    "posts_7d": 3
   },
   "cozy_collective_mke": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 6
+   "checked": "2026-12-03",
+   "posts_7d": 5
   },
   "downtownmontessori": {
    "visits": 2,
@@ -578,9 +563,9 @@
    "posts_7d": 0
   },
   "elamariboutique": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 8,
    "fb_checked": 1,
    "fb_matched": 1
@@ -604,10 +589,10 @@
    "posts_7d": 0
   },
   "healiumhiit": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 10
+   "checked": "2026-12-03",
+   "posts_7d": 8
   },
   "honeypiecafe": {
    "visits": 3,
@@ -634,16 +619,16 @@
    "posts_7d": 3
   },
   "landmarkcreditunion": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 5
   },
   "lulubayview": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 7,
+   "checked": "2026-12-03",
+   "posts_7d": 6,
    "fb_checked": 2,
    "fb_matched": 1
   },
@@ -654,9 +639,9 @@
    "posts_7d": 0
   },
   "milwaukeemakersmarket": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 10
   },
   "mkeurbanstables": {
@@ -766,75 +751,130 @@
    "posts_7d": 3
   },
   "tippecanoe_herbs": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 5,
+   "checked": "2026-12-03",
+   "posts_7d": 6,
    "fb_checked": 2,
    "fb_matched": 0
   },
   "wheelandsprocket": {
-   "visits": 3,
+   "visits": 4,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 5,
+   "checked": "2026-12-03",
+   "posts_7d": 6,
    "fb_checked": 2,
    "fb_matched": 1
   },
   "wywopets": {
-   "visits": 2,
+   "visits": 3,
    "zero_streak": 0,
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 12
   },
   "17thwardmke": {
-   "visits": 2,
+   "visits": 3,
    "zero_streak": 0,
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 1
   },
   "afterglow_mke": {
-   "visits": 2,
+   "visits": 3,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 8,
+   "checked": "2026-12-03",
+   "posts_7d": 9,
    "fb_checked": 2,
    "fb_matched": 1
   },
   "arteryink": {
-   "visits": 2,
+   "visits": 3,
    "zero_streak": 0,
-   "checked": "2026-12-02",
+   "checked": "2026-12-03",
    "posts_7d": 8
   },
   "axolotl_cafemke": {
-   "visits": 1,
-   "zero_streak": 1,
-   "checked": "2026-12-01",
+   "visits": 2,
+   "zero_streak": 2,
+   "checked": "2026-12-03",
    "posts_7d": 0
   },
   "bay.street.tattoo.co": {
-   "visits": 1,
-   "zero_streak": 1,
-   "checked": "2026-12-01",
+   "visits": 2,
+   "zero_streak": 2,
+   "checked": "2026-12-03",
    "posts_7d": 0
   },
   "bayviewcentermke": {
-   "visits": 1,
-   "zero_streak": 1,
-   "checked": "2026-12-01",
-   "posts_7d": 0
-  },
-  "bikefed": {
    "visits": 2,
    "zero_streak": 0,
-   "checked": "2026-12-02",
-   "posts_7d": 5
+   "checked": "2026-12-03",
+   "posts_7d": 1
+  },
+  "bikefed": {
+   "visits": 3,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 4
+  },
+  "vanguardmilwaukee": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 3
+  },
+  "bayviewquickmart": {
+   "visits": 1,
+   "zero_streak": 1,
+   "checked": "2026-12-03",
+   "posts_7d": 0
+  },
+  "botanas2mexican": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 2
+  },
+  "bridgewatermke": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 1
+  },
+  "buttahandbiscuit": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 2
+  },
+  "calogerosmke": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 3
+  },
+  "classicslicepizza": {
+   "visits": 1,
+   "zero_streak": 1,
+   "checked": "2026-12-03",
+   "posts_7d": 0
+  },
+  "community_vetclinic": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 1
+  },
+  "craftycowwi": {
+   "visits": 1,
+   "zero_streak": 0,
+   "checked": "2026-12-03",
+   "posts_7d": 2
   }
  },
  "skip": {
   "atrandommke": "21+ restricted profile; Instagram asks to log in (2026-11-29)",
-  "twistedpathdistillery": "21+ restricted profile; Instagram asks to log in (2026-11-30) (2026-11-30)"
+  "twistedpathdistillery": "21+ restricted profile; Instagram asks to log in (2026-11-30) (2026-11-30)",
+  "eagleparkbrewing": "21+ restricted profile: log in to continue (Dec. 3) (2026-12-03)"
  },
  "mirror_share": 0.8
 }
