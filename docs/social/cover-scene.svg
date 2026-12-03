@@ -4,7 +4,7 @@
   <stop offset="0" stop-color="#0F2C47"/><stop offset=".55" stop-color="#1F4E79"/><stop offset="1" stop-color="#2B5F8E"/>
  </linearGradient>
  <radialGradient id="glow" cx="1250" cy="610" r="520" gradientUnits="userSpaceOnUse">
-  <stop offset="0" stop-color="#F29A55" stop-opacity=".55"/><stop offset=".45" stop-color="#C9541F" stop-opacity=".18"/><stop offset="1" stop-color="#C9541F" stop-opacity="0"/>
+  <stop offset="0" stop-color="#F29A55" stop-opacity=".55"/><stop offset=".45" stop-color="#C4511D" stop-opacity=".18"/><stop offset="1" stop-color="#C4511D" stop-opacity="0"/>
  </radialGradient>
  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
   <stop offset="0" stop-color="#1A4469"/><stop offset="1" stop-color="#0F2C47"/>
@@ -15,7 +15,7 @@
 </defs>
 <rect width="1640" height="924" fill="url(#sky)"/>
 <rect width="1640" height="924" fill="url(#glow)"/>
-<circle cx="1250" cy="640" r="150" fill="#C9541F"/>
+<circle cx="1250" cy="640" r="150" fill="#C4511D"/>
 <circle cx="1250" cy="640" r="150" fill="#F29A55" opacity=".25"/>
 <rect x="0" y="640" width="1640" height="284" fill="url(#water)"/>
 <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
@@ -30,5 +30,5 @@
  <g stroke-width="4" opacity=".25"><path d="M60 720 q40 -20 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/><path d="M120 790 q40 -20 80 0 t80 0 t80 0 t80 0 t80 0 t80 0"/></g>
 </g>
 <rect width="1640" height="924" fill="url(#fade)"/>
-<rect x="0" y="0" width="820" height="12" fill="#1F4E79"/><rect x="820" y="0" width="820" height="12" fill="#C9541F"/>
+<rect x="0" y="0" width="820" height="12" fill="#1F4E79"/><rect x="820" y="0" width="820" height="12" fill="#C4511D"/>
 </svg>
