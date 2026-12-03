@@ -71,10 +71,15 @@ def probe(mp4):
     """What ffmpeg sees in the file: {width, height, fps, duration, vcodec, pix_fmt, audio} (works without ffprobe)."""
     r = subprocess.run([ffmpeg_exe(), "-hide_banner", "-i", str(mp4)], capture_output=True, text=True)
     err = r.stderr
-    v = re.search(r"Stream #\S+.*?: Video: (\w+).*?, (\w+)(?:\([^)]*\))?, (\d+)x(\d+).*?, ([\d.]+) fps", err)
+    # Parse the video stream line piece by piece: ffmpeg versions differ in what they print between the fields.
+    line = next((ln for ln in err.splitlines() if re.search(r"Stream #\S+.*?: Video:", ln)), "")
+    codec = re.search(r"Video: (\w+)", line)
+    pix = re.search(r", ([a-z]+\d*[a-z0-9]*)(?:\([^)]*\))?, \d+x\d+", line)
+    size = re.search(r", (\d{2,5})x(\d{2,5})", line)
+    fps = re.search(r"([\d.]+) fps", line)
     d = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
-    return {"vcodec": v and v.group(1), "pix_fmt": v and v.group(2),
-            "width": v and int(v.group(3)), "height": v and int(v.group(4)), "fps": v and float(v.group(5)),
+    return {"vcodec": codec and codec.group(1), "pix_fmt": pix and pix.group(1),
+            "width": size and int(size.group(1)), "height": size and int(size.group(2)), "fps": fps and float(fps.group(1)),
             "duration": d and int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3)),
             "audio": bool(re.search(r"Stream #\S+.*?: Audio:", err))}
 
