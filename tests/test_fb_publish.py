@@ -113,3 +113,83 @@ def test_without_secrets_does_nothing(fb, monkeypatch, capsys):
     assert fb.main() == 0
     assert "Nothing posted" in capsys.readouterr().out
     assert fb.calls == []
+
+
+@pytest.fixture
+def reels(fb, monkeypatch):
+    """Mock the three Reels phases: start returns a session, rupload succeeds, finish succeeds."""
+    calls = []
+
+    def fake_call(path, **params):
+        calls.append((path, params))
+        if params.get("upload_phase") == "start":
+            return {"video_id": "V9", "upload_url": "https://rupload.facebook.com/video-upload/v27.0/V9"}
+        return {"success": True}
+
+    def fake_upload(upload_url, file_url):
+        calls.append(("UPLOAD " + upload_url, {"file_url": file_url}))
+        return {"success": True}
+
+    monkeypatch.setattr(fb, "call", fake_call)
+    monkeypatch.setattr(fb, "upload_hosted", fake_upload)
+    fb.calls = calls
+    return fb
+
+
+def reel_entry(minutes):
+    return entry("2027-01-10-reel", "reel", minutes, images=[], video="https://bayviewbulletin.com/fb/2027-01-10-reel/reel.mp4",
+                 caption="This week in Bay View.")
+
+
+def test_reel_three_phase_flow_scheduled(reels):
+    q = [reel_entry(120)]
+    changed, failed = reels.run_once("PAGE", q, NOW)
+    assert (changed, failed) == (True, False)
+    assert [c[0] for c in reels.calls] == ["PAGE/video_reels", "UPLOAD https://rupload.facebook.com/video-upload/v27.0/V9", "PAGE/video_reels"]
+    assert reels.calls[0][1] == {"upload_phase": "start"}
+    assert reels.calls[1][1]["file_url"] == "https://bayviewbulletin.com/fb/2027-01-10-reel/reel.mp4"
+    fin = reels.calls[2][1]
+    assert fin["upload_phase"] == "finish" and fin["video_id"] == "V9" and fin["description"] == "This week in Bay View."
+    assert fin["video_state"] == "SCHEDULED"
+    assert fin["scheduled_publish_time"] == str(int((NOW + dt.timedelta(minutes=120)).timestamp()))
+    assert q[0]["status"] == "scheduled" and q[0]["post_id"] == "V9" and q[0]["video_id"] == "V9"
+    assert reels.run_once("PAGE", q, NOW) == (False, False), "never uploaded twice"
+
+
+def test_reel_due_now_is_published(reels):
+    q = [reel_entry(3)]
+    reels.run_once("PAGE", q, NOW)
+    fin = reels.calls[-1][1]
+    assert fin["video_state"] == "PUBLISHED" and "scheduled_publish_time" not in fin
+    assert q[0]["status"] == "published"
+
+
+def test_reel_waits_for_video_and_records_errors(reels, monkeypatch):
+    monkeypatch.setattr(reels, "live", lambda url: not url.endswith(".mp4"))
+    q = [reel_entry(120)]
+    assert reels.run_once("PAGE", q, NOW) == (False, False) and reels.calls == []
+    monkeypatch.setattr(reels, "live", lambda url: True)
+    monkeypatch.setattr(reels, "call", lambda path, **p: {"video_id": "V1"} if p.get("upload_phase") == "start" else {"success": False})
+    changed, failed = reels.run_once("PAGE", q, NOW)
+    assert changed and failed and q[0]["status"] == "error" and "finish failed" in q[0]["error"]
+
+
+def test_reel_selftest_drafts_then_deletes(reels, monkeypatch, capsys):
+    deleted = []
+    monkeypatch.setattr(reels, "get", lambda path, **p: {"status": {"video_status": "ready"}})
+    monkeypatch.setattr(reels, "delete", lambda vid: deleted.append(vid) or '{"success":true}')
+    monkeypatch.setattr(reels.time, "sleep", lambda s: None)
+    assert reels.reel_selftest("PAGE") == 0
+    fin = reels.calls[-1][1]
+    assert fin["video_state"] == "DRAFT" and "scheduled_publish_time" not in fin
+    assert reels.calls[1][1]["file_url"] == reels.SELFTEST_REEL
+    assert deleted == ["V9"]
+    assert "reel self-test: OK" in capsys.readouterr().out
+
+
+def test_reel_selftest_deletes_even_when_meta_rejects(reels, monkeypatch):
+    deleted = []
+    monkeypatch.setattr(reels, "get", lambda path, **p: {"status": {"video_status": "error", "processing_phase": {"status": "error"}}})
+    monkeypatch.setattr(reels, "delete", lambda vid: deleted.append(vid) or "ok")
+    assert reels.reel_selftest("PAGE", scheduled=True) == 1
+    assert reels.calls[-1][1]["video_state"] == "SCHEDULED" and deleted == ["V9"]

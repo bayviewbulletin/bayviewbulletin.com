@@ -6,7 +6,7 @@
     python3 scripts/social_post.py 2026-12-01 --history     # Tuesday "Bay View then" post
     python3 scripts/social_post.py 2026-12-02 --spotlight   # Wednesday business spotlight post
 Every run also writes story-01.jpg (cover) and story-02.jpg (today's events) as 1080x1920 Facebook Stories.
-Weekly Reel (Sundays): scripts/social_reel.py (paused since Nov. 28).
+Weekly Reel (Sundays): scripts/social_reel.py (silent, built Dec. 3, 2026; paused until the private Pages API test).
 Weekly plan (Ben, Nov. 27, 2026): daily carousel 7:00-7:15 a.m. (8 a.m. Sat/Sun) + Stories; Tue history; Wed spotlight;
 Thu weekend (about 11 a.m.); Fri real estate (about noon, only while a home or condo is live on the site); Sun Reel (paused).
 
@@ -437,6 +437,24 @@ def inside_extra(d, lines):
     return lines[:4]
 
 
+def event_image(e, venue=True):
+    """Social photo for an event (Ben, Nov. 26): the organizer's own flyer or promo (saved as ev-*/event-*; a venue's own
+    promo that uses a still from the movie its event is themed on is fine), else (venue=True) the venue's own photo from
+    the directory. News photos (news-*, n-*) and events flagged "social_image": false get None (a typographic panel).
+    The Sunday Reel passes venue=False: it uses only the issue files' own image fields."""
+    if isinstance(e.get("social_image"), dict):
+        return e["social_image"]
+    src = e.get("image") or ""
+    base = src.rsplit("/", 1)[-1]
+    if src and e.get("social_image") is not False and base.startswith(("ev-", "event-")):
+        return {"src": src, "credit": e["where"].split(",")[0] + " (organizer's flyer) on Instagram"}
+    if venue and (not src or base.startswith(("news-", "n-"))):
+        ph = venue_photo(e)
+        if ph:
+            return {"src": ph["src"], "credit": ph.get("credit", e["where"].split(",")[0])}
+    return None
+
+
 def weekend(d):
     w = d.get("weekend") or {}
     evs = {e["title"].lower(): e for e in d.get("events", [])}
@@ -444,22 +462,7 @@ def weekend(d):
     picks = [(pk, e) for pk, e in picks if e][:5]
     if not picks:
         sys.exit("No weekend picks in the day file; write the 'weekend' field first.")
-
-    def img(e):
-        # Social photos (Ben, Nov. 26): the organizer's own flyer or promo (saved as ev-*/event-*; a venue's own promo that
-        # uses a still from the movie its event is themed on is fine), else the venue's own photo from the directory.
-        # News photos (news-*, n-*) and events flagged "social_image": false get a typographic panel.
-        if isinstance(e.get("social_image"), dict):
-            return e["social_image"]
-        src = e.get("image") or ""
-        base = src.rsplit("/", 1)[-1]
-        if src and e.get("social_image") is not False and base.startswith(("ev-", "event-")):
-            return {"src": src, "credit": e["where"].split(",")[0] + " (organizer's flyer) on Instagram"}
-        if not src or base.startswith(("news-", "n-")):
-            ph = venue_photo(e)
-            if ph:
-                return {"src": ph["src"], "credit": ph.get("credit", e["where"].split(",")[0])}
-        return None
+    img = event_image
     cov_e = next((e for _, e in picks if img(e)), None)
     imgs = [img(e) for _, e in picks if img(e)]
     cov = {"title": f"{len(picks)} picks for the weekend in Bay View",
