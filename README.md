@@ -70,7 +70,7 @@ Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scrip
 - **Thumbnails:** build.py writes 360 px copies of photos over 480 px wide to `photos/th/` and adds them to srcset; event thumbnails use `sizes="(max-width: 700px) 110px, 200px"`.
 - **Phone menu:** the Search icon is the first item on phones (CSS `order:-1`).
 - **`--warm-ink`** (#B04718 light, #F29A55 dark) for orange text on cream tints.
-- **Contact email:** set `CONTACT_EMAIL = "editor@bayviewbulletin.com"` in build.py once the Squarespace forward works; it then shows on About, Privacy and in the footer.
+- **Contact email:** `CONTACT_EMAIL = "editor@bayviewbulletin.com"` (live Dec. 3; a Squarespace forward to Ben's Gmail) shows on About, Privacy and in the footer.
 
 ## POST-PUBLISH CHECK (daily-run duty; Ben, Nov. 18, 2026)
 This step is part of the daily task. It runs right after the push in BUILD & PUBLISH and before the finish message, and it overrides the older rules noted below.

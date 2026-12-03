@@ -10,7 +10,7 @@ import sys
 OUT = ROOT / ("preview_v2" if "--preview" in sys.argv else "docs")
 SITE = "https://bayviewbulletin.com"
 # Ben, Nov. 28: a plain contact email for corrections, legal notices and photo takedowns. Empty = not shown yet.
-CONTACT_EMAIL = ""  # Dec. 3, 2026 (Ben chose editor@bayviewbulletin.com, a Squarespace forward): set it once the forward works; it then shows on About, Privacy and in the footer
+CONTACT_EMAIL = "editor@bayviewbulletin.com"  # Dec. 3, 2026 (Ben): a Squarespace forward to his Gmail; shows on About, Privacy and in the footer
 TIPS = "https://docs.google.com/forms/d/e/1FAIpQLSfXNc2RsIhvMPCfcZ9CYb6QIx78RZSr2Ar3YzT5ik9xyPhi7Q/viewform"
 ASK = TIPS + "?usp=pp_url&entry.1019545553=Ask%20the%20Bulletin%3A%20"  # tip form prefilled for reader questions
 LISTING = TIPS + "?usp=pp_url&entry.1019545553=Listing%20submission%3A%20"  # Nov. 25: agents submit Bay View listings
