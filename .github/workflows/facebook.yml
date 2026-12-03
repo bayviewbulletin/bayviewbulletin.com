@@ -13,6 +13,10 @@ on:
         description: 'Private self-test only (schedules a post 7 days out, then deletes it)'
         type: boolean
         default: false
+      reel_selftest:
+        description: 'Private Reel self-test only (uploads /fb/selftest/reel.mp4 as an unpublished DRAFT Reel, reads its status, then deletes it)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -31,7 +35,7 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-        run: python3 scripts/fb_publish.py ${{ github.event.inputs.selftest == 'true' && '--selftest' || '' }}
+        run: python3 scripts/fb_publish.py ${{ github.event.inputs.reel_selftest == 'true' && '--reel-selftest' || '' }} ${{ github.event.inputs.selftest == 'true' && '--selftest' || '' }}
       - name: Save the queue status
         if: always()
         run: |

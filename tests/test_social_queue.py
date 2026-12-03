@@ -76,3 +76,39 @@ def test_slides_and_stories_queue_once(qroot):
     again = run([qroot / "scripts/social_queue.py", src, "2027-01-05T07:15", "--stories"], cwd=qroot)
     assert again.returncode != 0
     assert "already scheduled" in again.stderr
+
+
+def reel_dir(root, name="2027-01-10-reel"):
+    src = root / "review/social" / name
+    src.mkdir(parents=True)
+    (src / "reel.mp4").write_bytes(b"\x00\x00\x00\x18ftypmp42")
+    (src / "poster.jpg").write_bytes(b"jpg")
+    (src / "f01.jpg").write_bytes(b"jpg")
+    (src / "caption.txt").write_text("=== FACEBOOK ===\nThis week in Bay View.\n")
+    return src
+
+
+def test_reel_queues_with_its_video_url(qroot):
+    src = reel_dir(qroot)
+    r = run([qroot / "scripts/social_queue.py", "--reel", src, "2027-01-10T18:00"], cwd=qroot)
+    assert r.returncode == 0, r.stderr
+    q = queue(qroot)
+    assert q == [{"id": "2027-01-10-reel", "kind": "reel", "publish_at": "2027-01-10T18:00:00-06:00", "images": [],
+                  "video": "https://bayviewbulletin.com/fb/2027-01-10-reel/reel.mp4", "caption": "This week in Bay View.",
+                  "status": "queued"}]
+    assert sorted(p.name for p in (qroot / "static/fb/2027-01-10-reel").iterdir()) == ["poster.jpg", "reel.mp4"]
+    q[0]["status"] = "scheduled"
+    (qroot / "content/social_queue.json").write_text(json.dumps(q))
+    again = run([qroot / "scripts/social_queue.py", "--reel", src, "2027-01-10T18:30"], cwd=qroot)
+    assert again.returncode != 0 and "already scheduled" in again.stderr
+
+
+def test_reel_refused_while_paused(qroot):
+    (qroot / "content/social_schedule.json").write_text(json.dumps({"weekly": {"sunday": {"how": "paused"}}}))
+    src = reel_dir(qroot)
+    r = run([qroot / "scripts/social_queue.py", "--reel", src, "2027-01-10T18:00"], cwd=qroot)
+    assert r.returncode != 0 and "paused" in r.stderr
+    assert queue(qroot) == [] and not (qroot / "static/fb/2027-01-10-reel").exists()
+    ok = run([qroot / "scripts/social_queue.py", "--reel", src, "2027-01-10T18:00", "--even-if-paused"], cwd=qroot)
+    assert ok.returncode == 0, ok.stderr
+    assert [x["kind"] for x in queue(qroot)] == ["reel"]

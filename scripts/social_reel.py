@@ -1,118 +1,241 @@
-"""Sunday "This week in Bay View" Reel (Ben, Nov. 27, 2026): a 9:16 slideshow video of the week's best social-safe photos.
+"""Sunday "This week in Bay View" Reel: a silent 9:16 video of the week's best social-safe items.
 
-    python3 scripts/social_reel.py 2026-11-29
+    python3 scripts/social_reel.py 2026-11-29            # skips while the Reel is paused (the default)
+    python3 scripts/social_reel.py 2026-11-29 --build    # builds it anyway (private review / the API test)
+    python3 scripts/social_reel.py 2026-11-29 --build --silent-track   # same, with a silent AAC track (see below)
 
-Reads the last 7 day files (Mon-Sun ending on <date>) and takes each day's lead story, plus the week's spotlights and the
-weekend picks' photos, using only photos allowed on social (social_post.photo_ok: the business's own, Wikimedia/public
-domain, agencies or the Bulletin). Never held items, Safety stories or unconfirmed Buzz. Writes review/social/<date>-reel/
-reel.mp4 (1080x1920, 30 fps, 15-30 s, silent audio track, kept under 3.7 MB for the upload), cover.jpg (the Reel cover) and caption.txt.
-PAUSED (Ben, Nov. 28, 2026): posts are never made from his personal account or a browser, so Reels wait until
-scripts/fb_publish.py can publish them through the Pages API. While content/social_schedule.json weekly.sunday.how
-is "paused" this script prints a skip message and exits.
-The video carries a silent track (Ben, Nov. 27: music, when Reels return, is an upbeat instrumental, no vocals).
+Ben, Dec. 3, 2026: NO MUSIC. The Reel is a silent video with large on-screen text, built here and published
+through Meta's Pages API (scripts/social_queue.py --reel, then scripts/fb_publish.py), never from a browser or
+Ben's personal account.
+
+What it reads: the 7 day files Monday-Sunday ending on <date>. It picks, in this order and with no photo twice:
+up to 3 of the week's Bay View lead stories (not citywide), up to 2 Buzz items (confirmed, no stock photos),
+1 weekend pick from the week's "weekend" field and the week's business spotlight, keeping 4-6 items.
+Never held items, Safety stories or unconfirmed Buzz (social_post.stories / the Buzz filters). Photos come ONLY
+from the issue files' own image fields (social_image / image / spotlight gallery), already rights-checked, and
+only when social_post.photo_ok allows them on social (the business's own, Wikimedia/public domain, agencies or
+the Bulletin). News outlets' photos are never used, and no directory or outside photos are added.
+
+Frames (1080x1920, the same look as the daily Story frames): a cover (a collage of the week's photos), one frame
+per item (photo, kicker, big headline), and the closing card, each on social_post.story_frame's lake-blue frame
+with "THIS WEEK IN BAY VIEW" on top and the site address at the bottom. Cover and closing card 4 s, items 5 s,
+0.6 s crossfades: about 25-40 s in all.
+
+Video: H.264 High, yuv420p, 30 fps constant, closed 2-second GOPs, +faststart, NO audio stream at all.
+Meta's Reels spec lists AAC audio settings but doesn't say audio is required; if the private test shows Meta
+rejects an audio-less file, rebuild with --silent-track (a silent 48 kHz stereo AAC track, still no music).
+
+Writes review/social/<date>-reel/: reel.mp4, poster.jpg (the cover frame), caption.txt (=== FACEBOOK ===) and
+the frames f01.jpg ... for review. Queue it with:
+    python3 scripts/social_queue.py --reel review/social/<date>-reel <YYYY-MM-DDTHH:MM>
+PAUSED (Ben, Nov. 28): while content/social_schedule.json weekly.sunday.how is "paused", running without --build
+prints a skip message and exits 0. Reels come back only after the private API test passes.
 """
 import datetime as dt
 import json
+import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import social_post as sp  # noqa: E402
-from social_post import ROOT, W, cover, cta, photo_ok, si, stories, story_frame, fb_link_line  # noqa: E402
-
-SEC = 2.6   # seconds per photo
-FADE = 0.5
-# The bitrate is set from the length to land near VIDEO_BUDGET_MB (Nov. 27: a 16 s Reel at CRF 20 was 6.4 MB;
-# the 3.7 MB cap dates from the retired browser upload and is kept until Reels go through the Pages API).
-VIDEO_BUDGET_MB = 3.2
-MAX_MB = 3.7
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))  # social_post is imported lazily, so the paused check needs no fonts
+SKIP_MSG = ("skip: Sunday Reels are paused until Pages API Reels pass a private test (Ben, Nov. 28; silent Reels "
+            "built Dec. 3). No Reel today.")
+COVER_SEC, ITEM_SEC, END_SEC, FADE = 4.0, 5.0, 4.0, 0.6
+FPS = 30
+MIN_ITEMS, MAX_ITEMS = 4, 6
 
 
+def paused():
+    f = ROOT / "content/social_schedule.json"
+    sched = json.loads(f.read_text()) if f.exists() else {}
+    return sched.get("weekly", {}).get("sunday", {}).get("how") == "paused"
+
+
+def ffmpeg_exe():
+    """The system ffmpeg, else the one bundled with imageio-ffmpeg (installed on first use)."""
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg", "--break-system-packages"], check=True)
+        import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def probe(mp4):
+    """What ffmpeg sees in the file: {width, height, fps, duration, vcodec, pix_fmt, audio} (works without ffprobe)."""
+    r = subprocess.run([ffmpeg_exe(), "-hide_banner", "-i", str(mp4)], capture_output=True, text=True)
+    err = r.stderr
+    v = re.search(r"Stream #\S+.*?: Video: (\w+).*?, (\w+)(?:\([^)]*\))?, (\d+)x(\d+).*?, ([\d.]+) fps", err)
+    d = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
+    return {"vcodec": v and v.group(1), "pix_fmt": v and v.group(2),
+            "width": v and int(v.group(3)), "height": v and int(v.group(4)), "fps": v and float(v.group(5)),
+            "duration": d and int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3)),
+            "audio": bool(re.search(r"Stream #\S+.*?: Audio:", err))}
+
+
+# ---------- picking the week's items ----------
 def week_items(end):
-    items = []
+    """[(kind, item dict for social_post.story)] for the Reel, 4-6 of them (fewer means: skip the Reel)."""
+    import social_post as sp
+    news, buzz, events, spots = [], [], [], []
+    weekend_file = None
     for i in range(6, -1, -1):
         day = end - dt.timedelta(days=i)
         f = ROOT / f"content/issues/{day.isoformat()}.json"
         if not f.exists():
             continue
         d = json.loads(f.read_text())
-        label = day.strftime("%A").upper()
-        news = [(k, s) for k, s in stories(d) if k != "spotlight" and photo_ok(si(s)) and not s.get("citywide")]
-        if news:
-            items.append((label, news[0][1]["title"], si(news[0][1])))
-        spot = next((s for k, s in stories(d) if k == "spotlight"), None)
-        if spot and day.weekday() == 2:
-            pic = next((g for g in [spot.get("image")] + spot.get("gallery", []) if photo_ok(g)), None)
-            if pic:
-                items.append(("SPOTLIGHT", spot["title"].replace("Spotlight: ", ""), pic))
+        dname = day.strftime("%A").upper()
+        st = sp.stories(d)
+        lead = next(((k, s) for k, s in st if k != "spotlight" and not s.get("citywide") and sp.photo_ok(sp.si(s))), None)
+        if lead:
+            k, s = lead
+            kk, big, col, tint = sp.SEC_LABEL.get(k, sp.SEC_LABEL["top"])
+            news.append({"title": s["title"], "image": sp.si(s), "kicker": f"{dname} · {kk}", "label_big": big,
+                         "color": col, "tint": tint, "_rank": 0 if k == "top" else 1})
+        bz = next((b for b in d.get("buzz", []) if not b.get("unconfirmed") and not b.get("hold")
+                   and sp.photo_ok(sp.si(b)) and not sp.si(b).get("credit", "").lower().startswith("stock")), None)
+        if bz:
+            buzz.append({"title": bz["headline"], "image": sp.si(bz), "kicker": "THE BAY VIEW BUZZ", "label_big": "The Buzz",
+                         "color": sp.HOT, "chip": sp.BUZZ, "tint": "#FFF6C2"})
+        spot = next((s for k, s in st if k == "spotlight"), None)
+        if spot:
+            pic = spot["social_image"] if isinstance(spot.get("social_image"), dict) else next(
+                (g for g in [spot.get("image")] + spot.get("gallery", []) if sp.photo_ok(g)), None)
+            if sp.photo_ok(pic):
+                spots.append({"title": spot["title"].replace("Spotlight: ", ""), "image": pic, "kicker": "BUSINESS SPOTLIGHT",
+                              "label_big": "Spotlight", "color": sp.WARM, "tint": sp.WARM_SOFT, "_wed": day.weekday() == 2})
+        if (d.get("weekend") or {}).get("picks"):
+            weekend_file = d
+    if weekend_file:
+        evs = {e["title"].lower(): e for e in weekend_file.get("events", [])}
+        for pk in weekend_file["weekend"]["picks"]:
+            e = evs.get(pk["title"].lower())
+            pic = e and sp.event_image(e, venue=False)
+            if pic and sp.photo_ok(pic):
+                events.append({"title": e["title"], "image": pic, "contain": True, "kicker": "WEEKEND PICK",
+                               "dek": f'{e["day"].replace("Today, ", "")} · {e["when"]} · {e["where"].split(",")[0]}',
+                               "label_big": "Weekend", "color": sp.WARM, "tint": sp.WARM_SOFT})
+    news.sort(key=lambda x: x["_rank"])  # stable: Bay View "top" stories first, then other sections, in day order
+    spots.sort(key=lambda x: not x["_wed"])  # Wednesday's spotlight (the week's featured one) first
+    order = [("news", news[:3]), ("buzz", buzz[:2]), ("event", events[:1]), ("spotlight", spots[:1])]
+    slots = [("news", 0), ("buzz", 0), ("news", 1), ("event", 0), ("news", 2), ("buzz", 1), ("spotlight", 0)]
+    pools = dict(order)
     seen, out = set(), []
-    for it in items:
-        if it[2]["src"] not in seen:
-            seen.add(it[2]["src"])
-            out.append(it)
-    return out[:9]
+    for kind, n in slots:
+        if n < len(pools[kind]) and pools[kind][n]["image"]["src"] not in seen:
+            seen.add(pools[kind][n]["image"]["src"])
+            out.append((kind, {k: v for k, v in pools[kind][n].items() if not k.startswith("_")}))
+    return out[:MAX_ITEMS]
 
 
-def main():
-    sched = json.loads((ROOT / "content/social_schedule.json").read_text())
-    if sched.get("weekly", {}).get("sunday", {}).get("how") == "paused":
-        print("skip: Sunday Reels are paused until Pages API Reels are built and tested (Ben, Nov. 28). No Reel today.")
-        return 0
-    end = dt.date.fromisoformat(sys.argv[1])
+# ---------- frames ----------
+def render(end, items, out):
+    """Draw the frames with social_post's helpers. Returns [(path, seconds)]."""
+    import social_post as sp
+    mon = end - dt.timedelta(days=6)
+    week = f"Week of {mon.strftime('%b. ')}{mon.day}"
+    top, bottom = "THIS WEEK IN BAY VIEW", f"Read it free at {sp.SITE}"
+    total = len(items) + 2
+    frames = []
+
+    def save(slide, n, sec):
+        p = out / f"f{n:02d}.jpg"
+        sp.story_frame(slide, top, bottom).save(p, quality=92)
+        frames.append((p, sec))
+
+    collage = [it["image"] for _, it in items if not it.get("contain")][:5]
+    cov = {"title": f"This week in Bay View: {len(items)} things worth knowing", "image": items[0][1]["image"],
+           "collage": collage if len(collage) >= 3 else None, "footer": "The week in review"}
+    save(sp.cover(cov, week, "THIS WEEK IN BAY VIEW"), 1, COVER_SEC)
+    for n, (_, it) in enumerate(items, 2):
+        save(sp.story(dict(it, dek=it.get("dek"), more=sp.SITE), week, n, total), n, ITEM_SEC)
+    inside = ["The week's news, Buzz and events", "Things to do today and this weekend", "Business spotlight · Bay View history"]
+    save(sp.cta(inside, total), total, END_SEC)
+    return frames
+
+
+# ---------- video ----------
+def encode(frames, mp4, silent_track=False):
+    """Stills -> 1080x1920 H.264 MP4 with crossfades. No audio stream unless silent_track (silent AAC, never music)."""
+    args = [ffmpeg_exe(), "-y", "-loglevel", "error"]
+    filters = []
+    for i, (f, sec) in enumerate(frames):
+        length = sec + (FADE if i < len(frames) - 1 else 0)
+        args += ["-loop", "1", "-framerate", str(FPS), "-t", f"{length:.2f}", "-i", str(f)]
+        filters.append(f"[{i}:v]scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,"
+                       f"fps={FPS},setsar=1,format=yuv420p[v{i}]")
+    last, off = "v0", 0.0
+    for i in range(1, len(frames)):
+        off += frames[i - 1][1]
+        filters.append(f"[{last}][v{i}]xfade=transition=fade:duration={FADE}:offset={off:.2f}[x{i}]")
+        last = f"x{i}"
+    total = sum(sec for _, sec in frames)
+    if silent_track:
+        args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"]
+    args += ["-filter_complex", ";".join(filters), "-map", f"[{last}]"]
+    if silent_track:
+        args += ["-map", f"{len(frames)}:a", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-shortest"]
+    else:
+        args += ["-an"]
+    args += ["-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M",
+             "-r", str(FPS), "-g", str(FPS * 2), "-keyint_min", str(FPS * 2), "-sc_threshold", "0", "-flags", "+cgop",
+             "-pix_fmt", "yuv420p", "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)]
+    subprocess.run(args, check=True)
+    return total
+
+
+def caption(end, items):
+    import social_post as sp
+    mon = end - dt.timedelta(days=6)
+    labels = {"buzz": "Buzz: ", "event": "Weekend pick: ", "spotlight": "Spotlight: "}
+    lines = "\n".join(f"→ {labels.get(k, '')}{it['title']}" for k, it in items)
+    body = f"This week in Bay View, Milwaukee (week of {mon.strftime('%b.')} {mon.day}):\n{lines}"
+    return body + "\n\n" + sp.fb_link_line("The Bulletin is free every morning.")[0]
+
+
+def build(end, silent_track=False):
     items = week_items(end)
-    if len(items) < 4:
-        sys.exit(f"Only {len(items)} social-safe photos this week; skip the Reel.")
+    if len(items) < MIN_ITEMS:
+        sys.exit(f"Only {len(items)} social-safe items with photos this week (need {MIN_ITEMS}); skip the Reel.")
     out = ROOT / "review/social" / f"{end.isoformat()}-reel"
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("*"):
-        old.unlink()
-    date_label = f"Week of {(end - dt.timedelta(days=6)).strftime('%b. ')}{(end - dt.timedelta(days=6)).day}"
-    frames = []
-    for n, (label, title, pic) in enumerate(items, 1):
-        im = cover({"title": title, "image": pic, "footer": "bayviewbulletin.com"}, date_label, label)
-        fr = story_frame(im, "THIS WEEK IN BAY VIEW", "Follow for Bay View news every morning")
-        p = out / f"f{n:02d}.jpg"
-        fr.save(p, quality=92)
-        frames.append(p)
-    end_card = story_frame(cta(["Bay View's morning paper", "Free every morning by 6:30"], len(items) + 1),
-                           "THIS WEEK IN BAY VIEW", "bayviewbulletin.com")
-    p = out / f"f{len(items) + 1:02d}.jpg"
-    end_card.save(p, quality=92)
-    frames.append(p)
-    (out / "cover.jpg").write_bytes(frames[0].read_bytes())
-
-    # ffmpeg: each still with a slow push-in, chained with crossfades, plus a silent stereo track
-    args, filters = ["ffmpeg", "-y", "-loglevel", "error"], []
-    for i, f in enumerate(frames):
-        args += ["-loop", "1", "-t", str(SEC + FADE), "-i", str(f)]
-        filters.append(f"[{i}:v]scale=1188:2112,zoompan=z='min(zoom+0.0006,1.06)':d={int((SEC + FADE) * 30)}:"
-                       f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={W}x1920:fps=30,setsar=1,format=yuv420p[v{i}]")
-    last, off = "v0", 0.0
-    for i in range(1, len(frames)):
-        off += SEC
-        filters.append(f"[{last}][v{i}]xfade=transition=fade:duration={FADE}:offset={off:.2f}[x{i}]")
-        last = f"x{i}"
-    total = SEC * len(frames) + FADE
-    vbr = max(600, min(3000, int(VIDEO_BUDGET_MB * 8000 / total) - 70))  # kbit/s
-    args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
-             "-filter_complex", ";".join(filters), "-map", f"[{last}]", "-map", f"{len(frames)}:a",
-             "-c:v", "libx264", "-preset", "veryfast", "-b:v", f"{vbr}k", "-maxrate", f"{int(vbr * 1.2)}k",
-             "-bufsize", f"{vbr * 2}k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "64k", "-shortest",
-             "-movflags", "+faststart", str(out / "reel.mp4")]
-    subprocess.run(args, check=True)
+        if old.is_file():
+            old.unlink()
+    frames = render(end, items, out)
+    shutil.copy(frames[0][0], out / "poster.jpg")
+    secs = encode(frames, out / "reel.mp4", silent_track)
+    info = probe(out / "reel.mp4")
+    if info["audio"] and not silent_track:
+        sys.exit("reel.mp4 has an audio stream; it must be silent (Ben, Dec. 3). Not using it.")
+    (out / "caption.txt").write_text("=== FACEBOOK ===\n" + caption(end, items) + "\n")
     mb = (out / "reel.mp4").stat().st_size / 1e6
-    if mb > MAX_MB:
-        sys.exit(f"reel.mp4 is {mb:.1f} MB, over the {MAX_MB} MB upload limit; lower VIDEO_BUDGET_MB and rerun.")
-    for f in frames:
-        f.unlink()
+    print(f"reel: {len(frames)} frames, {secs:.1f} s, {mb:.1f} MB, {info['width']}x{info['height']} {info['fps']:g} fps "
+          f"{info['vcodec']} {info['pix_fmt']}, audio: {'silent AAC track' if info['audio'] else 'none'}")
+    print("\n".join(str(p) for p in [out / "reel.mp4", out / "poster.jpg", out / "caption.txt"] + [f for f, _ in frames]))
+    return out
 
-    lines = "\n".join(f"→ {'Spotlight: ' if lb == 'SPOTLIGHT' else ''}{t}" for lb, t, _ in items)
-    body = f"This week in Bay View, Milwaukee:\n{lines}"
-    fb = body + "\n\n" + fb_link_line("The Bulletin is free every morning.")[0]
-    (out / "caption.txt").write_text("=== FACEBOOK ===\n" + fb + "\n")  # Facebook only since Nov. 27
-    print("\n".join(str(p) for p in [out / "reel.mp4", out / "cover.jpg", out / "caption.txt"]))
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if "--build" not in sys.argv and paused():
+        print(SKIP_MSG)
+        return 0
+    if not args:
+        sys.exit(__doc__)
+    end = dt.date.fromisoformat(args[0])
+    if end.weekday() != 6:
+        print(f"note: {end} is a {end.strftime('%A')}; the Reel covers the 7 days ending that day.")
+    build(end, "--silent-track" in sys.argv)
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install test tools (build.py itself only needs Pillow beyond the standard library)
-        run: pip install pytest pillow
+        # Dec. 3, 2026: fonttools (social_post.py imports it) and imageio-ffmpeg (a bundled ffmpeg) for the Reel tests.
+        run: pip install pytest pillow fonttools imageio-ffmpeg
       - name: Run the tests
         run: python -m pytest -q tests
