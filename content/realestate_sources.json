@@ -46,15 +46,7 @@
  ],
  "residential_agents_social": {
   "note": "Instagram and Facebook posts by agents who list in Bay View announce new listings, open houses and price changes. Add handles here as you confirm them (the profile names the agent and brokerage). Search Instagram/Facebook for #bayviewmke #bayviewmilwaukee #bayviewhomes #justlisted plus 'Bay View', and Google in Chrome: site:instagram.com \"just listed\" \"Bay View\" Milwaukee.",
-  "agents_to_find_accounts_for": [
-   "Joan Sliker / Shelly Budde, Cream City Real Estate Co. (lists in Bay View; find its website and accounts)",
-   "Jessica Dunn and Stacey Pintar, Shorewest",
-   "Houseworks Collective (Keller Williams; Walker's Point office, 161 S. 1st St.)",
-   "Christopher Poniewaz, Homestead Realty (2121 S. KK condo)",
-   "Steven Salfer, The Two For You (Bay View resident since 1978)",
-   "Kyle Clements Realty (has a Bay View area page; site didn't load from the workspace)",
-   "Sarah Seifert, Keller Williams"
-  ],
+  "agents_to_find_accounts_for": [],
   "accounts": [
    {
     "name": "Ricky Anderson, Powers Realty Group",
@@ -104,9 +96,51 @@
     "website": "https://www.andrewsmke.com/",
     "confirmed_from": "Ben gave the website and Facebook page (Nov. 25). The Page (535 followers) links andrewsmke.com and posts 'New Listing!' announcements; check it weekly. Had a Bay View listing at 3156 S. California St. ($355,000, under contract).",
     "facebook": "https://www.facebook.com/andrewsrealtymke"
+   },
+   {
+    "name": "The Cream City Real Estate Co. (Joan Sliker, broker; Shelly Budde)",
+    "facebook": "https://facebook.com/creamcityre",
+    "website": "https://www.creamcityrealestate.com/",
+    "confirmed_from": "its own website (Milwaukee 53207, Joan Sliker broker, Shelly Budde listed) links facebook.com/creamcityre; no Instagram linked (Dec. 3, 2026). Shelly Budde lists Bay View homes often (e.g. 2961 S. Delaware, 342 E. Deer Pl.)"
+   },
+   {
+    "name": "Steven Salfer, The Two For You (Lannon Stone Realty)",
+    "lives_in_bay_view": true,
+    "instagram": "thetwoforyou",
+    "confirmed_from": "the @thetwoforyou Instagram posts 'Just Listed' with 'Listing Agent: Steven Salfer, The Two For You - Lannon Stone Realty LLC'; Homes.com's Bay View guide quotes him as a Bay View resident since 1978 (Dec. 3, 2026). No website found"
    }
   ],
-  "dropped": "Nov. 25: Level Up Team and Mind Right Realty (both Keller Williams Southwest, New Berlin) and Aaron Kohlmeier (Welcome Home, Kenosha) list across the region rather than focusing on Bay View; watch their Bay View listings through the brokerage reports instead of their social accounts."
+  "dropped": "Nov. 25: Level Up Team and Mind Right Realty (both Keller Williams Southwest, New Berlin) and Aaron Kohlmeier (Welcome Home, Kenosha) list across the region rather than focusing on Bay View; watch their Bay View listings through the brokerage reports instead of their social accounts.",
+  "watch_through_brokerage_reports": {
+   "_about": "Dec. 3, 2026: looked up the rest of the Nov. 25 list. These agents list across the metro area from offices outside Bay View, so (same rule as 'dropped') watch their Bay View listings through the brokerage reports and confirm on the page below before publishing; don't add their social accounts to the daily sweep.",
+   "agents": [
+    {
+     "name": "Jessica Dunn (Dunn & Dunn Jones Team), Shorewest New Berlin",
+     "website": "https://dunn.shorewest.com"
+    },
+    {
+     "name": "Stacey Pintar, Shorewest New Berlin",
+     "website": "https://staceypintar.shorewest.com",
+     "note": "lists Bay View Terrace condos (2525 S. Shore Dr.)"
+    },
+    {
+     "name": "Houseworks Collective (Keller Williams), now based in Cedarburg",
+     "website": "https://www.houseworkscollective.com",
+     "instagram": "houseworkscollective",
+     "note": "moved from the Walker's Point office; Instagram from Google's result, not yet confirmed from their site"
+    },
+    {
+     "name": "Christopher Poniewaz, Homestead Realty (Wauwatosa)",
+     "note": "lists citywide; Bay View listing at 318 E. Gauer Cir. (Nov. 2026). Brokerage Instagram homesteadrealtyinc. No agent website found"
+    },
+    {
+     "name": "Kyle Clements, Lannon Stone Realty (Pewaukee/Sussex)",
+     "website": "https://www.kyleclementsrealty.com",
+     "note": "active listings page: /my-active-listings"
+    }
+   ],
+   "not_found": "Sarah Seifert (Keller Williams): no realtor by that name found on Google, Keller Williams or realtor listings; the lead likely came from an AI-written 'best agents' list. Removed."
+  }
  },
  "commercial": [
   {
