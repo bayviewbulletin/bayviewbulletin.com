@@ -181,6 +181,10 @@ def encode(frames, mp4, silent_track=False):
         off += frames[i - 1][1]
         filters.append(f"[{last}][v{i}]xfade=transition=fade:duration={FADE}:offset={off:.2f}[x{i}]")
         last = f"x{i}"
+    # JPEG frames decode as full-range yuvj420p; some ffmpeg builds keep that through format=yuv420p, so convert to
+    # limited (TV) range explicitly: Meta's spec asks for plain yuv420p.
+    filters.append(f"[{last}]scale=in_range=full:out_range=tv,format=yuv420p[vout]")
+    last = "vout"
     total = sum(sec for _, sec in frames)
     if silent_track:
         args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=channel_layout=stereo:sample_rate=48000"]
@@ -191,7 +195,7 @@ def encode(frames, mp4, silent_track=False):
         args += ["-an"]
     args += ["-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M",
              "-r", str(FPS), "-g", str(FPS * 2), "-keyint_min", str(FPS * 2), "-sc_threshold", "0", "-flags", "+cgop",
-             "-pix_fmt", "yuv420p", "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)]
+             "-pix_fmt", "yuv420p", "-color_range", "tv", "-t", f"{total:.2f}", "-movflags", "+faststart", str(mp4)]
     subprocess.run(args, check=True)
     return total
 
