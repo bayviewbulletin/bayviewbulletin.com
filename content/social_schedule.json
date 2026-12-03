@@ -31,8 +31,8 @@
     "sunday": {
       "what": "This week in Bay View Reel (scripts/social_reel.py <date>)",
       "time": "18:00",
-      "how": "paused",
-      "paused": "Ben, Nov. 28: posts are never made from his personal account or any browser. Reels are paused until scripts/fb_publish.py can publish them through the Pages API and that has passed a private test. Until then, skip the Reel on Sundays and say so in the finish message."
+      "how": "queue for that time",
+      "note": "Ben, Dec. 3, 2026: silent Reel (no music, big on-screen text) through the Pages Reels API; the private self-test passed Dec. 3. Build with scripts/social_reel.py <date>, queue with scripts/social_queue.py --reel <dir> <date>T18:00."
     }
   },
   "facebook_links": "plain",

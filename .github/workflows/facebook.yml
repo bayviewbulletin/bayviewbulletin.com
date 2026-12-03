@@ -17,6 +17,10 @@ on:
         description: 'Private Reel self-test only (uploads /fb/selftest/reel.mp4 as an unpublished DRAFT Reel, reads its status, then deletes it)'
         type: boolean
         default: false
+      set_cover:
+        description: 'Set the Page cover to /social/fb-cover.png only (no feed story; needs pages_manage_metadata on the token)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -35,7 +39,14 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        if: github.event.inputs.set_cover != 'true'
         run: python3 scripts/fb_publish.py ${{ github.event.inputs.reel_selftest == 'true' && '--reel-selftest' || '' }} ${{ github.event.inputs.selftest == 'true' && '--selftest' || '' }}
+      - name: Set the Page cover (only when asked)
+        if: github.event.inputs.set_cover == 'true'
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 scripts/fb_cover.py
       - name: Save the queue status
         if: always()
         run: |
