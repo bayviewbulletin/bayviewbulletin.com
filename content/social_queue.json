@@ -231,8 +231,10 @@
       "https://bayviewbulletin.com/fb/2026-12-03/07.jpg"
     ],
     "caption": "The Vanguard rolls out eight new sausages and dogs for winter\n\nBay View in 60 seconds, Thursday (news for Milwaukee's Bay View neighborhood):\n→ Mild for December: 46 and clear now, a high near 53 under increasing clouds.\n→ The Vanguard's new winter menu has eight new sausages and dogs, duck and chorizo included.\n→ Today: story time at the library, trivia nights and Americana at the bars.\n→ Semolina is starting its goodbye to its KK shop.\n→ Spotlight: Lost Whale, back in full Elf mode for December.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued",
-    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail)."
+    "status": "scheduled",
+    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail).",
+    "post_id": "1454123357784815_122105723523562745",
+    "done_at": "2026-12-03T14:25:53+00:00"
   },
   {
     "id": "2026-12-03-story-01",
@@ -270,7 +272,9 @@
       "https://bayviewbulletin.com/fb/2026-12-03-weekend/07.jpg"
     ],
     "caption": "A mild, busy first weekend of December: holiday shopping, Santas on bikes and Santa at the coffee shop. Here are five picks, most of them free.\n\n1. Fri. Dec. 4, All day: Pop-up maker market and movie night at the Avalon (Avalon Atmospheric Theater)\n2. Sat. Dec. 5, 9:30 am: Santa Cycle Rampage (Wisconsin Bike Fed)\n3. Sat. Dec. 5, 1-4 pm: Beulah Brinton House open house (Beulah Brinton House)\n4. Sat. Dec. 5, 6:30 pm: Mike Cooley (of Drive-By Truckers) (Cactus Club)\n5. Sat. Dec. 5, 1-3 pm: Santa visits Brew-Jas (Brew-Jas Coffee House)\n\nEvery event this weekend is on our site. Read it at bayviewbulletin.com.",
-    "status": "queued",
-    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail)."
+    "status": "scheduled",
+    "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail).",
+    "post_id": "1454123357784815_122105723997562745",
+    "done_at": "2026-12-03T14:25:53+00:00"
   }
 ]
