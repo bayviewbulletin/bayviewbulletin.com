@@ -17,7 +17,7 @@ LISTING = TIPS + "?usp=pp_url&entry.1019545553=Listing%20submission%3A%20"  # No
 EXPLAINERS = []  # evergreen explainers from content/explainers.json
 e = lambda s: html.escape(str(s or ""), quote=True)
 NAV = [("Home", "/"), ("Events", "/events.html"), ("Buzz", "/buzz.html"), ("Spotlight", "/spotlight.html"), ("Food & Drink", "/section/food.html"), ("Real Estate", "/real-estate.html"), ("City Hall", "/section/city.html"),
-       ("Safety", "/section/safety.html"), ("History", "/history.html"), ("More", "/section/more.html")]
+       ("Safety", "/section/safety.html"), ("History", "/history.html"), ("All sections", "/section/more.html")]
 SEARCH_ICON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>'
 SECTION_OF = {"top": "Bay View", "openings": "Food & Drink", "development": "City Hall", "streets": "Streets", "schools": "Schools",
               "parks": "Parks", "protests": "Protests", "safety": "Safety", "realestate": "Real estate", "help": "Ways to help",
@@ -135,6 +135,11 @@ def re_card(it, today, small=False):
             f'<h3>{e(it["address"])}</h3><div class="rf">{e(listing_facts(it))}{sold}</div>{oh}'
             + ("" if small else f'<p>{e(it.get("note", ""))}</p>')
             + f'<div class="rsrc">Listing: {e(it.get("listed_by") or it.get("source", ""))}</div></div></a>')
+
+
+# Last real change of pages that rarely change (sitemap lastmod); update a date here when you change that page.
+STATIC_LASTMOD = {"/about.html": "2026-12-03", "/privacy.html": "2026-12-03", "/ask.html": "2026-11-17", "/submit-listing.html": "2026-11-25",
+                  "/corrections.html": "2026-11-22", "/explainers.html": "2026-11-17", "/search.html": "2026-12-02"}
 
 
 def redirect_page(to):
@@ -423,7 +428,7 @@ nav.sections ul.end{-webkit-mask-image:none;mask-image:none}}
 .meta{font-size:13px;color:var(--muted);margin-top:6px}
 .side{display:grid;align-content:start}.side a{padding:12px 0;border-bottom:1px solid var(--rule);display:block}.side a:first-child{padding-top:0}
 .side h3{font:700 19px/1.25 var(--serif);margin:2px 0 4px;text-wrap:balance}.side p{margin:0;font-size:15px;color:var(--muted)}
-.spotband{margin:26px 0;padding-top:10px;border-top:4px solid var(--warm)}.spotband>h2{font:800 20px var(--serif);margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline}.spotband>h2 a{font:600 14px var(--sans);color:var(--warm)}@media(min-width:821px){.spotband .spotc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}.spotband .spotc h3{margin-top:0}}.greet{font:17px/1.5 var(--serif);margin:16px 0 14px;max-width:820px}.greet .upd{font:600 13px var(--sans);color:var(--muted);white-space:nowrap}.followbox.fb-low{display:none}@media(max-width:700px){.followbox.fb-low{display:flex;margin:14px 0 18px}.followbox.fb-top{display:none}.greet{font-size:14px;line-height:1.4;margin:10px 0}}.followbox{margin:-8px 0 22px;padding:10px 14px;border:1px solid var(--rule);font:600 15px var(--sans);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.followbox span{color:var(--muted);font-weight:500}.followbox a{color:var(--lake);padding:6px 0}.tipstrip{display:block;margin:22px 0 0;padding:12px 16px;background:var(--warm-soft);border-left:4px solid var(--warm);color:var(--ink);text-decoration:none;font:16px/1.45 var(--serif)}.tipstrip b{font-family:var(--sans)}.tipstrip span{color:var(--warm-ink);font:700 15px var(--sans)}.homesearch{margin:26px 0 6px;padding-top:14px;border-top:1px solid var(--rule)}.homesearch label{display:block;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}.homesearch div{display:flex;gap:8px;max-width:560px}.homesearch input{flex:1;min-width:0;font:400 17px var(--sans);padding:10px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}.homesearch button{font:700 15px var(--sans);padding:0 16px;border:0;border-radius:4px;background:var(--ink);color:var(--paper);cursor:pointer}@media(min-width:821px){.topics>.topic:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.topics>.topic:only-child>h2{grid-column:1/-1}.topics>.topic:only-child .row:nth-last-child(2){border-bottom:0}}.brief.b-low{display:none}@media(max-width:700px){.brief.b-top{display:none}.brief.b-low{display:block;margin-top:18px}}.chipwrap{position:relative}.chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}.chips.end,.chips.fits{-webkit-mask-image:none;mask-image:none}.chipnext{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:700 18px var(--sans);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}.chips.end+.chipnext,.chips.fits+.chipnext{display:none}.ticker .track{animation-delay:2.5s}.brief{margin:0 0 22px;padding:12px 16px 10px;border-left:4px solid var(--lake);background:var(--lake-soft)}.brief h2{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:var(--lake)}.brief ul{margin:0;padding-left:18px}.brief li{font:16px/1.45 var(--serif);margin:3px 0}.brief li a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.brief li a:hover{text-decoration-color:var(--lake)}
+.spotband{margin:26px 0;padding-top:10px;border-top:4px solid var(--warm)}.spotband>h2{font:800 20px var(--serif);margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline}.spotband>h2 a{font:600 14px var(--sans);color:var(--warm)}@media(min-width:821px){.spotband .spotc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}.spotband .spotc h3{margin-top:0}}.greet{font:17px/1.5 var(--serif);margin:16px 0 14px;max-width:820px}.newstrip{position:relative;margin:0 0 16px;padding:10px 40px 10px 14px;background:var(--lake-soft);border-left:4px solid var(--lake);font:600 15px var(--sans)}.newstrip ul{margin:6px 0 0;padding-left:18px;font:400 16px/1.4 var(--serif)}.newstrip li{margin:3px 0}.newstrip li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.newstrip button{position:absolute;top:4px;right:4px;width:36px;height:36px;border:0;background:none;font:400 22px var(--sans);color:var(--muted);cursor:pointer}.greet .upd{font:600 13px var(--sans);color:var(--muted);white-space:nowrap}.followbox.fb-low{display:none}@media(max-width:700px){.followbox.fb-low{display:flex;margin:14px 0 18px}.followbox.fb-top{display:none}.greet{font-size:14px;line-height:1.4;margin:10px 0}}.followbox{margin:-8px 0 22px;padding:10px 14px;border:1px solid var(--rule);font:600 15px var(--sans);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.followbox span{color:var(--muted);font-weight:500}.followbox a{color:var(--lake);padding:6px 0}.tipstrip{display:block;margin:22px 0 0;padding:12px 16px;background:var(--warm-soft);border-left:4px solid var(--warm);color:var(--ink);text-decoration:none;font:16px/1.45 var(--serif)}.tipstrip b{font-family:var(--sans)}.tipstrip span{color:var(--warm-ink);font:700 15px var(--sans)}.homesearch{margin:26px 0 6px;padding-top:14px;border-top:1px solid var(--rule)}.homesearch label{display:block;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}.homesearch div{display:flex;gap:8px;max-width:560px}.homesearch input{flex:1;min-width:0;font:400 17px var(--sans);padding:10px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}.homesearch button{font:700 15px var(--sans);padding:0 16px;border:0;border-radius:4px;background:var(--ink);color:var(--paper);cursor:pointer}@media(min-width:821px){.topics>.topic:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.topics>.topic:only-child>h2{grid-column:1/-1}.topics>.topic:only-child .row:nth-last-child(2){border-bottom:0}}.brief.b-low{display:none}@media(max-width:700px){.brief.b-top{display:none}.brief.b-low{display:block;margin-top:18px}}.chipwrap{position:relative}.chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}.chips.end,.chips.fits{-webkit-mask-image:none;mask-image:none}.chipnext{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:700 18px var(--sans);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}.chips.end+.chipnext,.chips.fits+.chipnext{display:none}.ticker .track{animation-delay:2.5s}.brief{margin:0 0 22px;padding:12px 16px 10px;border-left:4px solid var(--lake);background:var(--lake-soft)}.brief h2{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:var(--lake)}.brief ul{margin:0;padding-left:18px}.brief li{font:16px/1.45 var(--serif);margin:3px 0}.brief li a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.brief li a:hover{text-decoration-color:var(--lake)}
 .lead.textlead figure{float:right;width:40%;margin:6px 0 10px 18px}.lead.textlead img{aspect-ratio:4/3}.lead.textlead::after{content:"";display:block;clear:both}@media(max-width:520px){.lead.textlead figure{width:42%;margin-left:12px}.lead.textlead h2{font-size:26px}}
 .tonight.weekend{border-top-color:var(--lake);background:var(--lake-soft)}.tonight.weekend h2 a{color:var(--lake)}.chip .d{display:block;font:700 12px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .tonight{margin:22px 0;padding:14px 16px;background:var(--warm-soft);border-top:4px solid var(--warm);border-radius:0 0 4px 4px}
@@ -443,7 +448,7 @@ nav.sections ul.end{-webkit-mask-image:none;mask-image:none}}
 .hist img{width:100%;aspect-ratio:4/3;object-fit:cover}.hist .yr{font:900 34px var(--plate);color:var(--lake)}
 .cap{font-size:12px;color:var(--muted);margin-top:4px}
 footer{border-top:3px double var(--ink);margin-top:30px;padding:18px 0 40px;font-size:14px;color:var(--muted);text-align:center}
-footer a{color:var(--lake)}
+footer a{color:var(--lake);display:inline-block;padding:3px 0}.evcal a{display:inline-block;padding:4px 2px;min-height:24px}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .story{max-width:700px;margin:26px auto 0}.story h1{font:700 clamp(30px,4vw,42px)/1.12 var(--serif);margin:6px 0 12px;text-wrap:balance}
 .story .body{font:400 19px/1.6 var(--serif)}.story .body p{margin:0 0 1em}
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:22px 0}.gallery figure{margin:0}.gallery img{width:100%;aspect-ratio:1/1;object-fit:cover}.gallery figcaption{font:12px/1.4 var(--sans);color:var(--muted);margin-top:4px}.gallery figcaption a{color:var(--muted)}
@@ -542,7 +547,7 @@ def shell(title, body, d, active="Home", og=None, path="/", head=""):
 <nav class="sections" aria-label="Sections"><ul>{nav}</ul></nav>
 {TICKER}<main id="main" class="wrap">{body}</main>
 <footer><div class="wrap"><div class="foot-brand"><img src="/mark.svg" alt="" width="28" height="28"><span>The Bay View Bulletin</span><em>Bay View's morning paper</em></div>News, events and neighborhood talk, every morning by 6:30. No ads, no paywall.<br>Follow us on <a href="{FB_URL}">Facebook</a><br>{("Email the editor: <a href=" + chr(34) + "mailto:" + CONTACT_EMAIL + chr(34) + ">" + CONTACT_EMAIL + "</a><br>") if CONTACT_EMAIL else ""}Covering Bay View from the harbor and Jones Island to Holt and Morgan avenues, I-43 to the lake.<br>
-Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a></div></footer>
+Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a> · <a href="/feed.xml">RSS feed</a></div></footer>
 <script>(function(){{var n=document.querySelector('nav.sections ul');if(!n)return;function f(){{n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}}n.addEventListener('scroll',f,{{passive:true}});f();var o=n.querySelector('a.on');if(o&&o.offsetLeft+o.offsetWidth>n.clientWidth)n.scrollLeft=o.offsetLeft-20}})();</script><script>document.querySelectorAll('.chipwrap').forEach(function(w){{var c=w.querySelector('.chips'),b=w.querySelector('.chipnext');function f(){{c.classList.toggle('fits',c.scrollWidth<=c.clientWidth+4);c.classList.toggle('end',c.scrollLeft+c.clientWidth>=c.scrollWidth-4)}}c.addEventListener('scroll',f,{{passive:true}});window.addEventListener('resize',f);f();if(b)b.addEventListener('click',function(){{c.scrollBy({{left:c.clientWidth*0.8,behavior:'smooth'}})}})}});</script><script>document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('a[href]');if(a&&a.host&&a.host!==location.host){{a.target='_blank';a.rel='noopener'}}}},true);</script></body></html>""")
 
 
@@ -731,7 +736,9 @@ def history_page(d):
             f'<div class="body">{paras(h.get("body") or h.get("text"))}</div>{nowh}{gallery_html(h)}{links_html(dict(h, title=title))}{src}'
             f'<p class="pagedek" style="margin-top:22px"><a href="/history.html" style="color:var(--lake)">More Bay View history →</a></p></article>')
     (OUT / "history").mkdir(exist_ok=True)
-    (OUT / url.lstrip("/")).write_text(shell(title + " · Bay View history · The Bay View Bulletin", body, d, "", {"title": title, "desc": h.get("text", "")[:200], "image": og_img(img.get("src"), "history"), "type": "article"}, url))
+    (OUT / url.lstrip("/")).write_text(shell(title + " · Bay View history · The Bay View Bulletin", body, d, "", {"title": title, "desc": h.get("text", "")[:200], "image": og_img(img.get("src"), "history"), "type": "article"}, url,
+        ld({"@context": "https://schema.org", "@type": "Article", "headline": title, "datePublished": d["date"], "dateModified": d["date"], "articleSection": "History",
+            **({"image": [abs_url(img["src"])]} if img.get("src") else {}), "author": PUBLISHER, "publisher": PUBLISHER, "mainEntityOfPage": SITE + url})))
     ALL_HISTORY.append(dict(h, title=title, url=url, issue_date=d["date"], display_date=d["display_date"]))
     return url
 
@@ -963,7 +970,22 @@ def build_one(d, newest):
     # (e.g. "5:20 a.m."; changed only for a later content fix), never the build time.
     _upd = f'Updated {d["updated_at"]}' if d.get("updated_at") else ""
     greet_html = (f'<p class="greet">{e(d.get("greeting", ""))}' + (f' <span class="upd">{_upd}</span>' if _upd else "") + '</p>') if d.get("greeting") else ""
-    home = (f'{greet_html}<div class="utils">{util_html}</div>{brief_html.replace(chr(60) + "section class=" + chr(34) + "brief" + chr(34), chr(60) + "section class=" + chr(34) + "brief b-top" + chr(34), 1)}'
+
+    # Dec. 3, 2026 (Ben): "New since your last visit" strip under the greeting. The last edition a reader saw is kept
+    # only in their own browser (localStorage); nothing is sent anywhere.
+    _recent = [{"d": x["issue_date"], "t": x["title"], "u": x["url"]} for x in ALL_STORIES
+               if x.get("url") and x.get("issue_date") and x["issue_date"] <= d["date"]][-60:]
+    new_html = ('<div class="newstrip" id="newstrip" hidden></div><script>(function(){try{var T=' + json.dumps(d["date"]) + ',S=' + json.dumps(_recent).replace("</", "<\\/")
+                + ',k="bvb_last_edition",L=null;try{L=localStorage.getItem(k)}catch(e){}'
+                + 'try{localStorage.setItem(k,T)}catch(e){}'
+                + 'if(!L||L>=T)return;var n=S.filter(function(x){return x.d>L});n.sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:0});if(!n.length)return;'
+                + 'var dt=new Date(L+"T12:00:00"),dd=(new Date(T+"T12:00:00")-dt)/864e5,'
+                + 'lab=dd<7?dt.toLocaleDateString("en-US",{weekday:"long"}):dt.toLocaleDateString("en-US",{month:"short",day:"numeric"});'
+                + 'var b=document.getElementById("newstrip"),h="<b>New since "+lab+":</b> "+n.length+(n.length==1?" story":" stories");'
+                + 'h+="<ul>"+n.slice(0,3).map(function(x){var a=document.createElement("a");a.href=x.u;a.textContent=x.t;return "<li>"+a.outerHTML+"</li>"}).join("")+"</ul>";'
+                + 'h+="<button type=\\"button\\" aria-label=\\"Close\\">×</button>";b.innerHTML=h;b.hidden=false;'
+                + 'b.querySelector("button").onclick=function(){b.hidden=true}}catch(e){}})();</script>')
+    home = (f'{greet_html}{new_html}<div class="utils">{util_html}</div>{brief_html.replace(chr(60) + "section class=" + chr(34) + "brief" + chr(34), chr(60) + "section class=" + chr(34) + "brief b-top" + chr(34), 1)}'
             f'<section class="front"><a class="{lead_cls}" href="{lead["url"]}">{lead_img}<span class="kicker">{e(lead["section"])}</span><h2>{e(lead["title"])}</h2><p>{e(dek(lead))}</p><div class="meta">{e(lead.get("meta") or srcmeta(lead))}</div></a>'
             f'<div class="side">{side}</div></section>{follow_low}'
             f'{brief_html.replace(chr(60) + "section class=" + chr(34) + "brief" + chr(34), chr(60) + "section class=" + chr(34) + "brief b-low" + chr(34), 1)}'
@@ -1080,7 +1102,7 @@ def build():
     for key, (title, labs) in SECTION_PAGES.items():
         onpage = lambda s: labs is None or s["section"] in labs or key in (s.get("also") or [])
         items = [s for s in recent if onpage(s)]
-        active = {"food": "Food & Drink", "city": "City Hall", "safety": "Safety", "more": "More"}[key]
+        active = {"food": "Food & Drink", "city": "City Hall", "safety": "Safety", "more": "All sections"}[key]
         briefs = [b for b in BRIEFS if labs is None or b["label"] in labs]
         empty = f'<p class="pagedek">No new {e(title.lower())} news in the last day. New stories land here every morning.</p>'
         # Featured: the most important story from the newest day (story order = importance), preferring one with a photo;
@@ -1120,7 +1142,7 @@ def build():
     corr_list = "".join(f'<a href="{x["url"]}"><span class="kicker">{e(x["display_date"])}</span><h3>{e(x["title"])}</h3><p>{e(x["correction"])}</p></a>' for x in corr_items)
     (OUT / "corrections.html").write_text(shell("Corrections · The Bay View Bulletin",
         f'<h1 class="pagehead">Corrections</h1><p class="pagedek">When we get something wrong, we fix it on the story and note what changed. Every correction is listed here, newest first. Spot a mistake? <a href="{TIPS}" style="color:var(--lake)">Tell us</a>.</p>'
-        + (f'<div class="list">{corr_list}</div>' if corr_list else '<p class="pagedek">No corrections so far.</p>'), d, "", {"desc": "Every correction and update The Bay View Bulletin has made, newest first, with what changed."}, "/corrections.html"))
+        + (f'<h2 class="sr">All corrections</h2><div class="list">{corr_list}</div>' if corr_list else '<p class="pagedek">No corrections so far.</p>'), d, "", {"desc": "Every correction and update The Bay View Bulletin has made, newest first, with what changed."}, "/corrections.html"))
     about = f"""<article class="story"><h1>Bay View's morning paper</h1><div class="body">
 <p>The Bay View Bulletin is a free daily guide to what's happening in Milwaukee's Bay View neighborhood, updated every morning by 6:30. It's a neighborhood project, not a company: no ads, no paywall and no paid placements.</p>
 <h2>Who's behind it</h2>
@@ -1182,7 +1204,7 @@ def build():
     hist_items = "".join(f'<a href="{x["url"]}">' + (f'<img src="{e(x["image"]["src"])}" alt="" loading="lazy" sizes="120px" style="float:right;width:120px;height:90px;object-fit:cover;margin:0 0 8px 14px">' if x.get("image") else "")
                          + f'<span class="kicker">{e(x.get("year"))} · Posted {e(x["display_date"])}</span><h3>{e(x["title"])}</h3><p>{e(x.get("text", ""))}</p><div style="clear:both"></div></a>' for x in reversed(ALL_HISTORY))
     (OUT / "history.html").write_text(shell("Bay View history · The Bay View Bulletin",
-        f'<h1 class="pagehead">Bay View history</h1><p class="pagedek">One story from Bay View&rsquo;s past every day: the shops, taverns, factories, people and places that made the neighborhood. Newest first.</p><div class="list">{hist_items or "<p>The first history story lands tomorrow morning.</p>"}</div>', d, "History", {"desc": "One story from Bay View's past every day: the shops, taverns, factories, people and places that made the neighborhood."}, "/history.html"))
+        f'<h1 class="pagehead">Bay View history</h1><p class="pagedek">One story from Bay View&rsquo;s past every day: the shops, taverns, factories, people and places that made the neighborhood. Newest first.</p><h2 class="sr">All history stories</h2><div class="list">{hist_items or "<p>The first history story lands tomorrow morning.</p>"}</div>', d, "History", {"desc": "One story from Bay View's past every day: the shops, taverns, factories, people and places that made the neighborhood."}, "/history.html"))
     (OUT / "schools.html").write_text(shell("School days off · The Bay View Bulletin", schools_page(d), d, ""))
     (OUT / "about.html").write_text(shell("About · The Bay View Bulletin", about, d, "", {"desc": "What The Bay View Bulletin is, how it's made, what it covers and how to reach the editor."}, "/about.html"))
     privacy = f"""<article class="story"><h1>Privacy</h1><div class="body">
@@ -1211,7 +1233,7 @@ def build():
     (OUT / "search.json").write_text(json.dumps(idx, ensure_ascii=False))
     search = f"""<h1 class="pagehead">Search</h1><p class="pagedek">Stories, events and Bay View businesses.</p>
 <input id="q" type="search" placeholder="Try: pizza, Cactus Club, parking, MPS" autofocus style="width:100%;font:400 20px var(--sans);padding:12px 14px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)">
-<p id="n" class="pagedek" style="margin-top:10px"></p><div class="list" id="r"></div>
+<p id="n" class="pagedek" style="margin-top:10px"></p><h2 class="sr">Results</h2><div class="list" id="r"></div>
 <script>
 let I=[];fetch('/search.json').then(r=>r.json()).then(j=>{{I=j;go()}});
 const q=document.getElementById('q'),r=document.getElementById('r'),n=document.getElementById('n');
@@ -1429,7 +1451,9 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
         if rel in ("/404.html", "/map.html", "/milwaukee.html") or "http-equiv=\"refresh\"" in f.read_text()[:600]:
             continue
         _m = re.search(r"(\d{4}-\d\d-\d\d)", rel)  # Dec. 2 audit: lastmod for every URL
-        urls.append(f"<url><loc>{SITE}{e(rel)}</loc><lastmod>{_m.group(1) if _m else d['date']}</lastmod></url>")
+        # Dec. 3 (Ben): pages that rarely change keep their own last-change date instead of "today"
+        _lm = _m.group(1) if _m else STATIC_LASTMOD.get(rel, d["date"])
+        urls.append(f"<url><loc>{SITE}{e(rel)}</loc><lastmod>{_lm}</lastmod></url>")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(urls) + "</urlset>")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /map.html\nDisallow: /milwaukee.html\n\nSitemap: {SITE}/sitemap.xml\n")
     print("built", OUT, len(issues), "issue(s)")

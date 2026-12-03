@@ -4,7 +4,7 @@ Run by .github/workflows/fb-audit.yml (manually or monthly). Uses the same FB_PA
 fb_publish.py, but only GET requests: it never posts, edits, deletes, likes or comments.
 Writes fb-audit.json: the Page's public fields, follower counts, the last 60 days of posts (text, type, time,
 permalink, reactions/comments/shares) and, when the token has the read_insights permission, Page and post
-insights (reach, engagement, clicks). Anything the token can't read is recorded under "errors" instead of failing.
+insights (views and unique viewers, engagement, clicks; the old *_impressions_unique metrics were retired by Meta and dropped Dec. 3, 2026). Anything the token can't read is recorded under "errors" instead of failing.
 Usage: python3 scripts/fb_audit.py [out.json]
 """
 import datetime as dt
@@ -62,7 +62,7 @@ def main():
                 posts.append({"id": pid, "queue_id": x["id"], "error": str(ex)[:200]})
                 continue
             got = {}
-            for m in ("post_impressions_unique", "post_clicks", "post_media_view", "post_total_media_view_unique", "post_reactions_by_type_total"):
+            for m in ("post_clicks", "post_media_view", "post_total_media_view_unique", "post_reactions_by_type_total"):
                 try:
                     got[m] = get(f"{pid}/insights", metric=m)["data"][0]["values"][0]["value"]
                 except Exception as ex:  # noqa: BLE001
@@ -70,7 +70,7 @@ def main():
             ins[pid] = got
         out["posts"], out["post_insights"] = posts, ins
         pins = {}
-        for m in ("page_follows", "page_daily_follows_unique", "page_impressions_unique", "page_views_total", "page_post_engagements",
+        for m in ("page_follows", "page_daily_follows_unique", "page_views_total", "page_post_engagements",
                   "page_media_view", "page_total_media_view_unique"):
             try:
                 pins[m] = [(v["end_time"][:10], v["value"]) for v in get(f"{page}/insights", metric=m, period="day", since=since)["data"][0]["values"]]

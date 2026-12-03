@@ -83,6 +83,12 @@ if _issues:
                 warnings.append(f"{_issues[-1].stem} lead photo {_src} is only {_w} px wide; look for a sharper one (1000+ px)")
         except Exception:  # noqa: BLE001
             pass
+    # Dec. 3, 2026 (Ben): headlines over 80 characters run 4-5 lines on a phone; shorten them (aim for 70 or less).
+    for _sec, _items in (_d.get("sections") or {}).items():
+        for _it in _items or []:
+            _t = (_it.get("title") or "") if isinstance(_it, dict) else ""
+            if len(_t) > 80 and not _it.get("hold"):
+                warnings.append(f"{_issues[-1].stem} {_sec} headline is {len(_t)} characters (over 80; aim for 70 or less): {_t}")
 
 print(f"Checked {len(pages)} pages.")
 for w in warnings:
