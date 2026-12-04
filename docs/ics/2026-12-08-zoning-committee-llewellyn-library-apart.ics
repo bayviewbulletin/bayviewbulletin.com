@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-08-zoning-committee-llewellyn-library-apart@bayviewbulletin.com
-DTSTAMP:20261204T105302Z
+DTSTAMP:20261204T105450Z
 DTSTART;TZID=America/Chicago:20261208T090000
 DTEND;TZID=America/Chicago:20261208T110000
 SUMMARY:Zoning committee: Llewellyn Library apartments and First and Becher Riverwalk
