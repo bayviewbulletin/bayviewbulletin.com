@@ -280,5 +280,42 @@
     "note": "Re-queued Dec. 3 after FB_PAGE_TOKEN was renewed (expired token made the first try fail).",
     "post_id": "1454123357784815_122105723997562745",
     "done_at": "2026-12-03T14:25:53+00:00"
+  },
+  {
+    "id": "2026-12-04",
+    "kind": "feed",
+    "publish_at": "2026-12-04T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-04/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-04/08.jpg"
+    ],
+    "caption": "Zoning committee sets Tuesday hearing on Llewellyn apartments, Riverwalk money\n\nBay View in 60 seconds, Friday (news for Milwaukee's Bay View neighborhood):\n→ Rain and fog until about 1 p.m., then a mild 55: umbrella day.\n→ The old Llewellyn Library apartments and the First and Becher Riverwalk money get a zoning hearing Tuesday.\n→ Milwaukee water bills could rise about 29% next year; hearings are Tuesday.\n→ Today: a maker market and movie night at the Avalon, plus shows at Cactus Club and The Wiggle Room.\n→ Twisted Path turns 13 Saturday with a 12-year rye release.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-04-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-04T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-04/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-04-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-04T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-04/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
