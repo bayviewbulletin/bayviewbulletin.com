@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Play Mahjong
+X-WR-CALNAME:Wine Down: Wines to Entertain With
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-03-play-mahjong@bayviewbulletin.com
-DTSTAMP:20261203T155118Z
-DTSTART;TZID=America/Chicago:20261203T190000
-DTEND;TZID=America/Chicago:20261203T210000
-SUMMARY:Play Mahjong
+UID:2026-12-14-wine-down-wines-to-entertain-with@bayviewbulletin.com
+DTSTAMP:20261204T105153Z
+DTSTART;TZID=America/Chicago:20261214T180000
+DTEND;TZID=America/Chicago:20261214T200000
+SUMMARY:Wine Down: Wines to Entertain With
 LOCATION:Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:First-Thursday mahjong night\, Hong Kong and Taiwan styles\, hosted by Art Montes. Free and open to the public\, 18+. https://mysugarmaple.com/event/play-mahjong/ (via The Bay View Bulletin)
-URL:https://mysugarmaple.com/event/play-mahjong/
+DESCRIPTION:A wine tasting night focused on sustainable estates\, and a way to meet new people. https://www.facebook.com/The-Sugar-Maple-156984738741 (via The Bay View Bulletin)
+URL:https://www.facebook.com/The-Sugar-Maple-156984738741
 END:VEVENT
 END:VCALENDAR

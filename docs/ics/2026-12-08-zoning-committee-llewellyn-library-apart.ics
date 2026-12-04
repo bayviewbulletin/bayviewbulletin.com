@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoning committee: Llewellyn Library apartments and First and Becher Riverwalk
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-08-zoning-committee-llewellyn-library-apart@bayviewbulletin.com
+DTSTAMP:20261204T105153Z
+DTSTART;TZID=America/Chicago:20261208T090000
+DTEND;TZID=America/Chicago:20261208T110000
+SUMMARY:Zoning committee: Llewellyn Library apartments and First and Becher Riverwalk
+LOCATION:City Hall\, 200 E. Wells St.\, Milwaukee\, WI
+DESCRIPTION:Public hearing on rezoning and selling the old library at 907 E. Russell Ave.\, and the First and Becher district's Riverwalk money. https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D (via The Bay View Bulletin)
+URL:https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D
+END:VEVENT
+END:VCALENDAR

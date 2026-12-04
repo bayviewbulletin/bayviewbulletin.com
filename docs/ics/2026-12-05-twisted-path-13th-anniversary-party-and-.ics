@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Twisted Path 13th anniversary party and 12-year rye release
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-05-twisted-path-13th-anniversary-party-and-@bayviewbulletin.com
+DTSTAMP:20261204T105153Z
+DTSTART;TZID=America/Chicago:20261205T130000
+DTEND;TZID=America/Chicago:20261205T150000
+SUMMARY:Twisted Path 13th anniversary party and 12-year rye release
+LOCATION:Twisted Path Distillery\, 2018 S. 1st St.\, Milwaukee\, WI
+DESCRIPTION:The distillery marks 13 years with a party and a 12-year rye release from 1 p.m.\, then a reggae night with Kingston BuRiAL from 9. https://www.facebook.com/twistedpathmke (via The Bay View Bulletin)
+URL:https://www.facebook.com/twistedpathmke
+END:VEVENT
+END:VCALENDAR

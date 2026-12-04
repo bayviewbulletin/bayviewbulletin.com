@@ -8,51 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-04",
-   "banked": "2026-11-29",
-   "notes": "Free sources. Evergreen spare. Sources disagree on when the company took the Klement name: FundingUniverse says 1958, while Klement's own site and UW-Madison Meat Science say 1961. The body says 'a few years later'. The 1993 first live sausage race date is from Wikipedia (citing MLB.com). The Chase Ave. sale and lease through 2036 are from Urban Milwaukee, Sept. 7, 2026. The photo shows the sausages at Miller Park in 2012, when Klement's still sponsored the race.",
-   "history": {
-    "year": 1956,
-    "date": "1956",
-    "match": "any date",
-    "topic": "business",
-    "title": "Klement's: three brothers, one sausage stuffer and a famous race",
-    "text": "In 1956, three Klement brothers bought a tiny sausage maker on Lincoln Avenue. It grew into one of Milwaukee's best-known food brands and gave the Brewers their Racing Sausages.",
-    "body": "In 1956, brothers John, George and Ronald Klement bought the Badger Sausage Co., a small business on East Lincoln Avenue on Milwaukee's south side. According to UW-Madison's meat science program, it had one stuffing machine and three smokehouses. Their father, Frank, a European-trained sausage maker, helped develop recipes for the city's immigrant neighborhoods.\n\nThe company took the family name a few years later, and in the 1960s the Lincoln Avenue shop grew into a full-scale factory. In 1988 Klement's opened a plant and distribution center a few blocks away on Chase Avenue, then expanded it in 1998.\n\nKlement's best advertising ran on legs. Its sausages were sold at Milwaukee County Stadium, and in the early 1990s the Brewers' scoreboard started showing a cartoon race among a bratwurst, a Polish sausage and an Italian sausage. On June 27, 1993, the left field gate swung open and costumed sausages ran the first live race. It became a sixth-inning fixture, and the Racing Sausages are still running, though Johnsonville took over the ballpark sausage contract in 2021.\n\nThe Klement family sold the company in 2014, and Chicago-based Amylu Foods bought it in 2024. The original Lincoln Avenue factory was sold in 2023, and part of that site is planned for affordable housing.\n\nThe sausages are still made in Bay View, though. Production now runs at the Chase Avenue plant, at 2650 S. Chase Ave. The building changed hands again in September 2026, but Klement's holds a lease there through 2036.",
-    "now": {
-     "name": "Klement's Sausage",
-     "url": "/directory.html"
-    },
-    "source_name": "Urban Milwaukee, Sept. 7, 2026",
-    "source_url": "https://urbanmilwaukee.com/2026/09/07/klements-sausage-factory-sold-for-13-million/",
-    "links": [
-     {
-      "label": "Urban Milwaukee, Sept. 7, 2026: Klement's sausage factory sold for $13 million",
-      "url": "https://urbanmilwaukee.com/2026/09/07/klements-sausage-factory-sold-for-13-million/"
-     },
-     {
-      "label": "UW-Madison Meat Science: John, George and Ronald Klement",
-      "url": "https://meatsciences.cals.wisc.edu/directory/john-george-ronald-klement/"
-     },
-     {
-      "label": "FundingUniverse: Klement's Sausage Company history",
-      "url": "https://www.fundinguniverse.com/company-histories/klement-s-sausage-company-history/"
-     },
-     {
-      "label": "Wikipedia: Sausage Race",
-      "url": "https://en.wikipedia.org/wiki/Sausage_Race"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-klements-sausage.jpg",
-     "alt": "Costumed racing sausages run along the warning track at Miller Park in 2012",
-     "credit": "Royalbroil / Wikimedia Commons (CC BY-SA 3.0)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Sausages_Racing_April_2012.jpg"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-05",
    "banked": "2026-11-29",
    "notes": "Free sources. The Dec. 5, 2001 landmark date is from the Bay View Historical Society's landmark list. Architect attribution varies: WHS lists Walter A. Holbrook and E. Townsend Mix Co.; OnMilwaukee says Mix's name alone is on the plans and the credit is debated, so the body says 'the firm of E. Townsend Mix.' WHS says the building served as a public school from 1890 to 2011; our directory lists Bay View Montessori School at 619 E. Dover St., and Wikipedia says it became Bay View Montessori's upper campus, so re-check the current use before running. Photo is a 2017 current photo (CC BY-SA 4.0).",
@@ -722,6 +677,52 @@
     "gallery": []
    },
    "ran": "2026-12-03"
+  },
+  {
+   "run_on": "2026-12-04",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Evergreen spare. Sources disagree on when the company took the Klement name: FundingUniverse says 1958, while Klement's own site and UW-Madison Meat Science say 1961. The body says 'a few years later'. The 1993 first live sausage race date is from Wikipedia (citing MLB.com). The Chase Ave. sale and lease through 2036 are from Urban Milwaukee, Sept. 7, 2026. The photo shows the sausages at Miller Park in 2012, when Klement's still sponsored the race.",
+   "history": {
+    "year": 1956,
+    "date": "1956",
+    "match": "any date",
+    "topic": "business",
+    "title": "Klement's: three brothers, one sausage stuffer and a famous race",
+    "text": "In 1956, three Klement brothers bought a tiny sausage maker on Lincoln Avenue. It grew into one of Milwaukee's best-known food brands and gave the Brewers their Racing Sausages.",
+    "body": "In 1956, brothers John, George and Ronald Klement bought the Badger Sausage Co., a small business on East Lincoln Avenue on Milwaukee's south side. According to UW-Madison's meat science program, it had one stuffing machine and three smokehouses. Their father, Frank, a European-trained sausage maker, helped develop recipes for the city's immigrant neighborhoods.\n\nThe company took the family name a few years later, and in the 1960s the Lincoln Avenue shop grew into a full-scale factory. In 1988 Klement's opened a plant and distribution center a few blocks away on Chase Avenue, then expanded it in 1998.\n\nKlement's best advertising ran on legs. Its sausages were sold at Milwaukee County Stadium, and in the early 1990s the Brewers' scoreboard started showing a cartoon race among a bratwurst, a Polish sausage and an Italian sausage. On June 27, 1993, the left field gate swung open and costumed sausages ran the first live race. It became a sixth-inning fixture, and the Racing Sausages are still running, though Johnsonville took over the ballpark sausage contract in 2021.\n\nThe Klement family sold the company in 2014, and Chicago-based Amylu Foods bought it in 2024. The original Lincoln Avenue factory was sold in 2023, and part of that site is planned for affordable housing.\n\nThe sausages are still made in Bay View, though. Production now runs at the Chase Avenue plant, at 2650 S. Chase Ave. The building changed hands again in September 2026, but Klement's holds a lease there through 2036.",
+    "now": {
+     "name": "Klement's Sausage",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Sept. 7, 2026",
+    "source_url": "https://urbanmilwaukee.com/2026/09/07/klements-sausage-factory-sold-for-13-million/",
+    "links": [
+     {
+      "label": "Urban Milwaukee, Sept. 7, 2026: Klement's sausage factory sold for $13 million",
+      "url": "https://urbanmilwaukee.com/2026/09/07/klements-sausage-factory-sold-for-13-million/"
+     },
+     {
+      "label": "UW-Madison Meat Science: John, George and Ronald Klement",
+      "url": "https://meatsciences.cals.wisc.edu/directory/john-george-ronald-klement/"
+     },
+     {
+      "label": "FundingUniverse: Klement's Sausage Company history",
+      "url": "https://www.fundinguniverse.com/company-histories/klement-s-sausage-company-history/"
+     },
+     {
+      "label": "Wikipedia: Sausage Race",
+      "url": "https://en.wikipedia.org/wiki/Sausage_Race"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-klements-sausage.jpg",
+     "alt": "Costumed racing sausages run along the warning track at Miller Park in 2012",
+     "credit": "Royalbroil / Wikimedia Commons (CC BY-SA 3.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Sausages_Racing_April_2012.jpg"
+    },
+    "gallery": []
+   },
+   "used": "2026-12-04"
   }
  ]
 }
