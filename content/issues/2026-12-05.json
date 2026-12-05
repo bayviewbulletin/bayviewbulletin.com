@@ -3,7 +3,7 @@
  "display_date": "Saturday, December 5, 2026",
  "number": 24,
  "greeting": "Good Saturday morning, Bay View. It's a gray, drizzly 48 with fog hanging around, so wear a hood if you're heading out to wave at a thousand-plus cycling Santas on Becher Street at 9:30. Later, Twisted Path pours its 12-year rye at its last birthday party in Bay View.",
- "updated_at": "5:20 a.m.",
+ "updated_at": "5:13 a.m.",
  "lead_image": {
   "src": "/photos/n-santa-rampage-2026.jpg",
   "alt": "The Wisconsin Bike Fed's Santa Cycle Rampage 2026 graphic: Santa riding a red bicycle",
@@ -31,7 +31,12 @@
       "label": "Wisconsin Bike Fed: Santa Cycle Rampage Milwaukee",
       "url": "https://wisconsinbikefed.org/events/santa-cycle-rampage-milwaukee"
      }
-    ]
+    ],
+    "social_image": {
+     "src": "/photos/bz-santa-rampage.jpg",
+     "credit": "Wisconsin Bike Fed (@bikefed) on Instagram",
+     "credit_url": "https://www.instagram.com/bikefed/"
+    }
    }
   ],
   "openings": [
