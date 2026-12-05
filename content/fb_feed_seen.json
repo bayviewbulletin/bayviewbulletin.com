@@ -6,16 +6,17 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-05"
  ],
  "pages": {
   "bc modern": {
    "name": "BC Modern",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "acme records and music emporium": {
    "name": "Acme Records & Music Emporium",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "books and music": {
    "name": "Bay View Books And Music",
@@ -27,23 +28,23 @@
   },
   "wheel and sprocket": {
    "name": "Wheel & Sprocket",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "catrina cafe": {
    "name": "Catrina Cafe MKE",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "lost whale": {
    "name": "Lost Whale",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "cafe india bar and grill": {
    "name": "Cafe India Bar & Grill",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "artery ink": {
    "name": "Artery Ink",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "hashtagmke": {
    "name": "HashtagMKE",
@@ -55,15 +56,15 @@
   },
   "goodkind": {
    "name": "Goodkind",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "wisconsin bike fed": {
    "name": "Wisconsin Bike Fed",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "healium hot yoga": {
    "name": "Healium Hot Yoga",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "cache cider": {
    "name": "Cache Cider",
@@ -71,19 +72,19 @@
   },
   "ela mari boutique": {
    "name": "Ela Mari Boutique",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "cactus club": {
    "name": "Cactus Club",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "ursa": {
    "name": "URSA",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "ormson supply": {
    "name": "Ormson Supply",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "county executive david crowley": {
    "name": "County Executive David Crowley",
@@ -91,7 +92,7 @@
   },
   "afterglow": {
    "name": "Afterglow MKE",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "repertory theater": {
    "name": "Milwaukee Repertory Theater",
@@ -107,15 +108,15 @@
   },
   "revel bar": {
    "name": "Revel Bar",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "rethought real estate": {
    "name": "ReThought Real Estate",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "gordo s bubble waffles": {
    "name": "Gordo's Bubble Waffles",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "actandacre": {
    "name": "ActandAcre",
@@ -127,7 +128,7 @@
   },
   "golden honey pancakes and cafe": {
    "name": "Golden Honey Pancakes and Cafe",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "esterev": {
    "name": "EsterEv",
@@ -135,15 +136,15 @@
   },
   "groppi s food market": {
    "name": "Groppi's Food Market",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "outpost op": {
    "name": "Outpost Co-op",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "paloma taco and tequila": {
    "name": "Paloma Taco and Tequila",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   "new barons brewing cooperative": {
    "name": "New Barons Brewing Cooperative",
@@ -155,11 +156,11 @@
   },
   "service": {
    "name": "Bay View Service",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   "urban stables": {
    "name": "MKE Urban Stables",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "honeypie cafe": {
    "name": "Honeypie Cafe",
@@ -179,11 +180,11 @@
   },
   "vendetta coffee bar": {
    "name": "Vendetta Coffee Bar",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   "ventura s tacos restaurant and truck": {
    "name": "Ventura's tacos restaurant & truck",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "country maid": {
    "name": "Country Maid",
@@ -191,19 +192,19 @@
   },
   "la salsa": {
    "name": "La Salsa Mke",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   "delaware house": {
    "name": "Delaware House",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "community bark dog wash and groom": {
    "name": "Community Bark Dog Wash & Groom - Bay View",
-   "last_seen": "2026-12-01"
+   "last_seen": "2026-12-05"
   },
   "calogero s": {
    "name": "Calogero's",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "south shore yacht club": {
    "name": "South Shore Yacht Club",
@@ -211,7 +212,7 @@
   },
   "healium hiit": {
    "name": "Healium HIIT",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "omen alternative": {
    "name": "OMEN Alternative",
@@ -219,7 +220,7 @@
   },
   "torzala brewing company": {
    "name": "Torzala Brewing Company",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-05"
   },
   "neighborhood association": {
    "name": "Bay View Neighborhood Association",
@@ -235,7 +236,7 @@
   },
   "swan song tap to table": {
    "name": "Swan Song / Tap to Table",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "colectivo coffee": {
    "name": "Colectivo Coffee",
@@ -243,15 +244,15 @@
   },
   "community center": {
    "name": "Bay View Community Center",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "mothership": {
    "name": "The Mothership",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-05"
   },
   "patti s power plant": {
    "name": "Patti's Power Plant",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "blackbird bar": {
    "name": "Blackbird Bar",
@@ -263,23 +264,23 @@
   },
   "eagle park brewing company": {
    "name": "Eagle Park Brewing Company",
-   "last_seen": "2026-12-02"
+   "last_seen": "2026-12-05"
   },
   "17th ward": {
    "name": "17th Ward",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "barnacle bud s": {
    "name": "Barnacle Bud's",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "community veterinary clinic": {
    "name": "Community Veterinary Clinic",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "twisted path distillery": {
    "name": "Twisted Path Distillery",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "mayor cavalier johnson": {
    "name": "Mayor Cavalier Johnson",
@@ -287,23 +288,23 @@
   },
   "rush mor records": {
    "name": "Rush Mor Records",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "vanguard": {
    "name": "THE VANGUARD",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "erth dispensary": {
    "name": "Erth Dispensary",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "mindbody wellness": {
    "name": "MKE MindBody Wellness",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "avalon atmospheric theater": {
    "name": "Avalon Atmospheric Theater",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "ryan clancy": {
    "name": "Ryan Clancy",
@@ -311,11 +312,11 @@
   },
   "sugar maple": {
    "name": "The Sugar Maple",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "buttah and biscuit": {
    "name": "Buttah and Biscuit",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "alderwoman marina dimitrijevic": {
    "name": "Alderwoman Marina Dimitrijevic",
@@ -327,11 +328,11 @@
   },
   "bridgewater modern grill": {
    "name": "The Bridgewater Modern Grill",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "clementines tavern": {
    "name": "Clementines Tavern MKE",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-05"
   },
   "semolina": {
    "name": "Semolina-MKE",
@@ -348,6 +349,26 @@
   "dom and phil s demarinis original recipes": {
    "name": "Dom & Phil's DeMarinis Original Recipes",
    "last_seen": "2026-12-04"
+  },
+  "good land antiques": {
+   "name": "Good Land Antiques LLC",
+   "last_seen": "2026-12-05"
+  },
+  "wioletta s polish market": {
+   "name": "Wioletta's Polish Market",
+   "last_seen": "2026-12-05"
+  },
+  "gingerz": {
+   "name": "Gingerz",
+   "last_seen": "2026-12-05"
+  },
+  "santino s little italy": {
+   "name": "Santino's Little Italy",
+   "last_seen": "2026-12-05"
+  },
+  "hungry sumo sushi bar": {
+   "name": "Hungry Sumo Sushi Bar",
+   "last_seen": "2026-12-05"
   }
  }
 }

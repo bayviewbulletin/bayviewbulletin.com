@@ -8,47 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-05",
-   "banked": "2026-11-29",
-   "notes": "Free sources. The Dec. 5, 2001 landmark date is from the Bay View Historical Society's landmark list. Architect attribution varies: WHS lists Walter A. Holbrook and E. Townsend Mix Co.; OnMilwaukee says Mix's name alone is on the plans and the credit is debated, so the body says 'the firm of E. Townsend Mix.' WHS says the building served as a public school from 1890 to 2011; our directory lists Bay View Montessori School at 619 E. Dover St., and Wikipedia says it became Bay View Montessori's upper campus, so re-check the current use before running. Photo is a 2017 current photo (CC BY-SA 4.0).",
-   "history": {
-    "year": 2001,
-    "date": "2001-12-05",
-    "match": "this day",
-    "topic": "place",
-    "title": "Dover Street School: Bay View's 1889 schoolhouse and social center",
-    "text": "On this day in 2001, the Bay View Historical Society dedicated Dover Street School as a neighborhood landmark, honoring a building that has served Bay View since 1890.",
-    "body": "On Dec. 5, 2001, the Bay View Historical Society dedicated Dover Street School, 619 E. Dover St., as one of its neighborhood landmarks. It was the 11th landmark the society had named since it began the program in 1983.\n\nThe school was built in 1889 and 1890, and the year 1889 is still set into its brick front. Plans came from the office of E. Townsend Mix, one of Milwaukee's best-known architects, and the original building was a Queen Anne design with gables and dormers. For years it carried a plain district name, District 17 No. 1, before taking the Dover Street name in 1912. Additions followed in 1893 and 1909.\n\nIn June 1910 a fire destroyed the top floor and part of the second. Rather than restore the peaked roofline, the rebuilders filled in the third floor and gave the school the flat roof and boxy shape it has today.\n\nDover Street was more than a place for children. Starting in 1912 it was one of Milwaukee's first five social centers, opening its rooms on evenings and weekends for classes and recreation for adults as well as kids. For many years it was the only such center in Bay View. The idea, as Woodrow Wilson put it in 1911, was to make \"the schoolhouse the civic center of the community.\"\n\nMilwaukee Public Schools used the building as a school until 2011. In 2016 it was added to the State and National Registers of Historic Places. Today the old schoolhouse is home to Bay View Montessori School.",
-    "now": {
-     "name": "Bay View Montessori School",
-     "url": "/directory.html"
-    },
-    "source_name": "Bay View Historical Society, Landmark Dedications",
-    "source_url": "https://bayviewhistoricalsociety.org/landmark-dedications",
-    "links": [
-     {
-      "label": "Bay View Historical Society: Landmark dedications",
-      "url": "https://bayviewhistoricalsociety.org/landmark-dedications"
-     },
-     {
-      "label": "Wisconsin Historical Society: Dover Street School and Social Center (National Register)",
-      "url": "https://wisconsinhistory.org/Records/NationalRegister/NR2502"
-     },
-     {
-      "label": "OnMilwaukee: The disappeared Dover Street School",
-      "url": "https://onmilwaukee.com/articles/doverstdisappeared"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-dover-street-school.jpg",
-     "alt": "The three-story red brick Dover Street School with 1889 above its arched entrance, behind bare trees (current photo)",
-     "credit": "Freekee / Wikimedia Commons (CC BY-SA 4.0)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Dover_Street_School_front_1-Apr-17.jpg"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-06",
    "banked": "2026-11-29",
    "notes": "Free sources. Sources differ on timing: the Encyclopedia of Milwaukee says residents were evicted in the 1910s and 1920s, Wikipedia says the area was condemned in 1914 and most residents left in the 1920s, while Port Milwaukee's own history dates the Common Council's condemnation order to July 7, 1913 (used here). The sewage plant is called completed in 1925 (MPL) and in operation since 1926 (Wikipedia/MMSD); the body says mid-1920s. Wikipedia says the last resident, removed in 1943, was a saloonkeeper; we don't name anyone. The Hoan Bridge over the island is left out on purpose (recently used subject). Both photos are 1936 Farm Security Administration pictures by Carl Mydans, public domain via the Library of Congress.",
@@ -723,6 +682,48 @@
     "gallery": []
    },
    "used": "2026-12-04"
+  },
+  {
+   "run_on": "2026-12-05",
+   "banked": "2026-11-29",
+   "notes": "Free sources. The Dec. 5, 2001 landmark date is from the Bay View Historical Society's landmark list. Architect attribution varies: WHS lists Walter A. Holbrook and E. Townsend Mix Co.; OnMilwaukee says Mix's name alone is on the plans and the credit is debated, so the body says 'the firm of E. Townsend Mix.' WHS says the building served as a public school from 1890 to 2011; our directory lists Bay View Montessori School at 619 E. Dover St., and Wikipedia says it became Bay View Montessori's upper campus, so re-check the current use before running. Photo is a 2017 current photo (CC BY-SA 4.0).",
+   "history": {
+    "year": 2001,
+    "date": "2001-12-05",
+    "match": "this day",
+    "topic": "place",
+    "title": "Dover Street School: Bay View's 1889 schoolhouse and social center",
+    "text": "On this day in 2001, the Bay View Historical Society dedicated Dover Street School as a neighborhood landmark, honoring a building that has served Bay View since 1890.",
+    "body": "On Dec. 5, 2001, the Bay View Historical Society dedicated Dover Street School, 619 E. Dover St., as one of its neighborhood landmarks. It was the 11th landmark the society had named since it began the program in 1983.\n\nThe school was built in 1889 and 1890, and the year 1889 is still set into its brick front. Plans came from the office of E. Townsend Mix, one of Milwaukee's best-known architects, and the original building was a Queen Anne design with gables and dormers. For years it carried a plain district name, District 17 No. 1, before taking the Dover Street name in 1912. Additions followed in 1893 and 1909.\n\nIn June 1910 a fire destroyed the top floor and part of the second. Rather than restore the peaked roofline, the rebuilders filled in the third floor and gave the school the flat roof and boxy shape it has today.\n\nDover Street was more than a place for children. Starting in 1912 it was one of Milwaukee's first five social centers, opening its rooms on evenings and weekends for classes and recreation for adults as well as kids. For many years it was the only such center in Bay View. The idea, as Woodrow Wilson put it in 1911, was to make \"the schoolhouse the civic center of the community.\"\n\nMilwaukee Public Schools used the building as a school until 2011. In 2016 it was added to the State and National Registers of Historic Places. Today the old schoolhouse is home to Bay View Montessori School.",
+    "now": {
+     "name": "Bay View Montessori School",
+     "url": "/directory.html"
+    },
+    "source_name": "Bay View Historical Society, Landmark Dedications",
+    "source_url": "https://bayviewhistoricalsociety.org/landmark-dedications",
+    "links": [
+     {
+      "label": "Bay View Historical Society: Landmark dedications",
+      "url": "https://bayviewhistoricalsociety.org/landmark-dedications"
+     },
+     {
+      "label": "Wisconsin Historical Society: Dover Street School and Social Center (National Register)",
+      "url": "https://wisconsinhistory.org/Records/NationalRegister/NR2502"
+     },
+     {
+      "label": "OnMilwaukee: The disappeared Dover Street School",
+      "url": "https://onmilwaukee.com/articles/doverstdisappeared"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-dover-street-school.jpg",
+     "alt": "The three-story red brick Dover Street School with 1889 above its arched entrance, behind bare trees (current photo)",
+     "credit": "Freekee / Wikimedia Commons (CC BY-SA 4.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Dover_Street_School_front_1-Apr-17.jpg"
+    },
+    "gallery": []
+   },
+   "used": "2026-12-05"
   }
  ]
 }
