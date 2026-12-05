@@ -4,6 +4,8 @@ Fails (exit 1) on: missing CNAME or a wrong domain in it, broken internal links 
 an unreadable feed.xml/sitemap.xml/events.ics, and (from the Nov. 29, 2026 issue on) a story or Buzz item whose photo is a
 news outlet's (Ben, Nov. 28: never re-host news outlets' photos). Warns on photos over 600 KB and on Buzz photos taken from
 neighbors' Facebook posts (allowed only when the photo itself is the story).
+From the Dec. 6, 2026 issue on, also fails when the newest issue has fewer than 4 news items (held items don't count)
+and no "short_reason" (Ben, Dec. 5).
 Usage: python3 scripts/site_check.py [docs]
 """
 import json
@@ -89,6 +91,20 @@ if _issues:
             _t = (_it.get("title") or "") if isinstance(_it, dict) else ""
             if len(_t) > 80 and not _it.get("hold"):
                 warnings.append(f"{_issues[-1].stem} {_sec} headline is {len(_t)} characters (over 80; aim for 70 or less): {_t}")
+
+    # Dec. 5, 2026 (Ben): at least 4 Bay View news items a day (the spotlight counts; held items don't). The daily run
+    # fills a short day with From the records, On the agenda, By the numbers or (Fridays) New on KK before the push.
+    # If nothing checks out, it sets "short_reason" in the day file (why, and what was tried); then this is only a warning.
+    if _issues[-1].stem >= "2026-12-06":
+        _n = sum(1 for _items in (_d.get("sections") or {}).values() for _it in (_items or [])
+                 if isinstance(_it, dict) and not _it.get("hold"))
+        if _n < 4:
+            _msg = f"{_issues[-1].stem} has {_n} news items (minimum 4)"
+            if (_d.get("short_reason") or "").strip():
+                warnings.append(f"{_msg}; short_reason: {_d['short_reason'].strip()}")
+            else:
+                errors.append(f"{_msg}: add a From the records, On the agenda, By the numbers or (Fridays) New on KK item, "
+                              "or, if nothing checks out, set \"short_reason\" in the day file")
 
 print(f"Checked {len(pages)} pages.")
 for w in warnings:

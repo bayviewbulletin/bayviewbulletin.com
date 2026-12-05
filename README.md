@@ -72,6 +72,26 @@ Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scrip
 - **`--warm-ink`** (#B04718 light, #F29A55 dark) for orange text on cream tints.
 - **Contact email:** `CONTACT_EMAIL = "editor@bayviewbulletin.com"` (live Dec. 3; a Squarespace forward to Ben's Gmail) shows on About, Privacy and in the footer.
 
+## DEC. 5, 2026: THE RUN IS SPLIT IN THREE (Ben approved)
+Morning runs kept cutting the Instagram sweep "by time" and skipping the thin-day fills and upkeep, so the work is split:
+- **Overnight gather** (scheduled task "Bay View Bulletin: overnight gather", about 2:47 a.m., on Ben's computer with Claude in Chrome): the signed-out Instagram rotation, `site_events.py`, `records.py`, Legistar and agenda checks, the officials' pages, and the calendars. It writes `content/overnight/<date>.json` (the date of the edition it feeds) and pushes by 4:20 a.m.
+- **Morning run** (4:30 a.m., unchanged task): reads that file first, then only the overnight news, the Facebook Pages feed, Bay View Town Hall, X, Reddit via Google and the tip sheet; writes, publishes, posts.
+- **Weekly upkeep** (scheduled task "Bay View Bulletin: weekly upkeep", Mondays about 12:37 p.m.): directory upkeep, real estate (M3 lead list, agents' pages, DOR, commercial brokers) and the monthly license-map check.
+
+`content/overnight/<date>.json` (this repo is public, so it holds only public, verifiable business, organizer and agency information: no private individuals' names, no Facebook content, no rumors or unconfirmed claims about anyone):
+```
+{"date": "YYYY-MM-DD", "finished_at": "3:58 a.m.",
+ "instagram": {"opened": 80, "of": 80, "stopped_after": null, "warning": null},
+ "events": [ <event objects in the day-file format, flyer already saved with fetch_image.py> ],
+ "leads": [ {"kind": "opening|closing|menu|news|records|agenda|numbers|spotlight", "name": "...", "summary": "own words, facts only",
+             "url": "source page or post", "date": "post/publish date", "image": "/photos/... or null", "verified": true|false} ],
+ "fills": [ <ready-to-use From the records / On the agenda / By the numbers drafts, in the day-file item format> ],
+ "skipped": ["what wasn't done and why"]}
+```
+The morning run treats leads as leads: it re-checks anything unverified, applies the no-repeats rule, and still verifies publish dates. Files older than 14 days are pruned by the monthly cleanup.
+
+**Four items a day (hard check):** from the Dec. 6 issue on, `site_check.py` fails when the newest issue has fewer than 4 non-held news items in `sections` (the spotlight counts) unless the day file has `"short_reason"` (why, and which fills were tried); then it only warns.
+
 ## PAGE COVER THROUGH THE API (Dec. 3, 2026)
 `scripts/fb_cover.py` sets the Page cover to https://bayviewbulletin.com/social/fb-cover.png (from `scripts/make_social.py`): an unpublished photo upload, then `cover` with `no_feed_story`. Run it only by hand: the "Facebook posts (Pages API)" workflow with "set_cover" checked. Needs `pages_manage_metadata` on the Page token.
 
