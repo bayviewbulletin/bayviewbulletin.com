@@ -86,7 +86,8 @@ Morning runs kept cutting the Instagram sweep "by time" and skipping the thin-da
  "leads": [ {"kind": "opening|closing|menu|news|records|agenda|numbers|spotlight", "name": "...", "summary": "own words, facts only",
              "url": "source page or post", "date": "post/publish date", "image": "/photos/... or null", "verified": true|false} ],
  "fills": [ <ready-to-use From the records / On the agenda / By the numbers drafts, in the day-file item format> ],
- "skipped": ["what wasn't done and why"]}
+ "skipped": ["what wasn't done and why"],
+ "alerts": ["account-safety warnings or anything Ben must act on; the morning run puts these at the top of its finish message"]}
 ```
 The morning run treats leads as leads: it re-checks anything unverified, applies the no-repeats rule, and still verifies publish dates. Files older than 14 days are pruned by the monthly cleanup.
 
