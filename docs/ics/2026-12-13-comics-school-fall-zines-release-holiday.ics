@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-13-comics-school-fall-zines-release-holiday@bayviewbulletin.com
-DTSTAMP:20261205T111416Z
+DTSTAMP:20261205T111600Z
 DTSTART;TZID=America/Chicago:20261213T140000
 DTEND;TZID=America/Chicago:20261213T160000
 SUMMARY:Comics School Fall Zines Release + Holiday Party
