@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-06",
+ "finished_at": "3:28 a.m.",
+ "instagram": {
+  "opened": 80,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out (login page with saved profiles, untouched). All 80 opened, no login walls or warnings. One profile private (@bayviewquickmart). Busiest last 7 days: Cactus Club, Catrina Cafe, While You Were Out Pet Sitting (12 each in the grid), Healium Hot Yoga, BC Modern (11), Delaware House, Wiggle Room, Ladies of the Loon (10). Signed out, captions aren't visible, so flyer details came from the businesses' websites. 33 of 165 accounts are weekly or skipped tiers."
+ },
+ "events": [
+  {
+   "day": "Today, Sun. Dec. 6",
+   "when": "6 pm",
+   "title": "Monthly pinball tournament",
+   "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
+   "link": "https://www.blackbirdbayview.com/pinball",
+   "kind": "Social",
+   "desc": "Blackbird's first-Sunday pinball tournament on its five rotating machines; the bar says all are welcome."
+  },
+  {
+   "day": "Mon. Dec. 7",
+   "when": "1-3 pm",
+   "title": "Crafting Connections: festive cardmaking",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17594027",
+   "kind": "Community",
+   "desc": "The library's monthly craft afternoon for older adults, making holiday cards this time; registration is listed. Free."
+  },
+  {
+   "day": "Tue. Dec. 8",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16955860",
+   "kind": "Community",
+   "desc": "A guided, gentle stretching session focused on range of motion, balance and body awareness in the Llewellyn Community Room."
+  },
+  {
+   "day": "Wed. Dec. 9",
+   "when": "12-1 pm",
+   "title": "Tech-splanation",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16396375",
+   "kind": "Community",
+   "desc": "Bring questions about your phone, tablet or other device, or about using the library's digital services, to library staff."
+  },
+  {
+   "day": "Wed. Dec. 9",
+   "when": "6-9 pm",
+   "title": "Sparkling Wino Wednesday holiday wine tasting",
+   "where": "LuLu Cafe & Bar, 2265 S. Howell Ave.",
+   "link": "https://www.lulubayview.com/events",
+   "kind": "Food",
+   "desc": "Holiday wines from Left Bank with paired snacks; $30, waived with a $100 wine purchase. Reservations recommended."
+  },
+  {
+   "day": "Thu. Dec. 10",
+   "when": "3:30-5:30 pm",
+   "title": "Read, Play, Create",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16585176",
+   "kind": "Family",
+   "desc": "Drop-in time in the children's room for games, a craft and new book picks with the children's librarians. Free."
+  },
+  {
+   "day": "Fri. Dec. 11",
+   "when": "10:30-11:30 am",
+   "title": "Baby Story Time",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16972689",
+   "kind": "Family",
+   "desc": "A lapsit story time of simple stories, songs and gentle movement for babies up to 18 months and their grown-ups."
+  },
+  {
+   "day": "Sun. Dec. 13",
+   "when": "12-4 pm",
+   "title": "Cactus Winter Market",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/cactus-holiday-market/",
+   "kind": "Shopping",
+   "desc": "A holiday market of local artists and makers in the Cactus+ space. Free, all ages.",
+   "image": "/photos/ev-cactus-winter-market-1213.jpg"
+  },
+  {
+   "day": "Sun. Dec. 13",
+   "when": "7 pm",
+   "title": "Milwaukee Record Halftime Show: Resurrectionists + DJ Jolena",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Music",
+   "desc": "Milwaukee Record's free Sunday Halftime Show series, this week with Resurrectionists and DJ Jolena. Free, all ages."
+  },
+  {
+   "day": "Tue. Dec. 15",
+   "when": "All day",
+   "title": "Radish grand opening",
+   "where": "Radish, 2591 S. Delaware Ave.",
+   "link": "https://www.radishmke.com/events",
+   "kind": "Food",
+   "desc": "The new Bay View restaurant and shop on Delaware Avenue opens with a special holiday menu."
+  },
+  {
+   "day": "Tue. Dec. 15",
+   "when": "4-5:30 pm",
+   "title": "Teen Makers Art Cafe",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16615324",
+   "kind": "Family",
+   "desc": "A monthly art session for teens at the Bay View branch, with a new project each month. Free."
+  },
+  {
+   "day": "Tue. Dec. 15",
+   "when": "7 pm",
+   "title": "Ripley, Mystical Zenith + The Jesse Garwood Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/ripley-mystical-zenith-the-jesse-garwood-club/",
+   "kind": "Music",
+   "desc": "A three-band bill at Cactus Club; $12 in advance, $15 at the door. All ages.",
+   "image": "/photos/ev-cactus-ripley-1215.jpg"
+  },
+  {
+   "day": "Wed. Dec. 16",
+   "when": "6 pm",
+   "title": "Third-Wednesday pinball tournament",
+   "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
+   "link": "https://www.blackbirdbayview.com/pinball",
+   "kind": "Social",
+   "desc": "Blackbird's second monthly pinball tournament night, held every third Wednesday; all are welcome."
+  },
+  {
+   "day": "Wed. Dec. 16",
+   "when": "7 pm",
+   "title": "YOWK & Friends: 5pm to Nowhere, ANDREAS + HANS",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/yowk-friends-5pm-to-nowhere-andreas-hans/",
+   "kind": "Music",
+   "desc": "YOWK headlines with three friends' acts; $15 in advance, $20 at the door. All ages.",
+   "image": "/photos/ev-cactus-yowk-1216.jpg"
+  },
+  {
+   "day": "Fri. Dec. 18",
+   "when": "6:30 pm",
+   "title": "The Holiday Show: Lake Drive, Rematch + Hot Mess",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/the-holiday-show-lake-drive-rematch-hot-mess/",
+   "kind": "Music",
+   "desc": "The second annual holiday show with Lake Drive, Rematch and Hot Mess; doors 6:30, music 7. $15/$20, all ages.",
+   "image": "/photos/ev-cactus-holiday-show-1218.jpg"
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "12-2 pm",
+   "title": "Take One final showcase",
+   "where": "Avalon Atmospheric Theater, 2473 S. Kinnickinnic Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/take-one-final-showcase/",
+   "kind": "Community",
+   "desc": "A free screening of student films from Take One, Cactus Club's filmmaking class, at the Avalon. Everyone welcome.",
+   "image": "/photos/ev-take-one-showcase-1219.jpg"
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "1-3 pm",
+   "title": "Death Cafe",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16956152",
+   "kind": "Community",
+   "desc": "A participant-led conversation about death and dying over a warm drink, hosted by the Greater Milwaukee Death Doulas. Free."
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "1-5 pm",
+   "title": "Open Decks: Vinyl Edition",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/open-decks-series-vinyl-edition-12-2-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Music",
+   "desc": "An open vinyl DJ session for all skill levels, with help on the equipment and records to borrow. Free.",
+   "image": "/photos/ev-open-decks-vinyl-1219.jpg"
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "6 pm",
+   "title": "Wiggle Room Christmas with Tyler Band + Pool Boyz DJs",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/wiggle-room-christmas-w-tyler-band-and-pool-boyz-djs/",
+   "kind": "Music",
+   "desc": "The Wiggle Room's Christmas party with Tyler Band and the Pool Boyz DJs, running 6 pm to midnight."
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "11 am",
+   "title": "Milwaukee Record Halftime Show: The Dollar Generals + Tyler Maas",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Music",
+   "desc": "Milwaukee Record's free Sunday Halftime Show series, this week with The Dollar Generals and Tyler Maas. Free, all ages."
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "4-6 pm",
+   "title": "Emerging Poet Fellowship celebration and anthology launch",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/emerging-poet-fellow-celebration-presented-by-woodland-pattern/",
+   "kind": "Community",
+   "desc": "Woodland Pattern marks the end of a Milwaukee Emerging Poet Fellow's term with readings and a new anthology. Free.",
+   "image": "/photos/ev-woodland-pattern-poet-1220.jpg"
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "7 pm",
+   "title": "The Local Honeys",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/the-local-honeys/",
+   "kind": "Music",
+   "desc": "The Local Honeys play Cactus Club; $15 in advance, $20 at the door. All ages.",
+   "image": "/photos/ev-local-honeys-1220.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "opening",
+   "name": "Radish",
+   "summary": "Radish's own events page lists its grand opening for Tuesday, Dec. 15, with a special holiday menu, at 2591 S. Delaware Ave. Its Nov. 6 beer and wine licenses are in the city data. Opening date already ran Nov. 21 and 25; use as an event and a reminder only if something new is announced.",
+   "url": "https://www.radishmke.com/events",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Lion's Tooth",
+   "summary": "Holiday hours starting Thursday, Dec. 10: weekdays 11 am-8 pm (Dec. 10, 14-18, 21-23), open to 9 pm on Dec. 11 for Christmas on KK, Saturdays Dec. 12 and 19 10 am-8 pm, Sundays Dec. 13 and 20 10 am-6 pm, Dec. 24 9 am-5 pm and Dec. 25 9 am-noon. Fits Friday's New on KK.",
+   "url": "https://www.lionstoothmke.com/events.html",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "LuLu Cafe & Bar",
+   "summary": "LuLu's Christmas on KK plan (Fri. Dec. 11, 5-9 pm): a local artist selling stocking stuffers, specialty cocktails and a raffle for the Bay View Community Center; a free raffle ticket for non-perishable food and toiletry donations. Christmas on KK itself is already on Events.",
+   "url": "https://www.lulubayview.com/events",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "South Kinnickinnic Avenue state-let highway agreements (files 261118, 261119)",
+   "summary": "Both are now 'In Council-Adoption' after the Public Works Committee (ran Dec. 2 as On the agenda). The next full Common Council agenda isn't posted yet; a follow-up runs only when the Council votes.",
+   "url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75392&GUID=81D87AFD-DE43-4D8A-A1DB-5AD96CD2476D",
+   "date": "2026-11-24",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "This week's posted agendas",
+   "summary": "Checked Legistar for Dec. 6-20: Judiciary & Legislation (Dec. 7), Historic Preservation Commission (Dec. 7), Zoning, Neighborhoods & Development (Dec. 8; Llewellyn apartments and First and Becher Riverwalk, already on Events and covered Dec. 4), Arts Board (Dec. 8), Finance & Personnel (Dec. 9). No new Bay View or District 14 items. No Council, Licenses Committee or BOZA agenda for the period was posted yet.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "District 14 liquor licenses (last 30 days)",
+   "summary": "11 licenses took effect, all for businesses already in the directory (Wheel & Sprocket, The Bubbler, The Backyard, The House, Landmark Family Restaurant, At Random, Swan Song, Radish); El Malecon at 733 W. Oklahoma is west of I-43. No new names for the directory.",
+   "url": "https://data.milwaukee.gov/dataset/liquorlicenses",
+   "date": "2026-12-05",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "2569-2573 S. Kinnickinnic Ave.",
+   "summary": "Quitclaim deed recorded Oct. 20 to Bay View Building LLC with no transfer fee (a non-sale deed, not a sale). Not news on its own.",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-10-20",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "numbers",
+   "name": "District 14 tavern licenses",
+   "summary": "101 Class B tavern licenses in District 14, fourth of 15 districts (4th 252, 12th 141, 3rd 130); 132 licenses of all types at 121 addresses. Drafted as a By the numbers fill.",
+   "url": "https://data.milwaukee.gov/dataset/liquorlicenses",
+   "date": "2026-12-05",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Catrina Cafe",
+   "summary": "Posted 12 times on Instagram in the last week (breakfast plates, tacos, specials); not spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/catrinacafemke/",
+   "date": "2026-12-05",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "spotlight",
+   "name": "Delaware House",
+   "summary": "10 Instagram posts in the last week (dance classes, holiday events); not spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/delaware_house/",
+   "date": "2026-12-04",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "spotlight",
+   "name": "Ladies of the Loon",
+   "summary": "10 Instagram posts in the last week (winter knits and coats); not spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-05",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "spotlight",
+   "name": "Healium Hot Yoga Bay View",
+   "summary": "11 Instagram posts in the last week and a busy December workshop calendar on its site; not spotlighted in the last 75 days.",
+   "url": "https://healiumhotyoga.com/happenings",
+   "date": "2026-12-05",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Bay View Quick Mart (@bayviewquickmart)",
+   "summary": "The Instagram profile is private, so the signed-out rotation can't read it; consider dropping it from the rotation.",
+   "url": "https://www.instagram.com/bayviewquickmart/",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Club Garibaldi venue photo",
+   "summary": "The directory's photo for Club Garibaldi (/photos/hist-club-garibaldi-now.jpg) is credited to Urban Milwaukee, a news outlet, which the image rules don't allow. Replace it with the club's own photo at the weekly upkeep.",
+   "url": "https://urbanmilwaukee.com/2015/03/25/bar-exam-club-garibaldis-very-italian-roots/",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "The White House (whitehousebayview.com)",
+   "summary": "The directory's website for The White House now redirects to an unrelated overseas gambling site. Remove the website link from its directory entry and check whether the bar is still open.",
+   "url": "https://whitehousebayview.com",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Voyager (voyagermke.com)",
+   "summary": "The website shows a Wix 'This domain isn't connected to a site' page. Check whether Voyager is still open and fix or drop the link.",
+   "url": "https://www.voyagermke.com/",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "The Vine Humboldt and South Shore Terrace",
+   "summary": "Both websites now redirect to Milwaukee County Parks pages that say each beer garden is closed for the 2026 season (seasonal). The Vine is open May-September and South Shore Terrace April-November.",
+   "url": "https://county.milwaukee.gov/EN/Parks/Explore/Beer-Gardens/South-Shore-Terrace",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "The Vanguard",
+   "summary": "Its website loads fine in Chrome (the workspace was refused); hours are 11 am-1 am Sunday-Thursday and 11 am-2 am Friday-Saturday at 2659 S. Kinnickinnic Ave.",
+   "url": "https://vanguardbar.com/",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "Four-unit Bay View building from 1880 sells for about $300,000",
+   "dek": "City property records show the four-unit building on S. Allis Street changed hands in October",
+   "body": "A two-story, four-unit building at 2232 S. Allis St., a block north of Lincoln Avenue, sold in October, according to the city's Master Property File. The warranty deed was recorded Oct. 8, and the state transfer fee of $900 works out to a sale price of about $300,000.\n\nThe city assesses the property at $453,000. Records list the building as built in 1880, with about 2,740 square feet on a 5,720-square-foot lot.\n\nSales show up in the city's property file a few weeks after they close, and the price here is an estimate from the transfer fee, not a reported figure. The buyer is a private owner.",
+   "tag": "From the records",
+   "source_name": "City of Milwaukee Master Property File (MPROP)",
+   "source_url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-12-05",
+   "image": {
+    "src": "/photos/rec-2232-s-allis-map.jpg",
+    "alt": "Map of S. Allis Street between Bay and Lincoln avenues with a pin at 2232 S. Allis",
+    "credit": "Map data: OpenStreetMap contributors",
+    "credit_url": "https://www.openstreetmap.org/copyright"
+   },
+   "for_section": "realestate"
+  },
+  {
+   "title": "By the numbers: 101 tavern licenses in Bay View's aldermanic district",
+   "dek": "District 14 ranks fourth of the city's 15 districts for Class B tavern licenses",
+   "body": "The city's liquor license data lists 101 Class B tavern licenses in the 14th Aldermanic District, which covers most of Bay View. Only three districts have more: the 4th, which takes in downtown (252), the 12th (141) and the 3rd (130).\n\nCounting every license type, District 14 has 132 liquor licenses at 121 addresses, including 12 Class A liquor licenses for stores and 8 Class C wine licenses for restaurants.\n\nThe figures come from the city's open data portal, which updates the liquor license list daily; this count is as of Dec. 5, 2026.",
+   "tag": "By the numbers",
+   "source_name": "City of Milwaukee open data: Liquor Licenses",
+   "source_url": "https://data.milwaukee.gov/dataset/liquorlicenses",
+   "date": "2026-12-05",
+   "image": {
+    "src": "/photos/venues/milwaukee-january-2025-04-cactus-club.jpg",
+    "alt": "Cactus Club's corner building on S. Wentworth Avenue (stock photo)",
+    "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_04_(Cactus_Club).jpg"
+   },
+   "for_section": "development"
+  }
+ ],
+ "skipped": [
+  "Instagram post downloads: a looped batch of fetch_image.py calls was refused by the session's safety check (correctly: one at a time only), and the next single Instagram download got HTTP 429 from Instagram's media endpoint, so no more Instagram images were fetched tonight. Flyer details came from the businesses' own websites instead.",
+  "Officials: Rep. Gwen Moore's news page didn't load in Chrome and the MPS Board page showed no content; not checked. The other seven primary and citywide pages showed nothing new.",
+  "Healium Restore events (Candle Light Slow Flow Dec. 18, Community Meditation Dec. 20, Winter Solstice Sound Journey Dec. 20): the Restore studio's address isn't in the directory and the event pages don't give it, so they're left out. Flyers are saved at /photos/ev-healium-candle-flow-1218.jpg and /photos/ev-healium-meditation-1220.jpg if the morning run confirms the address.",
+  "Sugar Maple's Dec. 19 'Mink Ranch Presents' and Dec. 20 Frogwater listings have no description on its site, so they're left out rather than guessed.",
+  "Ex Fabula StorySlam (Dec. 18): the venue isn't on its tickets page; not added.",
+  "Happy Dough Lucky Trivia-rcade (Thursdays): the only source is a Facebook post, which the overnight file can't use.",
+  "BVNA and Bay View Gallery Night calendars weren't opened; OutMKE's Bay View page, Cactus Club, the library, BVHS and the site_events.py venue pages were. BVHS lists nothing public in December.",
+  "records.py: the building-permits table is still empty on the city portal (expected). Liquor and MPROP tables were current (updated Dec. 5).",
+  "site_events.py: 15 sites failed from the workspace. In Chrome I checked Vanguard (fine), The Vine Humboldt and South Shore Terrace (redirect to County Parks; seasonal), Voyager (domain not connected) and The White House (redirects to a gambling site). Not rechecked: Amara Studios, Badger Tire, Bay Street Tattoo, China King, Collector's Edge, Serpentine Salvage and the MPS school sites.",
+  "Eventbrite's Bay View page showed only promoted out-of-town listings; Bandsintown wasn't opened (Cactus Club's own calendar was read in full)."
+ ],
+ "alerts": [
+  "The White House's website in the directory (whitehousebayview.com) now redirects to an unrelated gambling site. Remove that link from content/directory.json before the site links readers to it.",
+  "Instagram's image endpoint returned HTTP 429 (Too Many Requests) to fetch_image.py from the workspace at about 3:24 a.m. after one post download; the browser sweep itself (80 profiles, signed out) saw no warnings. The morning run should avoid Instagram downloads today unless needed for the lead story.",
+  "Club Garibaldi's directory venue photo is credited to Urban Milwaukee (a news outlet); it shouldn't be used until replaced."
+ ]
+}
