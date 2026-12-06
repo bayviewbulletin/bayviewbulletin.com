@@ -56,6 +56,38 @@
    "source_name": "Bay View Historical Society landmark dedications; Wisconsin Historical Society",
    "source_url": "https://bayviewhistoricalsociety.org/landmark-dedications",
    "added": "2026-11-29"
+  },
+  {
+   "address": "441 E. Lincoln Ave.",
+   "now": "Sugar Maple",
+   "then": "Built 1918 by Dr. C. W. Graham as a post office (Postal Station D until 1930); Bay View State Bank by 1939 into the late 1970s; Louis Allis Co. Credit Union (1978/79); Sikh temple 1999-2007; Sugar Maple since April 2008 (free sources)",
+   "source_name": "Urban Milwaukee, Oct. 25, 2019; City of Milwaukee Bay View survey Vol. I",
+   "source_url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/",
+   "added": "2026-12-06"
+  },
+  {
+   "address": "338 E. Bay St.",
+   "now": "Calogero's | Wine & Cocktails",
+   "then": "Miller tied house about 1905; Tominsek's (Prohibition-era soft drink parlor, then Tominsek's Bar/Tap from the 1940s); Pat's Place 1968; Scotsman Lounge 1976; Tequila's; Bay Street Pub until 2024 (free sources)",
+   "source_name": "Urban Milwaukee, July 24, 2015",
+   "source_url": "https://urbanmilwaukee.com/2015/07/24/bar-exam-bay-street-pub-may-underwhelm-you/",
+   "added": "2026-12-06"
+  },
+  {
+   "address": "2931 S. Kinnickinnic Ave.",
+   "now": "Grace Presbyterian Church",
+   "then": "Same congregation since the 1916 church (cornerstone Nov. 4, 1916; Leenhouts & Guthrie); north addition 1962-63 (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. I",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "added": "2026-12-06"
+  },
+  {
+   "address": "2555 S. Bay St.",
+   "now": "Beulah Brinton Community Center",
+   "then": "Abbot Tract, bought by the city Dec. 13, 1927 for a harbor rail yard that was never built; WWII Quonset-hut housing; Bay-Potter playfield (1977); center built 1980 (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. II",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+   "added": "2026-12-06"
   }
  ],
  "then_and_now_fields": {
@@ -123,6 +155,70 @@
    "source_name": "Urban Milwaukee, July 28, 2017",
    "source_url": "https://urbanmilwaukee.com/2017/07/28/bar-exam-romans-pub-was-old-speakeasy/",
    "added": "2026-11-29"
+  },
+  {
+   "date": "12-09",
+   "year": "1962",
+   "what": "Grace Presbyterian breaks ground on its north addition at KK and Trowbridge (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. I",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "12-13",
+   "year": "1927",
+   "what": "City buys the 8-acre Abbot Tract on Bay St. for a harbor rail yard; later the Bay-Potter playfield and Beulah Brinton center (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. II",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "12-21",
+   "year": "1872",
+   "what": "Bethany Presbyterian Society, Bay View's first Presbyterian congregation and forerunner of Grace Presbyterian, adopts its constitution (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. I",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "12-30",
+   "year": "1962",
+   "what": "Motor buses replace trolley buses on the Kinnickinnic Ave. route (streetcars had ended Nov. 15, 1953) (free sources; one railfan source, verify)",
+   "source_name": "Chicago Railfan, Milwaukee route table",
+   "source_url": "https://chicagorailfan.com/bcmkerte.html",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "01-08",
+   "year": "1886",
+   "what": "Grace Presbyterian Society organized in Bay View (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. I",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "02-16",
+   "year": "1906",
+   "what": "Permit issued for the Miller tied house at 182 E. Lincoln Ave., now Baby Boomers (free sources)",
+   "source_name": "Urban Milwaukee, Nov. 2, 2017",
+   "source_url": "https://urbanmilwaukee.com/2017/11/02/bar-exam-baby-boomers-is-classic-bay-view/",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "02-26",
+   "year": "1927",
+   "what": "Milwaukee Breakwater Light placed in commission, per Lighthouse Friends (other sources say first lit in 1926) (free sources)",
+   "source_name": "Lighthouse Friends",
+   "source_url": "https://www.lighthousefriends.com/light.asp?ID=243",
+   "added": "2026-12-06"
+  },
+  {
+   "date": "03-03",
+   "year": "1926",
+   "what": "Lake Theatre (later the Bay; now Mark Gubin's studio), 2893 S. Delaware Ave., formally opens (free sources)",
+   "source_name": "City of Milwaukee Bay View survey Vol. II; Cinema Treasures",
+   "source_url": "https://www.cinematreasures.org/theaters/7978",
+   "added": "2026-12-06"
   }
  ],
  "anniversaries_fields": {

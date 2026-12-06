@@ -6,7 +6,249 @@
   "notes": "anything the daily run should check before publishing (e.g. 'sources disagree on the year')",
   "banked": "YYYY-MM-DD the session banked it"
  },
- "dated": [],
+ "dated": [
+  {
+   "run_on": "2026-12-07",
+   "history": {
+    "year": 1905,
+    "date": "1905-12-05",
+    "match": "this week",
+    "topic": "business",
+    "title": "The Comique: Bay View's first nickelodeon",
+    "text": "This week in 1905, by its owner's later account, a 200-seat storefront movie house called the Comique opened on Kinnickinnic Avenue, with a muslin sheet for a screen.",
+    "body": "Long before the Avalon, Bay View's moviegoing started in a storefront at 2244-2246 S. Kinnickinnic Ave. John R. Freuler, a Monroe-born real estate man living in Milwaukee, later recalled opening a nickel theater there, the Comique, on Dec. 5, 1905. City building records put the storefront's conversion to a theater in March 1907, so the exact start date is uncertain.\n\nIt was a bare-bones show. About 200 seats faced a screen of white muslin tacked to the wall. The room had no fire exits and poor ventilation, and according to Freuler's later recollection, the projectionist kept the air bearable by spraying perfume.\n\nFreuler didn't stay a small-time exhibitor. He sold the theater and opened a film exchange, then in 1910 co-founded the American Film Manufacturing Co. In 1912 he helped organize Mutual Film Corp., the company that later signed Charlie Chaplin. A Bay View storefront was an early stop on a national career in movies.\n\nThe Comique's building, a brick commercial block from the early 1900s, went on to other uses. English Woolen Mills sold suits there from 1917 into the early 1920s, dry goods stores followed around 1930, and from 1934 it was a liquor store for many years. The building still stands on Kinnickinnic Avenue near Lincoln Avenue, one of the earliest stops on Bay View's long history of neighborhood movie houses.",
+    "now": null,
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Cinema Treasures: Comique Theatre",
+      "url": "https://cinematreasures.org/theaters/14664"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2244-2246 S. Kinnickinnic Ave.",
+      "url": "https://wisconsinhistory.org/Records/Property/HI107343"
+     },
+     {
+      "label": "Wikipedia: John R. Freuler",
+      "url": "https://en.wikipedia.org/wiki/John_R._Freuler"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources (MPL archive not reached; Ben didn't sign in on Dec. 6). Opening date is uncertain: Freuler later recalled Dec. 5, 1905, but city building records date the storefront's conversion to a theater to March 1907. The body says so. Build year is 1903 in the WHS record and about 1900 on Urban Milwaukee, so the body says 'early 1900s'. Wikipedia confirms Freuler's film career but doesn't name the Comique; the Bay View link rests on the city survey and Cinema Treasures. No 'now' link: Pink Agave (in the directory) is at 2242, a separate storefront in the same building, and the city suspended it in Jan. 2026. NO IMAGE YET: Wikimedia was rate-limiting this session; WHS survey photos need permission. Find a free current photo of 2244 S. KK (label it current photo) before it runs, or swap in a spare.",
+   "banked": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-08",
+   "history": {
+    "year": 1918,
+    "date": "1918-08-19",
+    "match": "any date",
+    "topic": "business",
+    "title": "Post office, bank, temple, taproom: the many lives of 441 E. Lincoln",
+    "text": "In 1918 a Bay View doctor built a brick post office on Lincoln Avenue. It has since been a bank, a credit union, a Sikh temple and, since 2008, the Sugar Maple.",
+    "body": "The building at 441 E. Lincoln Ave. has changed jobs more often than most. It began in August 1918, when Dr. C. W. Graham, a physician with an office on Kinnickinnic Avenue and president of a local building and loan association, took out a $12,000 permit for a brick \"post office building.\" Architect R. E. Oberst designed it, and it was finished that November. Bay View's Postal Station D used it until 1930.\n\nThe building's next long tenant was a bank. By 1939 Bay View State Bank was operating there, in a building owned by St. Francis State Bank. The bank added a rear addition in 1952 and, in 1966, cut drive-through windows into the side. It moved out in the late 1970s, when the Louis Allis Co. Credit Union bought the building for about $55,000.\n\nIn 1999 Milwaukee's young Sikh congregation won zoning approval to use the former bank as a temple. The congregation grew to about 500 members, and in 2007 it moved to its new temple in Oak Creek.\n\nThat same year the building sold again, and in April 2008 it reopened as the Sugar Maple, a taproom known for dozens of rotating taps, art on the walls, and no TVs or kitchen. One relic of the bank years stayed: the restrooms are in the old vault, behind walls of concrete about 16 inches thick.",
+    "now": {
+     "name": "Sugar Maple",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Oct. 25, 2019 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2019): Sugar Maple was once a bank",
+      "url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/"
+     },
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources. No December date, so match is 'any date'. The credit union's purchase year is 1978 per Urban Milwaukee and 1979 per the city survey; the body says late 1970s. The body leaves out the temple founder's name and the 2012 Oak Creek shooting on purpose. Sugar Maple was a spotlight on the site (spotlights.json); this is the building's history, not a repeat subject, but don't run it the same week as a Sugar Maple news item. NO IMAGE YET: no free photo found (Wikimedia rate-limited). Find a free current photo of 441 E. Lincoln (label it current photo) before it runs.",
+   "banked": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-09",
+   "history": {
+    "year": 1962,
+    "date": "1962-12-09",
+    "match": "this day",
+    "topic": "place",
+    "title": "Grace Presbyterian: from a Scottish mission to Kinnickinnic Avenue",
+    "text": "On this day in 1962, Grace Presbyterian broke ground on an addition to its 1916 church on Kinnickinnic Avenue, the latest chapter for a congregation that grew out of an 1872 Bay View mission.",
+    "body": "On Dec. 9, 1962, members of Grace Presbyterian Church broke ground for a one-story addition on the north side of their red-brick church at Kinnickinnic Avenue and Trowbridge Street. Designed by Grassold & Johnson, it was finished in July 1963. By then the congregation already had nearly a century of history in Bay View.\n\nIt began in November 1872, when 13 Scottish members of Milwaukee's Immanuel Presbyterian Church asked the Presbytery of Milwaukee for a mission in the young mill town. A month later, 22 charter members adopted a constitution as the Bethany Presbyterian Society, and in 1873 they built a church on Winchester Street. That first society didn't last; by 1878 it had failed.\n\nThe idea came back in the 1880s. Members of Immanuel again petitioned for a Bay View congregation, and on Jan. 8, 1886, it was organized as the Grace Presbyterian Society.\n\nBy 1910, the area around the Winchester Street church was filling with industry, and the congregation decided to move. The cornerstone of the new church went down on Nov. 4, 1916. Architects Leenhouts & Guthrie designed a flat-roofed, Neo-classical building in red brick, with an estimated cost of $12,000. That building, with its 1960s addition, still stands at 2931 S. Kinnickinnic Ave.",
+    "now": {
+     "name": "Grace Presbyterian Church",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources. The church history rests on one source, the city's Bay View survey (Vol. I, part 2). The survey prints the 1884 petition date as 'Tuesday, December 28, 1884', which was a Sunday, so the body skips that date. The 1872 constitution was for the earlier Bethany Presbyterian Society. Grace Presbyterian is still in our directory at 2931 S. Kinnickinnic Ave., but we found no current church website; confirm it's active before saying so (the body doesn't). Calling the church at the directory number would also be a chance to ask for a historic photo. NO IMAGE YET: find a free current photo of the 1916 church (label it current photo) before it runs.",
+   "banked": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-10",
+   "history": {
+    "year": 1980,
+    "date": "1980-12",
+    "match": "this month",
+    "topic": "business",
+    "title": "The Gallery Cinema: one man's homemade classic-movie house",
+    "text": "In December 1980, by the city's account, Henry Landa finished building his own small movie house at Delaware and Rusk, where Dracula and Hitchcock drew the crowds through the 1980s.",
+    "body": "Most movie theaters are built by contractors. The Gallery Cinema, at the corner of Delaware Avenue and Rusk Avenue in Bay View, was built mostly by its owner. Henry C. Landa, who taught industrial management and engineering at Gateway Technical Institute, started the project in 1973 and worked on it for years. The city's Bay View historic survey says it was completed in December 1980.\n\nLanda gave it a grand formal name, the Gallery of the Audio Visual and Graphic Arts and Sciences, but it was a small house with about 120 seats. He was owner, manager and emcee. The projectors were secondhand, salvaged from the closed Granada Theater on Mitchell Street, and ran both 16mm and 35mm prints.\n\nThe Gallery specialized in classics, and horror drew best. The original Dracula set the house box-office record, and Frankenstein, King Kong, The Wolf Man and the Invisible Man films were steady draws, along with Alfred Hitchcock. Concessions came later, after some customers said they wouldn't come to a movie without snacks.\n\nThe little cinema closed in the spring of 1990. It shared its block with an older neighbor: the Lake Theatre, later the Bay, which had shown movies on Delaware Avenue from 1926 until the 1950s. For a while, this quiet corner of Bay View was home to two movie houses.",
+    "now": null,
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II; Cinema Treasures",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Cinema Treasures: Gallery Cinema",
+      "url": "https://www.cinematreasures.org/theaters/42130"
+     },
+     {
+      "label": "Cinema Treasures: Gallery Cinema comments (1984 Kenosha News excerpt)",
+      "url": "https://www.cinematreasures.org/theaters/42130/comments"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-bay-theatre-delaware.jpg",
+     "alt": "The cream-brick former Lake/Bay Theatre on Delaware Avenue, the Gallery Cinema's old neighbor, in January 2025 (current photo)",
+     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0), 2025 (current photo)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_10_(Bay_Theatre--Mark_Gubin%27s_studio).jpg"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Dates disagree: the city survey says the cinema was completed in December 1980 (used for 'this month'); Cinema Treasures lists 1975 as its opening, and a 1984 Kenosha News article it quotes says Landa started building in 1973 and took about eight years. The body says screenings ran through the 1980s and attributes the 1980 date to the city. Address disagrees too: the survey says 2901 S. Delaware Ave.; Cinema Treasures says 2138 E. Rusk Ave. Both are at Delaware and Rusk, so the body says 'the corner of Delaware Avenue and Rusk Avenue'. Seat count: 123 (Cinema Treasures); one commenter said 60, so the body says 'about 120'. What's on the lot now is unconfirmed, so no 'now' link. IMAGE: no photo of the Gallery itself was found, so the image is a 2025 current photo of the Lake/Bay Theatre next door (2893 S. Delaware), which the last paragraph mentions; the alt and credit say so. The Bay Theatre itself is a good future history item.",
+   "banked": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-11",
+   "history": {
+    "year": 1926,
+    "date": "1926",
+    "match": "any date",
+    "topic": "place",
+    "title": "The Milwaukee Breakwater Light, guarding the harbor since the 1920s",
+    "text": "Since the 1920s, a square steel lighthouse on a concrete pier has marked the entrance to Milwaukee's harbor, just north of Bay View's shoreline.",
+    "body": "Look out from the Hoan Bridge or the Bay View lakefront and you can spot it: a boxy white lighthouse sitting on the water at the end of the harbor breakwater. The Milwaukee Breakwater Light has marked the main entrance to the harbor for about a century.\n\nThe breakwater itself took decades. Work began in the early 1880s, and for years the harbor's outer edge was marked by temporary lights and, from 1902, a post light at its south end. After the breakwater's northern extension was finished in 1925, crews built a permanent station. Three concrete caissons were sunk onto stone fill and clay and topped with a 54-by-60-foot concrete pier rising 20 feet above the lake.\n\nOn top went a two-story steel-framed keepers' building with a square tower and an iron lantern, about 53 feet tall, in a stripped-down Art Deco style. Built in 1926 and placed in service in early 1927, the station cost about $150,000. Its light could be seen about 14 nautical miles out, and keepers lived in the building, with a boat room, kitchen and living space below and bedrooms upstairs.\n\nThe Coast Guard automated the light in 1966, and its lens went to the Wisconsin Maritime Museum in Manitowoc in 1994. The lighthouse was added to the National Register of Historic Places in 2011 and transferred to a nonprofit in 2013 under the federal lighthouse preservation program, but restoration has moved slowly. It is closed to the public and reachable only by boat.",
+    "now": null,
+    "source_name": "Lighthouse Friends, \"Milwaukee Breakwater, WI\"",
+    "source_url": "https://www.lighthousefriends.com/light.asp?ID=243",
+    "links": [
+     {
+      "label": "Lighthouse Friends: Milwaukee Breakwater",
+      "url": "https://www.lighthousefriends.com/light.asp?ID=243"
+     },
+     {
+      "label": "U.S. Coast Guard History: Milwaukee Breakwater Light",
+      "url": "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1962509/milwaukee-breakwater-light/"
+     },
+     {
+      "label": "Wikipedia: Milwaukee Breakwater Light",
+      "url": "https://en.wikipedia.org/wiki/Milwaukee_Breakwater_Light"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-milwaukee-breakwater-light.jpg",
+     "alt": "The square, white Milwaukee Breakwater Light on its concrete pier at the end of the harbor breakwater, June 2022 (current photo)",
+     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0), 2022 (current photo)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_15_(Milwaukee_Breakwater_Light).jpg"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. No December date, so match is 'any date'. Sources disagree on when it was first lit: Wikipedia and the Coast Guard say 1926; Lighthouse Friends says it was placed in commission Feb. 26, 1927. The body says it went into service in early 1927 after being built in 1926. Breakwater construction started in 1881 (USCG) or 1882 (Lighthouse Friends); the body says the early 1880s. Current ownership is murky (Wikipedia contradicts itself), so the body says only that it was transferred to a nonprofit in 2013 and restoration has lagged. Image: cropped from Michael Barera's 2022 Commons photo (CC BY-SA 4.0), saved in static/photos. A public-domain USCG photo exists but is only 445 px wide: https://commons.wikimedia.org/wiki/File:USCGmilwaukeebkwtr.JPG",
+   "banked": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-12",
+   "history": {
+    "year": 1924,
+    "date": "1924",
+    "match": "any date",
+    "topic": "business",
+    "title": "Tominsek's: the Bay Street corner tavern with a Prohibition basement",
+    "text": "For well over a century, the corner of Bay and Hilbert streets has poured drinks, from a Miller tied house to Tominsek's Tap to the Scotsman Lounge, Bay Street Pub and now Calogero's.",
+    "body": "The little corner building at 338 E. Bay St., at Hilbert Street, has been a neighborhood tavern for most of its life. A photo from about 1905 shows it as a Miller Brewing tied house, one of the many saloons Milwaukee's brewers controlled. By 1909 it was a tavern run by William Zastrow, who paid $100 for new glass and a new doorway.\n\nThe name that stuck for decades was Tominsek. In 1924 Ignatz Tominsek put in a new block foundation and a full basement with booths, and during Prohibition that basement reportedly served as a speakeasy. City directories listed the place as a soft drink parlor in 1930. In 1935 it got the storefront it still has, and by the 1940s it was Tominsek's Bar, later Tominsek's Tap, with beer signs that went from Pabst to Blatz and Old Style.\n\nIn 1968 the family rented it out as Pat's Place. It became the Scotsman Lounge in 1976, survived an upstairs fire in 1988, and later ran as Tequila's Sports Bar and then the Bay Street Pub.\n\nBay Street Pub closed in 2024. The owners of Santino's Little Italy, next door, then gutted the space to the studs and remade it as Calogero's, a wine and cocktail lounge. After more than 120 years, the corner is still pouring.",
+    "now": {
+     "name": "Calogero's | Wine & Cocktails",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, July 24, 2015 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2015/07/24/bar-exam-bay-street-pub-may-underwhelm-you/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2015): Bay Street Pub may underwhelm you",
+      "url": "https://urbanmilwaukee.com/2015/07/24/bar-exam-bay-street-pub-may-underwhelm-you/"
+     },
+     {
+      "label": "Urban Milwaukee (2025): Italian cocktail lounge for Bay View",
+      "url": "https://urbanmilwaukee.com/2025/04/29/italian-cocktail-lounge-for-bay-view/"
+     },
+     {
+      "label": "Urban Milwaukee: 338-340 E. Bay St. building history",
+      "url": "https://urbanmilwaukee.com/building/338-340-e-bay-st/"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources. No December date, so match is 'any date'. The building is about 1900 (Urban Milwaukee building page) with a photo of it as a Miller tied house around 1905. The city survey ties the site to William C. Holtz's grocery and the 1885 Bay View post office; Horne's article doesn't mention that, so the body leaves it out. Bay Street Pub closed in 2024 (Urban Milwaukee, Dec. 20, 2024). Calogero's is in our directory at 338 E. Bay St.; confirm it's open before running (it was planned for summer 2025). Owners named only in public roles as tavern keepers/business owners. NO IMAGE YET: find a free current photo of the corner (label it current photo) before it runs.",
+   "banked": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-13",
+   "history": {
+    "year": 1927,
+    "date": "1927-12-13",
+    "match": "this day",
+    "topic": "place",
+    "title": "The rail yard that never was: how the city got the Bay-Potter land",
+    "text": "On this day in 1927, Milwaukee paid $157,000 for marshy land along Bay Street meant for a harbor rail yard. It became a playfield and, later, the Beulah Brinton Community Center.",
+    "body": "In the 1920s, Milwaukee was planning a modern harbor on Jones Island and the lakefront, with carferry docks and rail connections. Bay View's low ground west of Bay Street looked like a good place for the rail yards that would sort freight cars for the port.\n\nOn Dec. 13, 1927, the city bought the Abbot Tract, about 8 acres south and west of Bay Street, from Edwin H. Abbot Jr. for $157,000. A month earlier it had bought a smaller parcel from him to the north, bounded by Lincoln Avenue, Bay Street, Logan Avenue and Conway Street, for the same purpose.\n\nThe rail yards never came. The harbor plans slowed in the Depression, and the Abbot land turned out to be old marsh too soft to build on. The northern parcel, filled in over the old Deer Creek pond, became a ball field built with work-relief labor and later an Army Reserve training center. Part of the Abbot Tract was used for a southward extension of Bay Street in 1945, and Quonset huts stood there as housing during World War II.\n\nIn December 1977 the Common Council set aside $75,000 to develop the Bay and Potter playfield, with a ball diamond and basketball and tennis courts. In 1980 the city added a $1.3 million community center named for Beulah Brinton. More than 40 years later, the land meant for freight cars is still a busy neighborhood gathering place.",
+    "now": {
+     "name": "Beulah Brinton Community Center",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Port Milwaukee: History",
+      "url": "https://port.milwaukee.gov/Port-Mke/About-Port-Milwaukee/History"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources. Port Milwaukee's history page says the city bought the Abbot Tract in 'November 1927'; the city survey (Vol. II, part 2) explains Edwin H. Abbot Jr. sold the city two parcels that year: the 6.5-acre Logan Street playground parcel in November and the 8-acre Abbot Tract on Dec. 13, 1927, for $157,000. The body follows the survey. Beulah Brinton herself was the Nov. 19 history subject; this item is about the land and only mentions the center's name. When the wartime Quonset huts came down is unknown, so the body doesn't say. NO IMAGE YET: a current photo of the Bay-Potter playfield or the Beulah Brinton Community Center (label it current photo) would work.",
+   "banked": "2026-12-06"
+  }
+ ],
  "spares": [
   {
    "run_on": null,
