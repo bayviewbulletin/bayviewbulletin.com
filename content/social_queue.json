@@ -393,7 +393,9 @@
       "https://bayviewbulletin.com/fb/2026-12-06/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "error",
+    "error": "{\"error\":{\"message\":\"Cannot call API for app 1853317069125243 on behalf of user 10163590553871714\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A8igXGOJU0WRh5EfU9wjltj\"}}",
+    "done_at": "2026-12-06T14:39:15+00:00"
   },
   {
     "id": "2026-12-06-story-02",
@@ -403,6 +405,8 @@
       "https://bayviewbulletin.com/fb/2026-12-06/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "error",
+    "error": "{\"error\":{\"message\":\"Cannot call API for app 1853317069125243 on behalf of user 10163590553871714\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A4oLeSZtjr7Hg25e6o8I2eX\"}}",
+    "done_at": "2026-12-06T14:39:15+00:00"
   }
 ]
