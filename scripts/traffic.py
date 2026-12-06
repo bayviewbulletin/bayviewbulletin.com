@@ -11,6 +11,7 @@ import datetime as dt
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -23,8 +24,13 @@ def get(path, **params):
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {TOKEN}",
                                                "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        # Show GoatCounter's own message (never the token) so failures are diagnosable.
+        body = e.read().decode("utf-8", "replace")[:300]
+        sys.exit(f"GoatCounter {e.code} on {path}: {body}")
 
 
 def span(day):
