@@ -11,7 +11,7 @@ Bay View's morning paper: bayviewbulletin.com
 - `scripts/check_repeats.py`: flags stories, Buzz items and events that repeat earlier days (run before every publish)
 - `content/x_sources.json`: Ben's private X list and the daily X searches (Nov. 17)
 - `scripts/records.py`: public-records leads for Bay View (Legistar files, District 14 liquor licenses, property sales, building permits); run each morning, verify before publishing
-- `scripts/traffic.py`: yesterday's GoatCounter traffic (needs GOATCOUNTER_TOKEN; never commit the token)
+- `scripts/traffic_latest.sh`: yesterday's GoatCounter traffic for the daily run, from the "Traffic snapshot" workflow (`.github/workflows/traffic.yml`, ~2:41 a.m. CST). Dec. 6, 2026: the token is only the GOATCOUNTER_TOKEN repo secret; never put it in a prompt, file or commit
 - `review/`: items held for editor review (never published)
 
 Run `python3 build.py` after adding an issue, then commit and push.
@@ -25,7 +25,7 @@ Run `python3 build.py` after adding an issue, then commit and push.
   - `post_check.py`: post-publish check of the live site (see POST-PUBLISH CHECK).
   - `records.py`: public-records leads (Legistar, District 14 liquor licenses, MPROP sales, building permits).
   - `weather.py`: the NWS weather tile and alerts.
-  - `traffic.py`: yesterday's GoatCounter traffic (needs GOATCOUNTER_TOKEN).
+  - `traffic.py`: yesterday's GoatCounter traffic (needs GOATCOUNTER_TOKEN; run by `.github/workflows/traffic.yml` with the repo secret). The daily run reads the result with `bash scripts/traffic_latest.sh`.
   - `site_events.py`: reads every directory website for schema.org events and dated lines.
   - `fetch_image.py`: saves a photo from an Instagram post, a web page's og:image or a direct image URL to `static/photos/`.
   - `geocode_listings.py`: adds lat/lon to real estate listings (U.S. Census geocoder).

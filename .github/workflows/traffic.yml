@@ -1,0 +1,31 @@
+name: Traffic snapshot (GoatCounter, read only)
+# Ben, Dec. 6, 2026: the GoatCounter token lives only in the GOATCOUNTER_TOKEN repo secret,
+# not in any scheduled-task prompt. This workflow runs scripts/traffic.py before the 4:30 a.m.
+# daily run and keeps the report as a workflow artifact for 7 days (the repo is public, so the
+# numbers stay out of git). The daily run downloads it with `gh run download`.
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Day to report (YYYY-MM-DD); blank = yesterday, Central time"
+        required: false
+  schedule:
+    - cron: "41 8 * * *"   # 2:41 a.m. CST / 3:41 a.m. CDT, ahead of the daily run
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GoatCounter
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          DAY: ${{ inputs.day }}
+        run: python3 scripts/traffic.py $DAY > traffic.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: traffic
+          path: traffic.txt
+          retention-days: 7
