@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-08-public-hearing-on-milwaukee-water-rate-i@bayviewbulletin.com
-DTSTAMP:20261205T111600Z
+DTSTAMP:20261206T105054Z
 DTSTART;TZID=America/Chicago:20261208T140000
 DTEND;TZID=America/Chicago:20261208T160000
 SUMMARY:Public hearing on Milwaukee water rate increase

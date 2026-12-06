@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Hoan Bridge lights up as a hanukkiah
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-06-the-hoan-bridge-lights-up-as-a-hanukkiah@bayviewbulletin.com
+DTSTAMP:20261206T105054Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:The Hoan Bridge lights up as a hanukkiah
+LOCATION:Hoan Bridge\, I-794 over the harbor (visible from the lakefront and north Bay View)\, Milwaukee\, WI
+DESCRIPTION:Each night of Hanukkah through Dec. 12\, one more of the Hoan's support beams lights up\, making it the city's largest hanukkiah. Free. https://x.com/MilwaukeeDPW/status/2128953802816463108 (via The Bay View Bulletin)
+URL:https://x.com/MilwaukeeDPW/status/2128953802816463108
+END:VEVENT
+END:VCALENDAR

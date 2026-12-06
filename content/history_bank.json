@@ -6,60 +6,7 @@
   "notes": "anything the daily run should check before publishing (e.g. 'sources disagree on the year')",
   "banked": "YYYY-MM-DD the session banked it"
  },
- "dated": [
-  {
-   "run_on": "2026-12-06",
-   "banked": "2026-11-29",
-   "notes": "Free sources. Sources differ on timing: the Encyclopedia of Milwaukee says residents were evicted in the 1910s and 1920s, Wikipedia says the area was condemned in 1914 and most residents left in the 1920s, while Port Milwaukee's own history dates the Common Council's condemnation order to July 7, 1913 (used here). The sewage plant is called completed in 1925 (MPL) and in operation since 1926 (Wikipedia/MMSD); the body says mid-1920s. Wikipedia says the last resident, removed in 1943, was a saloonkeeper; we don't name anyone. The Hoan Bridge over the island is left out on purpose (recently used subject). Both photos are 1936 Farm Security Administration pictures by Carl Mydans, public domain via the Library of Congress.",
-   "history": {
-    "year": 1913,
-    "date": "1913-07-07",
-    "match": "any date",
-    "topic": "place",
-    "title": "Jones Island's lost fishing village",
-    "text": "For half a century, Kashubian and German fishing families ran a village of their own on Jones Island, without deeds, until Milwaukee took the land for its harbor and sewage plant.",
-    "body": "Jones Island was once a marshy spit of sand where the rivers meet Lake Michigan, and long before Milwaukee existed it was a Potawatomi summer village. It took its name from Capt. James Monroe Jones, who opened a shipyard there in 1854. In 1857 the Army Corps of Engineers cut the 'straight cut' harbor entrance through the peninsula, the channel ships still use today.\n\nIn the 1870s, fishermen arrived from the Baltic coast: Kashubian Poles and Pomeranian Germans. They filled in the marsh, built small frame houses and net sheds, and turned the island into Milwaukee's main commercial fishing center. They never held deeds, though, and the city considered them squatters.\n\nThat left the village exposed when bigger interests wanted the land. Late in the 1800s the Illinois Steel Company, which ran the Bay View mill, challenged the fishermen's claims as it looked to expand its docks. Then Milwaukee decided the island was the place for a modern port. On July 7, 1913, the Common Council funded and ordered the condemnation of Jones Island. Families were moved out over the next decade-plus, with compensation for their homes, as the city built harbor facilities and a sewage treatment plant that opened in the mid-1920s.\n\nA few holdouts stayed for years. When a federal photographer visited in 1936, nets still hung on drying reels beside the water. The last resident was removed in 1943.\n\nToday Jones Island is Port Milwaukee and the Jones Island Water Reclamation Facility. A small green space, Kaszube's Park, was named a Milwaukee landmark in 1974 to remember the village that once stood there.",
-    "now": {
-     "name": "Jones Island Water Reclamation Facility (MMSD)",
-     "url": "/directory.html"
-    },
-    "source_name": "Encyclopedia of Milwaukee, \"Jones Island\" (Joseph B. Walzer)",
-    "source_url": "https://emke.uwm.edu/entry/jones-island/",
-    "links": [
-     {
-      "label": "Encyclopedia of Milwaukee: Jones Island",
-      "url": "https://emke.uwm.edu/entry/jones-island/"
-     },
-     {
-      "label": "Milwaukee Public Library (2022): A history of Jones Island",
-      "url": "https://mpl.org/blog/now/a-history-of-jones-island"
-     },
-     {
-      "label": "Port Milwaukee: History",
-      "url": "https://port.milwaukee.gov/Port-Mke/About-Port-Milwaukee/History"
-     },
-     {
-      "label": "Wikipedia: Jones Island, Milwaukee",
-      "url": "https://en.wikipedia.org/wiki/Jones_Island,_Milwaukee"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-jones-island-fishing-village.jpg",
-     "alt": "Fishing nets stretched on wooden drying reels on Jones Island in 1936, with harbor cranes and coal piles across the water",
-     "credit": "Carl Mydans, Farm Security Administration / Library of Congress (public domain)",
-     "credit_url": "https://www.loc.gov/pictures/item/2017761468/"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-jones-island-cottages-1936.jpg",
-      "alt": "A weathered wooden cottage with a picket fence on Jones Island in 1936",
-      "credit": "Carl Mydans, Farm Security Administration / Library of Congress (public domain)",
-      "credit_url": "https://www.loc.gov/pictures/item/2017761466/"
-     }
-    ]
-   }
-  }
- ],
+ "dated": [],
  "spares": [
   {
    "run_on": null,
@@ -724,6 +671,59 @@
     "gallery": []
    },
    "used": "2026-12-05"
+  },
+  {
+   "run_on": "2026-12-06",
+   "banked": "2026-11-29",
+   "notes": "Free sources. Sources differ on timing: the Encyclopedia of Milwaukee says residents were evicted in the 1910s and 1920s, Wikipedia says the area was condemned in 1914 and most residents left in the 1920s, while Port Milwaukee's own history dates the Common Council's condemnation order to July 7, 1913 (used here). The sewage plant is called completed in 1925 (MPL) and in operation since 1926 (Wikipedia/MMSD); the body says mid-1920s. Wikipedia says the last resident, removed in 1943, was a saloonkeeper; we don't name anyone. The Hoan Bridge over the island is left out on purpose (recently used subject). Both photos are 1936 Farm Security Administration pictures by Carl Mydans, public domain via the Library of Congress.",
+   "history": {
+    "year": 1913,
+    "date": "1913-07-07",
+    "match": "any date",
+    "topic": "place",
+    "title": "Jones Island's lost fishing village",
+    "text": "For half a century, Kashubian and German fishing families ran a village of their own on Jones Island, without deeds, until Milwaukee took the land for its harbor and sewage plant.",
+    "body": "Jones Island was once a marshy spit of sand where the rivers meet Lake Michigan, and long before Milwaukee existed it was a Potawatomi summer village. It took its name from Capt. James Monroe Jones, who opened a shipyard there in 1854. In 1857 the Army Corps of Engineers cut the 'straight cut' harbor entrance through the peninsula, the channel ships still use today.\n\nIn the 1870s, fishermen arrived from the Baltic coast: Kashubian Poles and Pomeranian Germans. They filled in the marsh, built small frame houses and net sheds, and turned the island into Milwaukee's main commercial fishing center. They never held deeds, though, and the city considered them squatters.\n\nThat left the village exposed when bigger interests wanted the land. Late in the 1800s the Illinois Steel Company, which ran the Bay View mill, challenged the fishermen's claims as it looked to expand its docks. Then Milwaukee decided the island was the place for a modern port. On July 7, 1913, the Common Council funded and ordered the condemnation of Jones Island. Families were moved out over the next decade-plus, with compensation for their homes, as the city built harbor facilities and a sewage treatment plant that opened in the mid-1920s.\n\nA few holdouts stayed for years. When a federal photographer visited in 1936, nets still hung on drying reels beside the water. The last resident was removed in 1943.\n\nToday Jones Island is Port Milwaukee and the Jones Island Water Reclamation Facility. A small green space, Kaszube's Park, was named a Milwaukee landmark in 1974 to remember the village that once stood there.",
+    "now": {
+     "name": "Jones Island Water Reclamation Facility (MMSD)",
+     "url": "/directory.html"
+    },
+    "source_name": "Encyclopedia of Milwaukee, \"Jones Island\" (Joseph B. Walzer)",
+    "source_url": "https://emke.uwm.edu/entry/jones-island/",
+    "links": [
+     {
+      "label": "Encyclopedia of Milwaukee: Jones Island",
+      "url": "https://emke.uwm.edu/entry/jones-island/"
+     },
+     {
+      "label": "Milwaukee Public Library (2022): A history of Jones Island",
+      "url": "https://mpl.org/blog/now/a-history-of-jones-island"
+     },
+     {
+      "label": "Port Milwaukee: History",
+      "url": "https://port.milwaukee.gov/Port-Mke/About-Port-Milwaukee/History"
+     },
+     {
+      "label": "Wikipedia: Jones Island, Milwaukee",
+      "url": "https://en.wikipedia.org/wiki/Jones_Island,_Milwaukee"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-jones-island-fishing-village.jpg",
+     "alt": "Fishing nets stretched on wooden drying reels on Jones Island in 1936, with harbor cranes and coal piles across the water",
+     "credit": "Carl Mydans, Farm Security Administration / Library of Congress (public domain)",
+     "credit_url": "https://www.loc.gov/pictures/item/2017761468/"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-jones-island-cottages-1936.jpg",
+      "alt": "A weathered wooden cottage with a picket fence on Jones Island in 1936",
+      "credit": "Carl Mydans, Farm Security Administration / Library of Congress (public domain)",
+      "credit_url": "https://www.loc.gov/pictures/item/2017761466/"
+     }
+    ]
+   },
+   "used": "2026-12-06"
   }
  ]
 }

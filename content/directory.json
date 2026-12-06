@@ -775,13 +775,7 @@
   "lon": -87.88974,
   "instagram": "clubgaribaldi",
   "website": "https://www.clubgaribaldi.com",
-  "facebook": "Club-Garibaldis-344845918293",
-  "photo": {
-   "src": "/photos/hist-club-garibaldi-now.jpg",
-   "alt": "The lit back bar at Club Garibaldi, with the club's name in script above rows of bottles",
-   "credit": "Urban Milwaukee",
-   "credit_url": "https://urbanmilwaukee.com/2015/03/25/bar-exam-club-garibaldis-very-italian-roots/"
-  }
+  "facebook": "Club-Garibaldis-344845918293"
  },
  {
   "name": "Coin Laundry",
@@ -2916,10 +2910,11 @@
   "type": "Event venue",
   "address": "2900 S. Kinnickinnic Ave.",
   "facebook": "whitehousebayview",
-  "website": "https://whitehousebayview.com",
   "note": "Sagemke restaurant planned in the same building",
   "lat": 42.99211,
-  "lon": -87.88703
+  "lon": -87.88703,
+  "verify": true,
+  "social_note": "Website removed Dec. 6: whitehousebayview.com redirects to an unrelated gambling site."
  },
  {
   "name": "The Wiggle Room",
