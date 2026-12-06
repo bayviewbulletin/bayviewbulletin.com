@@ -381,7 +381,9 @@
       "https://bayviewbulletin.com/fb/2026-12-06/08.jpg"
     ],
     "caption": "By the numbers: 101 tavern licenses in Bay View's aldermanic district\n\nBay View in 60 seconds, Sunday (news for Milwaukee's Bay View neighborhood):\n→ Dense fog until 9 a.m., then rain, high near 49: headlights on.\n→ Bay View's aldermanic district has 101 tavern licenses, fourth in the city.\n→ Today: Blackbird's pinball tournament, a Chanukah celebration and the Hoan lit for Hanukkah at sunset.\n→ Swan Song is flaming figgy pudding at the table.\n→ Spotlight: Delaware House, Bay View's dance-and-wellness corner on Russell.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "error",
+    "error": "{\"error\":{\"message\":\"Cannot call API for app 1853317069125243 on behalf of user 10163590553871714\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A5A6EeJoGn8VGl6PJznKL_P\"}}",
+    "done_at": "2026-12-06T10:55:42+00:00"
   },
   {
     "id": "2026-12-06-story-01",
