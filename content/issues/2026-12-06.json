@@ -53,6 +53,11 @@
      "alt": "Map of S. Allis Street between Bay and Lincoln avenues with a pin at 2232 S. Allis",
      "credit": "Map data: OpenStreetMap contributors",
      "credit_url": "https://www.openstreetmap.org/copyright"
+    },
+    "social_image": {
+     "src": "/photos/rec-2232-s-allis-map.jpg",
+     "credit": "Map: The Bay View Bulletin, data © OpenStreetMap contributors",
+     "credit_url": "https://www.openstreetmap.org/copyright"
     }
    }
   ],
