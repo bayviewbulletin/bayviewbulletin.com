@@ -8,43 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-07",
-   "history": {
-    "year": 1905,
-    "date": "1905-12-05",
-    "match": "this week",
-    "topic": "business",
-    "title": "The Comique: Bay View's first nickelodeon",
-    "text": "This week in 1905, by its owner's later account, a 200-seat storefront movie house called the Comique opened on Kinnickinnic Avenue, with a muslin sheet for a screen.",
-    "body": "Long before the Avalon, Bay View's moviegoing started in a storefront at 2244-2246 S. Kinnickinnic Ave. John R. Freuler, a Monroe-born real estate man living in Milwaukee, later recalled opening a nickel theater there, the Comique, on Dec. 5, 1905. City building records put the storefront's conversion to a theater in March 1907, so the exact start date is uncertain.\n\nIt was a bare-bones show. About 200 seats faced a screen of white muslin tacked to the wall. The room had no fire exits and poor ventilation, and according to Freuler's later recollection, the projectionist kept the air bearable by spraying perfume.\n\nFreuler didn't stay a small-time exhibitor. He sold the theater and opened a film exchange, then in 1910 co-founded the American Film Manufacturing Co. In 1912 he helped organize Mutual Film Corp., the company that later signed Charlie Chaplin. A Bay View storefront was an early stop on a national career in movies.\n\nThe Comique's building, a brick commercial block from the early 1900s, went on to other uses. English Woolen Mills sold suits there from 1917 into the early 1920s, dry goods stores followed around 1930, and from 1934 it was a liquor store for many years. The building still stands on Kinnickinnic Avenue near Lincoln Avenue, one of the earliest stops on Bay View's long history of neighborhood movie houses.",
-    "now": null,
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
-     },
-     {
-      "label": "Cinema Treasures: Comique Theatre",
-      "url": "https://cinematreasures.org/theaters/14664"
-     },
-     {
-      "label": "Wisconsin Historical Society: 2244-2246 S. Kinnickinnic Ave.",
-      "url": "https://wisconsinhistory.org/Records/Property/HI107343"
-     },
-     {
-      "label": "Wikipedia: John R. Freuler",
-      "url": "https://en.wikipedia.org/wiki/John_R._Freuler"
-     }
-    ],
-    "image": null,
-    "gallery": []
-   },
-   "notes": "Free sources (MPL archive not reached; Ben didn't sign in on Dec. 6). Opening date is uncertain: Freuler later recalled Dec. 5, 1905, but city building records date the storefront's conversion to a theater to March 1907. The body says so. Build year is 1903 in the WHS record and about 1900 on Urban Milwaukee, so the body says 'early 1900s'. Wikipedia confirms Freuler's film career but doesn't name the Comique; the Bay View link rests on the city survey and Cinema Treasures. No 'now' link: Pink Agave (in the directory) is at 2242, a separate storefront in the same building, and the city suspended it in Jan. 2026. NO IMAGE YET: Wikimedia was rate-limiting this session; WHS survey photos need permission. Find a free current photo of 2244 S. KK (label it current photo) before it runs, or swap in a spare.",
-   "banked": "2026-12-06"
-  },
-  {
    "run_on": "2026-12-08",
    "history": {
     "year": 1918,
@@ -143,44 +106,6 @@
    "banked": "2026-12-06"
   },
   {
-   "run_on": "2026-12-11",
-   "history": {
-    "year": 1926,
-    "date": "1926",
-    "match": "any date",
-    "topic": "place",
-    "title": "The Milwaukee Breakwater Light, guarding the harbor since the 1920s",
-    "text": "Since the 1920s, a square steel lighthouse on a concrete pier has marked the entrance to Milwaukee's harbor, just north of Bay View's shoreline.",
-    "body": "Look out from the Hoan Bridge or the Bay View lakefront and you can spot it: a boxy white lighthouse sitting on the water at the end of the harbor breakwater. The Milwaukee Breakwater Light has marked the main entrance to the harbor for about a century.\n\nThe breakwater itself took decades. Work began in the early 1880s, and for years the harbor's outer edge was marked by temporary lights and, from 1902, a post light at its south end. After the breakwater's northern extension was finished in 1925, crews built a permanent station. Three concrete caissons were sunk onto stone fill and clay and topped with a 54-by-60-foot concrete pier rising 20 feet above the lake.\n\nOn top went a two-story steel-framed keepers' building with a square tower and an iron lantern, about 53 feet tall, in a stripped-down Art Deco style. Built in 1926 and placed in service in early 1927, the station cost about $150,000. Its light could be seen about 14 nautical miles out, and keepers lived in the building, with a boat room, kitchen and living space below and bedrooms upstairs.\n\nThe Coast Guard automated the light in 1966, and its lens went to the Wisconsin Maritime Museum in Manitowoc in 1994. The lighthouse was added to the National Register of Historic Places in 2011 and transferred to a nonprofit in 2013 under the federal lighthouse preservation program, but restoration has moved slowly. It is closed to the public and reachable only by boat.",
-    "now": null,
-    "source_name": "Lighthouse Friends, \"Milwaukee Breakwater, WI\"",
-    "source_url": "https://www.lighthousefriends.com/light.asp?ID=243",
-    "links": [
-     {
-      "label": "Lighthouse Friends: Milwaukee Breakwater",
-      "url": "https://www.lighthousefriends.com/light.asp?ID=243"
-     },
-     {
-      "label": "U.S. Coast Guard History: Milwaukee Breakwater Light",
-      "url": "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1962509/milwaukee-breakwater-light/"
-     },
-     {
-      "label": "Wikipedia: Milwaukee Breakwater Light",
-      "url": "https://en.wikipedia.org/wiki/Milwaukee_Breakwater_Light"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-milwaukee-breakwater-light.jpg",
-     "alt": "The square, white Milwaukee Breakwater Light on its concrete pier at the end of the harbor breakwater, June 2022 (current photo)",
-     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0), 2022 (current photo)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_15_(Milwaukee_Breakwater_Light).jpg"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources. No December date, so match is 'any date'. Sources disagree on when it was first lit: Wikipedia and the Coast Guard say 1926; Lighthouse Friends says it was placed in commission Feb. 26, 1927. The body says it went into service in early 1927 after being built in 1926. Breakwater construction started in 1881 (USCG) or 1882 (Lighthouse Friends); the body says the early 1880s. Current ownership is murky (Wikipedia contradicts itself), so the body says only that it was transferred to a nonprofit in 2013 and restoration has lagged. Image: cropped from Michael Barera's 2022 Commons photo (CC BY-SA 4.0), saved in static/photos. A public-domain USCG photo exists but is only 445 px wide: https://commons.wikimedia.org/wiki/File:USCGmilwaukeebkwtr.JPG",
-   "banked": "2026-12-06"
-  },
-  {
    "run_on": "2026-12-12",
    "history": {
     "year": 1924,
@@ -250,6 +175,43 @@
   }
  ],
  "spares": [
+  {
+   "run_on": "2026-12-07",
+   "history": {
+    "year": 1905,
+    "date": "1905-12-05",
+    "match": "this week",
+    "topic": "business",
+    "title": "The Comique: Bay View's first nickelodeon",
+    "text": "This week in 1905, by its owner's later account, a 200-seat storefront movie house called the Comique opened on Kinnickinnic Avenue, with a muslin sheet for a screen.",
+    "body": "Long before the Avalon, Bay View's moviegoing started in a storefront at 2244-2246 S. Kinnickinnic Ave. John R. Freuler, a Monroe-born real estate man living in Milwaukee, later recalled opening a nickel theater there, the Comique, on Dec. 5, 1905. City building records put the storefront's conversion to a theater in March 1907, so the exact start date is uncertain.\n\nIt was a bare-bones show. About 200 seats faced a screen of white muslin tacked to the wall. The room had no fire exits and poor ventilation, and according to Freuler's later recollection, the projectionist kept the air bearable by spraying perfume.\n\nFreuler didn't stay a small-time exhibitor. He sold the theater and opened a film exchange, then in 1910 co-founded the American Film Manufacturing Co. In 1912 he helped organize Mutual Film Corp., the company that later signed Charlie Chaplin. A Bay View storefront was an early stop on a national career in movies.\n\nThe Comique's building, a brick commercial block from the early 1900s, went on to other uses. English Woolen Mills sold suits there from 1917 into the early 1920s, dry goods stores followed around 1930, and from 1934 it was a liquor store for many years. The building still stands on Kinnickinnic Avenue near Lincoln Avenue, one of the earliest stops on Bay View's long history of neighborhood movie houses.",
+    "now": null,
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Cinema Treasures: Comique Theatre",
+      "url": "https://cinematreasures.org/theaters/14664"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2244-2246 S. Kinnickinnic Ave.",
+      "url": "https://wisconsinhistory.org/Records/Property/HI107343"
+     },
+     {
+      "label": "Wikipedia: John R. Freuler",
+      "url": "https://en.wikipedia.org/wiki/John_R._Freuler"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources (MPL archive not reached; Ben didn't sign in on Dec. 6). Opening date is uncertain: Freuler later recalled Dec. 5, 1905, but city building records date the storefront's conversion to a theater to March 1907. The body says so. Build year is 1903 in the WHS record and about 1900 on Urban Milwaukee, so the body says 'early 1900s'. Wikipedia confirms Freuler's film career but doesn't name the Comique; the Bay View link rests on the city survey and Cinema Treasures. No 'now' link: Pink Agave (in the directory) is at 2242, a separate storefront in the same building, and the city suspended it in Jan. 2026. NO IMAGE YET: Wikimedia was rate-limiting this session; WHS survey photos need permission. Find a free current photo of 2244 S. KK (label it current photo) before it runs, or swap in a spare. Dec. 7 daily run: still no photo (Wikimedia refused the workspace with 429s), so it was moved to spares and the Dec. 11 Breakwater Light item ran on Dec. 7 instead. Needs a photo, and its 'this week' match no longer fits unless it runs by Dec. 12.",
+   "banked": "2026-12-06"
+  },
   {
    "run_on": null,
    "banked": "2026-11-29",
@@ -966,6 +928,45 @@
     ]
    },
    "used": "2026-12-06"
+  },
+  {
+   "run_on": "2026-12-07",
+   "history": {
+    "year": 1926,
+    "date": "1926",
+    "match": "any date",
+    "topic": "place",
+    "title": "The Milwaukee Breakwater Light, guarding the harbor since the 1920s",
+    "text": "Since the 1920s, a square steel lighthouse on a concrete pier has marked the entrance to Milwaukee's harbor, just north of Bay View's shoreline.",
+    "body": "Look out from the Hoan Bridge or the Bay View lakefront and you can spot it: a boxy white lighthouse sitting on the water at the end of the harbor breakwater. The Milwaukee Breakwater Light has marked the main entrance to the harbor for about a century.\n\nThe breakwater itself took decades. Work began in the early 1880s, and for years the harbor's outer edge was marked by temporary lights and, from 1902, a post light at its south end. After the breakwater's northern extension was finished in 1925, crews built a permanent station. Three concrete caissons were sunk onto stone fill and clay and topped with a 54-by-60-foot concrete pier rising 20 feet above the lake.\n\nOn top went a two-story steel-framed keepers' building with a square tower and an iron lantern, about 53 feet tall, in a stripped-down Art Deco style. Built in 1926 and placed in service in early 1927, the station cost about $150,000. Its light could be seen about 14 nautical miles out, and keepers lived in the building, with a boat room, kitchen and living space below and bedrooms upstairs.\n\nThe Coast Guard automated the light in 1966, and its lens went to the Wisconsin Maritime Museum in Manitowoc in 1994. The lighthouse was added to the National Register of Historic Places in 2011 and transferred to a nonprofit in 2013 under the federal lighthouse preservation program, but restoration has moved slowly. It is closed to the public and reachable only by boat.",
+    "now": null,
+    "source_name": "Lighthouse Friends, \"Milwaukee Breakwater, WI\"",
+    "source_url": "https://www.lighthousefriends.com/light.asp?ID=243",
+    "links": [
+     {
+      "label": "Lighthouse Friends: Milwaukee Breakwater",
+      "url": "https://www.lighthousefriends.com/light.asp?ID=243"
+     },
+     {
+      "label": "U.S. Coast Guard History: Milwaukee Breakwater Light",
+      "url": "https://www.history.uscg.mil/Browse-by-Topic/Assets/Land/All/Article/1962509/milwaukee-breakwater-light/"
+     },
+     {
+      "label": "Wikipedia: Milwaukee Breakwater Light",
+      "url": "https://en.wikipedia.org/wiki/Milwaukee_Breakwater_Light"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-milwaukee-breakwater-light.jpg",
+     "alt": "The square, white Milwaukee Breakwater Light on its concrete pier at the end of the harbor breakwater, June 2022 (current photo)",
+     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0), 2022 (current photo)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_15_(Milwaukee_Breakwater_Light).jpg"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. No December date, so match is 'any date'. Sources disagree on when it was first lit: Wikipedia and the Coast Guard say 1926; Lighthouse Friends says it was placed in commission Feb. 26, 1927. The body says it went into service in early 1927 after being built in 1926. Breakwater construction started in 1881 (USCG) or 1882 (Lighthouse Friends); the body says the early 1880s. Current ownership is murky (Wikipedia contradicts itself), so the body says only that it was transferred to a nonprofit in 2013 and restoration has lagged. Image: cropped from Michael Barera's 2022 Commons photo (CC BY-SA 4.0), saved in static/photos. A public-domain USCG photo exists but is only 445 px wide: https://commons.wikimedia.org/wiki/File:USCGmilwaukeebkwtr.JPG Ran early on Dec. 7 (swapped in for the Comique, which had no photo).",
+   "banked": "2026-12-06",
+   "used": "2026-12-07"
   }
  ]
 }
