@@ -139,7 +139,7 @@ def re_card(it, today, small=False):
 
 # Last real change of pages that rarely change (sitemap lastmod); update a date here when you change that page.
 STATIC_LASTMOD = {"/about.html": "2026-12-03", "/privacy.html": "2026-12-03", "/ask.html": "2026-11-17", "/submit-listing.html": "2026-11-25",
-                  "/corrections.html": "2026-11-22", "/explainers.html": "2026-11-17", "/search.html": "2026-12-02"}
+                  "/corrections.html": "2026-11-22", "/explainers.html": "2026-12-07", "/search.html": "2026-12-02"}
 
 
 def redirect_page(to):

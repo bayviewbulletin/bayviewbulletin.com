@@ -1,5 +1,39 @@
 [
  {
+  "slug": "winter-parking-and-snow",
+  "title": "Winter parking and snow rules in Bay View, 2026-27",
+  "dek": "Overnight parking, snow emergencies, the closest emergency lot and the 24-hour shoveling rule, with the city's own links.",
+  "updated": "2026-12-07",
+  "topic": "Streets & parking",
+  "body": "Milwaukee's winter parking rules run from Dec. 1, 2026 through March 1, 2027, and they apply whether or not there's snow on the ground. The first rule: posted signs on your block always win over anything below, so read them before you park.\n\nEvery night of the winter, parking is banned from 2 to 6 a.m. on the city's through highways and bus routes. The city keeps a map of those streets at milwaukee.gov/ParkingRegulations, which is the quickest way to check the main streets you use. Side streets stay open overnight, but the city's night parking rule still applies there: any car on a city street from 2 to 6 a.m. needs a night parking permit or a night parking permission.\n\n- Permits are for city residents and cost $1 a day, $5 a week, $10 a month, $20 a trimester or $55 a year, online or at City Hall, a police district station or other city offices.\n- Without a permit, you can ask for up to 3 free night parking permissions in any 30 days, online or by calling 414-286-8300. You need the address and your plate number.\n- Vehicles with disabled plates are exempt, and a free disabled night permit is available for cars with a disabled hang tag.\n\nWhen the Department of Public Works declares a snow emergency, the rules tighten from 10 p.m. to 6 a.m. Highways and bus routes are off-limits, and on side streets everyone parks on one side so plows can clear the other. Each declaration says which side: for example, cars had to move to the even-numbered side by 10 p.m. during the Nov. 30, 2025 emergency. Tickets run $50 to $150 each, and cars can be towed.\n\nDuring a snow emergency, some Milwaukee Public Schools lots open for parking from 7 p.m. to 7 a.m. The one in Bay View is Parkside School of the Arts, 2969 S. Howell Ave. Some city-owned lots open too, but only for cars with a night parking permit; the city lists them on its snow parking page.\n\nTo hear about a snow emergency as soon as it's called, sign up for text alerts at milwaukeeparkingalerts.com or email alerts through the city's E-Notify (milwaukee.gov/enotify), or follow @milwaukeedpw. For questions, call 414-286-CITY (2489).\n\nSidewalks: property owners have 24 hours after the snow stops to clear their sidewalks, including corner curb cuts and around nearby fire hydrants. If the city has to step in, the owner gets a $50 charge, plus the contractor's cost and a $75 service charge if a contractor does the work; a second violation in the same year costs $100. Once 24 hours have passed, you can report an uncleared sidewalk at 414-286-CITY or through the city's online service request system.",
+  "links": [
+   {
+    "label": "City of Milwaukee DPW: Winter parking regulations begin Dec. 1 (Nov. 30, 2026, via Urban Milwaukee)",
+    "url": "https://urbanmilwaukee.com/?p=1246500"
+   },
+   {
+    "label": "City of Milwaukee: Night parking permits",
+    "url": "https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits"
+   },
+   {
+    "label": "City of Milwaukee: Request night parking permission",
+    "url": "https://city.milwaukee.gov/Parking/ParkingPermits/Online-Night-Parking-Permission-Request"
+   },
+   {
+    "label": "City of Milwaukee: Snow emergency parking in MPS and city lots",
+    "url": "https://city.milwaukee.gov/Parking/ParkingRegulations/ParkingMPSSnow"
+   },
+   {
+    "label": "City of Milwaukee: Snow and ice, including the sidewalk rule",
+    "url": "https://city.milwaukee.gov/Snow"
+   },
+   {
+    "label": "City of Milwaukee DPW: Snow emergency on Nov. 30, 2025 (example of a declaration, via Urban Milwaukee)",
+    "url": "https://urbanmilwaukee.com/pressrelease/snow-emergency-requiring-alternate-side-parking-in-effect-3/"
+   }
+  ]
+ },
+ {
   "slug": "short-term-rentals",
   "title": "Short-term rentals in Milwaukee: the rules, and how to report a problem",
   "dek": "Airbnb and Vrbo stays shorter than a month need a state license that the city inspects. Here's how it works and who to call.",
