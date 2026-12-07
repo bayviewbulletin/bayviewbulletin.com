@@ -1049,7 +1049,8 @@ window.addEventListener('hashchange',fromHash);if(location.hash)fromHash();})();
 
     # milwaukee
     # The Milwaukee section was retired Nov. 12, 2026 (citywide news that affects Bay View now runs in the topic blocks).
-    (OUT / "milwaukee.html").write_text('<!DOCTYPE html><meta charset="utf-8"><title>The Bay View Bulletin</title><link rel="canonical" href="/"><meta http-equiv="refresh" content="0; url=/"><a href="/">The Bay View Bulletin</a>')
+    # Dec. 7, 2026: noindex (not a robots.txt block) so Google can read the redirect and drop the page.
+    (OUT / "milwaukee.html").write_text('<!DOCTYPE html><meta charset="utf-8"><title>The Bay View Bulletin</title><meta name="robots" content="noindex"><link rel="canonical" href="/"><meta http-equiv="refresh" content="0; url=/"><a href="/">The Bay View Bulletin</a>')
 
 
 SECTION_PAGES = {"food": ("Food & Drink", {"Food & Drink", "Fish fry"}), "city": ("City Hall", {"City Hall", "Streets"}),
@@ -1246,7 +1247,8 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
 </script>"""
     (OUT / "search.html").write_text(shell("Search · The Bay View Bulletin", search, d, "Search", {"desc": "Search every story, event and history item in The Bay View Bulletin."}, "/search.html"))
     # Ben, Nov. 12: the map is no longer a feature of the site; old links go to the front page.
-    (OUT / "map.html").write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=/"><link rel="canonical" href="/"><title>The Bay View Bulletin</title><a href="/">The Bay View Bulletin</a>')
+    # Dec. 7, 2026: noindex (not a robots.txt block) so Google can read the redirect and drop the page.
+    (OUT / "map.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/"><link rel="canonical" href="/"><title>The Bay View Bulletin</title><a href="/">The Bay View Bulletin</a>')
     # Nov. 25: seasonal guides (content/guides.json) and the openings-and-closings tracker (content/openings.json).
     (OUT / "guide").mkdir(exist_ok=True)
     live_guides = [g for g in GUIDES if g.get("status") != "planned"]
@@ -1455,7 +1457,10 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
         _lm = _m.group(1) if _m else STATIC_LASTMOD.get(rel, d["date"])
         urls.append(f"<url><loc>{SITE}{e(rel)}</loc><lastmod>{_lm}</lastmod></url>")
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(urls) + "</urlset>")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /map.html\nDisallow: /milwaukee.html\n\nSitemap: {SITE}/sitemap.xml\n")
+    # Dec. 7, 2026: no Disallow lines. Blocking the two retired redirect pages (map.html, milwaukee.html) made
+    # Search Console report "Blocked by robots.txt"; they carry noindex instead, which Google can only see if
+    # it may crawl them.
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     print("built", OUT, len(issues), "issue(s)")
 
 

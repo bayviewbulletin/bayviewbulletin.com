@@ -43,3 +43,14 @@ def test_check_repeats_runs(built_site):
     assert r.returncode in (0, 1), r.stderr
     assert r.stdout.startswith("Checked "), r.stdout + r.stderr
     assert "Traceback" not in r.stderr
+
+
+def test_retired_redirect_pages_are_noindex_not_blocked(built_site):
+    """Dec. 7, 2026: Search Console flagged "Blocked by robots.txt" for the retired redirect pages.
+    They must be crawlable (no Disallow) and carry noindex so Google drops them."""
+    built = built_site[0] / "docs"
+    robots = (built / "robots.txt").read_text()
+    assert "Disallow" not in robots and "Sitemap:" in robots
+    for page in ("map.html", "milwaukee.html"):
+        html = (built / page).read_text()
+        assert '<meta name="robots" content="noindex">' in html and 'http-equiv="refresh"' in html
