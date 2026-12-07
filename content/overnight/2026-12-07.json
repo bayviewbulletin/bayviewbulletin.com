@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-07",
+ "finished_at": "3:28 a.m.",
+ "instagram": {
+  "opened": 76,
+  "of": 76,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out (login page listing saved profiles, untouched). All 76 opened at about 20-25 seconds apart, no login walls or warnings. Busiest last 7 days: Cactus Club, Catrina Cafe, While You Were Out Pet Sitting (12 each), BC Modern, Ladies of the Loon (11), Healium Hot Yoga, Delaware House, Wiggle Room (10). Signed out, captions aren't visible and alt text is generic, so event details came from the businesses' own websites. 49 of 165 accounts are weekly or skipped tiers. No Instagram images were downloaded tonight (no new flyer needed one)."
+ },
+ "events": [
+  {
+   "day": "Tue. Dec. 15",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16955861",
+   "kind": "Community",
+   "desc": "A guided, gentle stretching session for adults and older adults focused on flexibility, balance and easing stress, in the Llewellyn Community Room."
+  },
+  {
+   "day": "Wed. Dec. 16",
+   "when": "12-1 pm",
+   "title": "Tech-splanation",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16396376",
+   "kind": "Community",
+   "desc": "Bring questions about your phone, tablet or other device, or about the library's digital services, to library staff."
+  },
+  {
+   "day": "Thu. Dec. 17",
+   "when": "10:30-11:30 am",
+   "title": "Story Time with Play Group",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16585065",
+   "kind": "Family",
+   "desc": "A 20-minute story time for children up to age 5, followed by open play time with their grown-ups."
+  },
+  {
+   "day": "Thu. Dec. 17",
+   "when": "3:30-5:30 pm",
+   "title": "Read, Play, Create",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16585177",
+   "kind": "Family",
+   "desc": "Drop-in time in the children's room for games, a craft and new book picks with the children's librarians. Free."
+  },
+  {
+   "day": "Thu. Dec. 17",
+   "when": "7 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup in the historic tavern's back room, 7-9 pm."
+  },
+  {
+   "day": "Fri. Dec. 18",
+   "when": "6-7:15 pm",
+   "title": "Candle Light Slow Flow",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings/candleslowflowdec26",
+   "kind": "Community",
+   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too.",
+   "image": "/photos/ev-healium-candle-flow-1218.jpg"
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "9-10 am",
+   "title": "Community Meditation",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings/communitymeditationdec26",
+   "kind": "Community",
+   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome.",
+   "image": "/photos/ev-healium-meditation-1220.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "directory",
+   "name": "Healium Restore",
+   "summary": "Healium's restorative-yoga studio is at 435 E. Lincoln Ave. (per its own event pages); it isn't in the directory yet. Healium Hot Yoga Bay View (2534 S. KK) and Healium HIIT (2865 S. KK) are.",
+   "url": "https://www.healiumhotyoga.com/happenings/candleslowflowdec26",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Strange Scene",
+   "summary": "Strange Scene (2681 S. KK) lists a free Yule Story Night on Sun. Dec. 13, hosted by Shield & Spear: a telling of the Icelandic Yule Lads stories; bring a pillow to sit on. Its own event page (free ticket) gives no start time, so it isn't in events; add it if the shop's post or page gives a time. Flyer saved at /photos/ev-strange-scene-yule-1213.jpg.",
+   "url": "https://www.strangescenemke.com/store/p/yule-story-night-1213",
+   "date": "2026-12-07",
+   "image": "/photos/ev-strange-scene-yule-1213.jpg",
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Sugar Maple",
+   "summary": "Sugar Maple's calendar adds 'Mink Ranch Presents...' (Sat. Dec. 19, 7 pm) and Frogwater (Sun. Dec. 20, 4 pm), still with no description on the event pages; left out of events rather than guessed.",
+   "url": "https://mysugarmaple.com/event/frogwater/",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "agenda",
+   "name": "This week at City Hall",
+   "summary": "Legistar (site and API) returned errors all night, so no new agendas or files could be checked tonight. Last night's check (Dec. 6) found Judiciary & Legislation and Historic Preservation (Dec. 7), Zoning, Neighborhoods & Development (Dec. 8, 9 am: Llewellyn files 260881 and 260972, First and Becher TID file 261140), Arts Board (Dec. 8) and Finance & Personnel (Dec. 9), with no other Bay View items and no Council, Licenses or BOZA agenda posted yet. Recheck Legistar before running the City Hall fill.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-06",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "District 14 liquor licenses (last 30 days)",
+   "summary": "Eight licenses took effect Nov. 11-24 (Wheel & Sprocket, The Bubbler, The Backyard, The House, Landmark Family Restaurant (two), At Random, Swan Song), all businesses already in the directory. No new names.",
+   "url": "https://data.milwaukee.gov/dataset/liquorlicenses",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "Property sales (MPROP)",
+   "summary": "No new District 14 commercial or 4+ unit sales since last night. The 2232 S. Allis sale already ran Dec. 6; the 2569-2573 S. KK deed is a no-fee quitclaim (not a sale); the S. 8th and S. 9th St. records are west of I-43.",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Catrina Cafe",
+   "summary": "12 Instagram posts in the last week (breakfast plates, tacos, specials); not spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/catrinacafemke/",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Ladies of the Loon",
+   "summary": "11 Instagram posts in the last week (winter knits, coats, vintage); not spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Afterglow MKE",
+   "summary": "8 Instagram posts in the last week (yoga and movement classes); not spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/afterglow_mke/",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Healium Hot Yoga Bay View",
+   "summary": "10 Instagram posts in the last week and a full December workshop calendar on its site (Yoga for Shoulders Dec. 10, Art of Attention Dec. 15, Restore events Dec. 18 and 20); not spotlighted in the last 75 days.",
+   "url": "https://www.healiumhotyoga.com/happenings",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Acme Records / Golden Honey Pancakes Cafe / Elamari Boutique",
+   "summary": "Six Instagram posts each in the last week; none spotlighted in the last 75 days.",
+   "url": "https://www.instagram.com/acmerecords/",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "City Hall this week: Zoning committee hears Llewellyn apartments, Riverwalk money Tuesday",
+   "dek": "Three Bay View files go before the zoning committee; the state takes comment on water rates the same day",
+   "body": "The week's Bay View business at City Hall comes Tuesday, when the Common Council's zoning committee takes up the old Llewellyn Library and the Riverwalk extension. The state also holds hearings on Milwaukee's proposed water rate increase that afternoon and evening.\n\n- Tue. Dec. 8, 9 a.m.: Zoning, Neighborhoods and Development Committee, City Hall, 200 E. Wells St. File 260881 rezones the former library at 907 E. Russell Ave. for apartments; file 260972 declares it surplus and approves its sale; file 261140 adds $3 million to the First and Becher tax incremental district, mostly for a Riverwalk link to the Lincoln Playfields (Legistar).\n- Tue. Dec. 8, 2 and 6 p.m.: Public Service Commission hearings on Milwaukee Water Works' proposed rate increase, Zeidler Municipal Building, 841 N. Broadway.\n- Wed. Dec. 9: Finance and Personnel Committee; no Bay View items on its posted agenda as of Sunday (Legistar).\n\nCommittee recommendations go to the full Common Council for a final vote. No Council, Licenses Committee or Board of Zoning Appeals agenda for the coming two weeks had been posted as of Sunday.",
+   "tag": "City Hall",
+   "weekly": "cityhall",
+   "for_section": "development",
+   "source_name": "Zoning, Neighborhoods and Development Committee agenda, Dec. 8 (Legistar)",
+   "source_url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-07",
+   "image": {
+    "src": "/photos/hist-llewellyn-whs.jpg",
+    "alt": "The former Llewellyn Library at Russell Avenue and Lenox Street",
+    "credit": "Wisconsin Historical Society",
+    "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI101223"
+   },
+   "note": "Draft from the Dec. 6 Legistar check (Legistar was down all night Dec. 7). Before running: recheck Legistar for newly posted Council, Licenses, BOZA or MPS board agendas and confirm Finance & Personnel's date and time; the water hearing source so far is WISN's Dec. 3 report (the PSC's own notice would be better). The ZND hearing ran Dec. 4 as On the agenda, so this is the Monday roundup, not a new item."
+  }
+ ],
+ "skipped": [
+  "Legistar: the website (Calendar.aspx) and the web API failed all night, rechecked at about 3:30 a.m. (records.py got HTTP 500; Chrome loaded no page three times). No new council files or agendas checked; the City Hall fill is drafted from the Dec. 6 check and needs a recheck.",
+  "Officials: Rep. Gwen Moore's news page didn't load in Chrome; the MPS Board page wasn't opened. Ald. Dimitrijevic (newest release Nov. 6), Sup. Eckblad (board news page, nothing new), Mayor Johnson, County Executive Crowley, Reps. Clancy and Sinicki and Sen. Larson showed nothing new.",
+  "Calendars: Cactus Club, BVNA (no upcoming events listed), Bay View Library (next week), BVHS (only a Dec. 19 concert at the Mitchell Park Domes, outside coverage), Puddler's Hall and Healium's, Strange Scene's and Sugar Maple's pages were read. OutMKE's Bay View page (now outmke.com/neighborhood/bay-view/) renders only its first few days, through Dec. 9, all already listed except a library 'Teen Zone' (Dec. 8, 4 pm) not checked on MPL. Bay View Gallery Night's site didn't load (off-season). Bandsintown, Eventbrite and the MPS board agenda weren't opened tonight.",
+  "Fills: no From the records item tonight (no new liquor names or sales since the Dec. 6 run); By the numbers already ran Dec. 6, so none this week.",
+  "records.py: the building-permits table is still empty on the city portal (expected). Liquor and MPROP tables loaded.",
+  "Chrome: closing the Instagram tab dissolved the tab group, leaving one earlier tab (the Milwaukee mayor's news page) outside the group where it can't be closed by the run.",
+  "site_events.py: 15 sites failed from the workspace. Rechecked in Chrome: Calogero's (loads; says now open at 338 E. Bay St., already in the directory), Amara Studios and Serpentine Salvage (no page loaded), Bay Street Tattoo (certificate/privacy error). Not rechecked: Badger Tire, China King, Collector's Edge, JB Nails, the MPS school sites, South Shore Terrace, The Vine, Voyager (the Dec. 6 run covered the last three)."
+ ],
+ "alerts": []
+}
