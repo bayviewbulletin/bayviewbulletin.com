@@ -76,7 +76,7 @@ Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scrip
 ## DEC. 5, 2026: THE RUN IS SPLIT IN THREE (Ben approved)
 Morning runs kept cutting the Instagram sweep "by time" and skipping the thin-day fills and upkeep, so the work is split:
 - **Overnight gather** (scheduled task "Bay View Bulletin: overnight gather", about 2:47 a.m., on Ben's computer with Claude in Chrome): the signed-out Instagram rotation, `site_events.py`, `records.py`, Legistar and agenda checks, the officials' pages, and the calendars. It writes `content/overnight/<date>.json` (the date of the edition it feeds) and pushes by 4:20 a.m.
-- **Morning run** (4:30 a.m., unchanged task): reads that file first, then only the overnight news, the Facebook Pages feed, Bay View Town Hall, X, Reddit via Google and the tip sheet; writes, publishes, posts.
+- **Morning run** (4:30 a.m., unchanged task): reads that file first, then only the overnight news, the Facebook Pages feed, the public groups Bay View Town Hall and Bay View Events & Other Shenanigans (facebook.com/groups/1895566320664278; restored Dec. 7, 2026), X, Reddit via Google and the tip sheet; writes, publishes, posts.
 - **Weekly upkeep** (scheduled task "Bay View Bulletin: weekly upkeep", Mondays about 12:37 p.m.): directory upkeep, real estate (M3 lead list, agents' pages, DOR, commercial brokers) and the monthly license-map check.
 
 `content/overnight/<date>.json` (this repo is public, so it holds only public, verifiable business, organizer and agency information: no private individuals' names, no Facebook content, no rumors or unconfirmed claims about anyone):
@@ -111,7 +111,7 @@ This step is part of the daily task. It runs right after the push in BUILD & PUB
      - Open the post in Chrome and click the photo to open the viewer.
      - Move the mouse off the image, then capture it with the computer tool's `zoom` and `save_to_disk`.
      - Convert it to JPEG in static/photos/.
-     - Credit "<First name> <last initial>. via Bay View Town Hall (Facebook)" and set credit_url to the post.
+     - Credit "<First name> <last initial>. via Bay View Town Hall (Facebook)" (or "via Bay View Events & Other Shenanigans (Facebook)" for that group) and set credit_url to the post.
      - Examples (Nov. 18): the Lime scooter in the Humboldt Park lagoon, and the Pup Stand on Oklahoma.
      - Don't use the Chrome tool to fetch the image URL itself; screenshots only.
    - Stock photos stay the last resort.

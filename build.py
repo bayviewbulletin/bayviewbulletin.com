@@ -652,7 +652,7 @@ def buzz_card(b, big=False):
 
 
 BUZZ_NOTE = ("The Bay View Buzz rounds up what neighbors are posting about local businesses, events and oddities in public groups and on social media "
-             "(Bay View Town Hall on Facebook, Reddit, Instagram). It's chatter, not reporting: items marked Unconfirmed haven't been verified. "
+             "(the Bay View Town Hall and Bay View Events &amp; Other Shenanigans groups on Facebook, Reddit, Instagram). It's chatter, not reporting: items marked Unconfirmed haven't been verified. "
              "Want something corrected or removed? <a href=\"{TIPS}\">Tell us</a>.")
 
 
