@@ -6,14 +6,21 @@ news outlet's (Ben, Nov. 28: never re-host news outlets' photos). Warns on photo
 neighbors' Facebook posts (allowed only when the photo itself is the story).
 From the Dec. 6, 2026 issue on, also fails when the newest issue has fewer than 4 news items (held items don't count)
 and no "short_reason" (Ben, Dec. 5).
+Dec. 7, 2026 (Ben): fails when today's issue is checked before 5:40 a.m. Central (the morning sweep runs 4:40-5:40;
+publishing earlier made thin editions) unless the day file has "early_reason"; warns after 6:15 a.m. on a Sunday when
+no Reel is queued for that day (or recorded as skipped).
+Set SITE_CHECK_NOW (ISO, Central) to test the time checks.
 Usage: python3 scripts/site_check.py [docs]
 """
+import datetime as dt
 import json
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote, urlparse
+from zoneinfo import ZoneInfo
 
 D = Path(sys.argv[1] if len(sys.argv) > 1 else "docs")
 errors, warnings = [], []
@@ -105,6 +112,36 @@ if _issues:
             else:
                 errors.append(f"{_msg}: add a From the records, On the agenda, By the numbers or (Fridays) New on KK item, "
                               "or, if nothing checks out, set \"short_reason\" in the day file")
+
+    # Dec. 7, 2026 (Ben: "Hold publish to 5:40"): the morning run pushed today's edition at 4:50 on Dec. 6 and 7, before
+    # its 4:40-5:40 sweep, and the editions were thin. Today's issue can't pass before 5:40 a.m. Central unless the day
+    # file says why in "early_reason" (e.g. a snow emergency people must see, or Ben's computer was unreachable).
+    _ct = ZoneInfo("America/Chicago")
+    _now = (dt.datetime.fromisoformat(os.environ["SITE_CHECK_NOW"]).replace(tzinfo=_ct)
+            if os.environ.get("SITE_CHECK_NOW") else dt.datetime.now(_ct))
+    _stem = _issues[-1].stem
+    if _stem == _now.date().isoformat() and (_now.hour, _now.minute) < (5, 40):
+        if (_d.get("early_reason") or "").strip():
+            warnings.append(f"{_stem} checked at {_now:%H:%M}, before 5:40; early_reason: {_d['early_reason'].strip()}")
+        else:
+            errors.append(f"{_stem} checked at {_now:%H:%M} Central: today's edition publishes after the 4:40-5:40 sweep. "
+                          "Keep sweeping (Buzz, Pages feed, Town Hall, X, Reddit, news) and push after 5:40, or set "
+                          "\"early_reason\" in the day file if it truly can't wait")
+
+    # Dec. 7, 2026 (Ben): the first Sunday Reel (Dec. 6) was never queued. After the run's social step (6:15) on a Sunday,
+    # warn when content/social_queue.json has no "<date>-reel" entry (queued, published or skipped with a reason).
+    try:
+        _sched = json.loads((ROOT / "content/social_schedule.json").read_text())
+        _q = json.loads((ROOT / "content/social_queue.json").read_text())
+    except Exception:  # noqa: BLE001
+        _sched, _q = {}, []
+    _day = dt.date.fromisoformat(_stem) if re.fullmatch(r"\d{4}-\d\d-\d\d", _stem) else None
+    if (_day and _day.weekday() == 6 and _now.date() == _day and (_now.hour, _now.minute) >= (6, 15)
+            and _sched.get("weekly", {}).get("sunday", {}).get("how") == "queue for that time"
+            and not any(x.get("id") == f"{_stem}-reel" for x in _q)):
+        warnings.append(f"{_stem} is a Sunday and no Reel is queued: build it (scripts/social_reel.py {_stem}) and queue it "
+                        f"(scripts/social_queue.py --reel review/social/{_stem}-reel {_stem}T18:00), or record why with "
+                        f"scripts/social_queue.py --skip-reel {_stem} \"<reason>\"")
 
 print(f"Checked {len(pages)} pages.")
 for w in warnings:

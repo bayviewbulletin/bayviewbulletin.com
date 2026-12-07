@@ -15,6 +15,12 @@ Usage:
     https://bayviewbulletin.com/fb/<folder name>/reel.mp4, and appends a kind "reel" entry that fb_publish.py
     publishes through the Pages Reels API. Refused while content/social_schedule.json weekly.sunday.how is
     "paused", unless --even-if-paused is given (only with Ben's OK).
+  python3 scripts/social_queue.py --skip-reel <YYYY-MM-DD> "<reason>"
+    Records that a Sunday's Reel is skipped on purpose (a "<date>-reel" entry with status "skipped"), so the Sunday
+    check below and site_check.py stop asking for it.
+
+Sunday check (Dec. 7, 2026; the first Reel, Dec. 6, was never queued): while weekly.sunday.how is "queue for that
+time", queuing the daily post with --stories for a Sunday is refused until that day's Reel is queued or skipped.
 
 It copies the numbered slides (01.jpg, 02.jpg, ...) and story frames into static/fb/<folder name>/ so build.py
 publishes them at https://bayviewbulletin.com/fb/<folder name>/, and appends entries to content/social_queue.json
@@ -119,7 +125,35 @@ def queue_reel():
     print(f"queued reel {name} for {at:%a %b %d %I:%M %p} Central ({mb:.1f} MB, {entry['video']})")
 
 
+def skip_reel():
+    i = sys.argv.index("--skip-reel")
+    day, reason = sys.argv[i + 1], " ".join(sys.argv[i + 2:]).strip()
+    if not reason:
+        sys.exit("Say why: --skip-reel <YYYY-MM-DD> \"<reason>\"")
+    q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+    old = next((x for x in q if x["id"] == f"{day}-reel"), None)
+    if old and old.get("status") != "queued":
+        sys.exit(f"{day}-reel was already {old['status']}; leaving it.")
+    save_entries([{"id": f"{day}-reel", "kind": "reel", "publish_at": dt.datetime.fromisoformat(f"{day}T18:00").replace(tzinfo=ZoneInfo("America/Chicago")).isoformat(), "images": [],
+                   "caption": "", "status": "skipped", "error": f"skipped: {reason}"}])
+    print(f"recorded {day}-reel as skipped: {reason}")
+
+
+def sunday_reel_missing(day):
+    """True when `day` is a Sunday, Reels are on, and no "<day>-reel" entry exists yet."""
+    if day.weekday() != 6:
+        return False
+    sf = ROOT / "content/social_schedule.json"
+    sched = json.loads(sf.read_text()) if sf.exists() else {}
+    if sched.get("weekly", {}).get("sunday", {}).get("how") != "queue for that time":
+        return False
+    q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+    return not any(x["id"] == f"{day.isoformat()}-reel" for x in q)
+
+
 def main():
+    if "--skip-reel" in sys.argv:
+        return skip_reel()
     if "--link" in sys.argv:
         return queue_link()
     if "--reel" in sys.argv:
@@ -127,6 +161,11 @@ def main():
     src = pathlib.Path(sys.argv[1])
     at = dt.datetime.fromisoformat(sys.argv[2]).replace(tzinfo=ZoneInfo("America/Chicago"))
     name = src.name
+    if "--stories" in sys.argv and sunday_reel_missing(at.date()):
+        d = at.date().isoformat()
+        sys.exit(f"{d} is a Sunday and its Reel isn't queued. First: python3 scripts/social_reel.py {d}, look at it, then "
+                 f"python3 scripts/social_queue.py --reel review/social/{d}-reel {d}T18:00. To skip it on purpose: "
+                 f"python3 scripts/social_queue.py --skip-reel {d} \"<reason>\". Then queue this post again.")
     slides = sorted(p for p in src.glob("*.jpg") if re.fullmatch(r"\d\d\.jpg", p.name))
     if not slides:
         sys.exit(f"No numbered slides in {src}")
