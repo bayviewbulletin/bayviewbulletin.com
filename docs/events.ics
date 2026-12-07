@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-07-crafting-connections-festive-cardmaking@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261207T130000
 DTEND;TZID=America/Chicago:20261207T150000
 SUMMARY:Crafting Connections: festive cardmaking
@@ -34,7 +34,7 @@ URL:https://mpl.libnet.info/event/17594027
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-bay-view-s-annual-tree-lighting-with-san@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261207T180000
 DTEND;TZID=America/Chicago:20261207T200000
 SUMMARY:Bay View's Annual Tree Lighting with Santa
@@ -44,7 +44,7 @@ URL:https://www.facebook.com/groups/bayviewtownhall/posts/29224279530548218/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-dj-tim-spankowski@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261207T180000
 DTEND;TZID=America/Chicago:20261207T200000
 SUMMARY:DJ Tim Spankowski
@@ -54,7 +54,7 @@ URL:https://wiggleroommke.com/event/dj-tim-spankowski-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-drag-king-bingo@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261207T183000
 DTEND;TZID=America/Chicago:20261207T203000
 SUMMARY:Drag King Bingo
@@ -64,7 +64,7 @@ URL:https://mysugarmaple.com/event/drag-king-bingo/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-jeff-the-brotherhood-sex-scenes-no-motel@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261207T190000
 DTEND;TZID=America/Chicago:20261207T210000
 SUMMARY:JEFF the Brotherhood\, Sex Scenes + No Motel
@@ -74,7 +74,7 @@ URL:https://www.cactusclubmilwaukee.com/events/jeff-the-brotherhood/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-07-geeks-who-drink-pub-trivia@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261207T193000
 DTEND;TZID=America/Chicago:20261207T213000
 SUMMARY:Geeks Who Drink Pub Trivia
@@ -84,7 +84,7 @@ URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-zoning-committee-llewellyn-library-apart@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261208T090000
 DTEND;TZID=America/Chicago:20261208T110000
 SUMMARY:Zoning committee: Llewellyn Library apartments and First and Becher Riverwalk
@@ -94,7 +94,7 @@ URL:https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-public-hearing-on-milwaukee-water-rate-i@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261208T140000
 DTEND;TZID=America/Chicago:20261208T160000
 SUMMARY:Public hearing on Milwaukee water rate increase
@@ -104,7 +104,7 @@ URL:https://www.wisn.com/article/milwaukee-water-bills-may-rise-nearly-30-next-y
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-gentle-stretch-and-movement@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261208T140000
 DTEND;TZID=America/Chicago:20261208T160000
 SUMMARY:Gentle Stretch and Movement
@@ -114,7 +114,7 @@ URL:https://mpl.libnet.info/event/16955860
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-rap-j-friends@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261208T190000
 DTEND;TZID=America/Chicago:20261208T210000
 SUMMARY:Rap J & Friends
@@ -124,7 +124,7 @@ URL:https://www.cactusclubmilwaukee.com/events/rap-j-friends-rap-j-riz-dj-dscrib
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-dj-big-garlic-old-man-malcolm-j-todd@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261208T200000
 DTEND;TZID=America/Chicago:20261208T220000
 SUMMARY:DJ Big Garlic\, Old Man Malcolm + J Todd
@@ -134,7 +134,7 @@ URL:https://wiggleroommke.com/event/dj-big-garlic-old-man-malcolm-j-todd-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-tech-splanation@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T120000
 DTEND;TZID=America/Chicago:20261209T140000
 SUMMARY:Tech-splanation
@@ -144,7 +144,7 @@ URL:https://mpl.libnet.info/event/16396375
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-wmse-45-release-party@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T170000
 DTEND;TZID=America/Chicago:20261209T190000
 SUMMARY:WMSE 45 release party
@@ -154,7 +154,7 @@ URL:https://wiggleroommke.com/event/wmse-45-release/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-sparkling-wino-wednesday-holiday-wine-ta@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T180000
 DTEND;TZID=America/Chicago:20261209T200000
 SUMMARY:Sparkling Wino Wednesday holiday wine tasting
@@ -164,7 +164,7 @@ URL:https://www.lulubayview.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-class-knitting-in-the-round-without-dpns@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T183000
 DTEND;TZID=America/Chicago:20261209T203000
 SUMMARY:Class: Knitting in the Round Without DPNs
@@ -174,7 +174,7 @@ URL:https://fiberfeverco.com/products/class-knitting-in-the-round-without-dpns
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-cozy-winter-psych-fest@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T183000
 DTEND;TZID=America/Chicago:20261209T203000
 SUMMARY:Cozy Winter Psych Fest
@@ -184,7 +184,7 @@ URL:https://www.cactusclubmilwaukee.com/events/cozy-winter-psych-fest-shadeseeke
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-dubbing-to-the-alien-with-johnny-k@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T190000
 DTEND;TZID=America/Chicago:20261209T210000
 SUMMARY:Dubbing to the Alien with Johnny K
@@ -194,7 +194,7 @@ URL:https://wiggleroommke.com/event/dubbing-to-the-alien-w-johnny-k-heavy-dub-se
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-milwaukee-guitar-club@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261209T190000
 DTEND;TZID=America/Chicago:20261209T210000
 SUMMARY:Milwaukee Guitar Club
@@ -204,7 +204,7 @@ URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-read-play-create@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261210T153000
 DTEND;TZID=America/Chicago:20261210T173000
 SUMMARY:Read\, Play\, Create
@@ -214,7 +214,7 @@ URL:https://mpl.libnet.info/event/16585176
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-yoga-for-shoulders-workshop@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261210T180000
 DTEND;TZID=America/Chicago:20261210T200000
 SUMMARY:Yoga for Shoulders workshop
@@ -224,7 +224,7 @@ URL:https://www.instagram.com/p/DgY203zG65k/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-bay-view-table-tennis-club@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261210T190000
 DTEND;TZID=America/Chicago:20261210T210000
 SUMMARY:Bay View Table Tennis Club
@@ -234,7 +234,7 @@ URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-groppi-s-grand-winter-tasting-raffle@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261210T190000
 DTEND;TZID=America/Chicago:20261210T210000
 SUMMARY:Groppi's Grand Winter Tasting & Raffle
@@ -244,7 +244,7 @@ URL:https://groppis.com/event/grand-winter-tasting-raffle/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-bitch-creek-benefit-show-with-ladybird-f@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261210T190000
 DTEND;TZID=America/Chicago:20261210T210000
 SUMMARY:Bitch Creek benefit show with Ladybird + Forktail
@@ -254,7 +254,7 @@ URL:https://www.cactusclubmilwaukee.com/events/bitch-creek-benefit-show-with-lad
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-baby-story-time@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261211T103000
 DTEND;TZID=America/Chicago:20261211T123000
 SUMMARY:Baby Story Time
@@ -264,7 +264,7 @@ URL:https://mpl.libnet.info/event/16972689
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-christmas-on-kk@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261211T170000
 DTEND;TZID=America/Chicago:20261211T190000
 SUMMARY:Christmas on KK
@@ -274,7 +274,7 @@ URL:https://www.facebook.com/events/2640285073137277/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-santa-at-tippecanoe-herbs@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261211T180000
 DTEND;TZID=America/Chicago:20261211T200000
 SUMMARY:Santa at Tippecanoe Herbs
@@ -284,7 +284,7 @@ URL:https://tippecanoeherbs.com/products/santa-at-the-shop-christmas-on-kk-6-7-3
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-mo-mami-mya-jayx-madre-rosa@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261211T210000
 DTEND;TZID=America/Chicago:20261211T230000
 SUMMARY:Mo Mami\, Mya\, Jayx + Madre Rosa
@@ -294,7 +294,7 @@ URL:https://www.cactusclubmilwaukee.com/events/mo-mami-%e2%88%99-mya-%e2%88%99-j
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-bc-modern-s-december-collection-sale-day@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261212T100000
 DTEND;TZID=America/Chicago:20261212T120000
 SUMMARY:BC Modern's December collection sale\, day one
@@ -304,7 +304,7 @@ URL:https://www.bcmodernmke.com/bc-modern-events
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-endswell-ep-release-with-garden-home-in-@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261212T183000
 DTEND;TZID=America/Chicago:20261212T203000
 SUMMARY:Endswell EP release with Garden Home\, In Shining Armour + Frantic Repair
@@ -314,7 +314,7 @@ URL:https://www.cactusclubmilwaukee.com/events/endswell-ep-release-garden-home-i
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-asher-gray@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261212T200000
 DTEND;TZID=America/Chicago:20261212T220000
 SUMMARY:Asher Gray
@@ -324,7 +324,7 @@ URL:https://wiggleroommke.com/event/asher-gray-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-donuts-after-dark-with-jason-allen@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261212T200000
 DTEND;TZID=America/Chicago:20261212T220000
 SUMMARY:Donuts After Dark with Jason Allen
@@ -334,7 +334,7 @@ URL:https://www.instagram.com/p/DgRLCS9TuK3/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-novapalooza-wor-t-birthday-in-america@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261212T223000
 DTEND;TZID=America/Chicago:20261213T003000
 SUMMARY:NOVAPALOOZA: Wor$t Birthday in America
@@ -344,7 +344,7 @@ URL:https://www.cactusclubmilwaukee.com/events/novapalooza-wort-birthday-in-amer
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-santa-visits-chippy-s@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Santa visits Chippy's
@@ -354,7 +354,7 @@ URL:https://www.instagram.com/p/Df-UnJmKOPh/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-bc-modern-s-december-collection-sale-day@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261213T100000
 DTEND;TZID=America/Chicago:20261213T120000
 SUMMARY:BC Modern's December collection sale\, day two
@@ -364,7 +364,7 @@ URL:https://www.bcmodernmke.com/bc-modern-events
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-cactus-winter-market@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261213T120000
 DTEND;TZID=America/Chicago:20261213T140000
 SUMMARY:Cactus Winter Market
@@ -374,7 +374,7 @@ URL:https://www.cactusclubmilwaukee.com/events/cactus-holiday-market/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-comics-school-fall-zines-release-holiday@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261213T140000
 DTEND;TZID=America/Chicago:20261213T160000
 SUMMARY:Comics School Fall Zines Release + Holiday Party
@@ -384,7 +384,7 @@ URL:https://www.lionstoothmke.com/events.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-milwaukee-record-halftime-show-resurrect@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261213T190000
 DTEND;TZID=America/Chicago:20261213T210000
 SUMMARY:Milwaukee Record Halftime Show: Resurrectionists + DJ Jolena
@@ -394,7 +394,7 @@ URL:https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-la
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-wine-down-wines-to-entertain-with@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261214T180000
 DTEND;TZID=America/Chicago:20261214T200000
 SUMMARY:Wine Down: Wines to Entertain With
@@ -404,7 +404,7 @@ URL:https://www.facebook.com/The-Sugar-Maple-156984738741
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-metal-monday-with-dj-ace-crow@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261214T190000
 DTEND;TZID=America/Chicago:20261214T210000
 SUMMARY:Metal Monday with DJ Ace Crow
@@ -414,7 +414,7 @@ URL:https://wiggleroommke.com/event/metal-monday-w-dj-ace-crow/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-14-underground-science-society@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261214T190000
 DTEND;TZID=America/Chicago:20261214T210000
 SUMMARY:Underground Science Society
@@ -424,7 +424,7 @@ URL:https://mysugarmaple.com/event/underground-science-society/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-radish-grand-opening@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Radish grand opening
@@ -434,7 +434,7 @@ URL:https://www.radishmke.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-gentle-stretch-and-movement@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261215T140000
 DTEND;TZID=America/Chicago:20261215T160000
 SUMMARY:Gentle Stretch and Movement
@@ -444,7 +444,7 @@ URL:https://mpl.libnet.info/event/16955861
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-teen-makers-art-cafe@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261215T160000
 DTEND;TZID=America/Chicago:20261215T180000
 SUMMARY:Teen Makers Art Cafe
@@ -454,7 +454,7 @@ URL:https://mpl.libnet.info/event/16615324
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-15-ripley-mystical-zenith-the-jesse-garwood@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261215T190000
 DTEND;TZID=America/Chicago:20261215T210000
 SUMMARY:Ripley\, Mystical Zenith + The Jesse Garwood Club
@@ -464,7 +464,7 @@ URL:https://www.cactusclubmilwaukee.com/events/ripley-mystical-zenith-the-jesse-
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-tech-splanation@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261216T120000
 DTEND;TZID=America/Chicago:20261216T140000
 SUMMARY:Tech-splanation
@@ -474,7 +474,7 @@ URL:https://mpl.libnet.info/event/16396376
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-third-wednesday-pinball-tournament@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261216T180000
 DTEND;TZID=America/Chicago:20261216T200000
 SUMMARY:Third-Wednesday pinball tournament
@@ -484,7 +484,7 @@ URL:https://www.blackbirdbayview.com/pinball
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-yowk-friends-5pm-to-nowhere-andreas-hans@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261216T190000
 DTEND;TZID=America/Chicago:20261216T210000
 SUMMARY:YOWK & Friends: 5pm to Nowhere\, ANDREAS + HANS
@@ -494,7 +494,7 @@ URL:https://www.cactusclubmilwaukee.com/events/yowk-friends-5pm-to-nowhere-andre
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-story-time-with-play-group@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261217T103000
 DTEND;TZID=America/Chicago:20261217T123000
 SUMMARY:Story Time with Play Group
@@ -504,7 +504,7 @@ URL:https://mpl.libnet.info/event/16585065
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-read-play-create@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261217T153000
 DTEND;TZID=America/Chicago:20261217T173000
 SUMMARY:Read\, Play\, Create
@@ -514,7 +514,7 @@ URL:https://mpl.libnet.info/event/16585177
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-bay-view-table-tennis-club@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261217T190000
 DTEND;TZID=America/Chicago:20261217T210000
 SUMMARY:Bay View Table Tennis Club
@@ -524,7 +524,7 @@ URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-w3st4x-yoe-st1ch3s@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261217T193000
 DTEND;TZID=America/Chicago:20261217T213000
 SUMMARY:W3ST4X\, YOE + ST1CH3S
@@ -534,7 +534,7 @@ URL:https://www.facebook.com/CactusClubmke
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-even-the-grinch-has-a-heart-fundraiser@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261218T180000
 DTEND;TZID=America/Chicago:20261218T200000
 SUMMARY:Even The Grinch Has A Heart fundraiser
@@ -544,7 +544,7 @@ URL:https://www.instagram.com/p/DgfWY2nRHPS/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-candle-light-slow-flow@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261218T180000
 DTEND;TZID=America/Chicago:20261218T200000
 SUMMARY:Candle Light Slow Flow
@@ -554,7 +554,7 @@ URL:https://www.healiumhotyoga.com/happenings/candleslowflowdec26
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-the-holiday-show-lake-drive-rematch-hot-@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261218T183000
 DTEND;TZID=America/Chicago:20261218T203000
 SUMMARY:The Holiday Show: Lake Drive\, Rematch + Hot Mess
@@ -564,7 +564,7 @@ URL:https://www.cactusclubmilwaukee.com/events/the-holiday-show-lake-drive-remat
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-december-ballroom-social@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261218T190000
 DTEND;TZID=America/Chicago:20261218T210000
 SUMMARY:December Ballroom Social
@@ -574,7 +574,7 @@ URL:https://www.facebook.com/delawarehouse1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-take-one-final-showcase@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261219T120000
 DTEND;TZID=America/Chicago:20261219T140000
 SUMMARY:Take One final showcase
@@ -584,7 +584,7 @@ URL:https://www.cactusclubmilwaukee.com/events/take-one-final-showcase/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-death-cafe@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261219T130000
 DTEND;TZID=America/Chicago:20261219T150000
 SUMMARY:Death Cafe
@@ -594,7 +594,7 @@ URL:https://mpl.libnet.info/event/16956152
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-open-decks-vinyl-edition@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261219T130000
 DTEND;TZID=America/Chicago:20261219T150000
 SUMMARY:Open Decks: Vinyl Edition
@@ -604,7 +604,7 @@ URL:https://www.cactusclubmilwaukee.com/events/open-decks-series-vinyl-edition-1
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-wiggle-room-christmas-with-tyler-band-po@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261219T180000
 DTEND;TZID=America/Chicago:20261219T200000
 SUMMARY:Wiggle Room Christmas with Tyler Band + Pool Boyz DJs
@@ -614,7 +614,7 @@ URL:https://wiggleroommke.com/event/wiggle-room-christmas-w-tyler-band-and-pool-
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-community-meditation@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261220T090000
 DTEND;TZID=America/Chicago:20261220T110000
 SUMMARY:Community Meditation
@@ -624,7 +624,7 @@ URL:https://www.healiumhotyoga.com/happenings/communitymeditationdec26
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-milwaukee-record-halftime-show-the-dolla@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261220T110000
 DTEND;TZID=America/Chicago:20261220T130000
 SUMMARY:Milwaukee Record Halftime Show: The Dollar Generals + Tyler Maas
@@ -634,7 +634,7 @@ URL:https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-la
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-emerging-poet-fellowship-celebration-and@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261220T160000
 DTEND;TZID=America/Chicago:20261220T180000
 SUMMARY:Emerging Poet Fellowship celebration and anthology launch
@@ -644,7 +644,7 @@ URL:https://www.cactusclubmilwaukee.com/events/emerging-poet-fellow-celebration-
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-the-local-honeys@bayviewbulletin.com
-DTSTAMP:20261207T105707Z
+DTSTAMP:20261207T190836Z
 DTSTART;TZID=America/Chicago:20261220T190000
 DTEND;TZID=America/Chicago:20261220T210000
 SUMMARY:The Local Honeys

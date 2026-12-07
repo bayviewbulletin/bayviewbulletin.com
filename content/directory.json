@@ -11,14 +11,13 @@
   "facebook": "p/17th-Ward-61572572174879"
  },
  {
-  "name": "A Space for Change Movement Studio",
-  "type": "Movement studio",
+  "name": "PT Plus Bay View",
+  "type": "Physical & occupational therapy",
   "address": "3073 S. Chase Ave.",
   "lat": 42.98821,
   "lon": -87.90944,
-  "website": "https://aspaceforchange.wordpress.com",
-  "facebook": "Aspaceforchange",
-  "verify": true
+  "website": "https://ptplus.com/locations/bay-view/",
+  "note": "In the suite A Space for Change Movement Studio used (same phone); renamed Dec. 7, 2026"
  },
  {
   "name": "Acme Records",
@@ -37,9 +36,9 @@
   "address": "206 E. Lincoln Ave.",
   "lat": 43.00305,
   "lon": -87.90772,
-  "verify": true,
   "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "social_note": "No website or social accounts found (checked Nov. 13)",
+  "note": "Listed in the state's adult day care directory (Nov. 2026)"
  },
  {
   "name": "Aerial Hippie",
@@ -61,18 +60,6 @@
   "instagram": "afterglow_mke",
   "website": "https://www.afterglowmke.com",
   "facebook": "profile.php?id=100087275989230"
- },
- {
-  "name": "Amara Studios",
-  "type": "Vintage clothing",
-  "address": "2625 S. Greeley St.",
-  "instagram": "amara.studios",
-  "website": "https://amara-studios.com",
-  "note": "Hide House, Suite 100; Instagram silent since Nov. 2024 (checked Nov. 28, 2026)",
-  "lat": 42.99652,
-  "lon": -87.90935,
-  "facebook": "p/Amara-Studios-100092530181770",
-  "verify": true
  },
  {
   "name": "Anodyne Coffee Bay View",
@@ -205,8 +192,7 @@
   "lat": 42.98864,
   "lon": -87.89476,
   "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)",
-  "website": "https://badgerautorepair.com"
+  "social_note": "Website removed Dec. 7, 2026: badgerautorepair.com returns 404."
  },
  {
   "name": "Barnacle Bud's",
@@ -261,7 +247,8 @@
   "lat": 42.98777,
   "lon": -87.88316,
   "facebook": "BayViewChiro",
-  "instagram": "bay_view_chiro"
+  "instagram": "bay_view_chiro",
+  "website": "https://www.bayviewmkechiro.com/"
  },
  {
   "name": "Bay View Community Center",
@@ -333,7 +320,7 @@
   "address": "619 E. Dover St.",
   "lat": 42.99682,
   "lon": -87.90068,
-  "website": "https://www5.milwaukee.k12.wi.us/school/howard/"
+  "website": "https://mps.school/bvm/"
  },
  {
   "name": "Bay View Printing Co.",
@@ -380,14 +367,15 @@
   "address": "2772 S. Kinnickinnic Ave.",
   "lat": 42.99484,
   "lon": -87.89392,
-  "website": "https://bayviewumc.org",
+  "website": "https://bayviewmethodist.church/",
   "facebook": "BVUMC",
   "photo": {
    "src": "/photos/vn-bvumc.jpg",
    "alt": "The sanctuary at Bay View United Methodist, with wooden pews, stained-glass windows and a cross behind the altar",
    "credit": "Bay View United Methodist Church website",
    "credit_url": "https://bayviewumc.org/about"
-  }
+  },
+  "instagram": "bayviewmethodist"
  },
  {
   "name": "BC Modern",
@@ -605,9 +593,9 @@
   "type": "Indian restaurant",
   "address": "2201 S. Kinnickinnic Ave.",
   "facebook": "cafeindiabayview",
-  "website": "https://cafeindiamke.us",
   "lat": 43.00445,
-  "lon": -87.90557
+  "lon": -87.90557,
+  "social_note": "Website removed Dec. 7, 2026: cafeindiamke.us is a blank page."
  },
  {
   "name": "Calogero's | Wine & Cocktails",
@@ -646,7 +634,8 @@
   "lat": 43.00733,
   "lon": -87.91244,
   "instagram": "caseracafebakery_mke",
-  "facebook": "CaseraMKE"
+  "facebook": "CaseraMKE",
+  "website": "https://www.caseramilwaukee.com"
  },
  {
   "name": "Catrina's Cafe",
@@ -675,7 +664,6 @@
   "address": "3056 S. Delaware Ave.",
   "lat": 42.98848,
   "lon": -87.87792,
-  "verify": true,
   "links_checked": 1,
   "social_note": "No website or social accounts found (checked Nov. 13)"
  },
@@ -796,16 +784,6 @@
   "website": "https://colectivo.com/",
   "instagram": "colectivocoffee",
   "facebook": "ColectivoCoffee"
- },
- {
-  "name": "Collected Goods",
-  "type": "Vintage",
-  "address": "2654 S. Kinnickinnic Ave.",
-  "lat": 42.9967,
-  "lon": -87.89796,
-  "verify": true,
-  "note": "Listings show it at 2654 S. KK (shared with a salon per Milwaukee Magazine 2018); MapQuest shows Closed; needs confirmation (Nov. 15)",
-  "links_checked": 1
  },
  {
   "name": "Collector's Edge Comics",
@@ -943,9 +921,9 @@
   "address": "1711 S. Carferry Dr.",
   "lat": 43.01222,
   "lon": -87.89817,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "social_note": "No website or social accounts found (checked Nov. 13)",
+  "website": "https://www.delongcompany.com",
+  "facebook": "delongcompany"
  },
  {
   "name": "doh'p",
@@ -953,7 +931,9 @@
   "address": "2509 E. Oklahoma Ave.",
   "lat": 42.98785,
   "lon": -87.8778,
-  "facebook": "p/Hot-Box-Pizza-MKE-100072152481007"
+  "facebook": "p/Hot-Box-Pizza-MKE-100072152481007",
+  "website": "https://dohppizzamke.com/",
+  "instagram": "dohpmke"
  },
  {
   "name": "Dom & Phil DeMarinis",
@@ -976,13 +956,11 @@
  },
  {
   "name": "Dynamic Color Solutions",
-  "type": "Plastics colorant maker",
+  "type": "Concrete color pigment maker",
   "address": "2024 S. Lenox St.",
   "lat": 43.00701,
   "lon": -87.89765,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "website": "https://www.dynamiccolorsolutions.com"
  },
  {
   "name": "Egg & Flour Pasta Bar",
@@ -991,7 +969,7 @@
   "lat": 43.00313,
   "lon": -87.90506,
   "instagram": "eggandflourmke",
-  "links_checked": 1
+  "website": "https://www.greateffingpasta.com"
  },
  {
   "name": "Ela Mari Boutique",
@@ -1229,7 +1207,8 @@
   "instagram": "gordosbubblewaffles",
   "facebook": "gordosbubblewaffle",
   "lat": 43.00285,
-  "lon": -87.90481
+  "lon": -87.90481,
+  "website": "https://gordosbubblewaffles.com/"
  },
  {
   "name": "Grace Presbyterian Church",
@@ -1237,8 +1216,7 @@
   "address": "2931 S. Kinnickinnic Ave.",
   "lat": 42.99159,
   "lon": -87.8866,
-  "website": "https://www.gpc-bayview.org",
-  "verify": true
+  "website": "https://www.gpc-bayview.org"
  },
  {
   "name": "Guanajuato",
@@ -1335,19 +1313,16 @@
   "address": "2322 S. Kinnickinnic Ave.",
   "lat": 43.00254,
   "lon": -87.90378,
-  "website": "https://thehighbury.com",
   "links_checked": 1,
-  "social_note": "Website thehighbury.com now redirects to a parked /lander page; Facebook highbury.milwaukee seen in search, address not confirmed (checked Nov. 22)"
+  "social_note": "Website removed Dec. 7, 2026: thehighbury.com redirects to a parked page."
  },
  {
   "name": "Higher Appeal Counseling & Coaching",
   "type": "Counseling",
-  "address": "2625 S. Greeley St.",
-  "lat": 42.99652,
-  "lon": -87.90935,
-  "website": "https://www.higherappeal.com/",
-  "verify": true,
-  "links_checked": 1
+  "address": "2842 S. 5th Ct.",
+  "lat": 42.99291,
+  "lon": -87.91654,
+  "website": "https://www.higherappeal.com/"
  },
  {
   "name": "Himalayan Yak",
@@ -1415,16 +1390,6 @@
   "website": "https://ianspizza.com",
   "note": "Location planned at River One (Urban Milwaukee, July 2026); confirm it has opened",
   "facebook": "IansPizzaMadison"
- },
- {
-  "name": "Iglesia Hispana Adventista",
-  "type": "Church",
-  "address": "2392 S. Woodward St.",
-  "lat": 43.00083,
-  "lon": -87.90051,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
  },
  {
   "name": "Immaculate Conception Church",
@@ -1704,7 +1669,6 @@
   "address": "3127 S. Howell Ave.",
   "lat": 42.98768,
   "lon": -87.90489,
-  "verify": true,
   "links_checked": 1,
   "social_note": "No website or social accounts found (checked Nov. 13)"
  },
@@ -1885,8 +1849,8 @@
   "address": "3073 S. Chase Ave.",
   "lat": 42.98821,
   "lon": -87.90944,
-  "website": "http://musicmannstudios.com/",
-  "verify": true
+  "verify": true,
+  "note": "Website is now an empty WordPress install (Dec. 7, 2026)"
  },
  {
   "name": "Neutral Ground Academy",
@@ -2065,7 +2029,9 @@
   "address": "3001 S. Kinnickinnic Ave.",
   "lat": 42.99016,
   "lon": -87.88499,
-  "instagram": "plume_vtg"
+  "instagram": "plume_vtg",
+  "website": "https://www.plumemke.com/",
+  "facebook": "plumemke"
  },
  {
   "name": "Port Milwaukee",
@@ -2118,15 +2084,6 @@
   "lon": -87.90521,
   "links_checked": 1,
   "social_note": "No website or social accounts found (checked Nov. 13)"
- },
- {
-  "name": "Quigley Tax Services",
-  "type": "Tax preparation",
-  "address": "2993 S. Kinnickinnic Ave.",
-  "lat": 42.99036,
-  "lon": -87.88521,
-  "website": "https://www.quigleytaxserv.com/",
-  "verify": true
  },
  {
   "name": "R Vintage N More",
@@ -2210,7 +2167,8 @@
   "lat": 43.00598,
   "lon": -87.90662,
   "instagram": "rollup_mke",
-  "note": "Opened Jan 2025; shares space with Mochinut"
+  "note": "Opened Jan 2025; shares space with Mochinut",
+  "website": "https://rollupmke.com/"
  },
  {
   "name": "Room Service",
@@ -2347,7 +2305,9 @@
   "address": "2632 S. Kinnickinnic Ave.",
   "instagram": "siegelsliquor",
   "lat": 42.99723,
-  "lon": -87.89893
+  "lon": -87.89893,
+  "website": "https://www.siegelsliquor.com/",
+  "facebook": "siegelliquor"
  },
  {
   "name": "SkalpX Milwaukee",
@@ -2366,7 +2326,8 @@
   "lat": 42.99652,
   "lon": -87.90935,
   "instagram": "smallchange.milwaukee",
-  "facebook": "smallchangemilwaukee"
+  "facebook": "smallchangemilwaukee",
+  "website": "https://www.smallchangemilwaukee.com/"
  },
  {
   "name": "SmallPie",
@@ -2824,8 +2785,10 @@
   "address": "2680 S. Kinnickinnic Ave.",
   "lat": 42.99629,
   "lon": -87.89724,
-  "instagram": "shopverdant",
-  "note": "Shares the 2680 S. KK entrance with Jasher's Organic Tea House (Ben, Nov. 16)"
+  "instagram": "verdantcbd",
+  "note": "Shares the 2680 S. KK entrance with Jasher's Organic Tea House (Ben, Nov. 16)",
+  "website": "https://verdantmindandbody.com/",
+  "facebook": "verdantmindandbody"
  },
  {
   "name": "Vermillion Counseling",
@@ -2848,12 +2811,13 @@
  {
   "name": "Vineyard Milwaukee Church",
   "type": "Church",
-  "address": "3244 S. Griffin Ave.",
-  "lat": 42.98569,
-  "lon": -87.90399,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "address": "2931 S. Kinnickinnic Ave.",
+  "lat": 42.99159,
+  "lon": -87.8866,
+  "website": "https://www.vineyardmilwaukee.com",
+  "instagram": "vineyardmilwaukee",
+  "facebook": "VineyardMilwaukee",
+  "note": "Meets Sundays in Grace Presbyterian's fellowship hall"
  },
  {
   "name": "Voyager",
@@ -2861,9 +2825,10 @@
   "address": "422 E. Lincoln Ave.",
   "instagram": "voyager_mke",
   "facebook": "voyagerMKE",
-  "website": "https://www.voyagermke.com/",
   "lat": 43.00297,
-  "lon": -87.90377
+  "lon": -87.90377,
+  "social_note": "Website removed Dec. 7, 2026: voyagermke.com shows Wix's 'domain isn't connected' page.",
+  "verify": true
  },
  {
   "name": "Voyageur Book Shop",
@@ -2904,17 +2869,6 @@
   "instagram": "wywopets",
   "facebook": "wywopets",
   "x": "wywopets"
- },
- {
-  "name": "The White House Bay View",
-  "type": "Event venue",
-  "address": "2900 S. Kinnickinnic Ave.",
-  "facebook": "whitehousebayview",
-  "note": "Sagemke restaurant planned in the same building",
-  "lat": 42.99211,
-  "lon": -87.88703,
-  "verify": true,
-  "social_note": "Website removed Dec. 6: whitehousebayview.com redirects to an unrelated gambling site."
  },
  {
   "name": "The Wiggle Room",
@@ -2986,9 +2940,9 @@
   "address": "2100 S. Bay St.",
   "lat": 43.0053,
   "lon": -87.89677,
-  "verify": true,
   "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "social_note": "No website or social accounts found (checked Nov. 13)",
+  "website": "https://www.wroughtwasher.com"
  },
  {
   "name": "Dale Z's",
@@ -3081,7 +3035,8 @@
   "lon": -87.90935,
   "instagram": "milwaukeemakersmarket",
   "website": "https://www.milwaukeemakersmarket.com",
-  "note": "Hide House, Suite 135. Opened Sept. 2024 (Radio Milwaukee). Thu 11-6, Fri-Sat 11-7, Sun 11-4"
+  "note": "Hide House, Suite 135. Opened Sept. 2024 (Radio Milwaukee). Thu 11-6, Fri-Sat 11-7, Sun 11-4",
+  "facebook": "MilwaukeeMakersMarket"
  },
  {
   "name": "Mother Lion",
@@ -3092,5 +3047,35 @@
   "instagram": "motherlion_bayview",
   "note": "Art cottage with sauna and hot tub for retreats and events (Instagram bio, Nov. 25, 2026)",
   "website": "https://www.motherlionrest.com"
+ },
+ {
+  "name": "Deco Salon & Spa",
+  "type": "Hair salon & spa",
+  "address": "2534 S. Kinnickinnic Ave.",
+  "lat": 42.99898,
+  "lon": -87.90086,
+  "note": "Shares the space with URSA; a fall 2026 Gallery Night venue",
+  "links_checked": 1
+ },
+ {
+  "name": "Healium Restore",
+  "type": "Yoga studio (restorative)",
+  "address": "435 E. Lincoln Ave.",
+  "lat": 43.00286,
+  "lon": -87.90341,
+  "website": "https://www.healiumhotyoga.com/restore-bay-view",
+  "instagram": "healiumrestore",
+  "facebook": "HealiumRestore",
+  "note": "Second floor; Healium's non-heated studio"
+ },
+ {
+  "name": "No Instructions",
+  "type": "Art gallery",
+  "address": "2124 E. Rusk Ave.",
+  "lat": 42.99099,
+  "lon": -87.88389,
+  "website": "https://www.noinstructs.com/",
+  "note": "Opened May 2025; a fall 2026 Gallery Night venue",
+  "links_checked": 1
  }
 ]
