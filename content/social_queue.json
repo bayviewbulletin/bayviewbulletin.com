@@ -408,5 +408,41 @@
     "status": "error",
     "error": "{\"error\":{\"message\":\"Cannot call API for app 1853317069125243 on behalf of user 10163590553871714\",\"type\":\"OAuthException\",\"code\":200,\"fbtrace_id\":\"A4oLeSZtjr7Hg25e6o8I2eX\"}}",
     "done_at": "2026-12-06T14:39:15+00:00"
+  },
+  {
+    "id": "2026-12-07",
+    "kind": "feed",
+    "publish_at": "2026-12-07T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-07/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-07/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-07/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-07/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-07/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-07/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-07/07.jpg"
+    ],
+    "caption": "City Hall this week: two Tuesday hearings, then a quiet calendar\n\nBay View in 60 seconds, Monday (news for Milwaukee's Bay View neighborhood):\n→ Clouds clear to sun, high near 39; gusty northwest winds tonight.\n→ City Hall this week: the zoning committee takes up the Llewellyn apartments and Riverwalk money Tuesday.\n→ Today: the tree lighting with Santa at Immaculate Conception, drag king bingo at Sugar Maple and JEFF the Brotherhood at Cactus Club.\n→ Artery Ink's cat and dog skeleton shirts are back for pre-order through Dec. 16.\n→ Spotlight: Acme Records, 14 years of crates on KK.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-07-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-07T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-07/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-07-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-07T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-07/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
