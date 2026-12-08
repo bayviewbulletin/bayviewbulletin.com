@@ -6,7 +6,7 @@
     python3 scripts/social_post.py 2026-12-01 --history     # Tuesday "Bay View then" post
     python3 scripts/social_post.py 2026-12-02 --spotlight   # Wednesday business spotlight post
 Every run also writes story-01.jpg (cover) and story-02.jpg (today's events) as 1080x1920 Facebook Stories.
-Weekly Reel (Sundays): scripts/social_reel.py (silent, built Dec. 3, 2026; paused until the private Pages API test).
+Weekly Reel (Sundays): scripts/social_reel.py (silent, built Dec. 3, 2026; private Pages API test passed Dec. 3; live since Dec. 6).
 Weekly plan (Ben, Nov. 27, 2026): daily carousel 7:00-7:15 a.m. (8 a.m. Sat/Sun) + Stories; Tue history; Wed spotlight;
 Thu weekend (about 11 a.m.); Fri real estate (about noon, only while a home or condo is live on the site); Sun Reel (paused).
 
