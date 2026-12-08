@@ -11,6 +11,7 @@ import datetime as dt
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -20,17 +21,26 @@ BASE = "https://bayviewbulletin.goatcounter.com/api/v0"
 TOKEN = os.environ.get("GOATCOUNTER_TOKEN", "")
 
 
+RETRY_CODES = {404, 429, 500, 502, 503, 504}  # one-off 404s failed the snapshot on Dec. 6 and Dec. 8, 2026; a rerun passed
+RETRY_WAITS = (15, 45)  # seconds before the 2nd and 3rd tries
+
+
 def get(path, **params):
     url = f"{BASE}{path}?{urllib.parse.urlencode(params)}"
     req = urllib.request.Request(url, headers={"Authorization": f"Bearer {TOKEN}",
                                                "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        # Show GoatCounter's own message (never the token) so failures are diagnosable.
-        body = e.read().decode("utf-8", "replace")[:300]
-        sys.exit(f"GoatCounter {e.code} on {path}: {body}")
+    for attempt in range(len(RETRY_WAITS) + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            # Show GoatCounter's own message (never the token) so failures are diagnosable.
+            body = e.read().decode("utf-8", "replace")[:300]
+            if e.code in RETRY_CODES and attempt < len(RETRY_WAITS):
+                print(f"GoatCounter {e.code} on {path}; retrying in {RETRY_WAITS[attempt]} s", file=sys.stderr)
+                time.sleep(RETRY_WAITS[attempt])
+                continue
+            sys.exit(f"GoatCounter {e.code} on {path}: {body}")
 
 
 def span(day):
