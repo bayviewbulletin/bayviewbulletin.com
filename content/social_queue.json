@@ -465,7 +465,9 @@
       "https://bayviewbulletin.com/fb/2026-12-08/07.jpg"
     ],
     "caption": "Holiday Lites come to the Hoan Bridge Dec. 23-30, with shows every half hour\n\nBay View in 60 seconds, Tuesday (news for Milwaukee's Bay View neighborhood):\n→ Sunny and mild, high near 44; mostly clear tonight, low around 29.\n→ Holiday Lites come to the Hoan Bridge Dec. 23-30, with shows every half hour from 5 to 9 p.m.\n→ Today: a free film and talk on the Army's 1897 bicycle soldiers at the Avalon (doors 6 p.m.), plus Teen Zone at the library and Rap J & Friends at Cactus Club.\n→ Wheel & Sprocket is giving away three Christmas trees from its Becher Street lot; entries close Thursday night.\n→ Spotlight: Bay View Printing Co., a 1917 letterpress shop on Howell.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122110160403562745",
+    "done_at": "2026-12-08T11:46:08+00:00"
   },
   {
     "id": "2026-12-08-story-01",
@@ -496,6 +498,8 @@
       "https://bayviewbulletin.com/fb/2026-12-08-history/02.jpg"
     ],
     "caption": "Bay View then: Post office, bank, temple, taproom: the many lives of 441 E. Lincoln\n\nIn 1918 a Bay View doctor built a brick post office on Lincoln Avenue. It has since been a bank, a credit union, a Sikh temple and, since 2008, the Sugar Maple.\n\nThe whole story is on our History page. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122110160559562745",
+    "done_at": "2026-12-08T11:46:08+00:00"
   }
 ]
