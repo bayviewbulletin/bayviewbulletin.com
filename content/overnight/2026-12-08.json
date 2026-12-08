@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-08",
+  "finished_at": "3:30 a.m.",
+  "instagram": {
+    "opened": 80,
+    "of": 80,
+    "stopped_after": null,
+    "warning": null,
+    "notes": "Signed out (instagram.com showed the login page listing saved profiles; none clicked). All 80 opened about 20-25 seconds apart, one page load each, no login walls, 'Try again later' or other warnings; --finished and --record run. Busiest last 7 days: Cactus Club, Delaware House, Catrina Cafe, Ladies of the Loon, While You Were Out Pet Sitting (12 each), BC Modern and The Wiggle Room (11), Healium Hot Yoga (10). 49 of 168 accounts are weekly or skipped tiers (Twisted Path Distillery: 21+ gate, skipped). Six poster images were downloaded one at a time to read flyers (Christmas on KK, Club Garibaldi's Grinch fundraiser, Wiggle Room, Sugar Maple, a Milwaukee Makers Market downtown, Brew-Jas's 13th St. location); all were already listed, past or outside coverage, so none were kept."
+  },
+  "events": [
+    {"day": "Tue. Dec. 8", "when": "4-5:30 pm", "title": "Teen Zone", "where": "Bay View Library, 2566 S. Kinnickinnic Ave.", "link": "https://mpl.libnet.info/event/16830590", "kind": "Family", "desc": "Nintendo Switch and board games for teens 13 to 18 in the library's Llewellyn Community Room. Free."},
+    {"day": "Thu. Dec. 10", "when": "10:30-11:30 am", "title": "Story Time with Play Group", "where": "Bay View Library, 2566 S. Kinnickinnic Ave.", "link": "https://mpl.libnet.info/event/16585064", "kind": "Family", "desc": "A 20-minute story time with songs and fingerplays, then open play, for kids 3 and under with a caregiver. Free."},
+    {"day": "Sat. Dec. 19", "when": "6-8 pm", "title": "Class: The Folkloric Devil", "where": "Strange Scene, 2681 S. Kinnickinnic Ave.", "link": "https://www.strangescenemke.com/store/p/witchy-101-class-1-only", "kind": "Community", "desc": "A two-hour class on the devil in folklore and witchcraft traditions at the Strange Scene studio; $25, walk-ins welcome."},
+    {"day": "Sun. Dec. 20", "when": "12 pm", "title": "A Campy Christmas Drag Show", "where": "Centraal Grand Cafe & Tappery, 2306 S. Kinnickinnic Ave.", "link": "https://toast.app/r/cafe-centraal-2306-s-kinnickinnic-ave/events/a-campy-christmas-drag-show-copy", "kind": "Social", "desc": "A holiday drag brunch show with lip-syncs and Christmas hits at Centraal; $15 admission, 18+.", "image": "/photos/centraal-campy-christmas-drag.jpg"},
+    {"day": "Mon. Dec. 21", "when": "5:30-7:30 pm", "title": "Adult Movie Night: Gremlins", "where": "Bay View Library, 2566 S. Kinnickinnic Ave.", "link": "https://mpl.libnet.info/event/17145563", "kind": "Community", "desc": "A free screening of 'Gremlins' (1984, PG) for adults with snacks in the Llewellyn Community Room; no ticket needed."}
+  ],
+  "leads": [
+    {"kind": "news", "name": "Bay View Library: cancelled programs", "summary": "MPL's calendar now marks three Bay View branch programs CANCELLED: Story Time with Play Group (Thu. Dec. 17, 10:30 am), Read, Play, Create (Thu. Dec. 17, 3:30 pm) and Gentle Stretch and Movement (Tue. Dec. 22, 2 pm). The Dec. 17 Read, Play, Create is in the Dec. 7 issue's events and the Dec. 17 Story Time was in the Dec. 7 overnight file: drop both from Events.", "url": "https://mpl.libnet.info/event/16585177", "date": "2026-12-08", "image": null, "verified": true},
+    {"kind": "news", "name": "Strange Scene", "summary": "Yule Story Night (Sun. Dec. 13, free) still shows no start time on its own page, so it's still not in events (same as last night).", "url": "https://www.strangescenemke.com/store/p/yule-story-night-1213", "date": "2026-12-08", "image": null, "verified": true},
+    {"kind": "agenda", "name": "Legistar unreachable", "summary": "City and County Legistar both returned Akamai 'Access Denied' in Chrome and 403 from the workspace (site and web API), so no new council, committee, BOZA, licensing or County Board agendas were checked. The Dec. 8 Zoning committee hearing (Llewellyn apartments, Riverwalk) is already in Events.", "url": "https://milwaukee.legistar.com/Calendar.aspx", "date": "2026-12-08", "image": null, "verified": false},
+    {"kind": "records", "name": "District 14 liquor licenses (last 30 days)", "summary": "Same eight licenses as last night (Wheel & Sprocket, The Bubbler, The Backyard, The House, Landmark Family Restaurant x2, At Random, Swan Song), all businesses already in the directory; nothing new.", "url": "https://bayviewbulletin.com/", "date": "2026-12-08", "image": null, "verified": true},
+    {"kind": "records", "name": "Property sales (MPROP)", "summary": "No new District 14 commercial or 4+ unit sales; the 2569-2573 S. KK quitclaim (Oct. 20) already ran Dec. 1.", "url": "https://bayviewbulletin.com/", "date": "2026-12-08", "image": null, "verified": true},
+    {"kind": "spotlight", "name": "Bay View Printing Co", "summary": "7 Instagram posts in the last week (holiday prints and goods); not spotlighted in the last 75 days.", "url": "https://www.instagram.com/bayviewprintingco/", "date": "2026-12-07", "image": null, "verified": true},
+    {"kind": "spotlight", "name": "Catrina Cafe / Ladies of the Loon", "summary": "12 Instagram posts each in the last week; neither spotlighted in the last 75 days.", "url": "https://www.instagram.com/catrinacafemke/", "date": "2026-12-07", "image": null, "verified": true},
+    {"kind": "spotlight", "name": "Ela Mari Boutique / Gordo's Bubble Waffles / Casera Cafe & Bakery", "summary": "5-7 Instagram posts each in the last week; none spotlighted in the last 75 days. Ela Mari is one of the Christmas on KK (Dec. 11) shops.", "url": "https://www.instagram.com/elamariboutique/", "date": "2026-12-07", "image": null, "verified": true}
+  ],
+  "fills": [],
+  "skipped": [
+    "Fills: none tonight. No new From the records item (no new liquor names or sales); By the numbers already ran Dec. 6; On the agenda couldn't be checked because Legistar was unreachable; City Hall this week is Mondays and New on KK is Fridays.",
+    "Legistar: city and county sites refused Chrome with 'Access Denied' and the workspace with 403 (site and web API); no new files or agendas checked. records.py's Legistar section also failed (403).",
+    "Officials: Ald. Dimitrijevic (newest release Nov. 6), Mayor Johnson, County Executive Crowley, the County Board news page, Sen. Larson, Reps. Clancy and Sinicki and the MPS Board page showed nothing new. Rep. Gwen Moore's news page didn't load in Chrome.",
+    "Calendars read: Cactus Club (all Dec. 8-20 shows already listed), Bay View Library (MPL), BVNA (no events), Bay View Historical Society (only the Dec. 19 concert at the Domes, outside coverage), Puddler's Hall, Strange Scene, Plume (only a Chicago market), Centraal, OutMKE's Bay View page (renders only through Dec. 9). Bandsintown, Eventbrite and Bay View Gallery Night weren't opened tonight.",
+    "A web-fetch helper couldn't read any pages (its permission prompt went unanswered); the same sites were read in Chrome instead.",
+    "records.py: building-permits table still empty on the city portal (expected); liquor and MPROP tables loaded."
+  ],
+  "alerts": [
+    "Legistar (city and county) returned 'Access Denied' in Ben's own Chrome tonight, not just from the workspace; it has failed two nights running, so On the agenda and City Hall items can't be sourced overnight until it loads again."
+  ]
+}
