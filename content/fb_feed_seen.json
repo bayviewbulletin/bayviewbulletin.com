@@ -8,12 +8,13 @@
   "2026-12-02",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08"
  ],
  "pages": {
   "bc modern": {
    "name": "BC Modern",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   "acme records and music emporium": {
    "name": "Acme Records & Music Emporium",
@@ -29,11 +30,11 @@
   },
   "wheel and sprocket": {
    "name": "Wheel & Sprocket",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "catrina cafe": {
    "name": "Catrina Cafe MKE",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   "lost whale": {
    "name": "Lost Whale",
@@ -53,7 +54,7 @@
   },
   "brew jas coffee house": {
    "name": "Brew-Jas Coffee House MKE",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   "goodkind": {
    "name": "Goodkind",
@@ -61,7 +62,7 @@
   },
   "wisconsin bike fed": {
    "name": "Wisconsin Bike Fed",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "healium hot yoga": {
    "name": "Healium Hot Yoga",
@@ -77,15 +78,15 @@
   },
   "cactus club": {
    "name": "Cactus Club",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "ursa": {
    "name": "URSA",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   "ormson supply": {
    "name": "Ormson Supply",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "county executive david crowley": {
    "name": "County Executive David Crowley",
@@ -109,7 +110,7 @@
   },
   "revel bar": {
    "name": "Revel Bar",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "rethought real estate": {
    "name": "ReThought Real Estate",
@@ -137,7 +138,7 @@
   },
   "groppi s food market": {
    "name": "Groppi's Food Market",
-   "last_seen": "2026-12-07"
+   "last_seen": "2026-12-08"
   },
   "outpost op": {
    "name": "Outpost Co-op",
@@ -205,7 +206,7 @@
   },
   "calogero s": {
    "name": "Calogero's",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "south shore yacht club": {
    "name": "South Shore Yacht Club",
@@ -269,7 +270,7 @@
   },
   "17th ward": {
    "name": "17th Ward",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "barnacle bud s": {
    "name": "Barnacle Bud's",
@@ -277,7 +278,7 @@
   },
   "community veterinary clinic": {
    "name": "Community Veterinary Clinic",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "twisted path distillery": {
    "name": "Twisted Path Distillery",
@@ -317,7 +318,7 @@
   },
   "buttah and biscuit": {
    "name": "Buttah and Biscuit",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "alderwoman marina dimitrijevic": {
    "name": "Alderwoman Marina Dimitrijevic",
@@ -329,7 +330,7 @@
   },
   "bridgewater modern grill": {
    "name": "The Bridgewater Modern Grill",
-   "last_seen": "2026-12-05"
+   "last_seen": "2026-12-08"
   },
   "clementines tavern": {
    "name": "Clementines Tavern MKE",
@@ -345,7 +346,7 @@
   },
   "community acupuncture": {
    "name": "Milwaukee Community Acupuncture",
-   "last_seen": "2026-12-04"
+   "last_seen": "2026-12-08"
   },
   "dom and phil s demarinis original recipes": {
    "name": "Dom & Phil's DeMarinis Original Recipes",
@@ -390,6 +391,22 @@
   "skylight music theatre": {
    "name": "Skylight Music Theatre",
    "last_seen": "2026-12-07"
+  },
+  "gordos bubble waffles": {
+   "name": "Gordos Bubble Waffles",
+   "last_seen": "2026-12-08"
+  },
+  "busbysmke": {
+   "name": "Busbysmke",
+   "last_seen": "2026-12-08"
+  },
+  "cream city real estate company": {
+   "name": "The Cream City Real Estate Company",
+   "last_seen": "2026-12-08"
+  },
+  "county supervisor jack eckblad": {
+   "name": "Milwaukee County Supervisor Jack Eckblad",
+   "last_seen": "2026-12-08"
   }
  }
 }

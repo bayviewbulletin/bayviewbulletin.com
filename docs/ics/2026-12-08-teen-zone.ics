@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Story Time with Play Group
+X-WR-CALNAME:Teen Zone
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-story-time-with-play-group@bayviewbulletin.com
-DTSTAMP:20261207T204557Z
-DTSTART;TZID=America/Chicago:20261217T103000
-DTEND;TZID=America/Chicago:20261217T123000
-SUMMARY:Story Time with Play Group
+UID:2026-12-08-teen-zone@bayviewbulletin.com
+DTSTAMP:20261208T114012Z
+DTSTART;TZID=America/Chicago:20261208T160000
+DTEND;TZID=America/Chicago:20261208T180000
+SUMMARY:Teen Zone
 LOCATION:Bay View Library\, 2566 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:A 20-minute story time for children up to age 5\, followed by open play time with their grown-ups. https://mpl.libnet.info/event/16585065 (via The Bay View Bulletin)
-URL:https://mpl.libnet.info/event/16585065
+DESCRIPTION:Nintendo Switch and board games for teens 13 to 18 in the library's Llewellyn Community Room. Free. https://mpl.libnet.info/event/16830590 (via The Bay View Bulletin)
+URL:https://mpl.libnet.info/event/16830590
 END:VEVENT
 END:VCALENDAR

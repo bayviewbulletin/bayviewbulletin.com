@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:JEFF the Brotherhood, Sex Scenes + No Motel
+X-WR-CALNAME:Cyberglow: r3algrl, Mya, Gatorgirl + Ricki
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-jeff-the-brotherhood-sex-scenes-no-motel@bayviewbulletin.com
-DTSTAMP:20261207T204557Z
-DTSTART;TZID=America/Chicago:20261207T190000
-DTEND;TZID=America/Chicago:20261207T210000
-SUMMARY:JEFF the Brotherhood\, Sex Scenes + No Motel
+UID:2026-12-19-cyberglow-r3algrl-mya-gatorgirl-ricki@bayviewbulletin.com
+DTSTAMP:20261208T114012Z
+DTSTART;TZID=America/Chicago:20261219T220000
+DTEND;TZID=America/Chicago:20261220T000000
+SUMMARY:Cyberglow: r3algrl\, Mya\, Gatorgirl + Ricki
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:JEFF the Brotherhood headlines with Sex Scenes and No Motel\; all ages\, $20 in advance\, $25 at the door. https://www.cactusclubmilwaukee.com/events/jeff-the-brotherhood/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/jeff-the-brotherhood/
+DESCRIPTION:A late-night DJ and dance party at Cactus Club with four local selectors on the bill. https://www.facebook.com/events/1509692771124212/ (via The Bay View Bulletin)
+URL:https://www.facebook.com/events/1509692771124212/
 END:VEVENT
 END:VCALENDAR

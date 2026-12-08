@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Truth & Dignity: Honoring the 25th Infantry Bicycle Corps, with Erick Cedeño
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-08-truth-dignity-honoring-the-25th-infantry@bayviewbulletin.com
+DTSTAMP:20261208T114012Z
+DTSTART;TZID=America/Chicago:20261208T180000
+DTEND;TZID=America/Chicago:20261208T200000
+SUMMARY:Truth & Dignity: Honoring the 25th Infantry Bicycle Corps\, with Erick Cedeño
+LOCATION:Avalon Atmospheric Theater\, 2473 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:A free film screening and Q&A with bikepacker Erick Cedeño on the Buffalo Soldiers' 1897 bicycle ride\; doors 6 p.m.\, program at 7. Free. https://www.facebook.com/photo/?fbid=1592937586197557 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1592937586197557
+END:VEVENT
+END:VCALENDAR

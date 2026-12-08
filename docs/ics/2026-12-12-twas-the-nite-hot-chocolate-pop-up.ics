@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:'Twas the Nite hot chocolate pop-up
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-12-twas-the-nite-hot-chocolate-pop-up@bayviewbulletin.com
+DTSTAMP:20261208T114012Z
+DTSTART;TZID=America/Chicago:20261212T180000
+DTEND;TZID=America/Chicago:20261212T200000
+SUMMARY:'Twas the Nite hot chocolate pop-up
+LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:Valrhona hot chocolate with toasted meringue inside Busby's\, 6 p.m. to midnight\, with fire pits on the patio\; spiking it is optional. https://twasthenite.com/ (via The Bay View Bulletin)
+URL:https://twasthenite.com/
+END:VEVENT
+END:VCALENDAR

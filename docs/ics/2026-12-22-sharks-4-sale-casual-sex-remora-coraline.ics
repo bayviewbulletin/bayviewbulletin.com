@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Drag King Bingo
+X-WR-CALNAME:Sharks 4 Sale, Casual Sex + Remora Coraline
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-drag-king-bingo@bayviewbulletin.com
-DTSTAMP:20261207T204557Z
-DTSTART;TZID=America/Chicago:20261207T183000
-DTEND;TZID=America/Chicago:20261207T203000
-SUMMARY:Drag King Bingo
+UID:2026-12-22-sharks-4-sale-casual-sex-remora-coraline@bayviewbulletin.com
+DTSTAMP:20261208T114012Z
+DTSTART;TZID=America/Chicago:20261222T190000
+DTEND;TZID=America/Chicago:20261222T210000
+SUMMARY:Sharks 4 Sale\, Casual Sex + Remora Coraline
 LOCATION:Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:Monthly drag king bingo hosted by Madame Furie\, with bad jokes and good prizes. Free\, all ages. https://mysugarmaple.com/event/drag-king-bingo/ (via The Bay View Bulletin)
-URL:https://mysugarmaple.com/event/drag-king-bingo/
+DESCRIPTION:A three-band local rock bill at the Sugar Maple\; doors at 6:30\, $10. https://mysugarmaple.com/ (via The Bay View Bulletin)
+URL:https://mysugarmaple.com/
 END:VEVENT
 END:VCALENDAR

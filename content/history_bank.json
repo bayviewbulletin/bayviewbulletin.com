@@ -8,38 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-08",
-   "history": {
-    "year": 1918,
-    "date": "1918-08-19",
-    "match": "any date",
-    "topic": "business",
-    "title": "Post office, bank, temple, taproom: the many lives of 441 E. Lincoln",
-    "text": "In 1918 a Bay View doctor built a brick post office on Lincoln Avenue. It has since been a bank, a credit union, a Sikh temple and, since 2008, the Sugar Maple.",
-    "body": "The building at 441 E. Lincoln Ave. has changed jobs more often than most. It began in August 1918, when Dr. C. W. Graham, a physician with an office on Kinnickinnic Avenue and president of a local building and loan association, took out a $12,000 permit for a brick \"post office building.\" Architect R. E. Oberst designed it, and it was finished that November. Bay View's Postal Station D used it until 1930.\n\nThe building's next long tenant was a bank. By 1939 Bay View State Bank was operating there, in a building owned by St. Francis State Bank. The bank added a rear addition in 1952 and, in 1966, cut drive-through windows into the side. It moved out in the late 1970s, when the Louis Allis Co. Credit Union bought the building for about $55,000.\n\nIn 1999 Milwaukee's young Sikh congregation won zoning approval to use the former bank as a temple. The congregation grew to about 500 members, and in 2007 it moved to its new temple in Oak Creek.\n\nThat same year the building sold again, and in April 2008 it reopened as the Sugar Maple, a taproom known for dozens of rotating taps, art on the walls, and no TVs or kitchen. One relic of the bank years stayed: the restrooms are in the old vault, behind walls of concrete about 16 inches thick.",
-    "now": {
-     "name": "Sugar Maple",
-     "url": "/directory.html"
-    },
-    "source_name": "Urban Milwaukee, Oct. 25, 2019 (Michael Horne, Bar Exam)",
-    "source_url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/",
-    "links": [
-     {
-      "label": "Urban Milwaukee (2019): Sugar Maple was once a bank",
-      "url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/"
-     },
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
-     }
-    ],
-    "image": null,
-    "gallery": []
-   },
-   "notes": "Free sources. No December date, so match is 'any date'. The credit union's purchase year is 1978 per Urban Milwaukee and 1979 per the city survey; the body says late 1970s. The body leaves out the temple founder's name and the 2012 Oak Creek shooting on purpose. Sugar Maple was a spotlight on the site (spotlights.json); this is the building's history, not a repeat subject, but don't run it the same week as a Sugar Maple news item. NO IMAGE YET: no free photo found (Wikimedia rate-limited). Find a free current photo of 441 E. Lincoln (label it current photo) before it runs.",
-   "banked": "2026-12-06"
-  },
-  {
    "run_on": "2026-12-09",
    "history": {
     "year": 1962,
@@ -967,6 +935,44 @@
    "notes": "Free sources. No December date, so match is 'any date'. Sources disagree on when it was first lit: Wikipedia and the Coast Guard say 1926; Lighthouse Friends says it was placed in commission Feb. 26, 1927. The body says it went into service in early 1927 after being built in 1926. Breakwater construction started in 1881 (USCG) or 1882 (Lighthouse Friends); the body says the early 1880s. Current ownership is murky (Wikipedia contradicts itself), so the body says only that it was transferred to a nonprofit in 2013 and restoration has lagged. Image: cropped from Michael Barera's 2022 Commons photo (CC BY-SA 4.0), saved in static/photos. A public-domain USCG photo exists but is only 445 px wide: https://commons.wikimedia.org/wiki/File:USCGmilwaukeebkwtr.JPG Ran early on Dec. 7 (swapped in for the Comique, which had no photo).",
    "banked": "2026-12-06",
    "used": "2026-12-07"
+  },
+  {
+   "run_on": "2026-12-08",
+   "history": {
+    "year": 1918,
+    "date": "1918-08-19",
+    "match": "any date",
+    "topic": "business",
+    "title": "Post office, bank, temple, taproom: the many lives of 441 E. Lincoln",
+    "text": "In 1918 a Bay View doctor built a brick post office on Lincoln Avenue. It has since been a bank, a credit union, a Sikh temple and, since 2008, the Sugar Maple.",
+    "body": "The building at 441 E. Lincoln Ave. has changed jobs more often than most. It began in August 1918, when Dr. C. W. Graham, a physician with an office on Kinnickinnic Avenue and president of a local building and loan association, took out a $12,000 permit for a brick \"post office building.\" Architect R. E. Oberst designed it, and it was finished that November. Bay View's Postal Station D used it until 1930.\n\nThe building's next long tenant was a bank. By 1939 Bay View State Bank was operating there, in a building owned by St. Francis State Bank. The bank added a rear addition in 1952 and, in 1966, cut drive-through windows into the side. It moved out in the late 1970s, when the Louis Allis Co. Credit Union bought the building for about $55,000.\n\nIn 1999 Milwaukee's young Sikh congregation won zoning approval to use the former bank as a temple. The congregation grew to about 500 members, and in 2007 it moved to its new temple in Oak Creek.\n\nThat same year the building sold again, and in April 2008 it reopened as the Sugar Maple, a taproom known for dozens of rotating taps, art on the walls, and no TVs or kitchen. One relic of the bank years stayed: the restrooms are in the old vault, behind walls of concrete about 16 inches thick.",
+    "now": {
+     "name": "Sugar Maple",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Oct. 25, 2019 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2019): Sugar Maple was once a bank",
+      "url": "https://urbanmilwaukee.com/2019/10/25/bar-exam-sugar-maple-was-once-a-bank/"
+     },
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-441-lincoln-sugar-maple.jpg",
+     "alt": "The former 1918 post office and bank building at 441 E. Lincoln Ave., now the Sugar Maple, with a food truck parked out front (current photo)",
+     "credit": "Sugar Maple website",
+     "credit_url": "https://mysugarmaple.com/"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. No December date, so match is 'any date'. The credit union's purchase year is 1978 per Urban Milwaukee and 1979 per the city survey; the body says late 1970s. The body leaves out the temple founder's name and the 2012 Oak Creek shooting on purpose. Sugar Maple was a spotlight on the site (spotlights.json); this is the building's history, not a repeat subject, but don't run it the same week as a Sugar Maple news item. NO IMAGE YET: no free photo found (Wikimedia rate-limited). Find a free current photo of 441 E. Lincoln (label it current photo) before it runs.",
+   "banked": "2026-12-06",
+   "used": "2026-12-08"
   }
  ]
 }
