@@ -29,6 +29,15 @@ def slug(s):
 
 
 def dek(it):
+    """One-line summary under a headline. Dec. 8, 2026 (Ben): always ends like a full sentence, so a
+    summary that wraps onto a second line doesn't read as cut off mid-sentence."""
+    t = _dek_text(it).strip()
+    if t and t[-1] not in ".!?…:\"'”’)":
+        t += "."
+    return t
+
+
+def _dek_text(it):
     if it.get("dek"):
         return it["dek"]
     b = it.get("body", "")
@@ -427,7 +436,7 @@ nav.sections ul.end{-webkit-mask-image:none;mask-image:none}}
 .lead h2{font:700 clamp(28px,3.4vw,40px)/1.12 var(--serif);margin:4px 0 8px;text-wrap:balance}.lead p{margin:0;font-size:18px;color:var(--muted);max-width:60ch}
 .meta{font-size:13px;color:var(--muted);margin-top:6px}
 .side{display:grid;align-content:start}.side a{padding:12px 0;border-bottom:1px solid var(--rule);display:block}.side a:first-child{padding-top:0}
-.side h3{font:700 19px/1.25 var(--serif);margin:2px 0 4px;text-wrap:balance}.side p{margin:0;font-size:15px;color:var(--muted)}
+.side h3{font:700 19px/1.25 var(--serif);margin:2px 0 4px;text-wrap:balance}.side p{margin:0;font-size:15px;color:var(--muted)}.lead p,.side p,.row p,.list p,.brief li,.greet{text-wrap:pretty}
 .spotband{margin:26px 0;padding-top:10px;border-top:4px solid var(--warm)}.spotband>h2{font:800 20px var(--serif);margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline}.spotband>h2 a{font:600 14px var(--sans);color:var(--warm)}@media(min-width:821px){.spotband .spotc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}.spotband .spotc h3{margin-top:0}}.greet{font:17px/1.5 var(--serif);margin:16px 0 14px;max-width:820px}.newstrip{position:relative;margin:0 0 16px;padding:10px 40px 10px 14px;background:var(--lake-soft);border-left:4px solid var(--lake);font:600 15px var(--sans)}.newstrip ul{margin:6px 0 0;padding-left:18px;font:400 16px/1.4 var(--serif)}.newstrip li{margin:3px 0}.newstrip li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.newstrip button{position:absolute;top:4px;right:4px;width:36px;height:36px;border:0;background:none;font:400 22px var(--sans);color:var(--muted);cursor:pointer}.greet .upd{font:600 13px var(--sans);color:var(--muted);white-space:nowrap}.followbox.fb-low{display:none}@media(max-width:700px){.followbox.fb-low{display:flex;margin:14px 0 18px}.followbox.fb-top{display:none}.greet{font-size:14px;line-height:1.4;margin:10px 0}}.followbox{margin:-8px 0 22px;padding:10px 14px;border:1px solid var(--rule);font:600 15px var(--sans);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.followbox span{color:var(--muted);font-weight:500}.followbox a{color:var(--lake);padding:6px 0}.tipstrip{display:block;margin:22px 0 0;padding:12px 16px;background:var(--warm-soft);border-left:4px solid var(--warm);color:var(--ink);text-decoration:none;font:16px/1.45 var(--serif)}.tipstrip b{font-family:var(--sans)}.tipstrip span{color:var(--warm-ink);font:700 15px var(--sans)}.homesearch{margin:26px 0 6px;padding-top:14px;border-top:1px solid var(--rule)}.homesearch label{display:block;font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}.homesearch div{display:flex;gap:8px;max-width:560px}.homesearch input{flex:1;min-width:0;font:400 17px var(--sans);padding:10px 12px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);color:var(--ink)}.homesearch button{font:700 15px var(--sans);padding:0 16px;border:0;border-radius:4px;background:var(--ink);color:var(--paper);cursor:pointer}@media(min-width:821px){.topics>.topic:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:36px}.topics>.topic:only-child>h2{grid-column:1/-1}.topics>.topic:only-child .row:nth-last-child(2){border-bottom:0}}.brief.b-low{display:none}@media(max-width:700px){.brief.b-top{display:none}.brief.b-low{display:block;margin-top:18px}}.chipwrap{position:relative}.chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}.chips.end,.chips.fits{-webkit-mask-image:none;mask-image:none}.chipnext{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:700 18px var(--sans);cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}.chips.end+.chipnext,.chips.fits+.chipnext{display:none}.ticker .track{animation-delay:2.5s}.brief{margin:0 0 22px;padding:12px 16px 10px;border-left:4px solid var(--lake);background:var(--lake-soft)}.brief h2{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px;color:var(--lake)}.brief ul{margin:0;padding-left:18px}.brief li{font:16px/1.45 var(--serif);margin:3px 0}.brief li a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:2px}.brief li a:hover{text-decoration-color:var(--lake)}
 .lead.textlead figure{float:right;width:40%;margin:6px 0 10px 18px}.lead.textlead img{aspect-ratio:4/3}.lead.textlead::after{content:"";display:block;clear:both}@media(max-width:520px){.lead.textlead figure{width:42%;margin-left:12px}.lead.textlead h2{font-size:26px}}
 .tonight.weekend{border-top-color:var(--lake);background:var(--lake-soft)}.tonight.weekend h2 a{color:var(--lake)}.chip .d{display:block;font:700 12px var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
@@ -875,6 +884,28 @@ def build_one(d, newest):
         sp_ = next((x for x in stories if x["key"] == "spotlight"), None)
         if sp_:
             brief_items.append({"text": "Spotlight: " + sp_["title"].replace("Spotlight: ", "") + ". " + dek(sp_).rstrip(".") + ".", "url": "/spotlight.html"})
+    # Dec. 8, 2026 (Ben): no repeats at the top of the homepage. "60 seconds" never repeats the weather
+    # (the Weather tile shows it) or the lead story (it sits right beside the box), and a bullet that
+    # points at "/" links to its own story page when one matches.
+    def _words(t):
+        return set(re.findall(r"[a-z0-9]{4,}", (t or "").lower()))
+
+    def _same_story(t, words):
+        return bool(words) and len(_words(t) & words) >= max(3, len(words) // 2)
+
+    _lead_w = _words(lead.get("title"))
+    _kept = []
+    for _bitem in brief_items:
+        _bt, _bu = _bitem.get("text", ""), _bitem.get("url") or ""
+        if _bu.startswith("https://forecast.weather.gov") or _bt.startswith("Weather:"):
+            continue
+        if _bu == lead.get("url") or _same_story(_bt, _lead_w):
+            continue
+        if _bu in ("", "/") and "url" in _bitem:
+            _m = next((s["url"] for s in stories if _same_story(_bt, _words(s.get("title")))), None)
+            _bitem = dict(_bitem, url=_m) if _m else {k: x for k, x in _bitem.items() if k != "url"}
+        _kept.append(_bitem)
+    brief_items = _kept
     brief_html = ('<section class="brief" aria-label="Bay View in 60 seconds"><h2>Bay View in 60 seconds</h2><ul>'
                   + "".join(f'<li>{("<a href=" + chr(34) + e(b["url"]) + chr(34) + ">" + e(b["text"]) + "</a>") if b.get("url") else e(b["text"])}</li>' for b in brief_items[:5]) + "</ul></section>") if brief_items else ""
     # This weekend: up to 6 weekend events (not today's), mixing types, photos first.
