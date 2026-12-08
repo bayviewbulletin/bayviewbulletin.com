@@ -22,7 +22,7 @@ feed:  published now if publish_at is under 11 minutes away, otherwise scheduled
 link:  a link post (at most 2 a month, enforced by social_queue.py --link), scheduled or published like feed.
 story: Meta can't schedule Stories, so a story is published by the first workflow run at or after publish_at
        (one image per story, via /photo_stories; --wait-for-stories N stays up for Stories due within N minutes).
-reel:  (Dec. 3, 2026; silent, no music; the Sunday Reel stays paused until the private test passes) the Pages
+reel:  (Dec. 3, 2026; silent, no music; private test passed Dec. 3, Sunday Reels live since Dec. 6) the Pages
        Reels API, three phases (developers.facebook.com/docs/video-api/guides/reels-publishing, checked Dec. 3):
          1. POST /{page-id}/video_reels upload_phase=start            -> video_id, upload_url
          2. POST upload_url (rupload.facebook.com) with headers Authorization: OAuth <token> and

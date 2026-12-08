@@ -1,7 +1,7 @@
 """Sunday "This week in Bay View" Reel: a silent 9:16 video of the week's best social-safe items.
 
-    python3 scripts/social_reel.py 2026-11-29            # skips while the Reel is paused (the default)
-    python3 scripts/social_reel.py 2026-11-29 --build    # builds it anyway (private review / the API test)
+    python3 scripts/social_reel.py 2026-12-06            # builds the Reel (skips only while it is paused)
+    python3 scripts/social_reel.py 2026-12-06 --build    # builds it even while paused (private review / the API test)
     python3 scripts/social_reel.py 2026-11-29 --build --silent-track   # same, with a silent AAC track (see below)
 
 Ben, Dec. 3, 2026: NO MUSIC. The Reel is a silent video with large on-screen text, built here and published
@@ -28,8 +28,9 @@ rejects an audio-less file, rebuild with --silent-track (a silent 48 kHz stereo 
 Writes review/social/<date>-reel/: reel.mp4, poster.jpg (the cover frame), caption.txt (=== FACEBOOK ===) and
 the frames f01.jpg ... for review. Queue it with:
     python3 scripts/social_queue.py --reel review/social/<date>-reel <YYYY-MM-DDTHH:MM>
-PAUSED (Ben, Nov. 28): while content/social_schedule.json weekly.sunday.how is "paused", running without --build
-prints a skip message and exits 0. Reels come back only after the private API test passes.
+PAUSE SWITCH: Reels were paused Nov. 28 and resumed Dec. 6, 2026 after the private API test passed (Dec. 3).
+While content/social_schedule.json weekly.sunday.how is "paused" (only Ben pauses it), running without --build
+prints a skip message and exits 0.
 """
 import datetime as dt
 import json
