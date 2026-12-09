@@ -505,5 +505,55 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122110160559562745",
     "done_at": "2026-12-08T11:46:08+00:00"
+  },
+  {
+    "id": "2026-12-09",
+    "kind": "feed",
+    "publish_at": "2026-12-09T13:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-09/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09/06.jpg"
+    ],
+    "caption": "Llewellyn Library sale and Riverwalk money win 5-0 votes, head to full council\n\nBay View in 60 seconds, Wednesday (news for Milwaukee's Bay View neighborhood):\n→ Lion's Tooth on KK starts longer holiday hours Thursday, open until 8 p.m. most days.\n→ Bay View High's boys basketball team beat South 86-81 for its first win; next up is Pulaski on Thursday.\n→ Today: a WMSE release party at the Wiggle Room, a holiday wine tasting at LuLu and Cozy Winter Psych Fest at Cactus Club.\n→ Spotlight: Tenuta's, the Clement Avenue Italian spot built on a Racine family's recipes.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-09-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-09T13:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-09/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-09-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-09T13:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-09/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-09-spotlight",
+    "kind": "feed",
+    "publish_at": "2026-12-09T15:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-09-spotlight/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09-spotlight/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09-spotlight/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09-spotlight/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09-spotlight/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-09-spotlight/06.jpg"
+    ],
+    "caption": "Business spotlight: Tenuta's Italian Restaurant, 2995 S. Clement Ave.\n\nA small, candlelit Clement Avenue dining room still cooking from a Racine family's pizza-and-marinara recipes.\n\nThe full spotlight is on our site. Read it at bayviewbulletin.com.",
+    "status": "queued"
   }
 ]
