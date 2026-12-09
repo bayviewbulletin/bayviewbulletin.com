@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-09",
+ "finished_at": "3:26 a.m.",
+ "instagram": {
+  "opened": 71,
+  "of": 71,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out (instagram.com showed the login page listing saved profiles, including the Milwaukee Marquee one; none clicked, nothing signed in). All 71 opened one page load each about 20-25 seconds apart; no login walls, 'Try again later' or other warnings. --finished and --record run for 69; @caseracafebakery_mke and @goldenhoney_pancakescafe loaded but their grid read was blocked by the browser tool, so their counts weren't recorded. Signed-out pages show no captions, so flyers were read from 6 poster images downloaded one at a time; one kept (Sugar Maple comedy, Dec. 17). 50 of 168 accounts are weekly or skipped tiers."
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 17",
+   "when": "8 pm",
+   "title": "Hotties Only: stand-up comedy with headliner Dana Ehrmann",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://www.instagram.com/thesugarmaple/p/Dgp84rdvjum/",
+   "kind": "Social",
+   "desc": "A stand-up comedy night with Dana Ehrmann and three featured comics; doors 7:30, $10 online or $15 at the door.",
+   "image": "/photos/ev-sugarmaple-hotties-only-1217.jpg"
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "7 pm",
+   "title": "Mink Ranch Presents: Junipour, Nalani, *Aya, Marty Smilez + Josh Evert",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/mink-ranch-presents/",
+   "kind": "Music",
+   "desc": "A five-act local music bill at the Sugar Maple; doors at 6:30, $10 at the door.",
+   "image": "/photos/ev-sugarmaple-mink-ranch-1219.jpg"
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "4 pm",
+   "title": "Frogwater",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/frogwater/",
+   "kind": "Music",
+   "desc": "The duo's third-Sunday set of Celtic, Delta blues and classical tunes. Free, all ages.",
+   "image": "/photos/ev-sugarmaple-frogwater-1220.jpg"
+  },
+  {
+   "day": "Tue. Dec. 22",
+   "when": "8 pm",
+   "title": "Malcom Wright, Nuke Plant Chickens + New Wrongs",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/malcom-wright-%e2%88%99-nuke-plant-chickens-%e2%88%99-new-wrongs/",
+   "kind": "Music",
+   "desc": "A three-band local bill at Cactus Club; $10 in advance, $15 at the door. 18+.",
+   "image": "/photos/ev-cactus-malcom-wright-1222.jpg"
+  },
+  {
+   "day": "Tue. Dec. 22",
+   "when": "8 pm",
+   "title": "Franjo: beats, rhymes and mushroom jazz on vinyl",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/franjo-beats-rhymes-mushroom-jazz-ninja-tune-vibes/",
+   "kind": "Music",
+   "desc": "DJ Franjo spins beats, hip-hop and Ninja Tune-style grooves at the all-vinyl bar."
+  },
+  {
+   "day": "Wed. Dec. 23",
+   "when": "4-7 pm",
+   "title": "tightknit: Cactus fibers club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/tightknit-cactus-fibers-club-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Social",
+   "desc": "A monthly meetup for knitters and other fiber crafters of every skill level; bring your own project. Free, all ages.",
+   "image": "/photos/ev-cactus-tightknit-1223.jpg"
+  },
+  {
+   "day": "Wed. Dec. 23",
+   "when": "7-8:30 pm",
+   "title": "Milwaukee Guitar Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Music",
+   "desc": "The Milwaukee Guitar Club's open jam session at the historic Bay View tavern."
+  },
+  {
+   "day": "Wed. Dec. 23",
+   "when": "7 pm",
+   "title": "Queer Karaoke",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/queer-karaoke-43-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Social",
+   "desc": "Cactus Club's regular queer karaoke night, two days before Christmas. Free, all ages.",
+   "image": "/photos/ev-cactus-queer-karaoke-1223.jpg"
+  },
+  {
+   "day": "Wed. Dec. 23",
+   "when": "7-11 pm",
+   "title": "Nirvana Xmas",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/nirvana-xmas/",
+   "kind": "Music",
+   "desc": "A Nirvana-themed night at the all-vinyl KK bar before it closes for Christmas Eve."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "records",
+   "name": "ZND committee, Dec. 8: Llewellyn Library (260881, 260972) and TID 94 Riverwalk (261140)",
+   "summary": "All three recommended 5-0 on Dec. 8; drafted as tonight's fill. They now await a full Common Council vote; no December council agenda is posted yet.",
+   "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-08",
+   "image": "/photos/hist-llewellyn-whs.jpg",
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "File 261208 (1331 and 1337 E. Saveland Ave.)",
+   "summary": "ZND recommended releasing a 2013 deed restriction so the owner can build a new home on one lot. The address geocodes south of Holt Ave., outside the coverage area, so not drafted.",
+   "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-08",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "The Wiggle Room: Wiggle Room Christmas start time",
+   "summary": "The bar's Instagram flyer says Saturday, Dec. 19, '5pm start' (Tyler Band, DJ Heebz, Pool Boyz); Events currently lists 6 pm. Check and fix the time.",
+   "url": "https://www.instagram.com/wiggleroommke/p/DgpqnORRU-l/",
+   "date": "2026-12-07",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Lion's Tooth holiday hours",
+   "summary": "From Thu. Dec. 10 the shop posts extended hours: weekdays 11 am-8 pm (to 9 pm Dec. 11 for Christmas on KK), Saturdays 10 am-8 pm, Sundays 10 am-6 pm, Dec. 24 9 am-5 pm, Dec. 25 9 am-noon. Could fit the holiday guide or New on KK (Friday).",
+   "url": "https://www.lionstoothmke.com/events.html",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Strange Scene: Yule Story Night",
+   "summary": "Sun. Dec. 13, free, still has no start time on its workshops page; not added to events.",
+   "url": "https://www.strangescenemke.com/workshops",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Blackbird Bar pinball schedule",
+   "summary": "Blackbird's own page says tournaments are the 1st Sunday and 3rd Wednesday at 6 pm (matches the Dec. 16 listing). OutMKE also lists a Dec. 20 tournament there, which the bar's page doesn't support; not added.",
+   "url": "https://www.blackbirdbayview.com/pinball",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Puddler's Hall: Geeks Who Drink trivia",
+   "summary": "OutMKE lists Monday trivia Dec. 14 and 21 at 7:30 pm, but Puddler's own calendar doesn't show it; not added.",
+   "url": "https://puddlershall.com/calendar/",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Busiest Instagram accounts (last 7 days)",
+   "summary": "Cactus Club, Delaware House, The Wiggle Room, Catrina Cafe and While You Were Out Pet Sitting (12 each), Healium Hot Yoga, BC Modern and Ladies of the Loon (11). BC Modern posted five times overnight ahead of its Dec. 12-13 sale (already on Events).",
+   "url": "https://www.instagram.com/bcmodernmke/",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "District 14 liquor licenses",
+   "summary": "records.py's eight licenses from the last 30 days are all businesses already in the directory (renewals or license types for open businesses); no new names for the weekly upkeep.",
+   "url": "https://city.milwaukee.gov/",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "Zoning committee backs Llewellyn Library apartments and Riverwalk money, 5-0",
+   "dek": "Both Bay View projects cleared ZND on Tuesday and now need only a full Common Council vote.",
+   "body": "The Common Council's Zoning, Neighborhoods and Development Committee voted 5-0 on Tuesday, Dec. 8, to recommend three Bay View files, Legistar records show.\n\n- File 260881 rezones the former Llewellyn Library at 907 E. Russell Ave. from two-family to multi-family residential, so it can become apartments.\n- File 260972 declares the city-owned library building surplus and approves its sale.\n- File 261140 amends the First and Becher tax incremental district, adding $3 million, most of it for a Riverwalk link from Becher Street to the Lincoln Playfields.\n\nAld. Marina Dimitrijevic spoke in support of the library and Riverwalk files, and the minutes list no public testimony on the library. All three now go to the full Common Council, whose next meeting agenda isn't posted yet.",
+   "tag": "From the records",
+   "source_name": "City of Milwaukee Legistar, ZND meeting of Dec. 8, 2026",
+   "source_url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13448&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-09",
+   "section": "development",
+   "image": {
+    "src": "/photos/hist-llewellyn-whs.jpg",
+    "alt": "The former Llewellyn Library at Russell Avenue and Lenox Street",
+    "credit": "Wisconsin Historical Society",
+    "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI101223"
+   },
+   "note_for_morning": "Follow-up with a real new development (the Dec. 8 committee votes) to the Dec. 1, Dec. 2 and Dec. 4 stories; votes: Bauman, Stamper, Coggs, Jackson, Spiker all Aye on each file."
+  }
+ ],
+ "skipped": [
+  "Fills: one tonight (From the records: the Dec. 8 ZND votes). On the agenda: no December Common Council agenda posted and no other Bay View items on city or county agendas through Dec. 23. By the numbers already ran Dec. 6; City Hall this week is Mondays; New on KK is Fridays.",
+  "Legistar loaded tonight (workspace web API and pages); checked city and county meetings Dec. 9-23 and files modified since Dec. 1.",
+  "Officials: Ald. Dimitrijevic (newest release Nov. 6), Mayor Johnson, County Executive Crowley, Sen. Larson, Reps. Clancy and Sinicki: nothing new. County Board news page didn't list dated items for Sup. Eckblad without filtering; MPS board page not opened. Rep. Gwen Moore's news page failed to load in Chrome again (third night).",
+  "Calendars: OutMKE Bay View page (read from the workspace), Cactus Club, Sugar Maple, Wiggle Room, Puddler's Hall, Blackbird, Strange Scene, Plume (only a Chicago market), Lion's Tooth, LuLu, BVNA (no upcoming events), Bay View Historical Society (only a private Dec. 13 rental and the Dec. 19 concert at the Domes, outside coverage), Bay View Gallery Night (no date posted), Ex Fabula (Dec. 18 StorySlam venue not shown; not added). Bandsintown and Eventbrite weren't opened tonight; Bay View Library was covered only through OutMKE's MPL listings (nothing new).",
+  "Happy Dough Lucky's Trivia-rcade (Dec. 10, 17) is sourced only to a Facebook post on OutMKE; not added (no Facebook content overnight).",
+  "records.py: building-permits table still empty on the city portal (expected); liquor and MPROP tables loaded; no new commercial sales inside coverage beyond earlier-reported ones."
+ ],
+ "alerts": []
+}
