@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-wiggle-room-christmas-with-tyler-band-po@bayviewbulletin.com
-DTSTAMP:20261208T114408Z
-DTSTART;TZID=America/Chicago:20261219T180000
-DTEND;TZID=America/Chicago:20261219T200000
+DTSTAMP:20261209T183358Z
+DTSTART;TZID=America/Chicago:20261219T170000
+DTEND;TZID=America/Chicago:20261219T190000
 SUMMARY:Wiggle Room Christmas with Tyler Band + Pool Boyz DJs
 LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
 DESCRIPTION:The Wiggle Room's Christmas party with Tyler Band and the Pool Boyz DJs\, running 6 pm to midnight. https://wiggleroommke.com/event/wiggle-room-christmas-w-tyler-band-and-pool-boyz-djs/ (via The Bay View Bulletin)

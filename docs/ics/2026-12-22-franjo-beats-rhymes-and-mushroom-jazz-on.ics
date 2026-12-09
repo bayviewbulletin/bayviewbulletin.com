@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Franjo: beats, rhymes and mushroom jazz on vinyl
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-22-franjo-beats-rhymes-and-mushroom-jazz-on@bayviewbulletin.com
+DTSTAMP:20261209T183358Z
+DTSTART;TZID=America/Chicago:20261222T200000
+DTEND;TZID=America/Chicago:20261222T220000
+SUMMARY:Franjo: beats\, rhymes and mushroom jazz on vinyl
+LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:DJ Franjo spins beats\, hip-hop and Ninja Tune-style grooves at the all-vinyl bar. https://wiggleroommke.com/event/franjo-beats-rhymes-mushroom-jazz-ninja-tune-vibes/ (via The Bay View Bulletin)
+URL:https://wiggleroommke.com/event/franjo-beats-rhymes-mushroom-jazz-ninja-tune-vibes/
+END:VEVENT
+END:VCALENDAR

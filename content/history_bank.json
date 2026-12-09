@@ -8,34 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-09",
-   "history": {
-    "year": 1962,
-    "date": "1962-12-09",
-    "match": "this day",
-    "topic": "place",
-    "title": "Grace Presbyterian: from a Scottish mission to Kinnickinnic Avenue",
-    "text": "On this day in 1962, Grace Presbyterian broke ground on an addition to its 1916 church on Kinnickinnic Avenue, the latest chapter for a congregation that grew out of an 1872 Bay View mission.",
-    "body": "On Dec. 9, 1962, members of Grace Presbyterian Church broke ground for a one-story addition on the north side of their red-brick church at Kinnickinnic Avenue and Trowbridge Street. Designed by Grassold & Johnson, it was finished in July 1963. By then the congregation already had nearly a century of history in Bay View.\n\nIt began in November 1872, when 13 Scottish members of Milwaukee's Immanuel Presbyterian Church asked the Presbytery of Milwaukee for a mission in the young mill town. A month later, 22 charter members adopted a constitution as the Bethany Presbyterian Society, and in 1873 they built a church on Winchester Street. That first society didn't last; by 1878 it had failed.\n\nThe idea came back in the 1880s. Members of Immanuel again petitioned for a Bay View congregation, and on Jan. 8, 1886, it was organized as the Grace Presbyterian Society.\n\nBy 1910, the area around the Winchester Street church was filling with industry, and the congregation decided to move. The cornerstone of the new church went down on Nov. 4, 1916. Architects Leenhouts & Guthrie designed a flat-roofed, Neo-classical building in red brick, with an estimated cost of $12,000. That building, with its 1960s addition, still stands at 2931 S. Kinnickinnic Ave.",
-    "now": {
-     "name": "Grace Presbyterian Church",
-     "url": "/directory.html"
-    },
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
-     }
-    ],
-    "image": null,
-    "gallery": []
-   },
-   "notes": "Free sources. The church history rests on one source, the city's Bay View survey (Vol. I, part 2). The survey prints the 1884 petition date as 'Tuesday, December 28, 1884', which was a Sunday, so the body skips that date. The 1872 constitution was for the earlier Bethany Presbyterian Society. Grace Presbyterian is still in our directory at 2931 S. Kinnickinnic Ave., but we found no current church website; confirm it's active before saying so (the body doesn't). Calling the church at the directory number would also be a chance to ask for a historic photo. NO IMAGE YET: find a free current photo of the 1916 church (label it current photo) before it runs.",
-   "banked": "2026-12-06"
-  },
-  {
    "run_on": "2026-12-10",
    "history": {
     "year": 1980,
@@ -973,6 +945,44 @@
    "notes": "Free sources. No December date, so match is 'any date'. The credit union's purchase year is 1978 per Urban Milwaukee and 1979 per the city survey; the body says late 1970s. The body leaves out the temple founder's name and the 2012 Oak Creek shooting on purpose. Sugar Maple was a spotlight on the site (spotlights.json); this is the building's history, not a repeat subject, but don't run it the same week as a Sugar Maple news item. NO IMAGE YET: no free photo found (Wikimedia rate-limited). Find a free current photo of 441 E. Lincoln (label it current photo) before it runs.",
    "banked": "2026-12-06",
    "used": "2026-12-08"
+  },
+  {
+   "run_on": "2026-12-09",
+   "history": {
+    "year": 1962,
+    "date": "1962-12-09",
+    "match": "on this day",
+    "topic": "place",
+    "title": "Grace Presbyterian: from a Scottish mission to Kinnickinnic Avenue",
+    "text": "On this day in 1962, Grace Presbyterian broke ground on an addition to its 1916 church on Kinnickinnic Avenue, the latest chapter for a congregation that grew out of an 1872 Bay View mission.",
+    "body": "On Dec. 9, 1962, members of Grace Presbyterian Church broke ground for a one-story addition on the north side of their red-brick church at Kinnickinnic Avenue and Trowbridge Street. Designed by Grassold & Johnson, it was finished in July 1963. By then the congregation already had nearly a century of history in Bay View.\n\nIt began in November 1872, when 13 Scottish members of Milwaukee's Immanuel Presbyterian Church asked the Presbytery of Milwaukee for a mission in the young mill town. A month later, 22 charter members adopted a constitution as the Bethany Presbyterian Society, and in 1873 they built a church on Winchester Street. That first society didn't last; by 1878 it had failed.\n\nThe idea came back in the 1880s. Members of Immanuel again petitioned for a Bay View congregation, and on Jan. 8, 1886, it was organized as the Grace Presbyterian Society.\n\nBy 1910, the area around the Winchester Street church was filling with industry, and the congregation decided to move. The cornerstone of the new church went down on Nov. 4, 1916. Architects Leenhouts & Guthrie designed a flat-roofed, Neo-classical building in red brick, with an estimated cost of $12,000. That building, with its 1960s addition, still stands at 2931 S. Kinnickinnic Ave.",
+    "now": {
+     "name": "Grace Presbyterian Church",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     },
+     {
+      "label": "Grace Presbyterian Church",
+      "url": "https://www.gpc-bayview.org/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-grace-presbyterian-now.jpg",
+     "alt": "Grace Presbyterian Church at Kinnickinnic Avenue and Trowbridge Street today (current photo)",
+     "credit": "Grace Presbyterian Church website",
+     "credit_url": "https://www.gpc-bayview.org/"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. The church history rests on one source, the city's Bay View survey (Vol. I, part 2). The survey prints the 1884 petition date as 'Tuesday, December 28, 1884', which was a Sunday, so the body skips that date. The 1872 constitution was for the earlier Bethany Presbyterian Society. Grace Presbyterian is still in our directory at 2931 S. Kinnickinnic Ave., but we found no current church website; confirm it's active before saying so (the body doesn't). Calling the church at the directory number would also be a chance to ask for a historic photo. NO IMAGE YET: find a free current photo of the 1916 church (label it current photo) before it runs.",
+   "banked": "2026-12-06",
+   "used": "2026-12-09"
   }
  ]
 }
