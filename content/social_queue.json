@@ -531,7 +531,9 @@
       "https://bayviewbulletin.com/fb/2026-12-09/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "1145478631735907",
+    "done_at": "2026-12-09T19:15:05+00:00"
   },
   {
     "id": "2026-12-09-story-02",
@@ -541,7 +543,9 @@
       "https://bayviewbulletin.com/fb/2026-12-09/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "2285609955319026",
+    "done_at": "2026-12-09T19:15:05+00:00"
   },
   {
     "id": "2026-12-09-spotlight",
