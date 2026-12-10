@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-in-the-christmas-groove-with-dj-chris-ro@bayviewbulletin.com
-DTSTAMP:20261210T114020Z
+DTSTAMP:20261210T114548Z
 DTSTART;TZID=America/Chicago:20261218T200000
 DTEND;TZID=America/Chicago:20261218T220000
 SUMMARY:In the Christmas Groove with DJ Chris Roberts
