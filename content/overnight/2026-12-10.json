@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-10",
+ "finished_at": "3:21 a.m.",
+ "instagram": {
+  "opened": 71,
+  "of": 71,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page listing saved profiles (including the Milwaukee Marquee one); none clicked, nothing signed in. All 71 opened one ordinary page load each, about 20 seconds apart, read from the grid's dates and alt text; no login walls, 'Try again later' or other warnings. --finished and --record run for all 71. Signed-out pages show no captions; 6 poster posts downloaded one at a time, none usable (out-of-area or already listed), all deleted. 56 of 168 accounts are weekly or skipped tiers."
+ },
+ "events": [
+  {
+   "day": "Today, Thu. Dec. 10",
+   "when": "7 pm",
+   "title": "Eclectic Vinyl with Ruby and Friends",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/eclectic-vinyl-w-ruby-and-friends/",
+   "kind": "Music",
+   "desc": "A night of mixed-genre records spun by Ruby and friends at the KK vinyl listening bar.",
+   "image": "/photos/ev-wiggle-eclectic-vinyl-1210.jpg"
+  },
+  {
+   "day": "Fri. Dec. 11",
+   "when": "4 pm",
+   "title": "Honky Tonk Happy Hour with the Long Line Riders",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/honky-tonk-happy-hour-w-long-line-riders-3/",
+   "kind": "Music",
+   "desc": "The monthly country happy hour: a DJ spins from 4 and the Long Line Riders play live at 6:30. No cover.",
+   "image": "/photos/ev-wiggle-honky-tonk-1211.jpg"
+  },
+  {
+   "day": "Fri. Dec. 11",
+   "when": "8 pm",
+   "title": "New Wave Ladies with DJ Heebz & Ceebz",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/new-wave-ladies-w-dj-heebz-ceebz/",
+   "kind": "Music",
+   "desc": "DJs Heebz and Ceebz spin new wave, Euro pop and disco by women artists, from 8 until late."
+  },
+  {
+   "day": "Sun. Dec. 13",
+   "when": "10-11 am",
+   "title": "End of Year Somatic Breathwork",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.eventbrite.com/e/somatic-breathwork-in-bayview-tickets-2005930546262",
+   "kind": "Community",
+   "desc": "A guided somatic breathwork session from Beyond the Shadow to close out the year; tickets on Eventbrite.",
+   "image": "/photos/ev-delaware-breathwork-1213.jpg"
+  },
+  {
+   "day": "Sun. Dec. 13",
+   "when": "6-10 pm",
+   "title": "Jazz Fusion & Beyond with Chad Medrow",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/jazz-fusion-beyond-w-chad-medrow/",
+   "kind": "Music",
+   "desc": "Chad Medrow plays new age, fantasy synth, fusion and smooth jazz records on a Sunday evening.",
+   "image": "/photos/ev-wiggle-jazz-fusion-1213.jpg"
+  },
+  {
+   "day": "Mon. Dec. 14",
+   "when": "6-9 pm",
+   "title": "Baking class: chocolate French silk pies with Honeypie",
+   "where": "Palomino Bar, 2491 S. Superior St.",
+   "link": "https://www.eventbrite.com/e/baking-with-honeypie-bakeshop-chocolate-french-silk-pies-tickets-1999806635480",
+   "kind": "Food",
+   "desc": "Honeypie Bakeshop's co-founder teaches how to make chocolate French silk pie; a ticketed hands-on class.",
+   "image": "/photos/ev-palomino-french-silk-1214.jpg"
+  },
+  {
+   "day": "Tue. Dec. 15",
+   "when": "9 am",
+   "title": "Common Council final votes on KK rebuild, Llewellyn Library and Riverwalk",
+   "where": "Common Council Chamber, City Hall, 200 E. Wells St.",
+   "link": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13433&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "kind": "Civic",
+   "desc": "The full council takes up the KK Avenue state road agreements, the Llewellyn Library rezoning and sale, and the First and Becher TID amendment."
+  },
+  {
+   "day": "Tue. Dec. 15",
+   "when": "6-9 pm",
+   "title": "The Art of Attention: a focus and presence workshop",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings",
+   "kind": "Community",
+   "desc": "A three-hour workshop on focus and presence, part of Healium's advanced teacher training but open to all."
+  },
+  {
+   "day": "Wed. Dec. 16",
+   "when": "6-9 pm",
+   "title": "Pie Sessions: sweet and savory hand pies with Honeypie",
+   "where": "Palomino Bar, 2491 S. Superior St.",
+   "link": "https://www.eventbrite.com/e/the-pie-sessions-with-honeypie-bakeshop-sweet-savory-hand-pies-tickets-2003315702193",
+   "kind": "Food",
+   "desc": "Learn pie dough and hand pies from Honeypie Bakeshop's founder in a ticketed evening class.",
+   "image": "/photos/ev-palomino-hand-pies-1216.jpg"
+  },
+  {
+   "day": "Wed. Dec. 16",
+   "when": "7 pm",
+   "title": "Generations: excellent songs from Dave, Rob and Gabriel",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/generations-excellent-songs-from-dave-rob-gabriel/",
+   "kind": "Music",
+   "desc": "Three DJs trade favorite records across the generations at the Wiggle Room.",
+   "image": "/photos/ev-wiggle-generations-1216.jpg"
+  },
+  {
+   "day": "Thu. Dec. 17",
+   "when": "7 pm",
+   "title": "DJ Gosha",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/dj-gosha/",
+   "kind": "Music",
+   "desc": "DJ Gosha spins records at the Wiggle Room on Thursday night."
+  },
+  {
+   "day": "Fri. Dec. 18",
+   "when": "8 pm-12 am",
+   "title": "In the Christmas Groove with DJ Chris Roberts",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/in-the-christmas-groove-w-dj-chris-roberts/",
+   "kind": "Music",
+   "desc": "Holiday funk and 'non cheesy' Christmas records from DJ Chris Roberts, 8 to midnight.",
+   "image": "/photos/ev-wiggle-christmas-groove-1218.jpg"
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "12-4 pm",
+   "title": "Milwaukee Vegan Holiday Pop-Up",
+   "where": "Beulah Brinton Community Center, 2555 S. Bay St.",
+   "link": "https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673",
+   "kind": "Shopping",
+   "desc": "A holiday market of vegan food and goods vendors at the Beulah Brinton center. Free to attend.",
+   "image": "/photos/ev-vegan-popup-1220.jpg"
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "2-4 pm",
+   "title": "Primal Awakening: shamanic journey and Reiki sound bath",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.eventbrite.com/e/primal-awakening-power-animal-retrieval-tickets-2005031363783",
+   "kind": "Community",
+   "desc": "High Vibes MKE leads a power-animal shamanic journey with Reiki and a sound bath; tickets on Eventbrite.",
+   "image": "/photos/ev-delaware-power-animal-1220.jpg"
+  },
+  {
+   "day": "Sun. Dec. 20",
+   "when": "7 pm",
+   "title": "Destinny: one-woman show and art exhibition",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://www.eventbrite.com/e/destinny-registration-2003590264416",
+   "kind": "Social",
+   "desc": "A one-night theatrical one-woman show paired with an art exhibition; doors at 7, tickets on Eventbrite.",
+   "image": "/photos/ev-sugarmaple-destinny-1220.jpg"
+  },
+  {
+   "day": "Mon. Dec. 21",
+   "when": "6-9 pm",
+   "title": "Holiday Bravo Game Night at Blackbird",
+   "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
+   "link": "https://www.eventbrite.com/e/a-very-special-holiday-bravo-game-night-at-blackbird-tickets-2005928874261",
+   "kind": "Social",
+   "desc": "A reality-TV trivia night with a classic episode screening and Bravo bingo; tickets on Eventbrite."
+  },
+  {
+   "day": "Mon. Dec. 21",
+   "when": "8 pm",
+   "title": "Metal Monday with Mike Gamm",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/metal-monday-w-mike-gamm-force-pigs-blood/",
+   "kind": "Music",
+   "desc": "Mike Gamm of Force and Pigs Blood hosts the weekly metal record night."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "agenda",
+   "name": "Common Council, Tue. Dec. 15, 9 a.m.: Bay View files",
+   "summary": "Agenda published late Dec. 9 (Legistar event 13433). Items 11-12 are KK Ave. state-let agreements (261118, 261119); 83-84 are Llewellyn Library rezoning and sale (260881, 260972); 86 is TID 94 Amendment 3 (261140); also 261208 (Saveland deed restriction, south of Holt, outside coverage) and 191148 (a 2019 KK/Logan/Herman planned-development rezoning that ZND recommended placing on file Dec. 8; housekeeping). Added the meeting to Events; drafted an optional fill.",
+   "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13433&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "The Wiggle Room: eight December nights added to Events",
+   "summary": "From the bar's own calendar (wiggleroommke.com/events): Eclectic Vinyl (Dec. 10), Honky Tonk Happy Hour (Dec. 11, no cover, live set 6:30), New Wave Ladies (Dec. 11), Jazz Fusion & Beyond (Dec. 13), Generations (Dec. 16), DJ Gosha (Dec. 17), In the Christmas Groove (Dec. 18), Metal Monday with Mike Gamm (Dec. 21). Closed Dec. 24 and 25. The New Wave Ladies flyer on its site carries an old January date, so no flyer was used for it. The bar's calendar still lists Wiggle Room Christmas (Dec. 19) at 6 pm while its Instagram flyer says 5 pm (yesterday's lead); Events has 5 pm.",
+   "url": "https://wiggleroommke.com/events/list/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Honeypie Bakeshop pie classes at Palomino",
+   "summary": "Two ticketed Eventbrite classes at Palomino Bar, 2491 S. Superior St.: chocolate French silk pies (Mon. Dec. 14, 6-9 pm) and sweet and savory hand pies (Wed. Dec. 16, 6-9 pm), each listed at about $90.",
+   "url": "https://www.eventbrite.com/e/the-pie-sessions-with-honeypie-bakeshop-sweet-savory-hand-pies-tickets-2003315702193",
+   "date": "2026-12-10",
+   "image": "/photos/ev-palomino-hand-pies-1216.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Milwaukee Vegan Holiday Pop-Up at Beulah Brinton (Dec. 20)",
+   "summary": "Free vegan holiday market, Sun. Dec. 20, noon-4 pm, Beulah Brinton Community Center, 2555 S. Bay St., per the organizer's free Eventbrite listing. Could fit the holiday guide.",
+   "url": "https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673",
+   "date": "2026-12-10",
+   "image": "/photos/ev-vegan-popup-1220.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "MPS Board meets tonight, Dec. 10, 5:30 pm",
+   "summary": "Revised notice (Dec. 9) for the regular monthly meeting at the Central Services auditorium, 5225 W. Vliet St.: summer academy plan, literacy plan, state report cards, personnel. No Bay View school-specific item found on the notice; not added to Events.",
+   "url": "https://www.milwaukeepublicschools.org/about/board/upcoming-meetings",
+   "date": "2026-12-09",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Busiest Instagram accounts (last 7 days)",
+   "summary": "Cactus Club, The Wiggle Room, Ladies of the Loon and While You Were Out Pet Sitting (12 each), Healium Hot Yoga and BC Modern (11), Delaware House (10). Quiet this week (0 posts): Anodyne, Bay View Church, Burnhearts, Freya Salon, Klement's, Siegel's, SmallPie, South Shore Farmers Market, Stag, The Shop on KK, Toddibelieveicanfry, Wisconsin Medieval Combat Center, Axolotl Cafe, Bay Street Tattoo.",
+   "url": "https://www.instagram.com/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "District 14 liquor licenses and MPROP",
+   "summary": "records.py shows the same eight licenses as last night (all existing businesses; no new names for the directory) and three MPROP conveyances: a non-sale quitclaim at 2569-2573 S. KK and two west of I-43. Nothing new to run.",
+   "url": "https://data.milwaukee.gov/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "Council sets Dec. 15 final votes on KK rebuild, Llewellyn sale and Riverwalk",
+   "dek": "The full Common Council agenda, posted Wednesday evening, puts five Bay View files up for a final vote Tuesday.",
+   "body": "The Common Council's Dec. 15 agenda, published Wednesday evening, puts five Bay View files up for final votes at the 9 a.m. meeting in the council chamber at City Hall, 200 E. Wells St., Legistar records show.\n\n- Files 261118 and 261119 sign the state-city agreements to design and buy land for rebuilding S. Kinnickinnic Avenue (State Highway 32) from Fulton Street to Becher Street and from Becher to Lapham Boulevard. Design alone is estimated at $4.65 million, with the city's share about $1.16 million.\n- Files 260881 and 260972 rezone the former Llewellyn Library at 907 E. Russell Ave. for apartments and approve selling the city-owned building.\n- File 261140 adds money to the First and Becher tax incremental district, mostly for a Riverwalk link toward the Lincoln Playfields.\n\nAll five cleared committees earlier this month. Residents who want to weigh in can contact Ald. Marina Dimitrijevic's office before Tuesday.",
+   "tag": "On the agenda",
+   "source_name": "City of Milwaukee Legistar, Common Council meeting of Dec. 15, 2026",
+   "source_url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=13433&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-10",
+   "section": "development",
+   "image": {
+    "src": "/photos/bz-kk-avenue.jpg",
+    "alt": "Storefronts along S. Kinnickinnic Avenue in Bay View on a sunny winter day",
+    "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_16_(S._Kinnickinnic_Avenue).jpg"
+   },
+   "note_for_morning": "Follow-up on files that ran Nov. 26 and Dec. 2 (KK) and Dec. 4 and Dec. 9 (Llewellyn, TID 94). The new fact is the posted council agenda and Dec. 15 date. The Dec. 9 story said the meeting would go on Events (done tonight), so use this only if the day is short of four items; otherwise rely on the Events listing and run the outcome after the Dec. 15 vote."
+  }
+ ],
+ "skipped": [
+  "Fills: one tonight (On the agenda: the Dec. 15 council votes; a follow-up, see its note). From the records: nothing new (licenses are renewals, MPROP has no new sale inside coverage). By the numbers already ran Dec. 6 (next allowed Dec. 13). City Hall this week is Mondays; New on KK is Fridays.",
+  "Legistar: city events Dec. 10-24 via the web API (Common Council Dec. 15 agenda posted; Pedestrian and Bicycle Advisory Committee Dec. 11 has no Bay View item); County Legistar meetings Dec. 10-18 scanned, no Bay View items. BOZA, Licenses Committee and Plan Commission had no meetings posted for Dec. 10-24 on Legistar.",
+  "Officials: Ald. Dimitrijevic (newest release Nov. 6), Mayor Johnson, County Executive Crowley, Sup. Eckblad (newest release dated Nov. 10, the MMSD audit), Sen. Larson, Reps. Clancy and Sinicki: nothing new. MPS: board meets Dec. 10, no Bay View item. Rep. Gwen Moore's news page failed to load in Chrome again (fourth night).",
+  "Calendars: OutMKE Bay View page (workspace), Cactus Club (nothing new), Wiggle Room (8 added), Healium happenings (1 added), Eventbrite Bay View (7 added), Bay View Historical Society (only a private Dec. 13 rental and the Dec. 19 Domes concert, outside coverage), BVNA (no events posted), Bay View Gallery Night (no date posted), Landmark CU (virtual seminars only), Lutheran Chapel of the Cross (worship services; not added). Bandsintown refused the workspace (403) and wasn't opened in Chrome.",
+  "Not added: Puddler's table tennis and Happy Dough Lucky trivia on Dec. 24 (Christmas Eve entries from a recurring community calendar, not confirmed); Happy Dough Lucky Trivia-rcade overall (still sourced only to a community calendar); Ex Fabula StorySlam Dec. 18 (venue not shown); Avalon's iaedp Winter Celebration Dec. 10 (a professional group's private-style event); Vendetta's Dec. 11 and 18 shows (Walker's Point location).",
+  "Holiday Bravo Game Night (Dec. 21) has no image: Eventbrite's art shows TV personalities, so it falls back to Blackbird's venue photo. New Wave Ladies (Dec. 11) has no image (its flyer shows an old January date).",
+  "records.py: building-permits table still empty on the city portal (expected); liquor and MPROP tables loaded."
+ ],
+ "alerts": []
+}
