@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WMSE 45 release party
+X-WR-CALNAME:In the Christmas Groove with DJ Chris Roberts
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-09-wmse-45-release-party@bayviewbulletin.com
-DTSTAMP:20261209T183523Z
-DTSTART;TZID=America/Chicago:20261209T170000
-DTEND;TZID=America/Chicago:20261209T190000
-SUMMARY:WMSE 45 release party
+UID:2026-12-18-in-the-christmas-groove-with-dj-chris-ro@bayviewbulletin.com
+DTSTAMP:20261210T113951Z
+DTSTART;TZID=America/Chicago:20261218T200000
+DTEND;TZID=America/Chicago:20261218T220000
+SUMMARY:In the Christmas Groove with DJ Chris Roberts
 LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:An early-evening release party for a WMSE 45\, listed on the bar's calendar. https://wiggleroommke.com/event/wmse-45-release/ (via The Bay View Bulletin)
-URL:https://wiggleroommke.com/event/wmse-45-release/
+DESCRIPTION:Holiday funk and 'non cheesy' Christmas records from DJ Chris Roberts\, 8 to midnight. https://wiggleroommke.com/event/in-the-christmas-groove-w-dj-chris-roberts/ (via The Bay View Bulletin)
+URL:https://wiggleroommke.com/event/in-the-christmas-groove-w-dj-chris-roberts/
 END:VEVENT
 END:VCALENDAR

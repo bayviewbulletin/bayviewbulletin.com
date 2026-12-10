@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Milwaukee Guitar Club
+X-WR-CALNAME:DJ Gosha
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-09-milwaukee-guitar-club@bayviewbulletin.com
-DTSTAMP:20261209T183523Z
-DTSTART;TZID=America/Chicago:20261209T190000
-DTEND;TZID=America/Chicago:20261209T210000
-SUMMARY:Milwaukee Guitar Club
-LOCATION:Puddler's Hall\, 2461 S. St. Clair St.\, Milwaukee\, WI
-DESCRIPTION:The Milwaukee Guitar Club meets at Puddler's Hall\, listed on the tavern's event calendar. https://puddlershall.com/calendar/ (via The Bay View Bulletin)
-URL:https://puddlershall.com/calendar/
+UID:2026-12-17-dj-gosha@bayviewbulletin.com
+DTSTAMP:20261210T113951Z
+DTSTART;TZID=America/Chicago:20261217T190000
+DTEND;TZID=America/Chicago:20261217T210000
+SUMMARY:DJ Gosha
+LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:DJ Gosha spins records at the Wiggle Room on Thursday night. https://wiggleroommke.com/event/dj-gosha/ (via The Bay View Bulletin)
+URL:https://wiggleroommke.com/event/dj-gosha/
 END:VEVENT
 END:VCALENDAR

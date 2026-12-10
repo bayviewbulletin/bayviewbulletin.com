@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pie Sessions: sweet and savory hand pies with Honeypie
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-16-pie-sessions-sweet-and-savory-hand-pies-@bayviewbulletin.com
+DTSTAMP:20261210T113951Z
+DTSTART;TZID=America/Chicago:20261216T180000
+DTEND;TZID=America/Chicago:20261216T200000
+SUMMARY:Pie Sessions: sweet and savory hand pies with Honeypie
+LOCATION:Palomino Bar\, 2491 S. Superior St.\, Milwaukee\, WI
+DESCRIPTION:Learn pie dough and hand pies from Honeypie Bakeshop's founder in a ticketed evening class. https://www.eventbrite.com/e/the-pie-sessions-with-honeypie-bakeshop-sweet-savory-hand-pies-tickets-2003315702193 (via The Bay View Bulletin)
+URL:https://www.eventbrite.com/e/the-pie-sessions-with-honeypie-bakeshop-sweet-savory-hand-pies-tickets-2003315702193
+END:VEVENT
+END:VCALENDAR

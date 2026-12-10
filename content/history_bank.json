@@ -8,44 +8,6 @@
  },
  "dated": [
   {
-   "run_on": "2026-12-10",
-   "history": {
-    "year": 1980,
-    "date": "1980-12",
-    "match": "this month",
-    "topic": "business",
-    "title": "The Gallery Cinema: one man's homemade classic-movie house",
-    "text": "In December 1980, by the city's account, Henry Landa finished building his own small movie house at Delaware and Rusk, where Dracula and Hitchcock drew the crowds through the 1980s.",
-    "body": "Most movie theaters are built by contractors. The Gallery Cinema, at the corner of Delaware Avenue and Rusk Avenue in Bay View, was built mostly by its owner. Henry C. Landa, who taught industrial management and engineering at Gateway Technical Institute, started the project in 1973 and worked on it for years. The city's Bay View historic survey says it was completed in December 1980.\n\nLanda gave it a grand formal name, the Gallery of the Audio Visual and Graphic Arts and Sciences, but it was a small house with about 120 seats. He was owner, manager and emcee. The projectors were secondhand, salvaged from the closed Granada Theater on Mitchell Street, and ran both 16mm and 35mm prints.\n\nThe Gallery specialized in classics, and horror drew best. The original Dracula set the house box-office record, and Frankenstein, King Kong, The Wolf Man and the Invisible Man films were steady draws, along with Alfred Hitchcock. Concessions came later, after some customers said they wouldn't come to a movie without snacks.\n\nThe little cinema closed in the spring of 1990. It shared its block with an older neighbor: the Lake Theatre, later the Bay, which had shown movies on Delaware Avenue from 1926 until the 1950s. For a while, this quiet corner of Bay View was home to two movie houses.",
-    "now": null,
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II; Cinema Treasures",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
-     },
-     {
-      "label": "Cinema Treasures: Gallery Cinema",
-      "url": "https://www.cinematreasures.org/theaters/42130"
-     },
-     {
-      "label": "Cinema Treasures: Gallery Cinema comments (1984 Kenosha News excerpt)",
-      "url": "https://www.cinematreasures.org/theaters/42130/comments"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-bay-theatre-delaware.jpg",
-     "alt": "The cream-brick former Lake/Bay Theatre on Delaware Avenue, the Gallery Cinema's old neighbor, in January 2025 (current photo)",
-     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0), 2025 (current photo)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_10_(Bay_Theatre--Mark_Gubin%27s_studio).jpg"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources. Dates disagree: the city survey says the cinema was completed in December 1980 (used for 'this month'); Cinema Treasures lists 1975 as its opening, and a 1984 Kenosha News article it quotes says Landa started building in 1973 and took about eight years. The body says screenings ran through the 1980s and attributes the 1980 date to the city. Address disagrees too: the survey says 2901 S. Delaware Ave.; Cinema Treasures says 2138 E. Rusk Ave. Both are at Delaware and Rusk, so the body says 'the corner of Delaware Avenue and Rusk Avenue'. Seat count: 123 (Cinema Treasures); one commenter said 60, so the body says 'about 120'. What's on the lot now is unconfirmed, so no 'now' link. IMAGE: no photo of the Gallery itself was found, so the image is a 2025 current photo of the Lake/Bay Theatre next door (2893 S. Delaware), which the last paragraph mentions; the alt and credit say so. The Bay Theatre itself is a good future history item.",
-   "banked": "2026-12-06"
-  },
-  {
    "run_on": "2026-12-12",
    "history": {
     "year": 1924,
@@ -983,6 +945,45 @@
    "notes": "Free sources. The church history rests on one source, the city's Bay View survey (Vol. I, part 2). The survey prints the 1884 petition date as 'Tuesday, December 28, 1884', which was a Sunday, so the body skips that date. The 1872 constitution was for the earlier Bethany Presbyterian Society. Grace Presbyterian is still in our directory at 2931 S. Kinnickinnic Ave., but we found no current church website; confirm it's active before saying so (the body doesn't). Calling the church at the directory number would also be a chance to ask for a historic photo. NO IMAGE YET: find a free current photo of the 1916 church (label it current photo) before it runs.",
    "banked": "2026-12-06",
    "used": "2026-12-09"
+  },
+  {
+   "run_on": "2026-12-10",
+   "history": {
+    "year": 1980,
+    "date": "1980-12",
+    "match": "this month",
+    "topic": "business",
+    "title": "The Gallery Cinema: one man's homemade classic-movie house",
+    "text": "In December 1980, by the city's account, Henry Landa finished building his own small movie house at Delaware and Rusk, where Dracula and Hitchcock drew the crowds through the 1980s.",
+    "body": "Most movie theaters are built by contractors. The Gallery Cinema, at the corner of Delaware Avenue and Rusk Avenue in Bay View, was built mostly by its owner. Henry C. Landa, who taught industrial management and engineering at Gateway Technical Institute, started the project in 1973 and worked on it for years. The city's Bay View historic survey says it was completed in December 1980.\n\nLanda gave it a grand formal name, the Gallery of the Audio Visual and Graphic Arts and Sciences, but it was a small house with about 120 seats. He was owner, manager and emcee. The projectors were secondhand, salvaged from the closed Granada Theater on Mitchell Street, and ran both 16mm and 35mm prints.\n\nThe Gallery specialized in classics, and horror drew best. The original Dracula set the house box-office record, and Frankenstein, King Kong, The Wolf Man and the Invisible Man films were steady draws, along with Alfred Hitchcock. Concessions came later, after some customers said they wouldn't come to a movie without snacks.\n\nThe little cinema closed in the spring of 1990. It shared its block with an older neighbor: the Lake Theatre, later the Bay, which had shown movies on Delaware Avenue from 1926 until the 1950s. For a while, this quiet corner of Bay View was home to two movie houses.",
+    "now": null,
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II; Cinema Treasures",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Cinema Treasures: Gallery Cinema",
+      "url": "https://www.cinematreasures.org/theaters/42130"
+     },
+     {
+      "label": "Cinema Treasures: Gallery Cinema comments (1984 Kenosha News excerpt)",
+      "url": "https://www.cinematreasures.org/theaters/42130/comments"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-bay-theatre-delaware.jpg",
+     "alt": "The cream-brick former Lake/Bay Theatre on Delaware Avenue, the Gallery Cinema's old neighbor, in January 2025 (current photo)",
+     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0), 2025 (current photo)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_10_(Bay_Theatre--Mark_Gubin%27s_studio).jpg"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Dates disagree: the city survey says the cinema was completed in December 1980 (used for 'this month'); Cinema Treasures lists 1975 as its opening, and a 1984 Kenosha News article it quotes says Landa started building in 1973 and took about eight years. The body says screenings ran through the 1980s and attributes the 1980 date to the city. Address disagrees too: the survey says 2901 S. Delaware Ave.; Cinema Treasures says 2138 E. Rusk Ave. Both are at Delaware and Rusk, so the body says 'the corner of Delaware Avenue and Rusk Avenue'. Seat count: 123 (Cinema Treasures); one commenter said 60, so the body says 'about 120'. What's on the lot now is unconfirmed, so no 'now' link. IMAGE: no photo of the Gallery itself was found, so the image is a 2025 current photo of the Lake/Bay Theatre next door (2893 S. Delaware), which the last paragraph mentions; the alt and credit say so. The Bay Theatre itself is a good future history item.",
+   "banked": "2026-12-06",
+   "used": "2026-12-10"
   }
  ]
 }

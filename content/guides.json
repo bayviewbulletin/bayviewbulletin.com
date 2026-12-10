@@ -4,7 +4,7 @@
   "title": "Bay View holiday guide: markets, lights and Santa",
   "dek": "Christmas on KK, the tree lighting, pop-up markets, heated cocktail huts and where to give, from Black Friday to New Year's Eve.",
   "tease": "Markets, lights and Santa, Nov. 27 to Dec. 31",
-  "updated": "2026-12-08",
+  "updated": "2026-12-10",
   "season": {
    "start": "2026-11-24",
    "end": "2026-12-31"
@@ -89,6 +89,22 @@
       "text": "Everything on the shelves is made by Milwaukee artists and makers: ceramics, candles, prints, jewelry and apparel. Read our spotlight for the backstory.",
       "url": "/story/2026-11-24-spotlight-milwaukee-makers-marketplace.html",
       "source": "The Bay View Bulletin"
+     },
+     {
+      "name": "Milwaukee Vegan Holiday Pop-Up",
+      "when": "Sun. Dec. 20, noon-4 pm",
+      "where": "Beulah Brinton Community Center, 2555 S. Bay St.",
+      "text": "A second-year holiday market of vegan food and gifts, with farm sanctuaries and animal rescue groups. Free admission.",
+      "url": "https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673",
+      "source": "Milwaukee Vegan Pop-Up on Eventbrite"
+     },
+     {
+      "name": "Cactus Winter Market",
+      "when": "Sun. Dec. 13, noon-4 pm",
+      "where": "Cactus Club, 2496 S. Wentworth Ave.",
+      "text": "Local artists and makers sell holiday gifts in the Cactus+ space. Free, all ages.",
+      "url": "https://www.cactusclubmilwaukee.com/events/cactus-holiday-market/",
+      "source": "Cactus Club website"
      }
     ]
    },

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Honky Tonk Happy Hour with the Long Line Riders
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-honky-tonk-happy-hour-with-the-long-line@bayviewbulletin.com
+DTSTAMP:20261210T113951Z
+DTSTART;TZID=America/Chicago:20261211T160000
+DTEND;TZID=America/Chicago:20261211T180000
+SUMMARY:Honky Tonk Happy Hour with the Long Line Riders
+LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:The monthly country happy hour: a DJ spins from 4 and the Long Line Riders play live at 6:30. No cover. https://wiggleroommke.com/event/honky-tonk-happy-hour-w-long-line-riders-3/ (via The Bay View Bulletin)
+URL:https://wiggleroommke.com/event/honky-tonk-happy-hour-w-long-line-riders-3/
+END:VEVENT
+END:VCALENDAR

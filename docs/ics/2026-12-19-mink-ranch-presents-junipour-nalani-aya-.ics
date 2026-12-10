@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-mink-ranch-presents-junipour-nalani-aya-@bayviewbulletin.com
-DTSTAMP:20261209T183523Z
+DTSTAMP:20261210T113951Z
 DTSTART;TZID=America/Chicago:20261219T190000
 DTEND;TZID=America/Chicago:20261219T210000
 SUMMARY:Mink Ranch Presents: Junipour\, Nalani\, *Aya\, Marty Smilez + Josh Evert
