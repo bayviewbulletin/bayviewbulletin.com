@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-15-the-art-of-attention-a-focus-and-presenc@bayviewbulletin.com
-DTSTAMP:20261210T114548Z
+DTSTAMP:20261211T114047Z
 DTSTART;TZID=America/Chicago:20261215T180000
 DTEND;TZID=America/Chicago:20261215T200000
 SUMMARY:The Art of Attention: a focus and presence workshop

@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-14-baking-class-chocolate-french-silk-pies-@bayviewbulletin.com
-DTSTAMP:20261210T114548Z
+DTSTAMP:20261211T114047Z
 DTSTART;TZID=America/Chicago:20261214T180000
 DTEND;TZID=America/Chicago:20261214T200000
 SUMMARY:Baking class: chocolate French silk pies with Honeypie

@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-wiggle-room-christmas-with-tyler-band-po@bayviewbulletin.com
-DTSTAMP:20261210T114548Z
+DTSTAMP:20261211T114047Z
 DTSTART;TZID=America/Chicago:20261219T170000
 DTEND;TZID=America/Chicago:20261219T190000
 SUMMARY:Wiggle Room Christmas with Tyler Band + Pool Boyz DJs

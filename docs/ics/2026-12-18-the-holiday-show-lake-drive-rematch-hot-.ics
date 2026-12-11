@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-the-holiday-show-lake-drive-rematch-hot-@bayviewbulletin.com
-DTSTAMP:20261210T114548Z
+DTSTAMP:20261211T114047Z
 DTSTART;TZID=America/Chicago:20261218T183000
 DTEND;TZID=America/Chicago:20261218T203000
 SUMMARY:The Holiday Show: Lake Drive\, Rematch + Hot Mess

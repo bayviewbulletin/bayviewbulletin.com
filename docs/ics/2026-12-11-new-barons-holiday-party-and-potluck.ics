@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Barons holiday party and potluck
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-new-barons-holiday-party-and-potluck@bayviewbulletin.com
+DTSTAMP:20261211T114047Z
+DTSTART;TZID=America/Chicago:20261211T150000
+DTEND;TZID=America/Chicago:20261211T170000
+SUMMARY:New Barons holiday party and potluck
+LOCATION:New Barons Brewing Cooperative\, 2018 S. 1st St.\, Milwaukee\, WI
+DESCRIPTION:The brewing co-op's holiday party with a community potluck\, a visit from Santa and holiday attire encouraged\; bring a dish to share. https://www.instagram.com/newbaronsbrewcoop/p/DgyAtK4DxsR/ (via The Bay View Bulletin)
+URL:https://www.instagram.com/newbaronsbrewcoop/p/DgyAtK4DxsR/
+END:VEVENT
+END:VCALENDAR

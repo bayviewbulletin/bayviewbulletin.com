@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-22-malcom-wright-nuke-plant-chickens-new-wr@bayviewbulletin.com
-DTSTAMP:20261210T114548Z
+DTSTAMP:20261211T114047Z
 DTSTART;TZID=America/Chicago:20261222T200000
 DTEND;TZID=America/Chicago:20261222T220000
 SUMMARY:Malcom Wright\, Nuke Plant Chickens + New Wrongs

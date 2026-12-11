@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:'Twas the Nite hot chocolate pop-up
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-25-twas-the-nite-hot-chocolate-pop-up@bayviewbulletin.com
+DTSTAMP:20261211T114047Z
+DTSTART;TZID=America/Chicago:20261225T170000
+DTEND;TZID=America/Chicago:20261225T190000
+SUMMARY:'Twas the Nite hot chocolate pop-up
+LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:The cocoa pop-up's last night of the season inside Busby's: hot chocolate and treats\, 5 pm to midnight. https://twasthenite.com/ (via The Bay View Bulletin)
+URL:https://twasthenite.com/
+END:VEVENT
+END:VCALENDAR
