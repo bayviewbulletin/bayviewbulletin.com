@@ -3,7 +3,7 @@
  "display_date": "Friday, December 11, 2026",
  "number": 30,
  "greeting": "Good morning, Bay View. A crisp, clear start, then sunshine and a mild afternoon by December standards.",
- "updated_at": "5:40 a.m.",
+ "updated_at": "1:55 p.m.",
  "lead": {
   "kind": "story",
   "title": "Revised KK safety plan: raised crosswalks at Rusk and Falling Heath"
@@ -193,7 +193,51 @@
    "url": "/spotlight.html"
   }
  ],
- "buzz": [],
+ "buzz": [
+  {
+   "kicker": "Thrift score of the year",
+   "tone": "hot",
+   "headline": "A $1 thrift-store cookbook turns out to be signed by Julia Child",
+   "body": "A neighbor picked up a copy of Julia Child's \"The Way to Cook\" for a buck at a Bay View thrift shop, then opened the cover to find a handwritten \"Bon appétit!\" above Child's signature. The post drew 170-plus reactions, and one commenter remembered meeting Child at an airport years ago and called her a very nice lady.",
+   "who": "Shannon M. via Bay View Town Hall (Facebook)",
+   "where": "Bay View",
+   "source_url": "https://www.facebook.com/groups/bayviewtownhall/posts/29485594254416743/",
+   "image": {
+    "src": "/photos/bz-julia-child-signed-thrift.jpg",
+    "alt": "A copy of Julia Child's The Way to Cook beside its title page inscribed Bon Appetit and signed Julia Child",
+    "credit": "Shannon M. via Bay View Town Hall (Facebook)",
+    "credit_url": "https://www.facebook.com/groups/bayviewtownhall/posts/29485594254416743/"
+   }
+  },
+  {
+   "kicker": "Big lot, big opinions",
+   "headline": "The Army Reserve site on Logan is back on the market, and neighbors are split",
+   "body": "The city is again looking for developers for the empty 5.6-acre former Army Reserve block at 2372 S. Logan Ave., just north of Beulah Brinton Park; qualifications are due Feb. 5, with proposals to follow. The neighborhood plan pictures homes along Logan and taller buildings toward I-794. In Town Hall, some neighbors cheered the chance for housing while others asked the city to leave the green space alone.",
+   "who": "Jeramey J. via Bay View Town Hall (Facebook)",
+   "where": "2372 S. Logan Ave.",
+   "source_url": "https://www.facebook.com/groups/bayviewtownhall/posts/29486750487634453/",
+   "image": {
+    "src": "/photos/bz-army-reserve-site-rendering.jpg",
+    "alt": "Illustrated rendering of homes and apartment buildings on the former Army Reserve site, with Lake Michigan beyond",
+    "credit": "City of Milwaukee (Engage MKE)",
+    "credit_url": "https://engage.milwaukee.gov/army-reserve-mtg"
+   }
+  },
+  {
+   "kicker": "Finders keepers",
+   "headline": "A Bay View metal detectorist digs up old rings and a pan full of coins",
+   "body": "Another fun day detecting in Bay View, as the finder put it: his sifting pan came up with a pile of pennies and other coins, a couple of rings and some unidentifiable rusty treasures. Neighbors chimed in with stories of rings they'd lost, or thrown, over the years.",
+   "who": "Bruce R. via Bay View Town Hall (Facebook)",
+   "where": "Bay View",
+   "source_url": "https://www.facebook.com/groups/bayviewtownhall/posts/29465117189797783/",
+   "image": {
+    "src": "/photos/bz-bay-view-detecting-finds.jpg",
+    "alt": "A metal detector's sifting pan holding dirt, old coins, a small ring and rusty metal pieces",
+    "credit": "Bruce R. via Bay View Town Hall (Facebook)",
+    "credit_url": "https://www.facebook.com/groups/bayviewtownhall/posts/29465117189797783/"
+   }
+  }
+ ],
  "history": {
   "year": 1978,
   "date": "1978-12-22",
