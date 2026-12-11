@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-11",
+ "finished_at": "3:23 a.m.",
+ "instagram": {
+  "opened": 69,
+  "of": 69,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles (Milwaukee Marquee among them); none clicked, nothing signed in. All 69 profiles opened one ordinary page load each, about 15-20 seconds apart, read from the grid's dates and alt text; no login walls, 'Try again later' or warnings. Also opened 8 single posts one at a time to read captions (Bike Fed, Wiggle Room, New Barons, Heirloom, Delaware House, Milwaukee Makers Market, Cactus Club, Avalon). --finished and --record run for all 69. No 'page isn't available' handles. 58 of 168 accounts are weekly or skipped tiers."
+ },
+ "events": [
+  {
+   "day": "Today, Fri. Dec. 11",
+   "when": "3-11 pm",
+   "title": "New Barons holiday party and potluck",
+   "where": "New Barons Brewing Cooperative, 2018 S. 1st St.",
+   "link": "https://www.instagram.com/newbaronsbrewcoop/p/DgyAtK4DxsR/",
+   "kind": "Social",
+   "desc": "The brewing co-op's holiday party with a community potluck, a visit from Santa and holiday attire encouraged; bring a dish to share.",
+   "image": "/photos/ev-newbarons-holiday-1211.jpg"
+  },
+  {
+   "day": "Sun. Dec. 13",
+   "when": "6-8 pm",
+   "title": "Yule Story Night",
+   "where": "Strange Scene, 2681 S. Kinnickinnic Ave.",
+   "link": "https://www.strangescenemke.com/store/p/yule-story-night-1213",
+   "kind": "Community",
+   "desc": "A storyteller shares the Icelandic tale of the Yule Lads; bring a pillow, a blanket and a holiday mug. Free.",
+   "image": "/photos/ev-strangescene-yule-1213.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Milwaukee Public Library: holiday closings",
+   "summary": "All MPL locations, Bay View's branch included, close Sun. Dec. 20, Dec. 24-27, Dec. 31 and Jan. 1-3. Not yet in the Bulletin; a practical item for a near day (the Dec. 19 Death Cafe is the day before the first closing).",
+   "url": "https://www.mpl.org/hours_locations/bay_view.php",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "MPS winter break starts Mon. Dec. 21",
+   "summary": "Bay View High, Bay View Montessori, Humboldt Park K-8 and Parkside calendars all show no classes from Dec. 21 (winter break). For the Schools tile and greeting from Dec. 21.",
+   "url": "https://mps.school/bayview/calendar/?mc_id=4421",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Heirloom MKE: New Year's Eve dinner reservations open",
+   "summary": "The Howell Avenue restaurant (2378 S. Howell Ave.) opened New Year's Eve dinner reservations on its website, with cocktail, dinner and dessert specials. Used in tonight's New on KK draft.",
+   "url": "https://www.instagram.com/p/Dgx87xcBC0K/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "'Twas the Nite at Busby's: extra nights",
+   "summary": "The cocoa pop-up's own site lists Fridays and Saturdays 6 pm-midnight through Christmas plus Sun. Dec. 13 (from 1 pm, Busby's Gingerbread Village Fest), Mon. Dec. 21 (from 5 pm, with Busby's dark-beer flight), Christmas Eve 6 pm-midnight and Christmas Day 5 pm-midnight, its last night. Events already list Dec. 11, 12 and 18; Dec. 19, 24 and 25 nights are not listed.",
+   "url": "https://twasthenite.com/",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Lion's Tooth: Christmas hours",
+   "summary": "Open until 9 pm Fri. Dec. 11 for Christmas on KK; Dec. 24 9 am-5 pm; Dec. 25 9 am-noon; closed New Year's Day.",
+   "url": "https://www.lionstoothmke.com/events.html",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "The Wiggle Room: closed Christmas Eve",
+   "summary": "The bar's calendar marks Dec. 24 as closed.",
+   "url": "https://wiggleroommke.com/event/closed-xmas-eve/",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Milwaukee Makers Marketplace: hours",
+   "summary": "Restock post lists store hours Thu 11-6, Fri 11-7, Sat 11-7, Sun 11-4 at 2625 S. Greeley St., Suite 135 (Hide House). Directory check only.",
+   "url": "https://www.instagram.com/p/Dgx5tSkEX4y/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "MPROP: 902 E. Potter Ave.",
+   "summary": "records.py shows a quitclaim recorded Oct. 17 to Brewcity Devco LLC, about $125,000 by transfer fee; residential parcel with 0 units, assessed $72,400 (likely a vacant lot). Not a commercial or 4+ unit sale, so no fill; worth watching for a building plan.",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "District 14 liquor licenses",
+   "summary": "The same eight licenses as the last two nights (Wheel & Sprocket, The Bubbler, The Backyard, The House, Landmark Family Restaurant x2, At Random, Swan Song), all existing businesses; no new names for the directory. No Legistar files mentioning Bay View introduced since Nov. 27.",
+   "url": "https://milwaukee.legistar.com/",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "Meetings Dec. 11-24: no new Bay View items",
+   "summary": "City Legistar: Pedestrian and Bicycle Advisory (Dec. 11), Safety and Civic Commission (Dec. 14), Ethics Board (Dec. 14) have no Bay View items; Common Council Dec. 15 already ran as On the agenda (Dec. 10). County: Intergovernmental Relations (Dec. 11), CAMPAC (Dec. 16), Commission on Aging (Dec. 18) have no Bay View items. No BOZA, Licenses Committee or Plan Commission meetings posted for the period.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates (busy on Instagram, never spotlighted)",
+   "summary": "Ladies of the Loon (10 posts this week), Ela Mari Boutique (8), Catrina Cafe (8), Golden Honey Pancakes & Cafe (6), Buttah and Biscuit (5), Rishi Tea & Botanicals (4), CIVAL Jewelry Studio (4).",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Busiest Instagram accounts (last 7 days)",
+   "summary": "While You Were Out Pet Sitting (12), BC Modern (11), Healium Hot Yoga and Ladies of the Loon (10), The Wiggle Room (9), Cactus Club, Outpost, Acme, Bay View Printing, Catrina, Ela Mari and Lion's Tooth (8 each).",
+   "url": "https://www.instagram.com/",
+   "date": "2026-12-11",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "New on KK this week: The Hive sets a Jan. 2 opening on KK",
+   "dek": "A sauna club's opening date, a farewell party, holiday cocoa, longer hours and a New Year's menu from around Bay View.",
+   "body": "Here's what changed around Bay View's shops, bars and kitchens this week, from the posts and pages we followed.\n\n- The Hive Wellness & Social, a sauna and cold-plunge club in the KinetiK building at 2160 S. Kinnickinnic Ave., lists its grand opening for Jan. 2, with presale memberships discounted through Dec. 31 ([The Hive](https://hivemke.com/)).\n- Radish, the restaurant and small market at 2591 S. Delaware Ave., still lists its grand opening for Tuesday, Dec. 15, with a holiday menu ([Radish](https://www.radishmke.com/events)).\n- Twisted Path Distillery set a New Year's Eve farewell party for Dec. 31, its last night before the move to San Diego ([Milwaukee Magazine](https://www.milwaukeemag.com/twisted-paths-distillery-is-closing-after-13-years/)).\n- 'Twas the Nite pours hot chocolate inside Busby's, 3475 S. Kinnickinnic Ave., on Friday and Saturday nights through Christmas, plus Dec. 13, 21, 24 and 25 ([Twas the Nite](https://twasthenite.com/)).\n- Lion's Tooth stretched its holiday hours: open until 9 p.m. Friday for Christmas on KK, 9 a.m. to 5 p.m. on Christmas Eve and 9 a.m. to noon on Christmas Day ([Lion's Tooth](https://www.lionstoothmke.com/events.html)).\n- Centraal's last bier of the month for 2026 is St. Bernardus Christmas Ale ([Centraal](https://cafecentraal.com/menus)).\n- Heirloom on Howell opened New Year's Eve dinner reservations, with cocktail, dinner and dessert specials ([Heirloom](https://www.instagram.com/p/Dgx87xcBC0K/)).\n- The Wiggle Room will be closed on Christmas Eve ([The Wiggle Room](https://wiggleroommke.com/event/closed-xmas-eve/)).",
+   "tag": "Weekly roundup",
+   "weekly": "newonkk",
+   "section": "openings",
+   "source_name": "The Bay View Bulletin",
+   "source_url": "/openings.html",
+   "date": "2026-12-11",
+   "image": {
+    "src": "/photos/hive-mke-1211.jpg",
+    "alt": "A rendering of The Hive's sauna room and cold plunge, with a wooden sauna door and a round tub",
+    "credit": "The Hive website",
+    "credit_url": "https://hivemke.com/"
+   },
+   "note": "Friday fill (New on KK). Items from Dec. 5-11; several ran as their own stories or Buzz this week (Twisted Path Dec. 5, Centraal Dec. 7, Busby's cocoa Dec. 8, Lion's Tooth hours Dec. 9), which is what the weekly roundup recaps. Swan Song's Tom & Jerrys left out (in the Dec. 4 roundup). Calogero's Monday closing and banana espresso martinis (Dec. 8 Buzz) left out because the only source is Facebook; the morning run can add it. The Hive image is the club's own rendering (nav bar cropped off)."
+  }
+ ],
+ "skipped": [
+  "Fills: one tonight (New on KK, Friday). From the records: nothing new (same eight licenses; the only new MPROP line is a 0-unit residential parcel, see leads). On the agenda: no new Bay View items on city or county agendas for Dec. 11-24 (the Dec. 15 council votes ran Dec. 10). By the numbers ran Dec. 6 (next allowed Dec. 13). City Hall this week is Mondays.",
+  "Legistar: city and county events Dec. 11-24 via the web API, every agenda item scanned for Bay View terms; none. BOZA, Licenses Committee and Plan Commission had no meetings posted.",
+  "Officials: Ald. Dimitrijevic (newest release Nov. 6), Sup. Eckblad (the County Board news page's newest release is from Nov. 23 and isn't his), Mayor Johnson, County Executive Crowley (newest Oct. 9), Sen. Larson (newest Sept. 24), Reps. Clancy and Sinicki (no new releases on their pages): nothing new. MPS board page redirects to milwaukeepublicschools.org with no meeting news; the board met Dec. 10 (the morning run can check coverage). Rep. Gwen Moore's news page failed to load in Chrome again (fifth night).",
+  "Calendars: OutMKE Bay View page (workspace), Cactus Club site (nothing new through Dec. 24), Wiggle Room, Sugar Maple, Healium, Lion's Tooth, Puddler's, Strange Scene (Chrome; 1 added), Eventbrite Bay View (nothing new), Bay View Historical Society (only the private Dec. 13 rental and the Dec. 19 Domes concert, outside coverage), BVNA (no events), Bay View Gallery Night (no date posted), Club Garibaldi site (shows are on its Instagram only). Bandsintown not read (venue page not found; Cactus Club's own calendar covers its shows). Bay View Library covered via OutMKE and site_events (nothing new; holiday closings in leads).",
+  "Not added: Geeks Who Drink trivia at Puddler's (OutMKE only; Puddler's own calendar still doesn't show it); Elf Pop-Up at Lost Whale (community calendar only; it ran in late November); Heirloom's 'Lion's Tail Brewing' dates (an off-site pop-up, not in Bay View); Vendetta's shows (Walker's Point location); Landmark CU seminars (virtual); Plume's Dec. 12-13 market (in Chicago); 'Twas the Nite Dec. 19, 24 and 25 nights (see leads; the morning run can add them).",
+  "site_events.py finished (many sites refuse the workspace: 403s, resets and certificate errors; none opened in Chrome beyond Strange Scene, Club Garibaldi and Plume). records.py finished: building-permits table still empty on the city portal (expected); liquor and MPROP tables loaded."
+ ],
+ "alerts": []
+}
