@@ -623,5 +623,56 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122111088921562745",
     "done_at": "2026-12-10T11:42:22+00:00"
+  },
+  {
+    "id": "2026-12-11",
+    "kind": "feed",
+    "publish_at": "2026-12-11T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-11/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11/07.jpg"
+    ],
+    "caption": "Revised KK safety plan: raised crosswalks at Rusk and Falling Heath\n\nBay View in 60 seconds, Friday (news for Milwaukee's Bay View neighborhood):\n→ Every Milwaukee library, Bay View's included, closes nine days over the holidays, starting Sun. Dec. 20.\n→ New on KK this week: The Hive sets a Jan. 2 opening, Radish opens Tuesday and Lion's Tooth stays open late.\n→ Today: Christmas on KK from 5 to 9 p.m., Santa at Tippecanoe Herbs and the New Barons holiday potluck.\n→ Spotlight: Ela Mari Boutique, the color-loving women's shop on KK.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-11-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-11T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-11/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-11-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-11T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-11/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-11-realestate",
+    "kind": "feed",
+    "publish_at": "2026-12-11T12:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-11-realestate/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11-realestate/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11-realestate/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11-realestate/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11-realestate/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-11-realestate/06.jpg"
+    ],
+    "caption": "On the market in Bay View this week:\n\n1. 2243 S. Mound St.: $475,000 · 3 bd · 2.5 ba · 1,656 sq. ft. (listing: Powers Realty Group)\n2. 2787 S. Ellen St.: $319,900 · 1 bd · 1.5 ba · 1,350 sq. ft. (listing: Powers Realty Group)\n3. 2912 S. Delaware Ave.: $1,875 (listed lease rate) · 650-2,150 sq. ft. (listing: CBRE)\n4. 121-123 W. Oklahoma Ave. & 3259-3267 S. Chase Ave.: Contact broker · 1,154-3,188 sq. ft. (listing: CBRE)\n\nDetails and links to each listing agent are on our Real Estate page. Read it at bayviewbulletin.com.\nAgents: send us your Bay View listings and open houses.",
+    "status": "queued"
   }
 ]
