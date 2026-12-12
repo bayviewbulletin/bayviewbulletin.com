@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-12",
+ "finished_at": "3:17 a.m.",
+ "instagram": {
+  "opened": 61,
+  "of": 61,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles (Milwaukee Marquee among them); none clicked, nothing signed in. All 61 profiles opened one ordinary page load each, read from the grid's dates and alt text; no login walls, 'Try again later' or warnings. Pacing: the first 33 loads went out about 7-8 seconds apart (too fast; see alerts), the other 28 were spaced 20-30 seconds apart. Downloaded 6 single posts one at a time with fetch_image.py (Nonfiction, Cactus Club, Club Garibaldi, Healium, Wiggle Room, Delaware House); none gave a new Bay View event. --finished and --record run for all 61. No 'page isn't available' handles. 62 of 168 accounts are weekly or skipped tiers."
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 24",
+   "when": "7 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup in the historic tavern's back room, 7-9 pm, on Christmas Eve this week."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon (4035 S. Clement Ave.)",
+   "summary": "New Class B tavern license effective Dec. 10, 2026, held by Bad Moon Saloon LLC, per the city liquor-license data that records.py reads. Not in the directory. 4035 S. Clement is just south of Morgan Ave., so it is likely outside the coverage area (the Nov. 23 issue already called it 'just south of Bay View'); a license for an existing bar, not a new opening. For the weekly upkeep to decide.",
+   "url": "https://data.milwaukee.gov/dataset/liquor-licenses",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Midwest Living feature on Bay View",
+   "summary": "Nonfiction Natural Wines pinned a Dec. 10 Instagram post sharing a Midwest Living (MWL) feature that calls Bay View one of Milwaukee's hippest neighborhoods and mentions its natural wine shop, nightlife and gift shopping. The article itself wasn't found tonight; the post's image is the magazine's, so don't use it.",
+   "url": "https://www.instagram.com/nonfictionwine/p/DgxzZ20D4vE/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "menu",
+   "name": "Rush-Mor Records: holiday hours",
+   "summary": "The record store's Instagram bio lists holiday hours of noon to 6 p.m., Monday through Sunday.",
+   "url": "https://www.instagram.com/rushmorrecords/",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Small Change: winter menu",
+   "summary": "The coffee shop and salon's Instagram bio says its winter menu has launched; no newer post with details was seen.",
+   "url": "https://www.instagram.com/smallchange.milwaukee/",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Golden Honey Pancakes & Cafe: Instagram lists only Oak Creek",
+   "summary": "The account's bio lists only the Oak Creek address (7135 S. 13th St.); the directory has its S. Howell Ave. location. The account posted six times this week. Worth a check at the weekly upkeep that the Bay View location still runs under this account.",
+   "url": "https://www.instagram.com/goldenhoney_pancakescafe/",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "records.py, Dec. 12",
+   "summary": "No Common Council or committee files mentioning Bay View introduced since Nov. 28. District 14 liquor licenses: one new name (Bad Moon Saloon, see directory lead); Wheel & Sprocket, The Bubbler, The Backyard and The House are existing businesses. MPROP: the same four lines as last night (902 E. Potter, a 0-unit residential parcel to Brewcity Devco LLC for about $125,000; the 2569-2573 S. KK quitclaim with no transfer fee; two west of I-43). Building permits table still empty (expected).",
+   "url": "https://data.milwaukee.gov/",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "Meetings Dec. 12-26: nothing new for Bay View",
+   "summary": "Legistar (city and county) scanned item by item for Bay View terms. Only the Dec. 15 Common Council carries Bay View items (KK state-let highway agreements, 907 E. Russell rezoning and sale, TID 94 First and Becher), already covered Dec. 10. The Dec. 15 Licenses Committee special session lists no District 14 hearings or applications; the Dec. 15 Public Works Committee has one item, not in Bay View.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates (busy on Instagram, never spotlighted)",
+   "summary": "Ladies of the Loon (12 posts this week), Wheel & Sprocket (6), Catrina Cafe (9), Buttah and Biscuit (5), Gordo's Bubble Waffles (5), Calogero's (4), Afterglow MKE (4).",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Busiest Instagram accounts (last 7 days)",
+   "summary": "BC Modern 12, Ladies of the Loon 12, While You Were Out pet sitting 12, Healium Hot Yoga 11, Delaware House 10, Acme Records 10, reThought Real Estate 10.",
+   "url": "https://www.instagram.com/bcmodernmke/",
+   "date": "2026-12-12",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Fills: none tonight. From the records: nothing new beyond last night's leads (no new Bay View council files; the only new license name is likely outside coverage). On the agenda: it's a Saturday edition and no new Bay View agenda items were posted for Dec. 12-26. By the numbers ran Dec. 6 (next allowed Dec. 13). New on KK is Fridays and City Hall this week Mondays.",
+  "Officials checked in Chrome: Ald. Dimitrijevic (newest release Nov. 6), County Board news (newest Nov. 23, not Eckblad's), Mayor Johnson (no new release), County Executive Crowley (newest Oct. 9), Sen. Larson (newest Sept. 24), Reps. Clancy and Sinicki (no new releases): nothing new. Rep. Gwen Moore's news page failed to load in Chrome again (sixth night). MPS board page not rechecked.",
+  "Calendars: Cactus Club (homepage list through Dec. 19, nothing new), Puddler's Hall (1 added: Dec. 24 table tennis), Wiggle Room ('The Get Down' Dec. 26 not added: no description and outside the 14-day window), Bay View Historical Society (unchanged), MPL events (Bay View branch items already listed), Eventbrite Bay View (nothing new in the window; High Vibes' 'Elemental Alchemy: Earth' at Delaware House is Jan. 10). OutMKE's Bay View page returned a 404 in Chrome (URL may have changed); Bandsintown, BVNA and Bay View Gallery Night not read tonight.",
+  "The web-fetch tool was refused all night (its permission prompt went unanswered), so the calendar reads were done in Chrome and from site_events.py instead; Plume, Landmark CU, Ex Fabula and Radish pages were not opened (last night: Plume's market is in Chicago, Landmark's seminars are virtual).",
+  "site_events.py finished; sites that refuse the workspace (Calogero's, Clementines, Rush-Mor, Gordo's, The Vine Humboldt, South Shore Terrace, Rollup MKE, Bay Street Tattoo, Serpentine Salvage and others) were not opened in Chrome tonight. records.py finished; building-permits table empty (expected)."
+ ],
+ "alerts": [
+  "Instagram pacing slip: the first 33 profile loads tonight went out about 7-8 seconds apart instead of 20-30 (signed out, no warnings or login walls appeared); the rest were spaced correctly. Worth a glance if Instagram starts showing walls on the next runs.",
+  "The overnight run's web-fetch tool needs a permission approval that nobody answers at 3 a.m.; if Ben wants the overnight run to read pages through it, pre-approve web fetches for this task."
+ ]
+}
