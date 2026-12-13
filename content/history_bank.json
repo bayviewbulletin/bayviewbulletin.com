@@ -42,38 +42,6 @@
    },
    "notes": "Free sources. No December date, so match is 'any date'. The building is about 1900 (Urban Milwaukee building page) with a photo of it as a Miller tied house around 1905. The city survey ties the site to William C. Holtz's grocery and the 1885 Bay View post office; Horne's article doesn't mention that, so the body leaves it out. Bay Street Pub closed in 2024 (Urban Milwaukee, Dec. 20, 2024). Calogero's is in our directory at 338 E. Bay St.; confirm it's open before running (it was planned for summer 2025). Owners named only in public roles as tavern keepers/business owners. NO IMAGE YET: find a free current photo of the corner (label it current photo) before it runs.",
    "banked": "2026-12-06"
-  },
-  {
-   "run_on": "2026-12-13",
-   "history": {
-    "year": 1927,
-    "date": "1927-12-13",
-    "match": "this day",
-    "topic": "place",
-    "title": "The rail yard that never was: how the city got the Bay-Potter land",
-    "text": "On this day in 1927, Milwaukee paid $157,000 for marshy land along Bay Street meant for a harbor rail yard. It became a playfield and, later, the Beulah Brinton Community Center.",
-    "body": "In the 1920s, Milwaukee was planning a modern harbor on Jones Island and the lakefront, with carferry docks and rail connections. Bay View's low ground west of Bay Street looked like a good place for the rail yards that would sort freight cars for the port.\n\nOn Dec. 13, 1927, the city bought the Abbot Tract, about 8 acres south and west of Bay Street, from Edwin H. Abbot Jr. for $157,000. A month earlier it had bought a smaller parcel from him to the north, bounded by Lincoln Avenue, Bay Street, Logan Avenue and Conway Street, for the same purpose.\n\nThe rail yards never came. The harbor plans slowed in the Depression, and the Abbot land turned out to be old marsh too soft to build on. The northern parcel, filled in over the old Deer Creek pond, became a ball field built with work-relief labor and later an Army Reserve training center. Part of the Abbot Tract was used for a southward extension of Bay Street in 1945, and Quonset huts stood there as housing during World War II.\n\nIn December 1977 the Common Council set aside $75,000 to develop the Bay and Potter playfield, with a ball diamond and basketball and tennis courts. In 1980 the city added a $1.3 million community center named for Beulah Brinton. More than 40 years later, the land meant for freight cars is still a busy neighborhood gathering place.",
-    "now": {
-     "name": "Beulah Brinton Community Center",
-     "url": "/directory.html"
-    },
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
-     },
-     {
-      "label": "Port Milwaukee: History",
-      "url": "https://port.milwaukee.gov/Port-Mke/About-Port-Milwaukee/History"
-     }
-    ],
-    "image": null,
-    "gallery": []
-   },
-   "notes": "Free sources. Port Milwaukee's history page says the city bought the Abbot Tract in 'November 1927'; the city survey (Vol. II, part 2) explains Edwin H. Abbot Jr. sold the city two parcels that year: the 6.5-acre Logan Street playground parcel in November and the 8-acre Abbot Tract on Dec. 13, 1927, for $157,000. The body follows the survey. Beulah Brinton herself was the Nov. 19 history subject; this item is about the land and only mentions the center's name. When the wartime Quonset huts came down is unknown, so the body doesn't say. NO IMAGE YET: a current photo of the Bay-Potter playfield or the Beulah Brinton Community Center (label it current photo) would work.",
-   "banked": "2026-12-06"
   }
  ],
  "spares": [
@@ -1001,6 +969,39 @@
     ]
    },
    "used": "2026-12-11"
+  },
+  {
+   "run_on": "2026-12-13",
+   "history": {
+    "year": 1927,
+    "date": "1927-12-13",
+    "match": "this day",
+    "topic": "place",
+    "title": "The rail yard that never was: how the city got the Bay-Potter land",
+    "text": "On this day in 1927, Milwaukee paid $157,000 for marshy land along Bay Street meant for a harbor rail yard. It became a playfield and, later, the Beulah Brinton Community Center.",
+    "body": "In the 1920s, Milwaukee was planning a modern harbor on Jones Island and the lakefront, with carferry docks and rail connections. Bay View's low ground west of Bay Street looked like a good place for the rail yards that would sort freight cars for the port.\n\nOn Dec. 13, 1927, the city bought the Abbot Tract, about 8 acres south and west of Bay Street, from Edwin H. Abbot Jr. for $157,000. A month earlier it had bought a smaller parcel from him to the north, bounded by Lincoln Avenue, Bay Street, Logan Avenue and Conway Street, for the same purpose.\n\nThe rail yards never came. The harbor plans slowed in the Depression, and the Abbot land turned out to be old marsh too soft to build on. The northern parcel, filled in over the old Deer Creek pond, became a ball field built with work-relief labor and later an Army Reserve training center. Part of the Abbot Tract was used for a southward extension of Bay Street in 1945, and Quonset huts stood there as housing during World War II.\n\nIn December 1977 the Common Council set aside $75,000 to develop the Bay and Potter playfield, with a ball diamond and basketball and tennis courts. In 1980 the city added a $1.3 million community center named for Beulah Brinton. More than 40 years later, the land meant for freight cars is still a busy neighborhood gathering place.",
+    "now": {
+     "name": "Beulah Brinton Community Center",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Port Milwaukee: History",
+      "url": "https://port.milwaukee.gov/Port-Mke/About-Port-Milwaukee/History"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   },
+   "notes": "Free sources. Port Milwaukee's history page says the city bought the Abbot Tract in 'November 1927'; the city survey (Vol. II, part 2) explains Edwin H. Abbot Jr. sold the city two parcels that year: the 6.5-acre Logan Street playground parcel in November and the 8-acre Abbot Tract on Dec. 13, 1927, for $157,000. The body follows the survey. Beulah Brinton herself was the Nov. 19 history subject; this item is about the land and only mentions the center's name. When the wartime Quonset huts came down is unknown, so the body doesn't say. NO IMAGE YET: a current photo of the Bay-Potter playfield or the Beulah Brinton Community Center (label it current photo) would work.",
+   "banked": "2026-12-06",
+   "ran": "2026-12-13"
   }
  ]
 }

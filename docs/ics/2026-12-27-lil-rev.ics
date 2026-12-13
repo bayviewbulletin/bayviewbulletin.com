@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Asher Gray
+X-WR-CALNAME:Lil Rev
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-asher-gray@bayviewbulletin.com
-DTSTAMP:20261211T194949Z
-DTSTART;TZID=America/Chicago:20261212T200000
-DTEND;TZID=America/Chicago:20261212T220000
-SUMMARY:Asher Gray
-LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:Asher Gray plays the KK vinyl listening bar. https://wiggleroommke.com/event/asher-gray-2/ (via The Bay View Bulletin)
-URL:https://wiggleroommke.com/event/asher-gray-2/
+UID:2026-12-27-lil-rev@bayviewbulletin.com
+DTSTAMP:20261213T160357Z
+DTSTART;TZID=America/Chicago:20261227T160000
+DTEND;TZID=America/Chicago:20261227T180000
+SUMMARY:Lil Rev
+LOCATION:Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
+DESCRIPTION:Lil Rev plays an early-evening set in Sugar Maple's Front Room. Free\, or pay what you can. https://mysugarmaple.com/event/lil-rev/ (via The Bay View Bulletin)
+URL:https://mysugarmaple.com/event/lil-rev/
 END:VEVENT
 END:VCALENDAR
