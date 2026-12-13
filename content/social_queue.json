@@ -682,5 +682,50 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122111555727562745",
     "done_at": "2026-12-11T13:00:56+00:00"
+  },
+  {
+    "id": "2026-12-13-reel",
+    "kind": "reel",
+    "publish_at": "2026-12-13T18:00:00-06:00",
+    "images": [],
+    "video": "https://bayviewbulletin.com/fb/2026-12-13-reel/reel.mp4",
+    "caption": "This week in Bay View, Milwaukee (week of Dec. 7):\n→ Holiday Lites come to the Hoan Bridge Dec. 23-30, with shows every half hour\n→ Buzz: Artery Ink brings back its anatomical cat and dog skeleton shirts\n→ Llewellyn Library sale and Riverwalk money win 5-0 votes, head to full council\n→ Weekend pick: Honky Tonk Happy Hour with the Long Line Riders\n→ Full council will vote Dec. 15 on KK rebuild deals, Llewellyn sale and Riverwalk\n→ Buzz: Wheel & Sprocket is giving away three Christmas trees in Bay View\n\nThe Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-13",
+    "kind": "feed",
+    "publish_at": "2026-12-13T11:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-13/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-13/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-13/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-13/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-13/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-13/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-13/07.jpg"
+    ],
+    "caption": "City opens its search for a developer for the old Army Reserve site\n\nBay View in 60 seconds, Sunday (news for Milwaukee's Bay View neighborhood):\n→ A vacant Potter Avenue lot just off KK sold to a development company for about $125,000.\n→ By the numbers: two of every three buildings in Bay View's aldermanic district went up before 1930.\n→ Today is the last day to ask DPW for a bagged-leaf pickup; track the street sweep at milwaukee.gov/leaves.\n→ Today: Cactus Club's winter market from noon to 4, the Gingerbread Village Fest at Busby's and jazz at the Wiggle Room.\n→ Spotlight: Strange Scene, the tarot and metaphysical shop on KK.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-13-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-13T11:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-13/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-13-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-13T11:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-13/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
