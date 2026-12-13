@@ -14,6 +14,27 @@
    "source_name": "Urban Milwaukee, Sept. 7, 2026; UW-Madison Meat Science",
    "source_url": "https://meatsciences.cals.wisc.edu/directory/john-george-ronald-klement/",
    "added": "2026-11-29"
+  },
+  {
+   "business": "The Newport",
+   "facts": "Building at 939 E. Conway St. dates to 1918 (city records), replacing an older building on an 1894 map. Joseph Partl ran a soft drink parlor there by May 1931 and got a tavern certificate in 1934; it stayed in the family as Partl's (Frank Partl remodeled the front in 1947). Renamed the Newport by 1975 under Edward Pierce and G. Ratajewski; later owners Corne Hanssen (capacity raised to 80 in 1991) and Sheila Firari (commissioned the mural); Frank Creed bought the business in 2005. Free sources; ownership as of 2015.",
+   "source_name": "Urban Milwaukee, Jan. 15, 2015",
+   "source_url": "https://urbanmilwaukee.com/2015/01/15/bar-exam-simple-pleasures-of-the-newport/",
+   "added": "2026-12-13"
+  },
+  {
+   "business": "Toni's Moody Blues",
+   "facts": "Building at 2813 S. Howell Ave. (originally 431 Howell) dates to 1886, in the Village of Bay View. Heider family soft drink parlor in 1925-31; Pauline Heider's tavern permit in June 1934 and Lannon stone front in June 1941. Later the Caprice Tavern (1954), Casimir Flejter's (1957-80), Sid's Place (1980-98), and Toni's Moody Blues since 1999. Free sources.",
+   "source_name": "Urban Milwaukee, April 10, 2018",
+   "source_url": "https://urbanmilwaukee.com/2018/04/10/bar-exam-tonis-is-strictly-old-bay-view/",
+   "added": "2026-12-13"
+  },
+  {
+   "business": "Barnacle Bud's",
+   "facts": "Started as a snack shack set up by the owners of the Skipper Bud's boatyard next door to serve boaters. Gene and Victoria McKiernan took it over in 1992 (TMJ4) or 1993 (OnMilwaukee); Gene McKiernan runs it alone today. Grew from an ordering window and picnic tables into an oyster bar, a 25-seat dining room and a covered deck bar. Celebrated 30 years in 2022. Free sources.",
+   "source_name": "OnMilwaukee, Aug. 9, 2019; TMJ4, 2022",
+   "source_url": "https://onmilwaukee.com/articles/barnacle-buds-key-west-in-bay-view",
+   "added": "2026-12-13"
   }
  ],
  "spotlight_backstory_fields": {
@@ -88,6 +109,38 @@
    "source_name": "City of Milwaukee Bay View survey Vol. II",
    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayviewVol2Pt2.pdf",
    "added": "2026-12-06"
+  },
+  {
+   "address": "2599 S. Logan Ave.",
+   "now": "Burnhearts",
+   "then": "Corner store/tavern on an 1894 map (city says built 1900); Carl Mielhardt owner in 1910; leased as a tavern by Richard Koepke in 1934; Carl Radomski's Carl's Bar / Carl's Cocktail Bar / Carl's Supper Club (late 1940s-1960s); Sud's Tavern (1983), O'Brien's Call Box (1984), Logan's Lair and Flanigan's Call Box (from 1997); gut rehab in 2006 and Burnhearts since July 2007.",
+   "source_name": "Urban Milwaukee, June 15, 2016",
+   "source_url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/",
+   "added": "2026-12-13"
+  },
+  {
+   "address": "939 E. Conway St.",
+   "now": "The Newport",
+   "then": "Joseph Partl's soft drink parlor (1931), then Partl's tavern from 1934; renamed the Newport by 1975.",
+   "source_name": "Urban Milwaukee, Jan. 15, 2015",
+   "source_url": "https://urbanmilwaukee.com/2015/01/15/bar-exam-simple-pleasures-of-the-newport/",
+   "added": "2026-12-13"
+  },
+  {
+   "address": "2813 S. Howell Ave.",
+   "now": "Toni's Moody Blues",
+   "then": "1886 building; Heider soft drink parlor (1925) and tavern (1934); Caprice Tavern (1954); Sid's Place (1980-98).",
+   "source_name": "Urban Milwaukee, April 10, 2018",
+   "source_url": "https://urbanmilwaukee.com/2018/04/10/bar-exam-tonis-is-strictly-old-bay-view/",
+   "added": "2026-12-13"
+  },
+  {
+   "address": "2995 S. Clement Ave.",
+   "now": "Tenuta's Italian Restaurant",
+   "then": "A pharmacy at one time, per an undated Cream City Catholic piece (verify); empty storefront when Frank Tenuta opened the restaurant in December 2003.",
+   "source_name": "Urban Milwaukee, July 30, 2015; Cream City Catholic",
+   "source_url": "https://urbanmilwaukee.com/2015/07/30/dining-tenutas-offers-cozy-italian-dining/",
+   "added": "2026-12-13"
   }
  ],
  "then_and_now_fields": {
@@ -219,6 +272,22 @@
    "source_name": "City of Milwaukee Bay View survey Vol. II; Cinema Treasures",
    "source_url": "https://www.cinematreasures.org/theaters/7978",
    "added": "2026-12-06"
+  },
+  {
+   "date": "12-15",
+   "year": "2014",
+   "what": "Bay View Historical Society dedicates the Avalon Theater as a landmark (free sources; Avalon history ran Nov. 15)",
+   "source_name": "Bay View Historical Society, Highlights of Successes",
+   "source_url": "https://bayviewhistoricalsociety.org/highlights-of-successes/",
+   "added": "2026-12-13"
+  },
+  {
+   "date": "02-10",
+   "year": "1926",
+   "what": "First railcar of Milorganite ships from the Jones Island plant, per the company (free sources)",
+   "source_name": "Milorganite blog, Feb. 26, 2026",
+   "source_url": "https://www.milorganite.com/blog/milorganite/milorganite-turns-100",
+   "added": "2026-12-13"
   }
  ],
  "anniversaries_fields": {
