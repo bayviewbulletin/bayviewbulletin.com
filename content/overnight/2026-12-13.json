@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-13",
+ "finished_at": "3:32 a.m.",
+ "instagram": {
+  "opened": 68,
+  "of": 68,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles (Milwaukee Marquee among them); none clicked, nothing signed in. All 68 profiles on tonight's list opened, one ordinary page load each, about 20-25 seconds apart, read from the grid's dates and alt text with a short in-page reader; no login walls, 'Try again later' or other warnings. --record done for all 68 and --finished run; 65 of 168 accounts are now weekly or skipped (--tiers). Busiest accounts (7-day posts): Cactus Club 12, Delaware House, Acme Records, BC Modern, Ladies of the Loon, reThought Real Estate and While You Were Out 10 each, Healium Hot Yoga 9. Grid alt text gives no captions, so posts were not turned into events from Instagram alone; three Cactus Club posts downloaded as test were band photos with no event details and were deleted. Event details came from the venues' own websites instead."
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 24",
+   "when": "7 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup in the historic tavern's back room, 7-9 pm, on Christmas Eve this week."
+  },
+  {
+   "day": "Sun. Dec. 27",
+   "when": "4-6 pm",
+   "title": "Lil Rev",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/lil-rev/",
+   "kind": "Music",
+   "desc": "Lil Rev plays an early-evening set in Sugar Maple's Front Room. Free, or pay what you can.",
+   "image": "/photos/ev-sugarmaple-lil-rev-1227.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "The Wiggle Room closed Christmas Eve and Christmas",
+   "summary": "The Wiggle Room's own calendar lists the bar as closed Thu. Dec. 24 and Fri. Dec. 25, reopening Sat. Dec. 26 with 'The Get Down' (8 pm-midnight; no description posted, so not added to Events). Useful for a holiday-hours roundup.",
+   "url": "https://wiggleroommke.com/event/closed-xmas-eve/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "Council set to shelve a 2019 rezoning file at S. Kinnickinnic Ave. and S. Logan Ave.",
+   "summary": "File 191148, introduced Nov. 5, 2019, would have rezoned land on the west side of S. Kinnickinnic Ave., west of S. Logan Ave. and on both sides of S. Herman St., from LB2 and RT4 to a Detailed Planned Development. It sat in the zoning committee for seven years; on Dec. 8, 2026 the committee recommended placing it on file, and it's on the Common Council's Dec. 15 agenda (item 91, under 'Placing on file'). Legistar shows no attachments. A one-line candidate for Monday's City Hall this week; don't guess what the 2019 project was without a source.",
+   "url": "https://milwaukee.legistar.com/Legislation.aspx",
+   "date": "2026-12-08",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "Vacant lot at 902 E. Potter Ave. sold to Brewcity Devco LLC",
+   "summary": "The city's Master Property File shows the vacant 3,433-square-foot lot at 902 E. Potter Ave. (zoned RT4, two-family residential; assessed at $72,400; no building) conveyed by quit claim deed on Oct. 17, 2026, to Brewcity Devco LLC. The $375 transfer fee works out to about $125,000. No plans for the lot found in Legistar or news tonight. Could be a short From the records item if a locator map is made; seller is a private owner and must not be named.",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-10-17",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Plume (@plume_vtg): Instagram display name changed",
+   "summary": "The @plume_vtg profile now shows the display name 'Birds of all Feathers' (newest post Dec. 9). Possible rename or new venture; the weekly upkeep should check the shop's website and update the directory entry if it changed.",
+   "url": "https://www.instagram.com/plume_vtg/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Neutral Ground (@neutral_ground_milwaukee): handle may no longer be the business's",
+   "summary": "The profile's display name is now an individual's name and its grid is mostly collaboration posts from other accounts. The weekly upkeep should confirm whether the handle still belongs to the business before keeping it in the rotation.",
+   "url": "https://www.instagram.com/neutral_ground_milwaukee/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Erth CBD (@erth_cbd): no posts since June 2021",
+   "summary": "Newest Instagram post is from June 11, 2021. Worth a 'verify' check that the business is still open at its Bay View address.",
+   "url": "https://www.instagram.com/erth_cbd/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Bay View Quick Mart (@bayviewquickmart): no posts",
+   "summary": "The profile loads but shows no posts at all; a candidate to drop from the rotation.",
+   "url": "https://www.instagram.com/bayviewquickmart/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates (never spotlighted, active on Instagram this week)",
+   "summary": "Catrina Cafe (8 posts in 7 days), OMEN (7), Golden Honey Pancakes & Cafe on S. Howell (6), Lulu Cafe & Bar (5), Buttah and Biscuit (5), Strange Scene (4). None is in spotlights.json. Wheel & Sprocket was active too but is a multi-store chain.",
+   "url": "https://www.instagram.com/catrinacafemke/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "City meetings this week",
+   "summary": "Legistar lists the Common Council (Tue. Dec. 15, 9 am; already on Events with the KK rebuild, Llewellyn Library and Riverwalk votes), a special Licenses Committee meeting the same morning at 8:45 am (its only item is the committee's recommendations motion; no Bay View license named on the page) and the Redevelopment Authority (Thu. Dec. 17, 1:30 pm). The RACM agenda PDF was not opened tonight.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "By the numbers: two of every three buildings in Bay View's district predate 1930",
+   "dek": "City property records put the typical building in Bay View's aldermanic district at about 100 years old.",
+   "body": "Of the 12,277 properties with a building in Aldermanic District 14, which covers Bay View, 8,205 were built before 1930, according to the city's Master Property File. That's about 67 percent.\n\nThe file lists 1,531 of those buildings as built before 1900, and 6,674 as built between 1900 and 1929. The median year built across the district is 1925. Only 186 properties list a building from 2000 or later.\n\nThe year-built figures are the city assessor's records, which can be estimates for the oldest homes. The district's lines also reach a little beyond Bay View itself.",
+   "tag": "By the numbers",
+   "source_name": "City of Milwaukee Master Property File (MPROP)",
+   "source_url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-12-13",
+   "image": {
+    "src": "/photos/bn-russell-ave-houses.jpg",
+    "alt": "A row of older two-story frame houses along E. Russell Avenue in Bay View on a sunny winter day",
+    "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_01_(E._Russell_Avenue).jpg"
+   },
+   "for_section": "realestate"
+  }
+ ],
+ "skipped": [
+  "Instagram: nothing skipped (68 of 68). Captions aren't visible in the signed-out grid, so no new events were built from Instagram posts tonight; flyers that looked promising were band photos without dates.",
+  "Officials checked in Chrome: Ald. Dimitrijevic (newest release Nov. 6), County Board news (newest items from other supervisors, none from Sup. Eckblad), Mayor Johnson (no new release), County Executive Crowley (newest Oct. 9), Sen. Larson (newest Sept. 24), Reps. Clancy and Sinicki (no new releases): nothing new. Rep. Gwen Moore's news page failed to load in Chrome again (seventh night). MPS board page opened (redirects to milwaukeepublicschools.org/about/board): no Bay View item posted.",
+  "Calendars read: Cactus Club (homepage list through Dec. 19, all already on Events; next new date is Jan. 23), Sugar Maple (1 added: Lil Rev, Dec. 27), Puddler's Hall (Dec. 24 table tennis confirmed on its calendar), Wiggle Room ('The Get Down' Dec. 26 not added: no description), Healium, Delaware House, Bay View Historical Society (its Dec. 19 concert is at the Mitchell Park Domes, outside coverage), MKE Brewing (recurring drink specials, not added), Eventbrite Bay View (nothing new in the window; 'BROTH by Jesse Skewes' at Sugar Maple is Dec. 29, just outside it), OutMKE's Bay View page (now outmke.com/neighborhood/bay-view/; nothing new except a Monday 'Geeks Who Drink' trivia listing at Puddler's that Puddler's own calendar doesn't show for December, so not added), BVNA homepage (no December events posted). Bandsintown and Bay View Gallery Night not read tonight.",
+  "Legistar: calendar and the Legistar API's agendas for Dec. 14-23 scanned for Bay View items (Council Dec. 15: Llewellyn Library, First and Becher TID and the two KK design agreements, all already covered; plus file 191148, see leads). BOZA, Plan Commission and County Board agendas not opened tonight. Sunday edition, so no On the agenda fill; City Hall this week is Monday's job.",
+  "records.py finished (5 District 14 licenses, all known except Bad Moon Saloon at 4035 S. Clement, already flagged last night as just south of Morgan; 5 MPROP sales: only the 902 E. Potter lot is new and in coverage, see leads). Building-permits table empty on the city portal (expected).",
+  "site_events.py finished; sites that refuse the workspace (Vanguard, The Vine Humboldt, Trowbridge Street School and others) were not opened in Chrome tonight.",
+  "Fills: one tonight (By the numbers; last one ran Dec. 6, so it's allowed today). From the records: the Potter lot is in leads only, because it has no photo or locator map yet."
+ ],
+ "alerts": []
+}
