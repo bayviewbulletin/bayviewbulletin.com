@@ -1287,10 +1287,10 @@
      }
     ],
     "image": {
-     "src": "/photos/h-tonis-moody-blues.jpg",
-     "alt": "The Lannon stone front of Toni's Moody Blues on S. Howell Avenue, with arched windows and a hanging Moody Blues sign",
-     "credit": "Michael Horne / Urban Milwaukee",
-     "credit_url": "https://urbanmilwaukee.com/2018/04/10/bar-exam-tonis-is-strictly-old-bay-view/"
+     "src": "/photos/h-tonis-moody-blues-map.jpg",
+     "alt": "Map of the blocks around S. Howell Avenue and E. Schiller Street, with a pin at 2813 S. Howell Ave. across from Humboldt Park",
+     "credit": "Map data: OpenStreetMap contributors",
+     "credit_url": "https://www.openstreetmap.org/copyright"
     },
     "gallery": [
      {
@@ -1301,7 +1301,7 @@
      }
     ]
    },
-   "notes": "Free sources (MPL archive not reached: this run had no access to Ben's Chrome). Single main source (Horne's Bar Exam, built on city permit records). The 1886 build date and 'opened in 1886' are Horne's; his verdict box also says tavern 'since before Prohibition' while the record shows a 1925 soft drink parlor, so the body says saloon-era claims came from the 1934 permit application. The current operator's surname is spelled three ways on the page, so the body doesn't name her. 'Named after the band' comes from a reader-comment reply signed by the owner; drop that clause if you want a firmer source. PHOTOS are Urban Milwaukee's (news outlet): fine on the site with credit, but per the social rule use a typographic panel on social, or swap in a free photo. Confirm the bar is open before running.",
+   "notes": "Free sources (MPL archive not reached: this run had no access to Ben's Chrome). Single main source (Horne's Bar Exam, built on city permit records). The 1886 build date and 'opened in 1886' are Horne's; his verdict box also says tavern 'since before Prohibition' while the record shows a 1925 soft drink parlor, so the body says saloon-era claims came from the 1934 permit application. The current operator's surname is spelled three ways on the page, so the body doesn't name her. 'Named after the band' comes from a reader-comment reply signed by the owner; drop that clause if you want a firmer source. PHOTOS are Urban Milwaukee's (news outlet): fine on the site with credit, but per the social rule use a typographic panel on social, or swap in a free photo. Confirm the bar is open before running. Dec. 14: Urban Milwaukee photo replaced with an OpenStreetMap locator map (no news-outlet photos).",
    "banked": "2026-12-13",
    "ran": "2026-12-14"
   }

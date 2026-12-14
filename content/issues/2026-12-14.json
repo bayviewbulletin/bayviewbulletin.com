@@ -177,19 +177,11 @@
    }
   ],
   "image": {
-   "src": "/photos/h-tonis-moody-blues.jpg",
-   "alt": "The Lannon stone front of Toni's Moody Blues on S. Howell Avenue, with arched windows and a hanging Moody Blues sign",
-   "credit": "Michael Horne / Urban Milwaukee",
-   "credit_url": "https://urbanmilwaukee.com/2018/04/10/bar-exam-tonis-is-strictly-old-bay-view/"
-  },
-  "gallery": [
-   {
-    "src": "/photos/h-tonis-can-plane.jpg",
-    "alt": "A model biplane made from Pabst Blue Ribbon cans hanging from the bar's ceiling",
-    "credit": "Michael Horne / Urban Milwaukee",
-    "credit_url": "https://urbanmilwaukee.com/2018/04/10/bar-exam-tonis-is-strictly-old-bay-view/"
-   }
-  ]
+   "src": "/photos/h-tonis-moody-blues-map.jpg",
+   "alt": "Map of the blocks around S. Howell Avenue and E. Schiller Street, with a pin at 2813 S. Howell Ave. across from Humboldt Park",
+   "credit": "Map data: OpenStreetMap contributors",
+   "credit_url": "https://www.openstreetmap.org/copyright"
+  }
  },
  "utilities": {
   "weather": {
