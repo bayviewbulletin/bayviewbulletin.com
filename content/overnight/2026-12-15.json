@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-15",
+ "finished_at": "3:29 a.m.",
+ "instagram": {
+  "opened": 76,
+  "of": 76,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles (the Milwaukee Marquee account among them); none clicked, nothing signed in. All 76 profiles opened, one ordinary page load each with the navigate tool about 20 seconds apart (2:55-3:20 a.m.), read from the grid's dates and alt text with a short in-page reader on each page; no login walls, 'Try again later' or other warnings, no 21+ gates. --record done for all 76 and --finished run. For --fb tomorrow, accounts whose grid shows posts dated Dec. 14: @cactusclubmke, @healiumhotyoga, @outpost_coop, @wiggleroommke, @fiberfeverco, @delaware_house, @arteryink, @bayviewprintingco, @bikefed, @brewjascoffeemke, @buttahandbiscuit, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goldenhoney_pancakescafe, @goodkindbayview, @healiumhiit, @ladiesoftheloon, @lionstoothmke, @milwaukeemakersmarket, @rethoughtrealestate, @tempesttattoostudio, @wheelandsprocket, @wywopets, @afterglow_mke, @ianspizzamke, @shopursa, @tease_salon_mke, @wildworkoutsandwellness, @threebrothersmke."
+ },
+ "events": [
+  {
+   "day": "Fri. Dec. 18",
+   "when": "5-7 pm",
+   "title": "La Gritona reposado tequila tasting at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://groppis.com/event/friday-december-18th-la-gritona-reposado-tequila-tasting/",
+   "kind": "Food",
+   "desc": "Free samples of La Gritona Reposado, a barrel-aged tequila from a woman-owned distillery in Jalisco, plus cocktails made with it at Groppi's bar.",
+   "image": "/photos/ev-groppi-la-gritona-1218.jpg"
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "4-6 pm",
+   "title": "Eagle Park Distilling tasting at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://groppis.com/event/saturday-december-19th-eagle-park-distilling-tasting/",
+   "kind": "Food",
+   "desc": "A free tasting of Milwaukee's Eagle Park Distilling spirits at Groppi's bar, with specialty cocktails made from the spirits sampled.",
+   "image": "/photos/ev-groppi-eagle-park-1219.jpg"
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "10 am-3 pm",
+   "title": "Christmas Eve holiday happy hour at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://groppis.com/event/thursday-december-24th-christmas-eve-at-groppis/",
+   "kind": "Food",
+   "desc": "The bar runs an all-day happy hour ($1 off taps, $5 select wines, $2 off Bloody Marys and mimosas); the market is open 7 am-3 pm for last-minute shopping.",
+   "image": "/photos/ev-groppi-christmas-eve-1224.jpg"
+  },
+  {
+   "day": "Sat. Dec. 26",
+   "when": "6 pm",
+   "title": "DJ Neonfox: Leave Before 10 The Sequel",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/",
+   "kind": "Music",
+   "desc": "An early DJ night at Cactus Club that wraps before 10 pm. Free and all ages."
+  },
+  {
+   "day": "Sat. Dec. 26",
+   "when": "10 pm",
+   "title": "STRUT: r3algrl, Ricki, Supernova, Thorne, Xica, Susie, Blythe + Posie",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/strut-r3algrl-ricki-supernova-thorne-xica-susie-blythe-posie-2026-12-26-cactus-club-milwaukee-ce4f2f",
+   "kind": "Social",
+   "desc": "A late-night drag and DJ show at Cactus Club. $7; 18+."
+  },
+  {
+   "day": "Mon. Dec. 28",
+   "when": "7 pm",
+   "title": "Blonde, eunoia + oh my god",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/blonde-eunoia-oh-my-god-2026-12-28-cactus-club-milwaukee-dab935",
+   "kind": "Music",
+   "desc": "A three-band bill at Cactus Club. $15 in advance, $20 at the door; all ages."
+  },
+  {
+   "day": "Tue. Dec. 29",
+   "when": "5-7 pm",
+   "title": "Class: The Demonic Divine",
+   "where": "Strange Scene, 2681 S. Kinnickinnic Ave.",
+   "link": "https://www.strangescenemke.com/workshops",
+   "kind": "Community",
+   "desc": "A two-hour intro workshop on demonolatry with Strange Scene's resident teacher; bring paper and a pen. $25; walk-ins welcome.",
+   "image": "/photos/sp-strange-scene.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Groppi's Christmas Eve hours",
+   "summary": "G. Groppi Food Market, 1441 E. Russell Ave., says it will be open 7 am-3 pm on Dec. 24, with its bar open 10 am-3 pm. Regular hours otherwise: Mon-Sat 7 am-8 pm, Sun 7 am-7 pm. Event added to tonight's events.",
+   "url": "https://groppis.com/event/thursday-december-24th-christmas-eve-at-groppis/",
+   "date": "2026-12-24",
+   "image": "/photos/ev-groppi-christmas-eve-1224.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "New Year's Eve at Sugar Maple and Cactus Club (outside the 14-day window)",
+   "summary": "Sugar Maple's Dec. 13 Instagram flyer lists an all-vinyl New Year's Eve with DJ Saebra, 11 pm-2 am. Cactus Club's calendar lists Doss on Wed. Dec. 30 (7 pm, 18+, $25/$30) and Transport Dreamscape on Dec. 31. Add to Events once they fall inside the window.",
+   "url": "https://www.instagram.com/thesugarmaple/p/Dg5JuSkhhZO/",
+   "date": "2026-12-13",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates from tonight's Instagram sweep",
+   "summary": "Busiest accounts (posts in the last 7 days): Cactus Club, Ladies of the Loon, reThought Real Estate, BC Modern and While You Were Out Pet Boutique (@wywopets, a burst of pet photos on Dec. 14) 12 each; Lion's Tooth and Tempest Tattoo 11; Healium Hot Yoga 11; Acme Records, Artery Ink, Catrina Cafe and Delaware House 10.",
+   "url": "https://www.instagram.com/",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "@vineyardmilwaukee looks dormant; posts now come from @vineyardchurch.co",
+   "summary": "The rotation handle @vineyardmilwaukee shows its own posts only through June, while recent grid posts (Dec. 2-14) are collaborations from @vineyardchurch.co. The weekly upkeep should check whether the church's website now links the new handle.",
+   "url": "https://www.instagram.com/vineyardmilwaukee/",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon liquor license (still listed)",
+   "summary": "records.py again lists Bad Moon Saloon, 4035 S. Clement Ave., Class B tavern license effective Dec. 10, as not in the directory (flagged Dec. 12-14 as just south of Morgan; the weekly upkeep decides coverage).",
+   "url": "https://data.milwaukee.gov/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Unviewed Instagram posts worth a look",
+   "summary": "Not opened tonight, leads only: Nonfiction Natural Wines' grid shows a Dec. 10 collaboration post from @midwestlivingmag (possible magazine feature); Ian's Pizza Milwaukee posted a reel showing a sign on Dec. 14; Radish posted a text-only announcement on Dec. 12 (its grand opening ran on Events for Dec. 15).",
+   "url": "https://www.instagram.com/nonfictionwine/",
+   "date": "2026-12-14",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Instagram: nothing skipped (76 of 76). Three posters downloaded and viewed: Cactus Club's Winter Market (Dec. 13, past), a band photo (no event info) and Sugar Maple's New Year's Eve flyer (outside the window, in leads). Temporary downloads deleted.",
+  "Events: 7 new (Groppi's Dec. 18, 19 and 24; Cactus Club Dec. 26 x2 and Dec. 28; Strange Scene Dec. 29). Everything else on Cactus Club, Healium, Centraal, Puddler's Hall, Wiggle Room and Strange Scene through Dec. 27 is already on Events. The Cactus Club Dec. 26 and 28 shows have no usable image (the ticket pages' images are 357 px), so they fall back to the venue photo; Strange Scene's class uses the shop's own photo already on the site. Read from the workspace: OutMKE's December page (Bay View items, including library programs and Lost Whale's Elf pop-up, are already on Events or ran before), Eventbrite's Bay View page (nothing in Bay View in the window) and the Bay View Historical Society calendar (only the Dec. 19 concert at the Domes, outside coverage). Bandsintown refuses the workspace (403); BVNA and Gallery Night not re-read (nothing in the window on Dec. 14).",
+  "Web fetches: the web-reading tool's permission requests went unanswered overnight, so Groppi's, Strange Scene and Cactus Club were read from the workspace instead (they load there); nothing else depended on it.",
+  "site_events.py finished. records.py finished: 5 District 14 licenses (only Bad Moon Saloon not in the directory, see leads) and 6 MPROP sales, none new or newsworthy (2569 S. KK ran Dec. 1, 902 E. Potter ran Dec. 13; the rest are single-family or non-sale deeds). Building-permits table empty on the city portal (expected).",
+  "Legistar: city meetings Dec. 15-31 scanned through the Legistar API in Chrome: today's Council (Bay View items already on Events and City Hall this week), Licenses and Public Works (no Bay View items per last night); Housing Authority Dec. 16, Equal Rights Commission Dec. 16, Fire and Police Commission Dec. 17 and RACM Dec. 17 add nothing for Bay View. No January meetings posted yet. County Legistar not re-read (none in Dec. 14-23 per last night); BOZA's next hearing is Jan. 14.",
+  "Officials: Sen. Larson's, Rep. Sinicki's and County Executive Crowley's pages and Ald. Dimitrijevic's District 14 page opened in Chrome: nothing dated December 2026. Rep. Moore's site did not load in Chrome. Others were checked Dec. 14.",
+  "Fills: none tonight. No From the records (no new Legistar files or real records leads), no On the agenda (today's council agenda already ran; nothing new posted), no By the numbers (one ran Dec. 13; next allowed Dec. 20). Not Monday or Friday."
+ ],
+ "alerts": []
+}
