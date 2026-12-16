@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-16",
+ "finished_at": "3:40 a.m.",
+ "instagram": {
+  "opened": 69,
+  "of": 69,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles (the Milwaukee Marquee account among them); none clicked, nothing signed in. All 69 profiles opened, one ordinary page load each with the navigate tool about 20-25 seconds apart (2:55-3:22 a.m.), read from the grid's dates and alt text with a short in-page reader on each page; no login walls, 'Try again later' or other warnings, no 21+ gates, no 'page isn't available'. --record done for all 69 and --finished run. For --fb tomorrow, accounts whose grid shows posts dated Dec. 15: @cactusclubmke, @thesugarmaple, @healiumhotyoga, @torzalabrewingcompany, @outpost_coop, @delaware_house, @fiberfeverco, @wiggleroommke, @shopchippysmke, @afterglow_mke, @arteryink, @bayviewprintingco, @bikefed, @busbysmke, @buttahandbiscuit, @catrinacafemke, @elamariboutique, @goldenhoney_pancakescafe, @goodkindbayview, @healiumhiit, @healiumrestore, @ladiesoftheloon, @lionstoothmke, @wheelandsprocket, @wywopets, @lulubayview, @mkeurbanstables, @plume_vtg, @rishitea. After the sweep, four single post pages were opened 20+ seconds apart (Torzala, Integrative Wellness, Chippy's and Sugar Maple) to read captions of posts whose images couldn't be downloaded; no warnings."
+ },
+ "events": [
+  {
+   "day": "Fri. Dec. 18",
+   "when": "5-7 pm",
+   "title": "La Gritona reposado tequila tasting at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://groppis.com/event/friday-december-18th-la-gritona-reposado-tequila-tasting/",
+   "kind": "Food",
+   "desc": "Free samples of La Gritona Reposado, a barrel-aged tequila from a woman-owned distillery in Jalisco, plus cocktails made with it at Groppi's bar.",
+   "image": "/photos/ev-groppi-la-gritona-1218.jpg"
+  },
+  {
+   "day": "Fri. Dec. 18",
+   "when": "5-7 pm",
+   "title": "Let's Meet + Stitch with Fiber Fever at Vendetta Coffee Bar",
+   "where": "Vendetta Coffee Bar, 2268 S. Kinnickinnic Ave.",
+   "link": "https://www.instagram.com/fiberfeverco/p/Dg85gjoB2Hy/",
+   "kind": "Social",
+   "desc": "Fiber Fever yarn shop hosts a casual stitch-together at Vendetta Coffee Bar; bring any craft and meet other makers.",
+   "image": "/photos/ev-fiberfever-stitch-1218.jpg"
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "3-6 pm",
+   "title": "Santa visits Torzala Brewing",
+   "where": "Torzala Brewing Co., 2018 S. 1st St.",
+   "link": "https://www.instagram.com/torzalabrewingcompany/p/Dg-PZerRvDi/",
+   "kind": "Family",
+   "desc": "Santa stops by Torzala's taproom for the afternoon; the brewery invites friends, kids and pets, and says bring a camera."
+  },
+  {
+   "day": "Sat. Dec. 19",
+   "when": "4-6 pm",
+   "title": "Eagle Park Distilling tasting at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://groppis.com/event/saturday-december-19th-eagle-park-distilling-tasting/",
+   "kind": "Food",
+   "desc": "A free tasting of Milwaukee's Eagle Park Distilling spirits at Groppi's bar, with specialty cocktails made from the spirits sampled.",
+   "image": "/photos/ev-groppi-eagle-park-1219.jpg"
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "10 am-3 pm",
+   "title": "Christmas Eve holiday happy hour at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://groppis.com/event/thursday-december-24th-christmas-eve-at-groppis/",
+   "kind": "Food",
+   "desc": "The bar runs an all-day happy hour ($1 off taps, $5 select wines, $2 off Bloody Marys and mimosas); the market is open 7 am-3 pm for last-minute shopping.",
+   "image": "/photos/ev-groppi-christmas-eve-1224.jpg"
+  },
+  {
+   "day": "Sat. Dec. 26",
+   "when": "6 pm",
+   "title": "DJ Neonfox: Leave Before 10 The Sequel",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/",
+   "kind": "Music",
+   "desc": "An early DJ night at Cactus Club that wraps before 10 pm. Free and all ages."
+  },
+  {
+   "day": "Sat. Dec. 26",
+   "when": "10 pm",
+   "title": "STRUT: r3algrl, Ricki, Supernova, Thorne, Xica, Susie, Blythe + Posie",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/strut-r3algrl-ricki-supernova-thorne-xica-susie-blythe-posie-2026-12-26-cactus-club-milwaukee-ce4f2f",
+   "kind": "Social",
+   "desc": "A late-night drag and DJ show at Cactus Club. $7; 18+."
+  },
+  {
+   "day": "Sun. Dec. 27",
+   "when": "12 pm",
+   "title": "Solidarity Supper Club + 10-4 Good Buddy",
+   "where": "Cactus+ at Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://cactusclubmilwaukee.com/",
+   "kind": "Community",
+   "desc": "A supper club gathering at Cactus+, presented by Community Resilience at Cactus. Free, all ages."
+  },
+  {
+   "day": "Mon. Dec. 28",
+   "when": "7 pm",
+   "title": "Blonde, eunoia + oh my god",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/blonde-eunoia-oh-my-god-2026-12-28-cactus-club-milwaukee-dab935",
+   "kind": "Music",
+   "desc": "A three-band bill at Cactus Club. $15 in advance, $20 at the door; all ages."
+  },
+  {
+   "day": "Tue. Dec. 29",
+   "when": "5-7 pm",
+   "title": "Class: The Demonic Divine",
+   "where": "Strange Scene, 2681 S. Kinnickinnic Ave.",
+   "link": "https://www.strangescenemke.com/workshops",
+   "kind": "Community",
+   "desc": "A two-hour intro workshop on demonolatry with Strange Scene's resident teacher; bring paper and a pen. $25; walk-ins welcome.",
+   "image": "/photos/sp-strange-scene.jpg"
+  },
+  {
+   "day": "Wed. Dec. 30",
+   "when": "7 pm",
+   "title": "Doss, digital.maddie, mowiah + nicci",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/doss-2026-12-30-cactus-club-milwaukee-c1b977",
+   "kind": "Music",
+   "desc": "Electronic artist Doss headlines a late-December show with three openers; doors 7 pm, show 7:30 pm. $25 advance, $30 day of show, 18+."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "menu",
+   "name": "Golden Honey Pancakes & Cafe holiday hours",
+   "summary": "Golden Honey's Dec. 15 Instagram post lists holiday hours: open daily 7 am-3 pm, closed Christmas Day, open New Year's Day. Good for a holiday-hours roundup or New on KK (Friday).",
+   "url": "https://www.instagram.com/goldenhoney_pancakescafe/p/Dg-sPcJo46p/",
+   "date": "2026-12-15",
+   "image": "/photos/goldenhoney-holiday-hours-1215.jpg",
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Chippy's holiday hours and winter break",
+   "summary": "Chippy's, 2481 S. Kinnickinnic Ave., posted holiday hours starting Dec. 15: Mon-Fri 11 am-6 pm, Sat-Sun 10 am-5 pm, Christmas Eve 10 am-2 pm, closed Christmas, then closed Dec. 26-Jan. 1 for winter break.",
+   "url": "https://www.instagram.com/shopchippysmke/p/Dg_AG-7SCqr/",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Sugar Maple and Graveyard Gallery call for artists: ANIMAYHEM",
+   "summary": "Sugar Maple and Graveyard Gallery are collecting anime-themed paintings, drawings and sculptures for a show called ANIMAYHEM: drop-off at Sugar Maple Jan. 4-12, exhibition Jan. 14-17, pick-up Jan. 18-22; each piece needs a 3x5 card with name, title, medium, price and contact; artists keep 100% of sales (per the Dec. 15 Instagram caption). Don't use the graphic: it shows silhouettes of well-known cartoon characters; use the venue photo.",
+   "url": "https://www.instagram.com/thesugarmaple/p/Dg-iQ8eBDKc/",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates from tonight's Instagram sweep",
+   "summary": "Busiest accounts (posts in the last 7 days): @rethoughtrealestate 12, @wywopets 12, @arteryink 11, @catrinacafemke 11, @ladiesoftheloon 11, @cactusclubmke 10, @healiumhotyoga 10, @bcmodernmke 10, @lionstoothmke 10, @delaware_house 9. Of these, reThought Real Estate, While You Were Out (pet sitting) and Healium are less suited (realty/service); Artery Ink, Catrina Cafe, Ladies of the Loon, BC Modern and Lion's Tooth are active independents. Check spotlights.json for the 75-day rule.",
+   "url": "https://www.instagram.com/",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Unviewed Instagram posts worth a look",
+   "summary": "Image downloads failed (video or carousel posts), so these were opened as single post pages in Chrome instead: Torzala's poster is Santa at the taproom Sat. Dec. 19, 3-6 pm (added to events, venue photo); Chippy's is holiday hours (lead); Integrative Wellness's Dec. 14 post is a general class promo with no date (skipped). Cactus Club's second Dec. 15 text post wasn't opened.",
+   "url": "https://www.instagram.com/torzalabrewingcompany/p/Dg-PZerRvDi/",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon liquor license (still listed)",
+   "summary": "records.py still lists Bad Moon Saloon (Bad Moon Saloon LLC), 4035 S. Clement Ave., Class B tavern license effective Dec. 10, not in the directory. For the weekly upkeep.",
+   "url": "https://data.milwaukee.gov/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "RSVR tavern license (not news)",
+   "summary": "records.py lists a Class B tavern license for RSVR (RSVR LLC), 2210 S. Kinnickinnic Ave., effective Dec. 14. RSVR Milwaukee is already open and in the directory, so this looks like a renewal; not a story.",
+   "url": "https://data.milwaukee.gov/",
+   "date": "2026-12-14",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Instagram: nothing skipped (69 of 69). Six posts downloaded and viewed: Fiber Fever's Dec. 18 stitch night (added to events), Golden Honey's holiday hours (lead), Sugar Maple's call for artists (lead, image not usable), a Delaware House collab post for a tuning-fork session (no date, skipped), Cactus Club's Emerging Poet poster (already on Events) and Milwaukee Makers Market's Dec. 20 holiday market (at Discovery World, outside coverage). Four more downloads failed (see leads). Temporary downloads deleted.",
+  "Events: the 7 events from the Dec. 15 overnight file are carried forward because no Dec. 15 issue was published (the newest issue file is Dec. 14). New tonight: Fiber Fever at Vendetta (Dec. 18), Santa at Torzala (Dec. 19), Solidarity Supper Club at Cactus+ (Dec. 27) and Doss at Cactus Club (Dec. 30, now inside the window). Doss's ticket-page image is 357 px, so it falls back to the venue photo. Cactus Club's Handwoven Placemats Workshop is Jan. 31, outside the window. Read from the workspace: Cactus Club, OutMKE's month page (Bay View items already on Events), Groppi's events and the Bay View Historical Society calendar (only the Dec. 19 Domes concert, outside coverage); BVNA's events page lists nothing for December. Eventbrite's Bay View page, read in Chrome, has nothing in Bay View in the window (next is Jan. 15 at Cactus Club); Bandsintown and Gallery Night not re-read (Cactus Club's own calendar covers its shows).",
+  "site_events.py finished (no new dated Bay View events beyond the above). records.py finished: 0 new Legistar files since Dec. 2, 6 District 14 licenses (only Bad Moon Saloon not in the directory; RSVR looks like a renewal) and 6 MPROP sales, none new or newsworthy (2569 S. KK and 902 E. Potter already ran). Building-permits table empty on the city portal (expected).",
+  "Legistar (API in Chrome): city meetings Dec. 16-Jan. 19 are Housing Authority and Equal Rights Commission Dec. 16, Fire and Police Commission, Emerging Youth council, Anti-Illegal Dumping committee (camera program, nothing Bay View-specific), RACM and Travaux Dec. 17, Bronzeville Advisory Jan. 4: nothing for Bay View. County: the full County Board meets Dec. 17 at noon (167 agenda items; none name Bay View, Humboldt, South Shore, Sheridan or Warnimont parks or KK). BOZA's next hearing is Jan. 14.",
+  "Officials: Ald. Dimitrijevic's District 14 news page (newest release Nov. 6), Mayor Johnson's news page, the County Board news page and Rep. Clancy's page opened in Chrome: nothing dated Dec. 14-16. Others were checked Dec. 15 with nothing new.",
+  "Fills: none tonight. No From the records (no new Legistar files or real records leads), no On the agenda (no new Bay View agenda items posted), no By the numbers (one ran Dec. 13; next allowed Dec. 20). Not Monday or Friday."
+ ],
+ "alerts": [
+  "No Dec. 15 edition was published: the newest issue file is content/issues/2026-12-14.json and there is no '2026-12-15' publish commit. Yesterday's overnight events are carried into tonight's file so they still reach Events."
+ ]
+}
