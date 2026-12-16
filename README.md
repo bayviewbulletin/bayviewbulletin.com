@@ -227,3 +227,23 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - **Feed and bookmarks:** the site's RSS links go to /rss.html, a plain page that explains how to use the feed (an XSLT-styled feed.xml was tried first, but current Chrome no longer runs XSLT; feed.xml itself is unchanged). The homepage "Add to your home screen" link becomes "Bookmark us (Ctrl+D or ⌘D)" on computers.
 - **New guide:** "Winter break with kids" (Dec. 19 to Jan. 3).
 - Tests: `tests/test_persona_bigger.py`.
+
+## DEC. 16, 2026 PERSONA AUDIT, PASS 2 (Ben: "go with your picks")
+- **Start here:** /start.html for new neighbors, linked from the homepage's follow box, the footer and every story page. It points only to the site's own pages and explainers.
+- **AI line in the footer:** every page says editions are put together with AI tools under the editor's rules, linking /about.html#how.
+- **60 seconds fill-in:** if the day file's `briefing` leaves out a weather or snow story, or a top-section vote result in a `thread`, the build adds it at the front (5 items max). The lead story still stays out (Ben, Dec. 8).
+- **Coming up:** a homepage list of dated items in the next 21 days: `vote_on` previews, MPS breaks, guide season starts, openings.json entries with `"expected": "YYYY-MM-DD"`, and any `"coming_up": [{"date", "text", "url"}]` in the day file.
+- **Openings:** groups are Just opened (last 30 days), Closing soon, On the way, Recently opened, Recently closed, and "Announced, no news in six months" for `coming` entries older than 183 days. An entry can carry `"checked": "YYYY-MM-DD"` (shown as "Last checked") and `"expected"` (feeds Coming up). Homepage strip names link.
+- **Guides:** a guide item can carry `"until": "YYYY-MM-DD"`; after that day it moves to an "Already happened" list at the end. Guides tease on the homepage from 7 days before their season, and each guide links the others in season (or starting within 14 days).
+- **Schools:** multi-day breaks say when class starts again; month names follow AP style ("May 28", "June 15").
+- **Kids tags:** an "all ages" listing starting 6 p.m. or later isn't tagged unless it says kids or families.
+- **Weekend page:** sorted by day, then start time.
+- **Venue photos:** an address shared by several directory businesses (the Lincoln Warehouse) no longer picks one of their photos; the venue name has to match.
+- **City Hall pin:** once the week's preview has an update (`correction_type: "update"`), the pin shows the update, and the pinned story isn't listed twice.
+- **Corrections page:** updates (new facts, like a vote result) are listed apart from corrections.
+- **Archive:** each edition lists its top three headlines.
+- **Captions:** an image whose alt text says rendering, drawing, illustration, site plan or map is captioned "Image:".
+- **Weather tile:** says "This morning" (or `utilities.weather.as_of`) instead of "Now".
+- **Snow emergency (daily-run field):** `utilities.snow_emergency` = `{"status": "declared" or "none", "text", "as_of", "href"}`. "declared" takes over the parking tile; "none" adds "No snow emergency as of ...".
+- **Stop rule for the persona audit:** stop when every persona scores 9 or more two passes in a row with no major problems.
+- Tests: `tests/test_persona_pass2.py`.

@@ -1,0 +1,128 @@
+"""Dec. 16, 2026 persona audit, pass 2 fixes and Ben's picks ("go with your picks"): Start here page, AI footer line,
+60-second fill-in, Coming up list, guide past items, school restart dates, openings groups, weekend order, kids tags,
+City Hall pin, corrections vs. updates, archive headlines and the snow-emergency tile. Runs on temporary copies."""
+import datetime as dt
+import json
+import re
+import shutil
+
+from conftest import ROOT, run
+
+
+def _ev_kids():
+    src = (ROOT / "build.py").read_text()
+    ns = {"re": re, "dt": dt}
+    exec(src[src.index("KIDS_RE"):src.index("def ev_free")], ns)
+    return ns["ev_kids"]
+
+
+def test_evening_all_ages_shows_are_not_kids_listings():
+    k = _ev_kids()
+    assert k({"title": "Band night", "desc": "All ages.", "when": "7 pm"}) == ""
+    assert k({"title": "Halftime show", "desc": "Free, all ages.", "when": "11 am"}) == "All ages"
+    assert k({"title": "Family skate", "desc": "All ages", "when": "7 pm"}) == "Kids OK"
+
+
+def _page(built_site, path):
+    return (built_site[0] / "docs" / path).read_text()
+
+
+def test_start_page_and_links(built_site):
+    st = _page(built_site, "start.html")
+    assert "New to Bay View? Start here" in st and "/explainer/common-council-and-your-alder.html" in st
+    home = _page(built_site, "index.html")
+    assert 'href="/start.html"' in home
+    assert "help of AI tools" in home and 'href="/about.html#how"' in home
+    assert 'id="how"' in _page(built_site, "about.html")
+
+
+def test_story_pages_say_what_the_bulletin_is(built_site):
+    s = _page(built_site, "story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html")
+    assert 'class="aboutline"' in s and "Today&rsquo;s front page" in s
+
+
+def test_coming_up_list(built_site):
+    home = _page(built_site, "index.html")
+    cu = home[home.index('class="comingup"'):]
+    cu = cu[:cu.index("</section>")]
+    assert "No MPS classes" in cu and "The Hive Wellness" in cu and "Winter break with kids" in cu
+
+
+def test_guide_past_items_and_cross_links(built_site):
+    g = _page(built_site, "guide/holiday-markets-and-lights.html")
+    past = g[g.index("Already happened"):]
+    assert "Christmas on KK" in past
+    assert ">Christmas on KK</a></h3>" not in g[:g.index("Already happened")]
+    assert "n-christmas-on-kk-2026.jpg" not in g
+    assert "/guide/winter-break-with-kids.html" in g
+    assert "/guide/winter-break-with-kids.html" in _page(built_site, "index.html")
+
+
+def test_schools_restart_date_and_month_style(built_site):
+    sc = _page(built_site, "schools.html")
+    assert "back in class Mon. Jan. 4" in sc
+    assert "May." not in sc and "June." not in sc
+    assert "/guide/winter-break-with-kids.html" in sc
+
+
+def test_openings_groups(built_site):
+    oc = _page(built_site, "openings.html")
+    heads = re.findall(r'<h2 class="kicker"[^>]*>([^<]+)</h2>', oc)
+    assert heads.index("Closing soon") < heads.index("On the way")
+    assert "Announced, no news in six months" in heads
+    just = oc[oc.index(">Just opened<"):oc.index(">Closing soon<")]
+    assert "Radish" in just and "Last checked" in just
+    home = _page(built_site, "index.html")
+    strip = home[home.index('class="ocstrip"'):]
+    assert "<a href=" in strip[:strip.index("</ul>")].split("<li>", 1)[1]
+
+
+def test_weekend_order_photo_and_address(built_site):
+    wk = _page(built_site, "weekend.html")
+    every = wk[wk.index("Everything this weekend"):]
+    fri = every[:every.index("Sat. Dec. 19")]
+    times = re.findall(r'<span class="t">([^<]+)</span>', fri)
+    assert times.index("5-7 pm") < times.index("6 pm")
+    assert "St.." not in wk
+    blk = wk[:wk.index("Santa visits Torzala")]
+    assert "vn-twisted-path.jpg" not in blk[blk.rindex("<img"):]
+
+
+def test_city_hall_pin_and_no_duplicate(built_site):
+    c = _page(built_site, "section/city.html")
+    url = "/story/2026-12-14-city-hall-this-week"
+    assert c.count(url) == 1
+    pin = c[c.index('class="chw"'):]
+    pin = pin[:pin.index("</a>")]
+    assert "Updated" in pin and "15-0" in pin
+
+
+def test_corrections_and_updates_are_apart(built_site):
+    c = _page(built_site, "corrections.html")
+    assert ">Updates<" in c
+    upd = c[c.index(">Updates<"):]
+    assert "15-0 on Dec. 15" in upd
+
+
+def test_archive_lists_headlines(built_site):
+    a = _page(built_site, "archive.html")
+    assert "Council OKs Llewellyn apartments" in a
+
+
+def test_rendering_caption_says_image(built_site):
+    s = _page(built_site, "story/2026-12-16-inside-the-hive-two-big-saunas-cold-plunges-and-a-jan-2-open.html")
+    assert "Image: " in s
+
+
+def test_snow_emergency_tile(tmp_path):
+    shutil.copy(ROOT / "build.py", tmp_path / "build.py")
+    for d in ("scripts", "content", "static"):
+        shutil.copytree(ROOT / d, tmp_path / d, ignore=shutil.ignore_patterns("__pycache__"))
+    f = tmp_path / "content/issues/2026-12-16.json"
+    d = json.loads(f.read_text())
+    d["utilities"]["snow_emergency"] = {"status": "declared", "text": "Park on the even side by 10 p.m.", "as_of": "5:10 a.m."}
+    f.write_text(json.dumps(d, indent=1, ensure_ascii=False))
+    r = run([tmp_path / "build.py"], cwd=tmp_path)
+    assert r.returncode == 0, r.stderr
+    home = (tmp_path / "docs/index.html").read_text()
+    assert "Snow emergency declared" in home and "Park on the even side by 10 p.m." in home

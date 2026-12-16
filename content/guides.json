@@ -4,16 +4,16 @@
   "title": "Bay View holiday guide: markets, lights and Santa",
   "dek": "Christmas on KK, the tree lighting, pop-up markets, heated cocktail huts and where to give, from Black Friday to New Year's Eve.",
   "tease": "Markets, lights and Santa, Nov. 27 to Dec. 31",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "season": {
    "start": "2026-11-24",
    "end": "2026-12-31"
   },
   "image": {
-   "src": "/photos/n-christmas-on-kk-2026.jpg",
-   "alt": "Christmas on KK 2026 flyer: Friday, Dec. 11, 5-9 p.m., with a list of participating businesses",
-   "credit": "Bay View Community Center (@bayviewcentermke) on Instagram",
-   "credit_url": "https://www.instagram.com/p/DgDQZR3wUqr/"
+   "src": "/photos/bz-wheel-sprocket-tree-lot.jpg",
+   "alt": "Rows of evergreen trees under warm string lights at Wheel & Sprocket's tree lot",
+   "credit": "Wheel & Sprocket website",
+   "credit_url": "https://www.wheelandsprocket.com/products/christmas-trees-for-sale-in-bay-view-milwaukee-pg835.htm"
   },
   "intro": "Bay View does the holidays its own way: a stroll down KK instead of a big-box mall, Santa arriving by fire engine, and cocktails in heated huts on a patio. Here's what's on the neighborhood calendar between Black Friday and New Year's Eve, with a few worth-the-drive picks nearby.\n\nDates and times come from each organizer's own post or listing, linked below. Plans change, so check the link before you head out. New events land on our Events page every morning.",
   "sections": [
@@ -26,7 +26,8 @@
       "where": "Shops and restaurants along Kinnickinnic Ave.",
       "text": "The neighborhood holiday stroll is back, benefiting the Bay View Community Center. Fourteen businesses had signed on as of Nov. 23, with crafts at Chippy's for a canned-food donation, a cocoa bar at Ela Mari, kids' crafts at Strange Scene and Santa at Tippecanoe Herbs.",
       "url": "https://www.facebook.com/events/2640285073137277/",
-      "source": "Bay View Community Center on Facebook"
+      "source": "Bay View Community Center on Facebook",
+      "until": "2026-12-11"
      },
      {
       "name": "Bay View's annual tree lighting with Santa",
@@ -34,7 +35,8 @@
       "where": "Immaculate Conception Church, 1023 E. Russell Ave. (west lot)",
       "text": "Carols and a sing-along, then Santa pulls up on a fire engine at 6:30 to light the tree. Chili, cocoa and cookie decorating follow indoors.",
       "url": "https://www.facebook.com/groups/bayviewtownhall/posts/29224279530548218/",
-      "source": "Bay View Town Hall (Facebook)"
+      "source": "Bay View Town Hall (Facebook)",
+      "until": "2026-12-07"
      },
      {
       "name": "Santa Cycle Rampage",
@@ -42,7 +44,8 @@
       "where": "Starts at the Wisconsin Bike Fed, 187 E. Becher St.",
       "text": "Riders dressed as Santas, elves and reindeer take a festive group ride. It's beginner-friendly, but registration is required.",
       "url": "https://wisconsinbikefed.org/events/santa-cycle-rampage-milwaukee/",
-      "source": "Wisconsin Bike Fed"
+      "source": "Wisconsin Bike Fed",
+      "until": "2026-12-05"
      },
      {
       "name": "Santa at Brew-Jas",
@@ -50,7 +53,8 @@
       "where": "Brew-Jas Coffee House, 2721 S. Howell Ave.",
       "text": "Santa drops by the Howell Avenue coffee house for a two-hour afternoon visit.",
       "url": "https://www.instagram.com/p/DgVvhENC_i3/",
-      "source": "Brew-Jas Coffee House on Instagram"
+      "source": "Brew-Jas Coffee House on Instagram",
+      "until": "2026-12-05"
      }
     ]
    },
@@ -72,7 +76,8 @@
       "where": "Sugar Maple, 441 E. Lincoln Ave.",
       "text": "An emo-themed pop-up market of local makers and artists for Small Business Saturday, from Graveyard Gallery and Superb Market.",
       "url": "https://www.facebook.com/events/2961847610866575/",
-      "source": "Sugar Maple event on Facebook"
+      "source": "Sugar Maple event on Facebook",
+      "until": "2026-11-28"
      },
      {
       "name": "Pop-up maker market and movie night",
@@ -80,7 +85,8 @@
       "where": "Avalon Atmospheric Theater, 2473 S. Kinnickinnic Ave.",
       "text": "Good Shit Video, Chippy's, Lion's Tooth and 4 of 4 Creative set up tables in the theater around a movie night. Times and tickets are on the Avalon's site.",
       "url": "https://www.instagram.com/p/Df7kAdSGmBV/",
-      "source": "Avalon Atmospheric Theater on Instagram"
+      "source": "Avalon Atmospheric Theater on Instagram",
+      "until": "2026-12-04"
      },
      {
       "name": "Milwaukee Makers Marketplace",
@@ -96,7 +102,8 @@
       "where": "Beulah Brinton Community Center, 2555 S. Bay St.",
       "text": "A second-year holiday market of vegan food and gifts, with farm sanctuaries and animal rescue groups. Free admission.",
       "url": "https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673",
-      "source": "Milwaukee Vegan Pop-Up on Eventbrite"
+      "source": "Milwaukee Vegan Pop-Up on Eventbrite",
+      "until": "2026-12-20"
      },
      {
       "name": "Cactus Winter Market",
@@ -104,7 +111,8 @@
       "where": "Cactus Club, 2496 S. Wentworth Ave.",
       "text": "Local artists and makers sell holiday gifts in the Cactus+ space. Free, all ages.",
       "url": "https://www.cactusclubmilwaukee.com/events/cactus-holiday-market/",
-      "source": "Cactus Club website"
+      "source": "Cactus Club website",
+      "until": "2026-12-13"
      }
     ]
    },
@@ -125,7 +133,8 @@
       "where": "Lost Whale, 2151 S. Kinnickinnic Ave.",
       "text": "The bar's Elf-themed holiday pop-up returns for its run through New Year's Eve.",
       "url": "https://www.instagram.com/p/DfVkeiWsC6Q/",
-      "source": "Lost Whale on Instagram"
+      "source": "Lost Whale on Instagram",
+      "until": "2026-12-31"
      },
      {
       "name": "Black Friday beer releases",
@@ -133,7 +142,8 @@
       "where": "Torzala Brewing, Lincoln Warehouse, 2018 S. 1st St.",
       "text": "Torzala opens early for its Black Friday bottle and can releases.",
       "url": "https://www.instagram.com/p/DfpeUiMFNUz/",
-      "source": "Torzala Brewing on Instagram"
+      "source": "Torzala Brewing on Instagram",
+      "until": "2026-11-27"
      },
      {
       "name": "'Twas the Nite hot chocolate pop-up at Busby's",
@@ -162,7 +172,8 @@
       "where": "Along Kinnickinnic Ave.",
       "text": "Several Christmas on KK stops are collecting canned food and raising money for the Bay View Community Center.",
       "url": "https://www.facebook.com/events/2640285073137277/",
-      "source": "Bay View Community Center on Facebook"
+      "source": "Bay View Community Center on Facebook",
+      "until": "2026-12-11"
      },
      {
       "name": "City and county Holiday Drive",
@@ -170,7 +181,8 @@
       "where": "City Hall and other drop-off sites listed by the city",
       "text": "Non-perishable food, winter coats for kids, toys and toiletries for the Metcalfe Park People's Pantry.",
       "url": "https://city.milwaukee.gov/holidays",
-      "source": "City of Milwaukee"
+      "source": "City of Milwaukee",
+      "until": "2026-12-14"
      }
     ]
    },
@@ -184,7 +196,8 @@
       "where": "Downtown Milwaukee",
       "text": "Six weeks of light displays around downtown, just across the Hoan.",
       "url": "https://city.milwaukee.gov/holidays",
-      "source": "City of Milwaukee"
+      "source": "City of Milwaukee",
+      "until": "2027-01-01"
      },
      {
       "name": "Milwaukee Makers Market holiday market",
@@ -192,7 +205,8 @@
       "where": "Discovery World Pavilion, 500 N. Harbor Dr.",
       "text": "The big pop-up version of the Hide House shop, with free admission. The organizer says dates can change.",
       "url": "https://www.milwaukeemakersmarket.com/2026-season",
-      "source": "Milwaukee Makers Market"
+      "source": "Milwaukee Makers Market",
+      "until": "2026-12-20"
      }
     ]
    }

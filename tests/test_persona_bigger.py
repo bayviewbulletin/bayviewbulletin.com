@@ -86,28 +86,44 @@ def test_new_explainer_and_guide_pages(built_site):
     assert "Wilson Ice Arena" in g
 
 
-def test_site_check_notes_pending_results(built_site):
-    tmp, _ = built_site
-    r = run([tmp / "scripts/site_check.py", tmp / "docs"], cwd=tmp)
-    assert "result still to report: thread 'llewellyn'" in r.stdout
-
-
 def _copy(tmp_path):
     for d in ("scripts", "content"):
         shutil.copytree(ROOT / d, tmp_path / d, ignore=shutil.ignore_patterns("__pycache__"))
     return tmp_path
 
 
-def test_site_check_warns_with_no_result_story(built_site, tmp_path):
+def _without_results(built_site, tmp_path, pending):
+    """A work copy of the site as it stood on the morning of Dec. 16, before the council results story was added."""
     tmp, _ = built_site
     work = _copy(tmp_path)
     shutil.copytree(tmp / "docs", work / "docs")
     f = work / "content/issues/2026-12-16.json"
     d = json.loads(f.read_text())
-    d.pop("results_pending", None)
+    d["sections"]["top"] = [s for s in d["sections"]["top"] if "llewellyn" not in (s.get("thread") or [])]
+    if pending:
+        d["results_pending"] = {"llewellyn": "No results turned up in a Dec. 16 morning search."}
+    else:
+        d.pop("results_pending", None)
     f.write_text(json.dumps(d, indent=1, ensure_ascii=False))
+    return work
+
+
+def test_site_check_notes_pending_results(built_site, tmp_path):
+    work = _without_results(built_site, tmp_path, pending=True)
+    r = run([work / "scripts/site_check.py", work / "docs"], cwd=work)
+    assert "result still to report: thread 'llewellyn'" in r.stdout
+
+
+def test_site_check_warns_with_no_result_story(built_site, tmp_path):
+    work = _without_results(built_site, tmp_path, pending=False)
     r = run([work / "scripts/site_check.py", work / "docs"], cwd=work)
     assert "no result story yet for thread 'llewellyn'" in r.stdout
+
+
+def test_site_check_quiet_once_results_story_runs(built_site):
+    tmp, _ = built_site
+    r = run([tmp / "scripts/site_check.py", tmp / "docs"], cwd=tmp)
+    assert "thread 'llewellyn'" not in r.stdout
 
 
 def test_repeat_business_check(tmp_path):

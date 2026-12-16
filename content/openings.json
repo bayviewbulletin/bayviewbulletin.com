@@ -6,7 +6,8 @@
   "address": "2160 S. Kinnickinnic Ave.",
   "note": "The sauna and cold-plunge spot in the KinetiK building lists a grand opening for Jan. 2, 2027, with memberships on presale.",
   "url": "https://hivemke.com/",
-  "source": "The Hive website"
+  "source": "The Hive website",
+  "expected": "2027-01-02"
  },
  {
   "date": "2026-12-05",
@@ -15,7 +16,8 @@
   "address": "2018 S. 1st St.",
   "note": "The distillery closes Dec. 31 after a New Year's Eve farewell party and moves to San Diego as a private-event space.",
   "url": "https://www.milwaukeemag.com/twisted-paths-distillery-is-closing-after-13-years/",
-  "source": "Milwaukee Magazine"
+  "source": "Milwaukee Magazine",
+  "expected": "2026-12-31"
  },
  {
   "date": "2026-12-03",
@@ -27,13 +29,14 @@
   "source": "Semolina on Facebook"
  },
  {
-  "date": "2026-11-25",
-  "status": "coming",
+  "date": "2026-12-15",
+  "status": "opened",
   "name": "Radish",
   "address": "2591 S. Delaware Ave.",
-  "note": "Chef Micaela Erickson's restaurant and small market opens Tuesday, Dec. 15, with a holiday menu.",
-  "url": "https://www.instagram.com/p/DgF0vITlNKG/",
-  "source": "Radish on Instagram"
+  "note": "Chef Micaela Erickson's restaurant and small market opened Tuesday, Dec. 15, with holiday supper-club plates.",
+  "url": "/story/2026-12-16-radish-opens-on-delaware-avenue-with-supper-club-plates-and-.html",
+  "source": "The Bay View Bulletin",
+  "checked": "2026-12-16"
  },
  {
   "date": "2026-11-22",
