@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "5:05 p.m.",
+ "updated_at": "5:20 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -113,6 +113,30 @@
      "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
      "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_December_2025_11_(Milwaukee_Bay_and_Hoan_Bridge).jpg"
     }
+   },
+   {
+    "title": "Council overrides mayor's veto on last pandemic relief money, 15-0",
+    "dek": "The plan, sponsored by Bay View's alder, sends the money to the City Clerk's Office; the mayor wanted it for public works salaries.",
+    "body": "The Common Council voted 15-0 on Tuesday to override Mayor Cavalier Johnson's veto of a plan for the city's remaining federal pandemic relief money, the meeting's minutes on Legistar show. Bay View's alder, Marina Dimitrijevic, sponsored the plan with Ald. Peter Burgelis.\n\nThe plan moves the money, about $1.1 million by WTMJ's count, to the City Clerk's Office. Johnson vetoed it last week, saying it \"moves money into an account without any clear spending plan.\" His administration wanted to use the money for Department of Public Works salaries, which could cut how much the city borrows to balance this year's budget, WTMJ reports.\n\nThe money comes from the American Rescue Plan Act, which sent Milwaukee nearly $400 million in 2021. Whatever isn't spent by Dec. 31 goes back to the federal government. WTMJ's story doesn't say what the Clerk's Office plans to do with it.",
+    "tag": "City Hall",
+    "citywide": true,
+    "source_name": "WTMJ",
+    "source_url": "https://wtmj.com/news/2026/12/15/milwaukee-council-overrides-mayors-veto-approves-plan-for-remaining-pandemic-relief-funds/",
+    "date": "2026-12-15",
+    "explainer": "common-council-and-your-alder",
+    "links": [
+     {
+      "label": "City of Milwaukee Legistar: Common Council meeting of Dec. 15, 2026",
+      "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?ID=1348252&GUID=A4753008-CB66-46E2-9E56-B2C5BE4AB9CB"
+     }
+    ],
+    "image": {
+     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Milwaukee_June_2022_19_(Milwaukee_City_Hall).jpg?width=800",
+     "alt": "Milwaukee City Hall",
+     "credit": "Michael Barera, CC BY-SA 4.0 / Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_19_(Milwaukee_City_Hall).jpg"
+    },
+    "thread": "arpa"
    }
   ],
   "streets": [
