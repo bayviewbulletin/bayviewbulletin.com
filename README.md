@@ -266,3 +266,10 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - Events page: no separate Family button (With kids covers it), a pointer to the kids guide when With kids is on, today's ended events fade and say "ended", and the "Showing" line sits above the list.
 - Home page: the weather tile switches to the forecast after noon, the schools tile says when classes restart after a multi-day break, and a missed-day note links to the catch-up box.
 - Story "More about" links are styled as links.
+
+### PASS 5 (Dec. 16, 2026 persona audit)
+
+- Home: a "basics" line right under the tiles (Start here, Who to call, Your alder, the city's garbage and recycling lookup); after 5 p.m. the weather tile leads with tonight's forecast.
+- Events: today's ended events move to the end of today's list.
+- The catch-up box and the City Hall page show a preview's result update; on the City page an updated preview sits below the results.
+- Archive rows for quiet editions show the lead and spotlight, not the greeting. Buzz links say "visit their site" when they don't go to a social post.

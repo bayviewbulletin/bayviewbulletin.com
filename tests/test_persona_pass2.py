@@ -229,3 +229,32 @@ def test_pass4_weather_tile_and_alder_explainer(built_site):
     alder = _page(built_site, "explainer/common-council-and-your-alder.html")
     assert "/story/2026-12-16-council-overrides-mayor-s-veto-on-last-pandemic-relief-money.html" in alder
     assert "wtmj.com/news/2026/12/15" not in alder
+
+
+def test_pass5_home_basics_line_and_start_tiles(built_site):
+    home = _page(built_site, "index.html")
+    i = home.index('class="basics"')
+    assert i < home.index('class="brief')
+    assert 'href="/section/safety.html">Who to call' in home[i:i + 600]
+    assert "GarbageRecyclingSchedules" in home[i:i + 600]
+    start = _page(built_site, "start.html")
+    assert 'href="/section/safety.html"' in start and "GarbageRecyclingSchedules" in start
+
+
+def test_pass5_archive_quiet_days_show_headlines_not_greetings(built_site):
+    arch = _page(built_site, "archive.html")
+    row = arch[arch.index("/issues/2026-11-28.html"):]
+    row = row[:row.index("</a>")]
+    assert "Spotlight:" in row and "Good morning" not in row
+
+
+def test_pass5_buzz_link_label_matches_destination(built_site):
+    buzz = _page(built_site, "buzz.html")
+    assert "visit their site →" in buzz
+
+
+def test_pass5_events_and_weather_scripts(built_site):
+    ev = _page(built_site, "events.html")
+    assert "insertBefore(x,l.nextSibling)" in ev
+    home = _page(built_site, "index.html")
+    assert "tonight|overnight" in home
