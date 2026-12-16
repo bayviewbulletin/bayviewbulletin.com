@@ -259,3 +259,10 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - **Weekend page:** a box links the kids guide, naming the guide items dated that Saturday or Sunday.
 - **Story updates the same day:** a story page's "Updated" shows the edition's `updated_at`; set it to the new time when you change the day file after publishing.
 - Tests: `tests/test_persona_pass2.py` (the `test_pass3_*` tests).
+
+### PASS 4 (Dec. 16, 2026 persona audit)
+
+- Safety section page opens with a "Who to call" box (911, MPD non-emergency, District 6 station and meeting) and says the date of the newest safety story.
+- Events page: no separate Family button (With kids covers it), a pointer to the kids guide when With kids is on, today's ended events fade and say "ended", and the "Showing" line sits above the list.
+- Home page: the weather tile switches to the forecast after noon, the schools tile says when classes restart after a multi-day break, and a missed-day note links to the catch-up box.
+- Story "More about" links are styled as links.

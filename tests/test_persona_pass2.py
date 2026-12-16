@@ -101,7 +101,7 @@ def test_corrections_and_updates_are_apart(built_site):
     c = _page(built_site, "corrections.html")
     assert ">Updates<" in c
     upd = c[c.index(">Updates<"):]
-    assert "15-0 on Dec. 15" in upd
+    assert "files 15-0" in upd and "Dec. 15" in upd
 
 
 def test_archive_lists_headlines(built_site):
@@ -197,3 +197,35 @@ def test_pass3_content_fixes(built_site):
     assert "No snow emergency as of" in home
     council = _page(built_site, "story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html")
     assert "All five Bay View items" in council and "without a no vote" not in council
+
+
+
+def test_pass4_safety_page_has_who_to_call_box(built_site):
+    c = _page(built_site, "section/safety.html")
+    assert 'class="sbox"' in c and "Who to call" in c
+    assert "414-933-4444" in c and "3006 S. 27th St." in c
+    assert "District-6" in c and "The newest safety story here is from" in c
+
+
+def test_pass4_events_page_kids_pointer_and_no_family_button(built_site):
+    c = _page(built_site, "events.html")
+    assert 'id="evkg"' in c and "/guide/" in c
+    assert 'data-k="Family"' not in c
+    assert "data-end=" in c
+    assert "TODAY" not in c
+
+
+def test_pass4_story_links_are_styled_and_hive_links_tracker(built_site):
+    docs = built_site[0] / "docs"
+    css = "".join(p.read_text() for p in (docs / "assets").glob("*.css"))
+    assert ".morelinks a{" in css
+    hive = next((docs / "story").glob("2026-12-16-inside-the-hive*.html")).read_text()
+    assert 'href="/openings.html"' in hive
+
+
+def test_pass4_weather_tile_and_alder_explainer(built_site):
+    home = _page(built_site, "index.html")
+    assert " wx" in home
+    alder = _page(built_site, "explainer/common-council-and-your-alder.html")
+    assert "/story/2026-12-16-council-overrides-mayor-s-veto-on-last-pandemic-relief-money.html" in alder
+    assert "wtmj.com/news/2026/12/15" not in alder
