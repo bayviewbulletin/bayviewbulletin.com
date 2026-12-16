@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "10:30 a.m.",
+ "updated_at": "5:05 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -33,8 +33,8 @@
    },
    {
     "title": "Council OKs Llewellyn apartments, Riverwalk money and KK design deals, 15-0",
-    "dek": "Every Bay View file on Tuesday's agenda passed without a no vote; next, the files go to the mayor.",
-    "body": "The Common Council approved every Bay View item on its Dec. 15 agenda, each by a 15-0 vote, the meeting's final minutes on Legistar show.\n\n- Former Llewellyn Library, 907 E. Russell Ave.: the council passed the rezoning from two-family to multi-family residential (file 260881) and adopted the resolution declaring the city-owned building surplus and approving its sale (file 260972). The buyer, OC Development, plans 25 apartments in a project it calls \"The Redcat.\"\n- KK Avenue: the council adopted both state-city agreements to start design and land buying for rebuilding S. Kinnickinnic Ave., Fulton St. to Becher St. (file 261118; $2.8 million for design, about $700,000 of it from the city) and Becher St. to Lapham Blvd. (file 261119; $1.85 million, about $462,500 from the city). No construction date has been set.\n- Riverwalk: the council adopted Amendment No. 3 to the First and Becher tax district (file 261140), which adds $3 million, most of it for a Riverwalk link from Becher Street to the Lincoln Playfields, and approves a development agreement.\n- The council also placed on file a 2019 rezoning proposal for land near S. Kinnickinnic and S. Logan avenues that never left committee (file 191148), which closes it out.\n\nWhat's next: the files now go to the mayor, and they take effect once he signs them. For the library, the city can then complete the sale to OC Development. The city plans to borrow the Riverwalk money and spend it from 2027 to 2029. Questions about any of these go to Ald. Marina Dimitrijevic's office at 414-286-3769.",
+    "dek": "All five Bay View items on Tuesday's agenda passed 15-0; next, they go to the mayor.",
+    "body": "The Common Council approved all five Bay View items on its Dec. 15 agenda, each by a 15-0 vote, and closed out a sixth, older proposal, the meeting's final minutes on Legistar show.\n\n- Former Llewellyn Library, 907 E. Russell Ave.: the council passed the rezoning from two-family to multi-family residential (file 260881) and adopted the resolution declaring the city-owned building surplus and approving its sale (file 260972). The buyer, OC Development, plans 25 apartments in a project it calls \"The Redcat.\"\n- KK Avenue: the council adopted both state-city agreements to start design and land buying for rebuilding S. Kinnickinnic Ave., Fulton St. to Becher St. (file 261118; $2.8 million for design, about $700,000 of it from the city) and Becher St. to Lapham Blvd. (file 261119; $1.85 million, about $462,500 from the city). No construction date has been set.\n- Riverwalk: the council adopted Amendment No. 3 to the First and Becher tax district (file 261140), which adds $3 million, most of it for a Riverwalk link from Becher Street to the Lincoln Playfields, and approves a development agreement.\n- The council also placed on file a 2019 rezoning proposal for land near S. Kinnickinnic and S. Logan avenues that never left committee (file 191148), which closes it out.\n\nWhat's next: the files now go to the mayor, and they take effect once he signs them. For the library, the city can then complete the sale to OC Development. The city plans to borrow the Riverwalk money and spend it from 2027 to 2029. Questions about any of these go to Ald. Marina Dimitrijevic's office at 414-286-3769.",
     "tag": "City Hall",
     "thread": [
      "llewellyn",
@@ -70,7 +70,13 @@
      "credit": "The Hive website",
      "credit_url": "https://hivemke.com/"
     },
-    "repeat_ok": "Monday's ribbon cutting and the first look inside are new since the Dec. 11 roundup."
+    "repeat_ok": "Monday's ribbon cutting and the first look inside are new since the Dec. 11 roundup.",
+    "links": [
+     {
+      "label": "The Hive's website, with membership details",
+      "url": "https://hivemke.com/"
+     }
+    ]
    }
   ],
   "openings": [
@@ -113,7 +119,7 @@
    {
     "title": "The season's first accumulating snow is due tonight",
     "dek": "Forecasters expect about half an inch to an inch and a half by Thursday morning's commute.",
-    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Today stays dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.",
+    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Today stays dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 4:55 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb. Once the snow stops, the city gives property owners 24 hours to clear their sidewalks, and it asks people not to shovel or blow snow back into the street.",
     "tag": "Weather",
     "source_name": "FOX6 News",
     "source_url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121626",
@@ -127,7 +133,21 @@
     },
     "explainer": "winter-parking-and-snow",
     "correction": "An earlier version of this story said the snow would start after sunset. FOX6's forecast says light snow starts after midnight.",
-    "updated": "2026-12-16"
+    "updated": "2026-12-16",
+    "links": [
+     {
+      "label": "City of Milwaukee: Snow and ice operations, including whether a snow emergency is on",
+      "url": "https://city.milwaukee.gov/Snow"
+     },
+     {
+      "label": "City of Milwaukee: Parking regulations",
+      "url": "https://city.milwaukee.gov/Parking/ParkingRegulations"
+     },
+     {
+      "label": "City of Milwaukee: Sign up for parking text alerts",
+      "url": "https://milwaukeeparkingalerts.com/"
+     }
+    ]
    }
   ],
   "schools": [],
@@ -299,6 +319,12 @@
    "s": "No parking 2 to 6 a.m. on highways and bus routes through March 1; side streets need a night permit all year",
    "href": "https://city.milwaukee.gov/ImageLibrary/User/mpdclo/D2/Documents/WINTERPARKINGREGULATIONS.pdf",
    "class": "warm"
+  },
+  "snow_emergency": {
+   "status": "none",
+   "text": "No Snow Emergency",
+   "as_of": "4:55 p.m.",
+   "href": "https://city.milwaukee.gov/Snow"
   }
  },
  "milwaukee": [],

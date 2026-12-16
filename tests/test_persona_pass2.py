@@ -152,4 +152,48 @@ def test_pass3_homepage_weekend_line_order_and_updated_time(built_site):
     assert fri and fri[0].startswith("5")
     assert 'href="/about.html#home-screen">Bookmark' not in home
     snow = next((built_site[0] / "docs/story").glob("2026-12-16-the-season-s-first*.html")).read_text()
-    assert "Updated 10:30 a.m." in snow
+    upd = json.loads((built_site[0] / "content/issues/2026-12-16.json").read_text())["updated_at"]
+    assert f"Updated {upd}" in snow
+
+
+def test_pass3_catch_up_after_a_missed_day(built_site):
+    """Pass 3: Dec. 15 had no edition, so the Dec. 16 homepage says so and links the Dec. 14 edition."""
+    home = _page(built_site, "index.html")
+    assert "Since our last edition" in home and 'href="/issues/2026-12-14.html"' in home
+    assert "There was no edition on" in home
+
+
+def test_pass3_openings_strip_marks_new_or_says_no_changes(built_site):
+    home = _page(built_site, "index.html")
+    strip = home[home.index('class="ocstrip"'):]
+    strip = strip[:strip.index("</section>")]
+    assert 'class="newtag"' in strip or "no changes since" in strip
+
+
+def test_pass3_later_in_the_day_script_and_chip_end_times(built_site):
+    home = _page(built_site, "index.html")
+    assert "From this morning" in home and "America/Chicago" in home
+    assert 'class="chip" data-end="' in home
+
+
+def test_pass3_events_page_shows_active_filters(built_site):
+    ev = _page(built_site, "events.html")
+    assert 'id="evstat"' in ev and "Showing: " in ev
+
+
+def test_pass3_weekend_page_points_to_the_kids_guide(built_site):
+    wk = _page(built_site, "weekend.html")
+    assert 'class="guidetease" href="/guide/winter-break-with-kids.html"' in wk
+
+
+def test_pass3_content_fixes(built_site):
+    guide = _page(built_site, "guide/holiday-markets-and-lights.html")
+    assert "Santa still to come" in guide and "Torzala" in guide
+    hive = _page(built_site, "story/2026-12-16-inside-the-hive-two-big-saunas-cold-plunges-and-a-jan-2-open.html")
+    assert 'href="https://hivemke.com/"' in hive
+    snow = next((built_site[0] / "docs/story").glob("2026-12-16-the-season-s-first*.html")).read_text()
+    assert "24 hours" in snow and "https://city.milwaukee.gov/Snow" in snow
+    home = _page(built_site, "index.html")
+    assert "No snow emergency as of" in home
+    council = _page(built_site, "story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html")
+    assert "All five Bay View items" in council and "without a no vote" not in council

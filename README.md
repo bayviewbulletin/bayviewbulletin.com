@@ -249,3 +249,13 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - Tests: `tests/test_persona_pass2.py`.
 
 - Stylesheet version: every page links `/assets/v2.css?v=<hash>`, where the hash comes from the CSS itself (`CSS_VER` in build.py). Change the CSS and the address changes, so returning readers never see new sections unstyled from a cached copy.
+
+## DEC. 16, 2026 PERSONA AUDIT, PASS 3
+- **Homepage weekend line:** weekend chips run in time order. Wednesday to Friday, if "Bay View in 60 seconds" has room, it adds "This weekend with kids" naming the kids guide in season and linking it.
+- **Later in the day:** today's event chips carry `data-end` (end time in minutes, from the listing's range; a listing with only a start counts 2 hours). After noon Chicago time on the edition's own date, the greeting reads "From this morning's edition:" and listings that have ended move to the end, dimmed and marked "ended".
+- **Missed days:** when 1 to 6 days have no edition before today's, the homepage shows "Since our last edition" with the missed dates and up to 3 stories from the last edition (this replaces the thin-day "Earlier this week" box).
+- **Openings strip:** entries dated after the last edition get a "New" tag; if none, the heading says "no changes since" that edition.
+- **Events page:** each day's listings are sorted by start time, and a line under the filters says what is showing ("Showing: Friday · With kids (12 listings)").
+- **Weekend page:** a box links the kids guide, naming the guide items dated that Saturday or Sunday.
+- **Story updates the same day:** a story page's "Updated" shows the edition's `updated_at`; set it to the new time when you change the day file after publishing.
+- Tests: `tests/test_persona_pass2.py` (the `test_pass3_*` tests).
