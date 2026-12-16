@@ -778,5 +778,41 @@
     "status": "published",
     "post_id": "1540480561474212",
     "done_at": "2026-12-14T15:30:05+00:00"
+  },
+  {
+    "id": "2026-12-16",
+    "kind": "feed",
+    "publish_at": "2026-12-16T07:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-16/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-16/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-16/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-16/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-16/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-16/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-16/07.jpg"
+    ],
+    "caption": "Radish opens on Delaware Avenue with supper-club plates and a market\n\nBay View in 60 seconds, Wednesday (news for Milwaukee's Bay View neighborhood):\n→ The Hive sauna club on KK held its ribbon cutting Monday and opens Jan. 2, with two 25-person saunas and cold plunges.\n→ Holiday hours: Golden Honey closes only on Christmas, and Chippy's takes a winter break Dec. 26 to Jan. 1.\n→ New Hope Church of God's free Tuesday pantry on Pine Avenue ran out by 6 p.m. this week; it's back next Tuesday.\n→ Today: a pinball tournament at Blackbird, hand pies with Honeypie at Palomino and YOWK & Friends at Cactus Club.\n→ Buzz: Bay View United Methodist's cookie walk sold all 197 dozen and raised $1,764.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-16-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-16T07:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-16/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-16-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-16T07:15:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-16/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
