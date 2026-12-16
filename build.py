@@ -933,7 +933,8 @@ def build_one(d, newest):
             except ValueError:
                 pass
         elif s.get("updated"):
-            _pub += " · Updated"
+            # Dec. 16, 2026 (persona pass 3): a same-day update shows the edition's update time, not a bare "Updated".
+            _pub += f' · Updated {e(d["updated_at"])}' if d.get("updated_at") else " · Updated today"
         _pub = f'<p class="publine">{_pub}</p>'
         # Dec. 16, 2026 (persona audit): stories in a thread link to the newer steps at the top, and list every step at the bottom.
         _fwd, _follow = "", ""
@@ -1068,6 +1069,17 @@ def build_one(d, newest):
             continue
         _add.append({"text": s_["title"] + ".", "url": s_["url"]})
     brief_items = (_add + _kept)[:5] if _add else _kept
+    # Dec. 16, 2026 (persona pass 3): from Wednesday to Friday, a parent planning the weekend gets one line on the first
+    # screen: the weekend listings that are for kids, and a seasonal kids guide if one is on. Only when the box has room
+    # and the morning run didn't already write a weekend line.
+    if 2 <= day.weekday() <= 4 and len(brief_items) < 5 and not any(re.search(r"\bweekend\b", b.get("text", ""), re.I) for b in brief_items):
+        _wkk = [ev for ev in d["events"] if "weekend" in ev_when_tags(ev_date(ev, day), day) and not ev["day"].startswith("Today") and ev_kids(ev) == "Kids OK"]
+        _wkk.sort(key=lambda x: (ev_date(x, day), ev_start(x, ev_date(x, day))))
+        _kg = next((g for g in GUIDES if g.get("status") != "planned" and g.get("season") and re.search(r"kids|family", g["slug"]) and g["season"]["start"] <= (day + dt.timedelta(days=14)).isoformat() and g["season"]["end"] >= day.isoformat()), None)
+        if _wkk or _kg:
+            _parts = [f'{ev["title"]} ({ev_date(ev, day).strftime("%a.")} {ev["when"]})' for ev in _wkk[:2]]
+            _txt = ("This weekend with kids: " + " and ".join(_parts) + "." if _parts else "Planning the weekend with kids?") + (f' Our guide: {_kg["title"].split(":")[0]}.' if _kg else "")
+            brief_items.append({"text": _txt, "url": "/weekend.html"})
     brief_html = ('<section class="brief" aria-label="Bay View in 60 seconds"><h2>Bay View in 60 seconds</h2><ul>'
                   + "".join(f'<li>{("<a href=" + chr(34) + e(b["url"]) + chr(34) + ">" + e(b["text"]) + "</a>") if b.get("url") else e(b["text"])}</li>' for b in brief_items[:5]) + "</ul></section>") if brief_items else ""
     # This weekend: up to 6 weekend events (not today's), mixing types, photos first.
@@ -1084,7 +1096,8 @@ def build_one(d, newest):
     for ev in wk:
         if len(pick) >= 6: break
         if ev not in pick: pick.append(ev)
-    pick = sorted(pick[:6], key=lambda x: d["events"].index(x))
+    # Dec. 16, 2026 (persona pass 3): in day and start-time order, the same as the weekend page.
+    pick = sorted(pick[:6], key=lambda x: (ev_date(x, day), ev_start(x, ev_date(x, day)), d["events"].index(x)))
     wk_label = "This weekend in Bay View" if day.weekday() >= 4 else "Coming up this weekend"
     _used2 = set()
     wk_chips = "".join(f'<a class="chip" href="/events.html#weekend">{ev_thumb(ev, day, "", _used2)}<span class="in"><span class="d">{e(ev["day"].replace("Today, ", ""))}</span><span class="t">{e(ev["when"])}</span><span class="n">{e(ev["title"])}</span><span class="w">{e(ev["where"].split(",")[0].split(" · ")[0])}</span>' + (f'<span class="kid">{e(ev_kids(ev))}</span>' if ev_kids(ev) else "") + '</span></a>' for ev in pick)
@@ -1161,7 +1174,7 @@ def build_one(d, newest):
               ' <a href="https://www.google.com/preferences/favorites?q=bayviewbulletin.com">Add us to your Google favorites (needs a Google sign-in)</a>'
               ' <a href="/rss.html">RSS</a>'
               ' <a class="hs-phone" href="/about.html#home-screen">Add to your home screen</a>'
-              ' <a class="hs-desk" href="/about.html#home-screen">Bookmark us (Ctrl+D or ⌘D)</a>')
+              ' <span class="hs-desk">Bookmark us: press Ctrl+D (⌘D on a Mac)</span>')
     follow_html = (f'<div class="followbox fb-top"><span>Make the Bulletin a morning habit:</span>{_hooks}</div>')  # no Instagram (Nov. 27)
     follow_low = f'<div class="followbox fb-low"><span>Get Bay View news every morning:</span>{_hooks}</div>' 
     tip_html = (f'<a class="tipstrip" href="{TIPS}"><b>Seen something new in Bay View?</b> A new sign on KK, an empty storefront, a road closure: '
@@ -1204,7 +1217,7 @@ def build_one(d, newest):
     for a_, b_, lab_ in (_mps or {}).get("off", []):
         if d["date"] < a_ <= _end:
             A_, B_ = dt.date.fromisoformat(a_), dt.date.fromisoformat(b_)
-            _cu.append((a_, f'No MPS classes: {lab_}' + (f' through {short_date(B_)}' if B_ > A_ else ""), "/schools.html"))
+            _cu.append((a_, f'No MPS classes: {lab_[:1] + lab_[1:].lower()}' + (f' through {short_date(B_)}' if B_ > A_ else ""), "/schools.html"))
     for g_ in GUIDES:
         if g_.get("status") != "planned" and g_.get("season") and d["date"] < g_["season"]["start"] <= _end:
             _cu.append((g_["season"]["start"], f'Our guide starts: {g_["title"]}', f'/guide/{g_["slug"]}.html'))

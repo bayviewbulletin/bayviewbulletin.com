@@ -137,3 +137,19 @@ def test_stylesheet_address_changes_with_the_styles(built_site):
     css = (built_site[0] / "docs/assets/v2.css").read_text()
     assert hashlib.sha1(css.encode()).hexdigest()[:8] == m.group(1)
     assert ".startgrid{" in css
+
+
+def test_pass3_homepage_weekend_line_order_and_updated_time(built_site):
+    """Pass 3: weekend chips in time order, a weekend-with-kids line in 60 seconds (Wed-Fri), a real update time,
+    and the desktop bookmark hint is text, not a link to About."""
+    home = _page(built_site, "index.html")
+    brief = home[home.index("Bay View in 60 seconds"):home.index("</section>", home.index("Bay View in 60 seconds"))]
+    assert "This weekend with kids:" in brief
+    wk = home[home.index("Coming up this weekend"):]
+    wk = wk[:wk.index("</section>")]
+    times = re.findall(r'<span class="d">([^<]+)</span><span class="t">([^<]+)</span>', wk)
+    fri = [t for dd, t in times if dd.startswith("Fri")]
+    assert fri and fri[0].startswith("5")
+    assert 'href="/about.html#home-screen">Bookmark' not in home
+    snow = next((built_site[0] / "docs/story").glob("2026-12-16-the-season-s-first*.html")).read_text()
+    assert "Updated 10:30 a.m." in snow
