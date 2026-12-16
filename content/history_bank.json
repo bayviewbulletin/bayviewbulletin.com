@@ -82,58 +82,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-16",
-   "history": {
-    "year": 1935,
-    "date": "1935-12-03",
-    "match": "this month",
-    "topic": "business",
-    "title": "Jones Island's sewage plant and the fertilizer named Milorganite",
-    "text": "In December 1935, a big expansion went into service at the Jones Island sewage plant, already famous for turning Milwaukee's waste into a fertilizer called Milorganite.",
-    "body": "At the north end of our coverage area, on land that once held a fishing village, sits one of the most influential sewage plants in the country. Milwaukee created a Sewerage Commission in 1913 to stop dumping raw sewage into its rivers and the lake. Its first chief engineer, T. Chalkley Hatton, recommended a new method called activated sludge, which uses air and microbes to clean wastewater. Construction began on Jones Island in 1923, and the plant began treating sewage in 1925. The American Society of Civil Engineers calls it America's first large-scale activated sludge plant.\n\nThe process left behind tons of sludge rich in nitrogen. Instead of burning or dumping it, the commission dried it into a fertilizer. A 1925 naming contest run by a fertilizer trade magazine produced the name Milorganite, short for Milwaukee Organic Nitrogen. According to the company, the first railcar of it shipped on Feb. 10, 1926, and it became the first pelletized fertilizer sold in the United States.\n\nGolf courses were the first big customers. Turf scientist O.J. Noer, who worked on the commission's research fellowship at the University of Wisconsin, spent decades visiting courses and promoting it, earning the nickname \"Mr. Turf.\"\n\nThe city kept growing, and so did the plant. On Dec. 3, 1935, an expansion went into operation that added capacity for 115 million gallons a day. In 1974 the engineers' society named the plant a national historic civil engineering landmark. Its stacks still rise beside the harbor, and the green bags still sell in garden stores across the country.",
-    "now": {
-     "name": "Jones Island Water Reclamation Facility (MMSD)",
-     "url": "/directory.html"
-    },
-    "source_name": "American Society of Civil Engineers, Milwaukee Metropolitan Sewage Treatment Plant landmark page",
-    "source_url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/milwaukee-metropolitan-sewage-treatment-plant",
-    "links": [
-     {
-      "label": "ASCE: Milwaukee Metropolitan Sewage Treatment Plant (historic landmark)",
-      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/milwaukee-metropolitan-sewage-treatment-plant"
-     },
-     {
-      "label": "Encyclopedia of Milwaukee: Milorganite",
-      "url": "https://emke.uwm.edu/entry/milorganite/"
-     },
-     {
-      "label": "Milorganite: Milorganite turns 100 (2026)",
-      "url": "https://www.milorganite.com/blog/milorganite/milorganite-turns-100"
-     },
-     {
-      "label": "Library of Congress: HAER photos of the plant",
-      "url": "https://www.loc.gov/pictures/item/wi0154/"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-jones-island-plant-haer.jpg",
-     "alt": "The brick fine screen house at the Jones Island sewage plant, with its square tower and rail tracks in front, in a black-and-white survey photo",
-     "credit": "Historic American Engineering Record / Library of Congress (public domain)",
-     "credit_url": "https://www.loc.gov/pictures/item/wi0154.photos.170665p/"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-jones-island-screen-house-haer.jpg",
-      "alt": "The coarse screen house at the Jones Island plant, a brick building with arched windows and a tile roof",
-      "credit": "Historic American Engineering Record / Library of Congress (public domain)",
-      "credit_url": "https://www.loc.gov/pictures/item/wi0154.photos.170655p/"
-     }
-    ]
-   },
-   "notes": "Free sources. Opening year differs: construction began 1923 (Milorganite), treating waste 1925 (ASCE), 'built 1926' (Wikipedia infobox); body uses 1923/1925. EMKE says Milorganite has been sold 'since 1925'; Wikipedia, ASCE and the company point to 1926, which the body uses. The Feb. 10, 1926 first railcar is from the company's own 2026 blog only. Dec. 3, 1935 expansion and '115 million gallons a day' are from ASCE. ASCE landmark year 1974 is from Wikipedia citing an ASCE release (Aug. 13, 1974). The HAER photos are undated in the listing ('documentation compiled after 1968'; drawings in the set are dated 1981), so alt text doesn't give a year. Jones Island fishing village ran Dec. 6; this item mentions it only in passing. Milorganite turned 100 in 2026, so this also works as a 'year in review' tie.",
-   "banked": "2026-12-13"
-  },
-  {
    "run_on": "2026-12-17",
    "history": {
     "year": 1931,
@@ -1304,6 +1252,58 @@
    "notes": "Free sources (MPL archive not reached: this run had no access to Ben's Chrome). Single main source (Horne's Bar Exam, built on city permit records). The 1886 build date and 'opened in 1886' are Horne's; his verdict box also says tavern 'since before Prohibition' while the record shows a 1925 soft drink parlor, so the body says saloon-era claims came from the 1934 permit application. The current operator's surname is spelled three ways on the page, so the body doesn't name her. 'Named after the band' comes from a reader-comment reply signed by the owner; drop that clause if you want a firmer source. PHOTOS are Urban Milwaukee's (news outlet): fine on the site with credit, but per the social rule use a typographic panel on social, or swap in a free photo. Confirm the bar is open before running. Dec. 14: Urban Milwaukee photo replaced with an OpenStreetMap locator map (no news-outlet photos).",
    "banked": "2026-12-13",
    "ran": "2026-12-14"
+  },
+  {
+   "run_on": "2026-12-16",
+   "history": {
+    "year": 1935,
+    "date": "1935-12-03",
+    "match": "this month",
+    "topic": "business",
+    "title": "Jones Island's sewage plant and the fertilizer named Milorganite",
+    "text": "In December 1935, a big expansion went into service at the Jones Island sewage plant, already famous for turning Milwaukee's waste into a fertilizer called Milorganite.",
+    "body": "At the north end of our coverage area, on land that once held a fishing village, sits one of the most influential sewage plants in the country. Milwaukee created a Sewerage Commission in 1913 to stop dumping raw sewage into its rivers and the lake. Its first chief engineer, T. Chalkley Hatton, recommended a new method called activated sludge, which uses air and microbes to clean wastewater. Construction began on Jones Island in 1923, and the plant began treating sewage in 1925. The American Society of Civil Engineers calls it America's first large-scale activated sludge plant.\n\nThe process left behind tons of sludge rich in nitrogen. Instead of burning or dumping it, the commission dried it into a fertilizer. A 1925 naming contest run by a fertilizer trade magazine produced the name Milorganite, short for Milwaukee Organic Nitrogen. According to the company, the first railcar of it shipped on Feb. 10, 1926, and it became the first pelletized fertilizer sold in the United States.\n\nGolf courses were the first big customers. Turf scientist O.J. Noer, who worked on the commission's research fellowship at the University of Wisconsin, spent decades visiting courses and promoting it, earning the nickname \"Mr. Turf.\"\n\nThe city kept growing, and so did the plant. On Dec. 3, 1935, an expansion went into operation that added capacity for 115 million gallons a day. In 1974 the engineers' society named the plant a national historic civil engineering landmark. Its stacks still rise beside the harbor, and the green bags still sell in garden stores across the country.",
+    "now": {
+     "name": "Jones Island Water Reclamation Facility (MMSD)",
+     "url": "/directory.html"
+    },
+    "source_name": "American Society of Civil Engineers, Milwaukee Metropolitan Sewage Treatment Plant landmark page",
+    "source_url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/milwaukee-metropolitan-sewage-treatment-plant",
+    "links": [
+     {
+      "label": "ASCE: Milwaukee Metropolitan Sewage Treatment Plant (historic landmark)",
+      "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/milwaukee-metropolitan-sewage-treatment-plant"
+     },
+     {
+      "label": "Encyclopedia of Milwaukee: Milorganite",
+      "url": "https://emke.uwm.edu/entry/milorganite/"
+     },
+     {
+      "label": "Milorganite: Milorganite turns 100 (2026)",
+      "url": "https://www.milorganite.com/blog/milorganite/milorganite-turns-100"
+     },
+     {
+      "label": "Library of Congress: HAER photos of the plant",
+      "url": "https://www.loc.gov/pictures/item/wi0154/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-jones-island-plant-haer.jpg",
+     "alt": "The brick fine screen house at the Jones Island sewage plant, with its square tower and rail tracks in front, in a black-and-white survey photo",
+     "credit": "Historic American Engineering Record / Library of Congress (public domain)",
+     "credit_url": "https://www.loc.gov/pictures/item/wi0154.photos.170665p/"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-jones-island-screen-house-haer.jpg",
+      "alt": "The coarse screen house at the Jones Island plant, a brick building with arched windows and a tile roof",
+      "credit": "Historic American Engineering Record / Library of Congress (public domain)",
+      "credit_url": "https://www.loc.gov/pictures/item/wi0154.photos.170655p/"
+     }
+    ]
+   },
+   "notes": "Free sources. Opening year differs: construction began 1923 (Milorganite), treating waste 1925 (ASCE), 'built 1926' (Wikipedia infobox); body uses 1923/1925. EMKE says Milorganite has been sold 'since 1925'; Wikipedia, ASCE and the company point to 1926, which the body uses. The Feb. 10, 1926 first railcar is from the company's own 2026 blog only. Dec. 3, 1935 expansion and '115 million gallons a day' are from ASCE. ASCE landmark year 1974 is from Wikipedia citing an ASCE release (Aug. 13, 1974). The HAER photos are undated in the listing ('documentation compiled after 1968'; drawings in the set are dated 1981), so alt text doesn't give a year. Jones Island fishing village ran Dec. 6; this item mentions it only in passing. Milorganite turned 100 in 2026, so this also works as a 'year in review' tie.",
+   "banked": "2026-12-13"
   }
  ]
 }

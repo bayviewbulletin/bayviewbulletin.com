@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:La Gritona reposado tequila tasting at Groppi's
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-18-la-gritona-reposado-tequila-tasting-at-g@bayviewbulletin.com
+DTSTAMP:20261216T125144Z
+DTSTART;TZID=America/Chicago:20261218T170000
+DTEND;TZID=America/Chicago:20261218T190000
+SUMMARY:La Gritona reposado tequila tasting at Groppi's
+LOCATION:G. Groppi Food Market\, 1441 E. Russell Ave.\, Milwaukee\, WI
+DESCRIPTION:Free samples of La Gritona Reposado\, a barrel-aged tequila from a woman-owned distillery in Jalisco\, plus cocktails made with it at Groppi's bar. https://groppis.com/event/friday-december-18th-la-gritona-reposado-tequila-tasting/ (via The Bay View Bulletin)
+URL:https://groppis.com/event/friday-december-18th-la-gritona-reposado-tequila-tasting/
+END:VEVENT
+END:VCALENDAR
