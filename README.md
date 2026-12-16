@@ -247,3 +247,5 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - **Snow emergency (daily-run field):** `utilities.snow_emergency` = `{"status": "declared" or "none", "text", "as_of", "href"}`. "declared" takes over the parking tile; "none" adds "No snow emergency as of ...".
 - **Stop rule for the persona audit:** stop when every persona scores 9 or more two passes in a row with no major problems.
 - Tests: `tests/test_persona_pass2.py`.
+
+- Stylesheet version: every page links `/assets/v2.css?v=<hash>`, where the hash comes from the CSS itself (`CSS_VER` in build.py). Change the CSS and the address changes, so returning readers never see new sections unstyled from a cached copy.

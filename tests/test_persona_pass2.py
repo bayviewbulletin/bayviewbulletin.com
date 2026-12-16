@@ -126,3 +126,14 @@ def test_snow_emergency_tile(tmp_path):
     assert r.returncode == 0, r.stderr
     home = (tmp_path / "docs/index.html").read_text()
     assert "Snow emergency declared" in home and "Park on the even side by 10 p.m." in home
+
+
+def test_stylesheet_address_changes_with_the_styles(built_site):
+    """Pass 3: the stylesheet link carries a hash of the CSS, so a cached copy never hides new sections' styles."""
+    import hashlib
+    html = _page(built_site, "start.html")
+    m = re.search(r'href="/assets/v2\.css\?v=([0-9a-f]{8})"', html)
+    assert m, "stylesheet link has no version"
+    css = (built_site[0] / "docs/assets/v2.css").read_text()
+    assert hashlib.sha1(css.encode()).hexdigest()[:8] == m.group(1)
+    assert ".startgrid{" in css

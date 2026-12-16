@@ -565,6 +565,10 @@ FONT_FACES = (
     f'@font-face{{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4-latin-opsz-normal.woff2) format("woff2");unicode-range:{_UR}}}'
     f'@font-face{{font-family:"Source Serif 4";font-style:italic;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4-latin-opsz-italic.woff2) format("woff2");unicode-range:{_UR}}}'
     + "".join(f'@font-face{{font-family:"Source Sans 3";font-style:normal;font-weight:{w};font-display:swap;src:url(/fonts/source-sans-3-latin-{w}-normal.woff2) format("woff2");unicode-range:{_UR}}}' for w in (400, 600, 700)))
+# Dec. 16, 2026 (persona pass 3): the stylesheet's address carries a short hash of its contents, so a returning reader's
+# phone fetches the new file the moment the styles change instead of showing new sections unstyled from a cached copy.
+import hashlib as _hashlib
+CSS_VER = _hashlib.sha1((FONT_FACES + CSS).encode()).hexdigest()[:8]
 
 
 
@@ -617,7 +621,7 @@ def shell(title, body, d, active="Home", og=None, path="/", head=""):
                   if not (n == "Real Estate" and not HOMES_LISTED))  # Ben, Nov. 26: menu item hidden until a home is for sale
     nav += f'<li class="find"><a href="/search.html" aria-label="Search" title="Search"{" class=on" if active == "Search" else ""}>{SEARCH_ICON}</a></li>'
     return ext_links(f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)}</title>{meta}{FONTS}<link rel="stylesheet" href="/assets/v2.css"><script data-goatcounter="https://bayviewbulletin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
+<title>{e(title)}</title>{meta}{FONTS}<link rel="stylesheet" href="/assets/v2.css?v={CSS_VER}"><script data-goatcounter="https://bayviewbulletin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="plate wrap"><div class="dateline"><span>{e(d['display_date'])}</span><a href="/" aria-label="The Bay View Bulletin home"><img class="mk" src="/mark.svg" alt="" width="26" height="26"></a><span>Bay View, Milwaukee</span></div>
 <div class="rule"></div><h1><a href="/">The Bay View Bulletin</a></h1><p class="tag">Bay View's morning paper</p></header>
