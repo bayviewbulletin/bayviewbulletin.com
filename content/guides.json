@@ -200,6 +200,124 @@
   "outro": "Hosting something in Bay View this season? Send it through our tip form and we'll add it."
  },
  {
+  "slug": "winter-break-with-kids",
+  "title": "Winter break with kids: Bay View and nearby, Dec. 19 to Jan. 3",
+  "dek": "Library days, skating, sledding, the Domes, the Public Museum's last weeks in its building, and kid-friendly New Year's Eve, with holiday hours and closures.",
+  "tease": "Skating, sledding, museums and holiday hours, Dec. 19 to Jan. 3",
+  "updated": "2026-12-16",
+  "season": {
+   "start": "2026-12-19",
+   "end": "2027-01-03"
+  },
+  "intro": "Two weeks off school, and a lot of places keep holiday hours. Here's what's open close to home, and a few worth the drive, with the closures you'll want to know before you load up the car.\n\nHours and prices come from each place's own site, linked below, as of Dec. 16. Plans change, so check the link before you head out. Kid-friendly events also land on our Events page every morning, and the \"With kids\" button there shows only those.",
+  "sections": [
+   {
+    "heading": "Close to home",
+    "items": [
+     {
+      "name": "Bay View Library",
+      "when": "Open Dec. 19, Dec. 21-23 and Dec. 28-30",
+      "where": "2566 S. Kinnickinnic Ave.",
+      "text": "All Milwaukee Public Library branches are closed Dec. 20, 24, 25, 26, 27 and 31, and Jan. 1, 2 and 3. On open days Bay View keeps its usual hours: Monday and Tuesday noon to 8 p.m., Wednesday to Friday 10 a.m. to 6 p.m., Saturday 9 a.m. to 5 p.m. Phone (414) 286-3048.",
+      "url": "https://mpl.org/hours",
+      "source": "Milwaukee Public Library"
+     },
+     {
+      "name": "Sledding at Humboldt Park",
+      "when": "All day, and lit 4:30-8:30 p.m., when there's snow",
+      "where": "3000 S. Howell Ave.",
+      "text": "Humboldt Park has a county sledding hill that's lit into the evening when conditions allow. Wilson Park's hill, 4001 S. 20th St., is daytime only. Skating on the Humboldt Park lagoon depends on the ice, so check with Humboldt Park Friends before you go.",
+      "url": "https://county.milwaukee.gov/EN/Parks/Experiences/In-the-Snow",
+      "source": "Milwaukee County Parks"
+     },
+     {
+      "name": "Public skating at Wilson Ice Arena",
+      "when": "Most days Dec. 21-Jan. 2 (closed Dec. 25, 27 and Jan. 3)",
+      "where": "4001 S. 20th St.",
+      "text": "Holiday public skate: Dec. 21 noon-2:30; Dec. 22-23 noon-3; Dec. 24 11-3; Dec. 26 2:30-4:30; Dec. 28 1:30-5; Dec. 29-30 noon-3; Dec. 31 and Jan. 1 noon-3 and 3:30-6:30; Jan. 2 2:30-4:30. Admission is $6.75 for adults and $5 for 17 and under, and skates rent for $3.75. Phone (414) 281-6289.",
+      "url": "https://county.milwaukee.gov/EN/Parks/Explore/CommunityCenters/Wilson-Ice-Arena",
+      "source": "Milwaukee County Parks"
+     },
+     {
+      "name": "Open swim at Bay View High School",
+      "when": "Fri. Dec. 18 and Sat. Dec. 19, 6-8:30 p.m.",
+      "where": "Bay View High School",
+      "text": "Milwaukee Recreation's free Twilight Center open swim runs through Dec. 19. Swimmers ages 6 to 14 need to be at least 42 inches tall. No schedule is posted for the rest of break.",
+      "url": "https://www.milwaukeerecreation.net/enrichment-programs/aquatics/lap-open-swim",
+      "source": "Milwaukee Recreation"
+     }
+    ]
+   },
+   {
+    "heading": "Indoors, a short drive away",
+    "items": [
+     {
+      "name": "Holiday show at the Domes",
+      "when": "Through Jan. 3; weekdays 9-5, weekends and holidays 9-4",
+      "where": "Mitchell Park Domes, 524 S. Layton Blvd.",
+      "text": "\"Season of the Bells\" fills the floral dome. Last entry is an hour before closing. Dec. 24 hours are 9 a.m. to 2 p.m., and it's closed Dec. 25. Admission is $9 for county adults, $10 for non-residents and $6.50 for ages 3 to 12, at the door only. On Saturdays Dec. 19, Dec. 26 and Jan. 2 the Domes stay open until 8 p.m. (last entry 7) for Domes After Dark, included with admission.",
+      "url": "https://county.milwaukee.gov/County-Events/Mitchell-Park-Domes-Holiday-Show",
+      "source": "Milwaukee County Parks"
+     },
+     {
+      "name": "Winter in the Tropics family fest",
+      "when": "Tue. Dec. 29, 9 a.m.-noon",
+      "where": "Mitchell Park Domes",
+      "text": "A morning of kids' activities aimed at ages 3 to 8. The Domes' calendar lists it at $10.",
+      "url": "https://milwaukeedomes.org/event-calendar/category/holiday",
+      "source": "Mitchell Park Domes"
+     },
+     {
+      "name": "Last days at the Milwaukee Public Museum",
+      "when": "Through Sun. Jan. 3; Wed-Mon 10-5",
+      "where": "800 W. Wells St.",
+      "text": "Jan. 3 is the last day in the museum's current building before the move. It's closed Tuesdays (Dec. 22 and 29), open until 3 p.m. Dec. 24 and closed Dec. 25. Planetarium Palooza runs through Jan. 3.",
+      "url": "https://www.mpm.edu/plan-visit/hours",
+      "source": "Milwaukee Public Museum"
+     },
+     {
+      "name": "Discovery World",
+      "when": "Dec. 19-23 and 26-31, 9 a.m.-4 p.m.",
+      "where": "500 N. Harbor Dr.",
+      "text": "Open every day of break except Dec. 24 and 25, including the Mondays and Tuesdays it's usually closed.",
+      "url": "https://discoveryworld.org/visit",
+      "source": "Discovery World"
+     },
+     {
+      "name": "Cocoa & Claus at Betty Brinn",
+      "when": "Sat. Dec. 19, 9 a.m.-noon",
+      "where": "Betty Brinn Children's Museum, 929 E. Wisconsin Ave.",
+      "text": "A morning with Santa at the children's museum. Tickets are $20 ($15 members) online by Dec. 18, or $22 ($17) at the door. Regular admission resumes at 12:30 p.m.",
+      "url": "https://bbcmkids.org/programs-events/",
+      "source": "Betty Brinn Children's Museum"
+     }
+    ]
+   },
+   {
+    "heading": "New Year's Eve for kids",
+    "items": [
+     {
+      "name": "New Year's Eve at Noon",
+      "when": "Thu. Dec. 31, 9 a.m.-2 p.m.",
+      "where": "Betty Brinn Children's Museum",
+      "text": "A ball drop and juice toast at noon. Event tickets are required that day: $20, or $15 for members and Museums for All. The museum says it will sell out. It's closed Jan. 1.",
+      "url": "https://bbcmkids.org/programs-events/",
+      "source": "Betty Brinn Children's Museum"
+     },
+     {
+      "name": "Zoo Year's Eve",
+      "when": "Thu. Dec. 31, 5:30-9 p.m.",
+      "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
+      "text": "An early New Year's celebration during Wild Lights. A family four-pack is $60 with parking. Last entry is 8:15 p.m.",
+      "url": "https://milwaukeezoo.org/visit/upcoming-events/wild-lights-zye/",
+      "source": "Milwaukee County Zoo"
+     }
+    ]
+   }
+  ],
+  "outro": "Closed everywhere on Christmas Day? Mostly, yes: the library, the Domes, the Public Museum, Discovery World and Wilson's public skate all close Dec. 25. The sledding hills don't."
+ },
+ {
   "slug": "fish-fry",
   "title": "Bay View fish fry guide",
   "status": "planned",

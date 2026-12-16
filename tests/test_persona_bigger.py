@@ -1,0 +1,124 @@
+"""Dec. 16, 2026 persona audit, bigger changes (Ben: "Do all 8"): follow-this-story threads, results after previews,
+kids tags on events, one brief on every screen, archive bars on old editions, published/source dates, City Hall
+filing, the repeat-business check, the styled feed and the bookmark hint. Runs on temporary copies, never on the
+real content/ or docs/."""
+import datetime as dt
+import json
+import re
+import shutil
+
+from conftest import ROOT, run
+
+
+def _ev_kids():
+    src = (ROOT / "build.py").read_text()
+    ns = {"re": re, "dt": dt}
+    exec(src[src.index("KIDS_RE"):src.index("def ev_free")], ns)
+    return ns["ev_kids"]
+
+
+def test_ev_kids_tags():
+    k = _ev_kids()
+    assert k({"title": "Toddler story time", "kind": "Library"}) == "Kids OK"
+    assert k({"title": "Holiday market", "kind": "Family"}) == "Kids OK"
+    assert k({"title": "Trivia night", "desc": "21+ only, bar trivia"}) == ""
+    assert k({"title": "Trivia night", "kids": "no"}) == ""
+    assert k({"title": "Bar show", "kids": "All ages"}) == "All ages"
+
+
+def test_follow_box_and_newer_link(built_site):
+    docs = built_site[0] / "docs" / "story"
+    new = next(docs.glob("2026-12-16-council-asks-for-an-outside-review*.html")).read_text()
+    old = next(docs.glob("2026-12-11-state-picks-its-i-794-plan*.html")).read_text()
+    assert "Follow this story: I-794 and the Hoan Bridge link downtown" in new
+    assert "(this story)" in new
+    assert 'class="fwd"' in old and "2026-12-16-council-asks-for-an-outside-review" in old
+    assert 'class="fwd"' not in new  # the newest step has nothing newer
+
+
+def test_publine_on_story_pages(built_site):
+    page = next((built_site[0] / "docs/story").glob("2026-12-16-council-asks*.html")).read_text()
+    assert "Published in the Bulletin Wednesday, December 16, 2026" in page
+    assert "Source: Urban Milwaukee, December 15, 2026" in page
+
+
+def test_one_brief_on_the_front_page(built_site):
+    html = (built_site[0] / "docs/index.html").read_text()
+    assert len(re.findall(r'<section class="brief', html)) == 1
+
+
+def test_old_editions_get_archive_bar_and_no_ticker(built_site):
+    issues = built_site[0] / "docs/issues"
+    old = (issues / "2026-12-14.html").read_text()
+    assert 'class="archbar"' in old and "Today&rsquo;s front page" in old
+    assert 'class="ticker"' not in old
+    newest = sorted(issues.glob("2026-*.html"))[-1].read_text()
+    assert 'class="archbar"' not in newest
+
+
+def test_events_kids_filter_and_tags(built_site):
+    docs = built_site[0] / "docs"
+    ev = (docs / "events.html").read_text()
+    assert 'data-kids="1"' in ev and ">With kids" in ev
+    assert 'class="kid"' in ev and re.search(r'<div[^>]*data-kids="1"', ev)
+
+
+def test_city_hall_page_files_civic_and_threads(built_site):
+    page = (built_site[0] / "docs/section/city.html").read_text()
+    assert "/explainer/common-council-and-your-alder.html" in page
+    assert "outside-review-of-the-state-s-i-794-plan" in page
+
+
+def test_feed_is_styled_and_bookmark_hint(built_site):
+    docs = built_site[0] / "docs"
+    assert '<?xml-stylesheet type="text/xsl" href="/feed.xsl"?>' in (docs / "feed.xml").read_text()
+    assert "feed.xml" in (docs / "feed.xsl").read_text()
+    home = (docs / "index.html").read_text()
+    assert "hs-desk" in home and "hs-phone" in home
+
+
+def test_new_explainer_and_guide_pages(built_site):
+    docs = built_site[0] / "docs"
+    ex = (docs / "explainer/common-council-and-your-alder.html").read_text()
+    assert "414-286-3769" in ex and "Room 205" in ex
+    assert "286-3456" not in ex  # that's the office fax
+    g = (docs / "guide/winter-break-with-kids.html").read_text()
+    assert "Wilson Ice Arena" in g
+
+
+def test_site_check_notes_pending_results(built_site):
+    tmp, _ = built_site
+    r = run([tmp / "scripts/site_check.py", tmp / "docs"], cwd=tmp)
+    assert "result still to report: thread 'llewellyn'" in r.stdout
+
+
+def _copy(tmp_path):
+    for d in ("scripts", "content"):
+        shutil.copytree(ROOT / d, tmp_path / d, ignore=shutil.ignore_patterns("__pycache__"))
+    return tmp_path
+
+
+def test_site_check_warns_with_no_result_story(built_site, tmp_path):
+    tmp, _ = built_site
+    work = _copy(tmp_path)
+    shutil.copytree(tmp / "docs", work / "docs")
+    f = work / "content/issues/2026-12-16.json"
+    d = json.loads(f.read_text())
+    d.pop("results_pending", None)
+    f.write_text(json.dumps(d, indent=1, ensure_ascii=False))
+    r = run([work / "scripts/site_check.py", work / "docs"], cwd=work)
+    assert "no result story yet for thread 'llewellyn'" in r.stdout
+
+
+def test_repeat_business_check(tmp_path):
+    work = _copy(tmp_path)
+    r = run([work / "scripts/check_repeats.py", "2026-12-16"], cwd=work)
+    assert r.returncode == 0, r.stdout  # the Hive story says what's new with repeat_ok
+    f = work / "content/issues/2026-12-16.json"
+    d = json.loads(f.read_text())
+    for sec in d["sections"].values():
+        for s in sec:
+            s.pop("repeat_ok", None)
+    f.write_text(json.dumps(d, indent=1, ensure_ascii=False))
+    r = run([work / "scripts/check_repeats.py", "2026-12-16"], cwd=work)
+    assert r.returncode == 1 and "REPEAT BUSINESS" in r.stdout

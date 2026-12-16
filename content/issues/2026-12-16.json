@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "6:55 a.m.",
+ "updated_at": "10:30 a.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -44,7 +44,8 @@
      "alt": "A rendering of The Hive's sauna room and cold plunge, with a wooden sauna door and a round tub",
      "credit": "The Hive website",
      "credit_url": "https://hivemke.com/"
-    }
+    },
+    "repeat_ok": "Monday's ribbon cutting and the first look inside are new since the Dec. 11 roundup."
    }
   ],
   "openings": [
@@ -64,7 +65,25 @@
     }
    }
   ],
-  "development": [],
+  "development": [
+   {
+    "title": "Council asks for an outside review of the state's I-794 plan, 14-1",
+    "dek": "The mayor still has to act on the request, which asks Gov.-elect Crowley's team to check WisDOT's costs and assumptions.",
+    "body": "The Common Council voted 14-1 on Tuesday for Ald. Robert Bauman's resolution asking Gov.-elect David Crowley's administration to order an independent review of the costs and assumptions behind WisDOT's plan for I-794, the elevated freeway that carries Hoan Bridge traffic into downtown. Ald. Mark Chambers Jr. cast the only no vote, Urban Milwaukee reports.\n\nBauman told the council the resolution doesn't put the city on record for or against any option. Last week WisDOT named a slimmer elevated freeway with fewer ramps as its preferred plan, over a street-level boulevard and a rebuild as it stands.\n\nMayor Cavalier Johnson, who has opposed replacing the freeway with a boulevard, still has to act on the resolution. His spokesperson said he will review it. If he approves it, the request becomes the city's official position, and any review would be up to Crowley, who takes office Jan. 4. WisDOT plans to release a draft environmental study for public comment in early 2027, with a final decision expected late in 2027 and construction no earlier than 2030.",
+    "tag": "Hoan Bridge / I-794",
+    "citywide": true,
+    "thread": "i794",
+    "source_name": "Urban Milwaukee",
+    "source_url": "https://urbanmilwaukee.com/2026/12/15/council-wants-review-of-i-794-reconstruction-plan/",
+    "date": "2026-12-15",
+    "image": {
+     "src": "/photos/snow-record-hoan-dec.jpg",
+     "alt": "The Hoan Bridge and Milwaukee's harbor at sunset in December (stock photo)",
+     "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_December_2025_11_(Milwaukee_Bay_and_Hoan_Bridge).jpg"
+    }
+   }
+  ],
   "streets": [
    {
     "title": "The season's first accumulating snow is due tonight",
@@ -816,5 +835,10 @@
    "kind": "Music",
    "desc": "Electronic artist Doss headlines a late-December show with three openers; doors 7 pm, show 7:30 pm. $25 advance, $30 day of show, 18+."
   }
- ]
+ ],
+ "results_pending": {
+  "llewellyn": "No results for the Dec. 15 council votes on the Bay View files (KK design deals 261118 and 261119, Llewellyn 260881 and 260972, First and Becher TID 261140) turned up in a Dec. 16 morning search; report them once the city or a news outlet posts them.",
+  "riverwalk": "No results for the Dec. 15 council votes on the Bay View files (KK design deals 261118 and 261119, Llewellyn 260881 and 260972, First and Becher TID 261140) turned up in a Dec. 16 morning search; report them once the city or a news outlet posts them.",
+  "kk-rebuild": "No results for the Dec. 15 council votes on the Bay View files (KK design deals 261118 and 261119, Llewellyn 260881 and 260972, First and Becher TID 261140) turned up in a Dec. 16 morning search; report them once the city or a news outlet posts them."
+ }
 }

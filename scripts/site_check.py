@@ -9,6 +9,8 @@ and no "short_reason" (Ben, Dec. 5).
 Dec. 7, 2026 (Ben): fails when today's issue is checked before 5:40 a.m. Central (the morning sweep runs 4:40-5:40;
 publishing earlier made thin editions) unless the day file has "early_reason"; warns after 6:15 a.m. on a Sunday when
 no Reel is queued for that day (or recorded as skipped).
+Dec. 16, 2026 (persona audit): warns when a story's "vote_on" date has passed and no later story in its "thread" ran
+(unless the newest day file lists the thread in "results_pending").
 Set SITE_CHECK_NOW (ISO, Central) to test the time checks.
 Usage: python3 scripts/site_check.py [docs]
 """
@@ -109,6 +111,52 @@ if _issues:
     for (_dy, _wh, _pl), _ts in _slots.items():
         if len(_ts) > 1:
             warnings.append(f"{_issues[-1].stem} events: {len(_ts)} listings at {_pl} on {_dy}, {_wh}; is it one event listed twice? " + " / ".join(_ts))
+
+    # Dec. 16, 2026 (persona audit, Ben: "Do all 8"): results after previews. A story that previews a vote or hearing
+    # sets "vote_on" (the date) and "thread". Once that date has passed (up to 14 days back), some later issue needs a
+    # story in the same thread reporting the result. Until one runs, the newest day file can list the thread in
+    # "results_pending" with why (e.g. the city hasn't posted results); then this is only noted.
+    _last = dt.date.fromisoformat(_issues[-1].stem) if re.fullmatch(r"\d{4}-\d\d-\d\d", _issues[-1].stem) else None
+    if _last:
+        _all = []
+        for _f in _issues:
+            try:
+                _dd = json.loads(_f.read_text())
+            except Exception:  # noqa: BLE001
+                continue
+            for _items in (_dd.get("sections") or {}).values():
+                for _it in _items or []:
+                    if isinstance(_it, dict) and not _it.get("hold"):
+                        _th = _it.get("thread") or []
+                        _all.append((_f.stem, _it, [_th] if isinstance(_th, str) else list(_th)))
+        _pending = _d.get("results_pending") or {}
+        _warned = set()
+        for _stem, _it, _ths in _all:
+            _v = _it.get("vote_on")
+            if not _v:
+                continue
+            try:
+                _vd = dt.date.fromisoformat(_v)
+            except ValueError:
+                warnings.append(f"{_stem} '{_it.get('title')}': vote_on {_v!r} isn't a date (YYYY-MM-DD)")
+                continue
+            if not (_vd < _last and (_last - _vd).days <= 14):
+                continue
+            if not _ths:
+                warnings.append(f"{_stem} '{_it.get('title')}' previews a {_v} vote but has no \"thread\", so its result can't be linked")
+                continue
+            for _t in _ths:
+                if (_t, _v) in _warned:
+                    continue
+                if any(_t in _o_ths and _o_stem > _v for _o_stem, _o_it, _o_ths in _all):
+                    continue
+                _warned.add((_t, _v))
+                if _t in _pending:
+                    warnings.append(f"result still to report: thread '{_t}' (vote {_v}); results_pending: {str(_pending[_t]).strip()}")
+                else:
+                    warnings.append(f"no result story yet for thread '{_t}': '{_it.get('title')}' ({_stem}) previewed a {_v} vote. "
+                                    f"Report the result in today's issue with \"thread\": \"{_t}\", or add \"results_pending\": "
+                                    f"{{\"{_t}\": \"why\"}} to the day file")
 
     # Dec. 5, 2026 (Ben): at least 4 Bay View news items a day (the spotlight counts; held items don't). The daily run
     # fills a short day with From the records, On the agenda, By the numbers or (Fridays) New on KK before the push.

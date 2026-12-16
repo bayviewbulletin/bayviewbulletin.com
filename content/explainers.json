@@ -58,5 +58,51 @@
     "url": "https://www.facebook.com/AlderwomanMarina"
    }
   ]
+ },
+ {
+  "slug": "common-council-and-your-alder",
+  "title": "How Milwaukee's Common Council works, and how to reach Bay View's alder",
+  "dek": "Who votes on Bay View's zoning, road and development files, how a file moves through City Hall, and how to weigh in before it's decided.",
+  "updated": "2026-12-16",
+  "topic": "City Hall",
+  "body": "Milwaukee's Common Council has 15 members, called alders, each elected from a district of roughly 39,000 people to a four-year term. Most of Bay View is in District 14, represented by Ald. Marina Dimitrijevic, who was first elected in 2020. Not sure which district you're in? The city's MyMilwaukeeHome lookup finds your alder and polling place by address.\n\nThe council works on a three-week cycle. First its committees meet, in Room 301 of City Hall, 200 E. Wells St. Then the full council meets at 9 a.m. in the council chamber on City Hall's third floor. Bay View files usually go through Zoning, Neighborhoods & Development (rezonings and land sales), Public Works (streets and the KK rebuild) or Finance & Personnel, which Ald. Dimitrijevic chairs.\n\nHow a file moves:\n- It's introduced and sent to a committee, which studies it, can hold a public hearing and makes a recommendation.\n- The full council votes, usually following the committee's recommendation. Most files need a simple majority.\n- The mayor signs it or vetoes it. The council can override a veto with a two-thirds vote, as it did on Dec. 15, 2026 over leftover federal pandemic money.\n\nThe committee stage is the best time to weigh in. Each file has a number (for example, 260972 for the old Llewellyn Library sale), and the city's Legistar site shows its text, its meeting dates and how each alder voted. Call or email your alder's office before the committee meets. For some files the council also takes written comments online, and the meeting agenda says so when it does. Questions about meetings go to the City Clerk's office, 414-286-2221.\n\nMeetings are open to the public in person. They're also shown live on the City Channel (Spectrum channel 25, AT&T U-verse channel 99) and streamed free on the city's website, with past meetings archived there.\n\nTo reach District 14: Ald. Marina Dimitrijevic, City Hall Room 205, 200 E. Wells St., 414-286-3769, marina@milwaukee.gov. For news releases and district updates by email or text, sign up for the city's E-Notify.\n\nThe Bulletin previews Bay View files every Monday in \"City Hall this week\" and reports the results after each vote. Stories about the same project link to each other under \"Follow this story.\"",
+  "links": [
+   {
+    "label": "City of Milwaukee: District 14, Ald. Marina Dimitrijevic",
+    "url": "https://city.milwaukee.gov/district14"
+   },
+   {
+    "label": "City of Milwaukee: How Milwaukee's government works",
+    "url": "https://city.milwaukee.gov/MilwaukeesGovernment3215.htm"
+   },
+   {
+    "label": "Legistar: search council files",
+    "url": "https://milwaukee.legistar.com/Legislation.aspx"
+   },
+   {
+    "label": "Legistar: meeting calendar, agendas and minutes",
+    "url": "https://milwaukee.legistar.com/Calendar.aspx"
+   },
+   {
+    "label": "Common Council 2027 meeting calendar (PDF)",
+    "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/PDFs/2027_CC_calendar_WEB.pdf"
+   },
+   {
+    "label": "City Channel: watch meetings live and past meetings",
+    "url": "https://city.milwaukee.gov/cityclerk/CityChannel"
+   },
+   {
+    "label": "MyMilwaukeeHome: find your district",
+    "url": "https://itmdapps.milwaukee.gov/MyMilwaukeeHome"
+   },
+   {
+    "label": "E-Notify: city email and text alerts",
+    "url": "https://city.milwaukee.gov/enotify"
+   },
+   {
+    "label": "WTMJ: council overrides the mayor's veto on pandemic relief funds (Dec. 15, 2026)",
+    "url": "https://wtmj.com/news/2026/12/15/milwaukee-council-overrides-mayors-veto-approves-plan-for-remaining-pandemic-relief-funds/"
+   }
+  ]
  }
 ]

@@ -8,7 +8,7 @@ Bay View's morning paper: bayviewbulletin.com
 - `content/directory.json`: Bay View business directory
 - `build.py`: builds the static site into `docs/` (front-page layout v2; `--preview` writes to preview_v2/)
 - `scripts/post_check.py`: post-publish check of the live site (images that could be upgraded, dead links, rule slips, phone/desktop layout); run after every push, fix, re-push
-- `scripts/check_repeats.py`: flags stories, Buzz items and events that repeat earlier days (run before every publish)
+- `scripts/check_repeats.py`: flags stories, Buzz items and events that repeat earlier days (run before every publish); also a business that led a story in the last 7 days (Dec. 16)
 - `content/x_sources.json`: Ben's private X list and the daily X searches (Nov. 17)
 - `scripts/records.py`: public-records leads for Bay View (Legistar files, District 14 liquor licenses, property sales, building permits); run by the overnight gather (the morning run only if the overnight file says it didn't finish), verify before publishing
 - `scripts/traffic_latest.sh`: yesterday's GoatCounter traffic for the daily run, from the "Traffic snapshot" workflow (`.github/workflows/traffic.yml`, ~2:41 a.m. CST). Dec. 6, 2026: the token is only the GOATCOUNTER_TOKEN repo secret; never put it in a prompt, file or commit
@@ -20,8 +20,8 @@ Run `python3 build.py` after adding an issue, then commit and push.
 - `build.py`: builds the whole site from `content/` and `static/` into `docs/` (served by GitHub Pages). `--preview` writes `preview_v2/` instead (git-ignored).
 - `content/`: the data (issues, directory, history, listings, guides, social queue and schedule, Instagram rotation, and so on). `static/`: photos, icons, link-preview images and the Facebook slides in `static/fb/`, copied into `docs/` as is. `docs/`: the built site; never edit it by hand.
 - `scripts/` (all run as `python3 scripts/<name>.py ...`):
-  - `check_repeats.py`: flags stories, Buzz items and events that repeat earlier days (before every publish).
-  - `site_check.py`: checks the built `docs/` (CNAME, internal links and images, feed/sitemap/ics, story photos, news-outlet photo credits); fails on fewer than 4 news items without `short_reason` (Dec. 5) and on today's issue before 5:40 a.m. without `early_reason` (Dec. 7); warns on lead photos under 1000 px, headlines over 80 characters, neighbors' Facebook photos, and a Sunday after 6:15 a.m. with no Reel queued or skipped.
+  - `check_repeats.py`: flags stories, Buzz items and events that repeat earlier days (before every publish), and a business in today's headline that led a story in the last 7 days unless the story has `repeat_ok` or shares a `thread` (Dec. 16).
+  - `site_check.py`: checks the built `docs/` (CNAME, internal links and images, feed/sitemap/ics, story photos, news-outlet photo credits); fails on fewer than 4 news items without `short_reason` (Dec. 5) and on today's issue before 5:40 a.m. without `early_reason` (Dec. 7); warns on lead photos under 1000 px, headlines over 80 characters, neighbors' Facebook photos, a Sunday after 6:15 a.m. with no Reel queued or skipped, and a passed `vote_on` date with no result story in its `thread` (Dec. 16).
   - `post_check.py`: post-publish check of the live site (see POST-PUBLISH CHECK).
   - `records.py`: public-records leads (Legistar, District 14 liquor licenses, MPROP sales, building permits).
   - `weather.py`: the NWS weather tile and alerts.
@@ -214,3 +214,16 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - **Archive:** a day with no edition gets a "No edition this day." line on /archive.html.
 - **Buttons:** `.btn` text stays visible inside story bodies (the About page's tip button showed as a blank box).
 - Tests: `tests/test_persona_fixes.py`.
+
+## DEC. 16, 2026 PERSONA AUDIT: BIGGER CHANGES (Ben: "Do all 8")
+- **Story threads:** a story about an ongoing project gets `"thread": "<key>"` (or a list of keys). Names live in `content/threads.json` (key: the plain-words name readers see). Every story in a thread with 2 or more stories shows a "Follow this story" list of all the steps, and older steps get a "Newer on this story" link at the top. Use an existing key when the story continues one; add a key to threads.json for a new project.
+- **Results after previews (daily-run rule):** a story that previews a vote or hearing sets `"vote_on": "YYYY-MM-DD"` and a `thread`. After that date, report the result in a new story in the same thread. If the result isn't posted yet, put the thread in the newest day file's `"results_pending": {"<key>": "why"}` and look again the next morning. site_check.py warns for 14 days until a result story runs.
+- **Repeats of a business:** check_repeats.py flags a business (from the directory, openings.json and spotlights) in today's headline that already led a story in the last 7 days. If the story is a real follow-up, add `"repeat_ok": "what's new"`.
+- **Kids tags on events:** build.py tags listings "Kids OK" or "All ages" from the kind and wording; set `"kids": "Kids OK"`, `"All ages"` or `"no"` on an event to override. The events page has a "With kids" filter (`/events.html#kids`), and the weekend page and homepage teaser lead with kid-friendly picks.
+- **Front page:** one "Bay View in 60 seconds" brief, right after the tiles, on every screen size. The "new since your last visit" box stays up for the whole edition and lists every new story.
+- **Old editions:** /issues/<date>.html pages get a bar saying which edition you're reading, with links to today's front page and the archive, and no ticker.
+- **Dates on stories:** every story page shows "Published in the Bulletin <date> · Source: <outlet>, <date>".
+- **City Hall page:** /section/city.html also collects stories with civic tags, a `thread` or a `vote_on`, and links the explainer "How Milwaukee's Common Council works, and how to reach Bay View's alder".
+- **Feed and bookmarks:** feed.xml opens as a readable page (feed.xsl) that tells readers how to use it. The homepage "Add to your home screen" link becomes "Bookmark us (Ctrl+D or ⌘D)" on computers.
+- **New guide:** "Winter break with kids" (Dec. 19 to Jan. 3).
+- Tests: `tests/test_persona_bigger.py`.
