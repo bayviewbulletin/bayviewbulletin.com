@@ -71,9 +71,9 @@ def test_city_hall_page_files_civic_and_threads(built_site):
 
 def test_feed_is_styled_and_bookmark_hint(built_site):
     docs = built_site[0] / "docs"
-    assert '<?xml-stylesheet type="text/xsl" href="/feed.xsl"?>' in (docs / "feed.xml").read_text()
-    assert "feed.xml" in (docs / "feed.xsl").read_text()
+    assert "https://bayviewbulletin.com/feed.xml" in (docs / "rss.html").read_text()
     home = (docs / "index.html").read_text()
+    assert '<a href="/rss.html">RSS</a>' in home and '<a href="/feed.xml">' not in home
     assert "hs-desk" in home and "hs-phone" in home
 
 

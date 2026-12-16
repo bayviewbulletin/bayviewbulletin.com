@@ -580,25 +580,6 @@ def make_ticker(d):
             f'<div class="set">{_set}</div><div class="set" aria-hidden="true">{_set}</div></div></div></div></div>')
 
 
-FEED_XSL = """<?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
-<xsl:output method="html" encoding="UTF-8" indent="no"/>
-<xsl:template match="/">
-<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex"/>
-<title>The Bay View Bulletin feed</title><link rel="stylesheet" href="/assets/v2.css"/></head>
-<body><main class="wrap" style="max-width:760px;padding-top:24px">
-<p style="margin:0 0 6px"><a href="/" style="color:var(--lake);font-weight:600">The Bay View Bulletin</a></p>
-<h1 class="pagehead">This is our news feed</h1>
-<div class="askbox"><p>A feed lets a feed reader app show every new Bulletin story as it&#8217;s published. To follow the Bulletin this way, copy this page&#8217;s address, <b>bayviewbulletin.com/feed.xml</b>, into a feed reader such as Feedly, Inoreader or NetNewsWire.</p>
-<p>Just want today&#8217;s news? <a href="/">Go to the front page</a>.</p></div>
-<h2 class="kicker" style="margin:22px 0 6px">Latest stories</h2>
-<div class="list"><xsl:for-each select="rss/channel/item"><a href="{link}"><span class="kicker"><xsl:value-of select="category"/> · <xsl:value-of select="substring(pubDate,1,16)"/></span><h3><xsl:value-of select="title"/></h3><p><xsl:value-of select="description"/></p></a></xsl:for-each></div>
-</main></body></html>
-</xsl:template>
-</xsl:stylesheet>
-"""
-
-
 def shell(title, body, d, active="Home", og=None, path="/", head=""):
     og = og or {}
     ogt, ogd = og.get("title", title), og.get("desc", "Bay View's morning paper: news, events and neighborhood talk for Milwaukee's Bay View, every morning by 6:30.")
@@ -620,7 +601,7 @@ def shell(title, body, d, active="Home", og=None, path="/", head=""):
 <nav class="sections" aria-label="Sections"><ul>{nav}</ul></nav>
 {TICKER}<main id="main" class="wrap">{body}</main>
 <footer><div class="wrap"><div class="foot-brand"><img src="/mark.svg" alt="" width="28" height="28"><span>The Bay View Bulletin</span><em>Bay View's morning paper</em></div>News, events and neighborhood talk, every morning by 6:30. No ads, no paywall.<br>Follow us on <a href="{FB_URL}">Facebook</a><br>{("Email the editor: <a href=" + chr(34) + "mailto:" + CONTACT_EMAIL + chr(34) + ">" + CONTACT_EMAIL + "</a><br>") if CONTACT_EMAIL else ""}Covering Bay View from the harbor and Jones Island to Holt and Morgan avenues, I-43 to the lake.<br>
-Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a> · <a href="/feed.xml">RSS feed</a></div></footer>
+Every item links to the original reporting. Photos belong to their credited owners. <a href="{TIPS}">Send a tip</a> · <a href="/ask.html">Ask the Bulletin</a> · <a href="/explainers.html">Explainers</a> · <a href="/guides.html">Guides</a> · <a href="/real-estate.html">Real estate</a> · <a href="/openings.html">Opened &amp; closed</a> · <a href="/about.html">About</a> · <a href="/corrections.html">Corrections</a> · <a href="/privacy.html">Privacy</a> · <a href="/schools.html">School days off</a> · <a href="/history.html">History</a> · <a href="/archive.html">Archive</a> · <a href="/rss.html">RSS feed</a></div></footer>
 <script>(function(){{var n=document.querySelector('nav.sections ul');if(!n)return;function f(){{n.classList.toggle('end',n.scrollLeft+n.clientWidth>=n.scrollWidth-4)}}n.addEventListener('scroll',f,{{passive:true}});f();var o=n.querySelector('a.on');if(o&&o.offsetLeft+o.offsetWidth>n.clientWidth)n.scrollLeft=o.offsetLeft-20}})();</script><script>document.querySelectorAll('.chipwrap').forEach(function(w){{var c=w.querySelector('.chips'),b=w.querySelector('.chipnext');function f(){{c.classList.toggle('fits',c.scrollWidth<=c.clientWidth+4);c.classList.toggle('end',c.scrollLeft+c.clientWidth>=c.scrollWidth-4)}}c.addEventListener('scroll',f,{{passive:true}});window.addEventListener('resize',f);f();if(b)b.addEventListener('click',function(){{c.scrollBy({{left:c.clientWidth*0.8,behavior:'smooth'}})}})}});</script><script>document.addEventListener('click',function(ev){{var a=ev.target.closest&&ev.target.closest('a[href]');if(a&&a.host&&a.host!==location.host){{a.target='_blank';a.rel='noopener'}}}},true);</script></body></html>""")
 
 
@@ -1114,7 +1095,7 @@ def build_one(d, newest):
     # Dec. 2, 2026 (audit, Ben approved): ways to come back every morning, not just Facebook.
     _hooks = (f' <a href="{FB_URL}">Follow us on Facebook</a>'
               ' <a href="https://www.google.com/preferences/favorites?q=bayviewbulletin.com">Add us to your Google favorites</a>'
-              ' <a href="/feed.xml">RSS</a>'
+              ' <a href="/rss.html">RSS</a>'
               ' <a class="hs-phone" href="/about.html#home-screen">Add to your home screen</a>'
               ' <a class="hs-desk" href="/about.html#home-screen">Bookmark us (Ctrl+D or ⌘D)</a>')
     follow_html = (f'<div class="followbox fb-top"><span>Make the Bulletin a morning habit:</span>{_hooks}</div>')  # no Instagram (Nov. 27)
@@ -1369,7 +1350,7 @@ def build():
 <li><b>Android:</b> open bayviewbulletin.com in Chrome, tap the three-dot menu, then "Add to Home screen" (or "Install").</li>
 <li><b>Computer:</b> press Ctrl+D (Windows) or ⌘D (Mac) to bookmark the Bulletin, or drag the address into your bookmarks bar.</li>
 <li><b>Google:</b> <a href="https://www.google.com/preferences/favorites?q=bayviewbulletin.com">add the Bulletin to your Google favorites</a> so our stories show up first in Google's Top Stories.</li>
-<li><b>Feed readers:</b> copy <a href="/feed.xml">bayviewbulletin.com/feed.xml</a> into a feed reader such as Feedly, Inoreader or NetNewsWire.</li></ul>
+<li><b>Feed readers:</b> copy bayviewbulletin.com/feed.xml into a feed reader such as Feedly, Inoreader or NetNewsWire (<a href="/rss.html">how feeds work</a>).</li></ul>
 <p><a class="btn" href="{TIPS}">Send a tip or a correction</a></p></div></article>"""
     # Nov. 17: the Buzz page shows the last 7 days; every day also gets its own archive page at /buzz/<date>.html.
     (OUT / "buzz").mkdir(exist_ok=True)
@@ -1656,12 +1637,21 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     for x in hist_feed[-14:]:
         if x.get("url") and x.get("issue_date"):
             rows_xml.append(f'<item><title>History: {e(x["title"])}</title><link>{SITE}{e(x["url"])}</link><guid isPermaLink="true">{SITE}{e(x["url"])}</guid><pubDate>{rfc(x["issue_date"])}</pubDate><category>History</category><description>{e(x.get("text", ""))}</description></item>')
-    feed = ('<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="/feed.xsl"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>The Bay View Bulletin</title>'
+    feed = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>The Bay View Bulletin</title>'
             f'<link>{SITE}/</link><description>Bay View&apos;s morning paper: daily news for Milwaukee&apos;s Bay View neighborhood.</description><language>en-us</language>'
             f'<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/><lastBuildDate>{rfc(d["date"])}</lastBuildDate>' + "".join(rows_xml) + '</channel></rss>')
     (OUT / "feed.xml").write_text(feed)
-    # Dec. 16, 2026 (persona audit): opening feed.xml in a browser shows a readable page (XSLT) instead of raw XML.
-    (OUT / "feed.xsl").write_text(FEED_XSL)
+    # Dec. 16, 2026 (persona audit): the site's RSS links go to /rss.html, a plain page that explains feeds, instead of
+    # raw XML. (An XSLT-styled feed.xml was tried first; current Chrome no longer supports XSLT.)
+    rss_body = ('<article class="story"><h1>Follow the Bulletin in a feed reader</h1><div class="body">'
+                '<p>A news feed lets a feed reader app show every new Bulletin story as it&#8217;s published, with no account and no algorithm.</p>'
+                '<p>To follow the Bulletin this way, copy this address into a feed reader such as Feedly, Inoreader or NetNewsWire:</p>'
+                '<p><b>https://bayviewbulletin.com/feed.xml</b></p>'
+                '<p>Most readers also find the feed if you just paste in bayviewbulletin.com. Clicking the feed address in a browser shows raw code; '
+                'that&#8217;s normal, and it&#8217;s meant for the reader app.</p>'
+                '<p>Other ways to get the Bulletin every morning are on the <a href="/about.html#home-screen">About page</a>.</p></div>'
+                '<p class="pagedek" style="margin-top:18px"><a href="/" style="color:var(--lake)">Today&#8217;s front page →</a></p></article>')
+    (OUT / "rss.html").write_text(shell("RSS feed · The Bay View Bulletin", rss_body, d, "", {"desc": "How to follow The Bay View Bulletin in a feed reader app."}, "/rss.html"))
     urls = []
     for f in sorted(OUT.rglob("*.html")):
         rel = "/" + str(f.relative_to(OUT)).replace("index.html", "")
