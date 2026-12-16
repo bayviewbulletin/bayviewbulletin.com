@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-20-milwaukee-vegan-holiday-pop-up@bayviewbulletin.com
-DTSTAMP:20261216T125901Z
+DTSTAMP:20261216T155827Z
 DTSTART;TZID=America/Chicago:20261220T120000
-DTEND;TZID=America/Chicago:20261220T140000
+DTEND;TZID=America/Chicago:20261220T160000
 SUMMARY:Milwaukee Vegan Holiday Pop-Up
 LOCATION:Beulah Brinton Community Center\, 2555 S. Bay St.\, Milwaukee\, WI
 DESCRIPTION:A holiday market of vegan food and goods vendors at the Beulah Brinton center. Free to attend. https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673 (via The Bay View Bulletin)

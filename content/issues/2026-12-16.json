@@ -69,7 +69,7 @@
    {
     "title": "The season's first accumulating snow is due tonight",
     "dek": "Forecasters expect about half an inch to an inch and a half by Thursday morning's commute.",
-    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after sunset and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Today stays dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.",
+    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Today stays dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.",
     "tag": "Weather",
     "source_name": "FOX6 News",
     "source_url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121626",
@@ -80,7 +80,10 @@
      "alt": "A snow shovel with an aluminum blade leaning against a wall (stock photo)",
      "credit": "W.carter / Wikimedia Commons (CC BY-SA 4.0)",
      "credit_url": "https://commons.wikimedia.org/wiki/File:Fiskars_snow_shovel_in_Tuntorp_1.jpg"
-    }
+    },
+    "explainer": "winter-parking-and-snow",
+    "correction": "An earlier version of this story said the snow would start after sunset. FOX6's forecast says light snow starts after midnight.",
+    "updated": "2026-12-16"
    }
   ],
   "schools": [],
@@ -475,18 +478,8 @@
    "where": "Strange Scene, 2681 S. Kinnickinnic Ave.",
    "link": "https://www.strangescenemke.com/store/p/witchy-101-class-1-only",
    "kind": "Community",
-   "desc": "A two-hour class on the devil in folklore and witchcraft traditions at the Strange Scene studio; $25, walk-ins welcome.",
+   "desc": "A two-hour class with the instructor Sol on the devil in folklore and witchcraft traditions at the Strange Scene studio; $25, walk-ins welcome.",
    "image": "/photos/ev-strangescene-folkloric-devil-1219.jpg"
-  },
-  {
-   "day": "Sat. Dec. 19",
-   "when": "6-8 pm",
-   "title": "Folkloric Devil class at Strange Scene",
-   "where": "Strange Scene, 2681 S. Kinnickinnic Ave.",
-   "link": "https://www.strangescenemke.com/workshops",
-   "kind": "Community",
-   "desc": "A two-hour class with the instructor Sol on the Devil's role in folklore and witchcraft; $25, walk-ins welcome.",
-   "image": "/photos/sp-strange-scene.jpg"
   },
   {
    "day": "Sat. Dec. 19",

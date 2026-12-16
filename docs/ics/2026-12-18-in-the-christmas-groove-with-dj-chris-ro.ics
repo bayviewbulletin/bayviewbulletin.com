@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-in-the-christmas-groove-with-dj-chris-ro@bayviewbulletin.com
-DTSTAMP:20261216T125901Z
+DTSTAMP:20261216T155827Z
 DTSTART;TZID=America/Chicago:20261218T200000
-DTEND;TZID=America/Chicago:20261218T220000
+DTEND;TZID=America/Chicago:20261219T000000
 SUMMARY:In the Christmas Groove with DJ Chris Roberts
 LOCATION:The Wiggle Room\, 2988 S. Kinnickinnic Ave.\, Milwaukee\, WI
 DESCRIPTION:Holiday funk and 'non cheesy' Christmas records from DJ Chris Roberts\, 8 to midnight. https://wiggleroommke.com/event/in-the-christmas-groove-w-dj-chris-roberts/ (via The Bay View Bulletin)

@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-open-decks-vinyl-edition@bayviewbulletin.com
-DTSTAMP:20261216T125901Z
+DTSTAMP:20261216T155827Z
 DTSTART;TZID=America/Chicago:20261219T130000
-DTEND;TZID=America/Chicago:20261219T150000
+DTEND;TZID=America/Chicago:20261219T170000
 SUMMARY:Open Decks: Vinyl Edition
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
 DESCRIPTION:An open vinyl DJ session for all skill levels\, with help on the equipment and records to borrow. Free. https://www.cactusclubmilwaukee.com/events/open-decks-series-vinyl-edition-12-2-2-2-3-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/ (via The Bay View Bulletin)

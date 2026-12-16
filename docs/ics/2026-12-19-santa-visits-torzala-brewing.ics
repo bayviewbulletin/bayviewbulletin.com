@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-santa-visits-torzala-brewing@bayviewbulletin.com
-DTSTAMP:20261216T125901Z
+DTSTAMP:20261216T155827Z
 DTSTART;TZID=America/Chicago:20261219T150000
-DTEND;TZID=America/Chicago:20261219T170000
+DTEND;TZID=America/Chicago:20261219T180000
 SUMMARY:Santa visits Torzala Brewing
 LOCATION:Torzala Brewing Co.\, 2018 S. 1st St.\, Milwaukee\, WI
 DESCRIPTION:Santa stops by Torzala's taproom for the afternoon\; the brewery invites friends\, kids and pets\, and says bring a camera. https://www.instagram.com/torzalabrewingcompany/p/Dg-PZerRvDi/ (via The Bay View Bulletin)

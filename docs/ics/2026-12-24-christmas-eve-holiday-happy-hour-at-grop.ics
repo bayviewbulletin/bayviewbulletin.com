@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-24-christmas-eve-holiday-happy-hour-at-grop@bayviewbulletin.com
-DTSTAMP:20261216T125901Z
+DTSTAMP:20261216T155827Z
 DTSTART;TZID=America/Chicago:20261224T100000
-DTEND;TZID=America/Chicago:20261224T120000
+DTEND;TZID=America/Chicago:20261224T150000
 SUMMARY:Christmas Eve holiday happy hour at Groppi's
 LOCATION:G. Groppi Food Market\, 1441 E. Russell Ave.\, Milwaukee\, WI
 DESCRIPTION:The bar runs an all-day happy hour ($1 off taps\, $5 select wines\, $2 off Bloody Marys and mimosas)\; the market is open 7 am-3 pm for last-minute shopping. https://groppis.com/event/thursday-december-24th-christmas-eve-at-groppis/ (via The Bay View Bulletin)

@@ -99,6 +99,17 @@ if _issues:
             if len(_t) > 80 and not _it.get("hold"):
                 warnings.append(f"{_issues[-1].stem} {_sec} headline is {len(_t)} characters (over 80; aim for 70 or less): {_t}")
 
+    # Dec. 16, 2026 (persona audit): the same event listed twice under different titles (same day, start time and place),
+    # e.g. "Class: The Folkloric Devil" and "Folkloric Devil class at Strange Scene". Keep the better listing, drop the other.
+    _slots = {}
+    for _ev in _d.get("events") or []:
+        _k = (_ev.get("day", ""), (_ev.get("when") or "").strip().lower(), (_ev.get("where") or "").split(",")[0].strip().lower())
+        if _k[1] and _k[1] != "all day" and _k[2]:
+            _slots.setdefault(_k, []).append(_ev.get("title", ""))
+    for (_dy, _wh, _pl), _ts in _slots.items():
+        if len(_ts) > 1:
+            warnings.append(f"{_issues[-1].stem} events: {len(_ts)} listings at {_pl} on {_dy}, {_wh}; is it one event listed twice? " + " / ".join(_ts))
+
     # Dec. 5, 2026 (Ben): at least 4 Bay View news items a day (the spotlight counts; held items don't). The daily run
     # fills a short day with From the records, On the agenda, By the numbers or (Fridays) New on KK before the push.
     # If nothing checks out, it sets "short_reason" in the day file (why, and what was tried); then this is only a warning.

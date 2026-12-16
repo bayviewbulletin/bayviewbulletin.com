@@ -337,14 +337,36 @@ def ics_text(t):
     return str(t).replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
 
+def ev_end(ev, t0):
+    """Dec. 16, 2026 (persona audit): the end time from a listing's own range ("8 pm-12 am", "3-6 pm", "10:30-11:30 am");
+    2 hours after the start when the listing gives no end. An end at or before the start runs past midnight."""
+    m = re.search(r"(?:-|\u2013|\u2014|\bto\b)\s*(\d{1,2})(?::(\d{2}))?\s*(am|pm|a\.m\.|p\.m\.|noon|midnight)?", ev.get("when", ""), re.I)
+    if not m:
+        return t0 + dt.timedelta(hours=2)
+    h, mi, ap = int(m.group(1)), int(m.group(2) or 0), (m.group(3) or "").lower()
+    if ap.startswith("p") or ap == "noon":
+        h = h % 12 + 12
+    elif ap.startswith("a") or ap == "midnight":
+        h = h % 12
+    elif h < 12 and t0.hour >= 12:
+        h += 12
+    if h > 23 or mi > 59:
+        return t0 + dt.timedelta(hours=2)
+    t1 = t0.replace(hour=h, minute=mi)
+    if t1 <= t0:
+        t1 += dt.timedelta(days=1)
+    return t1 if t1 - t0 <= dt.timedelta(hours=18) else t0 + dt.timedelta(hours=2)
+
+
 def ev_ics(ev, today, stamp):
-    """One VEVENT (and the Google Calendar link) for an event; 2 hours long when a start time is known, else all day."""
+    """One VEVENT (and the Google Calendar link) for an event; it ends at the listing's own end time, or 2 hours after
+    the start when none is given; all day when there's no start time."""
     dd = ev_date(ev, today)
     st = ev_start(ev, dd)
     uid = f"{dd.isoformat()}-{slug(ev['title'])[:40]}@bayviewbulletin.com"
     if "T" in st:
         t0 = dt.datetime.fromisoformat(st[:19])
-        t1 = t0 + dt.timedelta(hours=2)
+        t1 = ev_end(ev, t0)
         when = f"DTSTART;TZID=America/Chicago:{t0:%Y%m%dT%H%M%S}\r\nDTEND;TZID=America/Chicago:{t1:%Y%m%dT%H%M%S}\r\n"
         gdates = f"{t0:%Y%m%dT%H%M%S}/{t1:%Y%m%dT%H%M%S}"
     else:
@@ -464,6 +486,7 @@ footer a{color:var(--lake);display:inline-block;padding:3px 0}.evcal a{display:i
 .morelinks{border-top:1px solid var(--rule);margin:22px 0;padding-top:12px}.morelinks h2{font:700 13px var(--sans);text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}.morelinks ul{margin:0;padding-left:18px;font:16px/1.7 var(--sans)}
 .spot-past{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}.spot-past a{color:inherit;text-decoration:none}.spot-past img{width:100%;aspect-ratio:4/3;object-fit:cover}.spot-past h3{font:700 18px/1.2 var(--serif);margin:6px 0 2px}.story figure{margin:16px 0}.story img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .btn{display:inline-block;margin:18px 0;padding:12px 18px;background:var(--lake);color:var(--paper);font:700 16px var(--sans);border-radius:4px}
+.story .body a.btn{color:var(--paper);text-decoration:none}
 .more h2{font:800 20px var(--serif);border-top:1px solid var(--ink);padding-top:16px;margin-top:30px}
 .cal-day{font:700 13px var(--sans);letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:18px 0 6px}
 .ev{display:grid;grid-template-columns:72px 90px minmax(0,1fr) auto;gap:14px;padding:10px 0;border-bottom:1px solid var(--rule);align-items:center}
@@ -814,6 +837,10 @@ def build_one(d, newest):
         img = (f'<figure><img src="{e(s["image"]["src"])}" alt="{e(s["image"]["alt"])}"><div class="cap">{cap_label(s["image"])}<a href="{e(s["image"]["credit_url"])}">{e(s["image"]["credit"])}</a></div></figure>') if s.get("image") else ""
         src = f'<a class="btn" href="{e(s["source_url"])}">Read the full story at {e(s["source_name"])} →</a>' if s.get("source_url") else ""
         _x = next((x for x in EXPLAINERS if x["slug"] == s.get("explainer")), None)
+        # Dec. 16, 2026 (persona audit): a story about the winter or night parking rules gets the winter parking explainer
+        # when it names no explainer of its own.
+        if not _x and not s.get("explainer") and re.search(r"snow emergency|winter parking|night parking|overnight parking|alternate.side", f'{s.get("title", "")} {s.get("body", "")}', re.I):
+            _x = next((x for x in EXPLAINERS if x["slug"] == "winter-parking-and-snow"), None)
         _xbox = f'<a class="xbox" href="/explainer/{_x["slug"]}.html"><span class="kicker">Background · Explainer</span><b>{e(_x["title"])} →</b></a>' if _x else ""
         body = (f'<article class="story"><span class="kicker">{"Ask the Bulletin · " if s.get("ask") else ""}{e(s["section"])}{" · Citywide" if s.get("citywide") else ""} · {e(d["display_date"])}</span><h1>{e(s["title"])}</h1>{img}'
                 f'<div class="body">{paras(s.get("body"))}</div>{_xbox}' + (f'<p class="corr"><strong>{"Update" if s.get("correction_type") == "update" else "Correction"}:</strong> {e(s["correction"])}</p>' if s.get("correction") else "") + f'{gallery_html(s)}{links_html(s)}{src}<section class="more side"><h2>More from Bay View today</h2>{others}</section></article>')
@@ -830,6 +857,11 @@ def build_one(d, newest):
     # Nov. 17 (Ben): four tiles. "Today" was dropped (events are already on the page) and Parking folded into the street tile.
     winter = (f"Winter parking rules in {days_to_winter} days" if days_to_winter > 0 else "Winter parking rules in effect", "Dec. 1 to March 1")
     st = U.get("pickup") or {}
+    # Dec. 16, 2026 (persona audit): a parking tile about the winter or night rules opens the Bulletin's own explainer,
+    # which sums up the rules and links the city's pages (the city PDF stays linked from there).
+    _park_x = next((x for x in EXPLAINERS if x["slug"] == "winter-parking-and-snow"), None)
+    if _park_x and re.search(r"winter parking|night parking|overnight parking|snow emergency", f'{st.get("v", "") or winter[0]} {st.get("s", "")}', re.I):
+        st = dict(st, href=f'/explainer/{_park_x["slug"]}.html')
     utils = [
         ut("weather", "Weather", "Today's forecast →", "National Weather Service", "https://forecast.weather.gov/MapClick.php?lat=42.99&lon=-87.89"),
         ("Streets & parking", st.get("v") or winter[0], st.get("s") or winter[1], st.get("class", "warm" if 0 < days_to_winter <= 7 else ""), st.get("href") or "https://city.milwaukee.gov/mpw/parking/meter"),
@@ -1112,6 +1144,16 @@ def build():
                        for it in LISTINGS.get("items", []))
     files = sorted((ROOT / "content/issues").glob("*.json"))
     issues = [json.loads(f.read_text()) for f in files]
+    # Dec. 16, 2026 (persona audit): drop exact repeats of an event within one day file (same day, time, place and title).
+    for _iss in issues:
+        _seen, _evs = set(), []
+        for _ev in _iss.get("events") or []:
+            _k = (_ev.get("day", ""), _ev.get("when", "").strip().lower(), _ev.get("where", "").split(",")[0].strip().lower(), slug(_ev.get("title", "")))
+            if _k not in _seen:
+                _seen.add(_k)
+                _evs.append(_ev)
+        if "events" in _iss:
+            _iss["events"] = _evs
     global TICKER
     TICKER = make_ticker(issues[-1])
     for i, d in enumerate(issues):
@@ -1158,7 +1200,17 @@ def build():
             body += '<h2 class="kicker" style="margin:32px 0 6px;font-size:13px;color:var(--muted)">Earlier this fall</h2><div class="list">' + "".join(
                 f'<a href="{e(b["source_url"])}" rel="noopener"><span class="kicker">{e(b["label"])} · {e(b["date"])} · {e(b["source_name"])}</span><h3>{e(b["title"])}</h3></a>' for b in briefs) + "</div>"
         (OUT / "section" / f"{key}.html").write_text(shell(title + " · The Bay View Bulletin", body, d, active))
-    arch = "".join(f'<a href="/issues/{x["date"]}.html"><h3>{e(x["display_date"])}</h3><p>{e(x["greeting"][:160])}…</p></a>' for x in reversed(issues))
+    # Dec. 16, 2026 (persona audit): a day with no edition gets a short line in the archive, so a gap doesn't look like
+    # a broken page.
+    _arch = []
+    for _i, x in enumerate(issues):
+        if _i:
+            _gap = dt.date.fromisoformat(issues[_i - 1]["date"]) + dt.timedelta(days=1)
+            while _gap < dt.date.fromisoformat(x["date"]):
+                _arch.append(f'<div style="padding:12px 0;border-bottom:1px solid var(--rule);color:var(--muted)"><h3 style="margin:2px 0">{_gap:%A, %B %-d, %Y}</h3><p style="margin:0">No edition this day.</p></div>')
+                _gap += dt.timedelta(days=1)
+        _arch.append(f'<a href="/issues/{x["date"]}.html"><h3>{e(x["display_date"])}</h3><p>{e(x["greeting"][:160])}…</p></a>')
+    arch = "".join(reversed(_arch))
     (OUT / "archive.html").write_text(shell("Archive · The Bay View Bulletin", f'<h1 class="pagehead">Archive</h1><p class="pagedek">Every day&rsquo;s front page, newest first.</p><div class="list">{arch}</div>', d, ""))
     dirs = json.loads((ROOT / "content/directory.json").read_text())
     def socials(b):

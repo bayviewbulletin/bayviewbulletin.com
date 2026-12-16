@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-23-tightknit-cactus-fibers-club@bayviewbulletin.com
-DTSTAMP:20261216T125901Z
+DTSTAMP:20261216T155827Z
 DTSTART;TZID=America/Chicago:20261223T160000
-DTEND;TZID=America/Chicago:20261223T180000
+DTEND;TZID=America/Chicago:20261223T190000
 SUMMARY:tightknit: Cactus fibers club
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
 DESCRIPTION:A monthly meetup for knitters and other fiber crafters of every skill level\; bring your own project. Free\, all ages. https://www.cactusclubmilwaukee.com/events/tightknit-cactus-fibers-club-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/ (via The Bay View Bulletin)
