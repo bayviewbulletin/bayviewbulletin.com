@@ -1124,7 +1124,7 @@ def build_one(d, newest):
         if _wkk or _kg:
             _parts = [f'{ev["title"]} ({ev_date(ev, day).strftime("%a.")} {ev["when"]})' for ev in _wkk[:3]]
             _txt = ("This weekend with kids: " + (", ".join(_parts[:-1]) + " and " + _parts[-1] if len(_parts) > 1 else "".join(_parts)) + "." if _parts else "Planning the weekend with kids?") + (f' Our guide: {_kg["title"].split(":")[0]}.' if _kg else "")
-            brief_items.append({"text": _txt, "url": f'/guide/{_kg["slug"]}.html' if _kg else "/weekend.html"})
+            brief_items.append({"text": _txt, "url": "/weekend.html#kids" if _parts else (f'/guide/{_kg["slug"]}.html' if _kg else "/weekend.html")})  # pass 8: the picks live on the weekend page
     brief_html = ('<section class="brief" aria-label="Bay View in 60 seconds"><h2>Bay View in 60 seconds</h2><ul>'
                   + "".join(f'<li>{("<a href=" + chr(34) + e(b["url"]) + chr(34) + ">" + e(b["text"]) + "</a>") if b.get("url") else e(b["text"])}</li>' for b in brief_items[:5]) + "</ul></section>") if brief_items else ""
     # This weekend: up to 6 weekend events (not today's), mixing types, photos first.
@@ -1480,7 +1480,7 @@ def build():
     # checked and falls back to the schedule link once it passes. SAFETY_STATUS lines show until their "until" date.
     D6_MEETINGS = [("2026-12-21", "Mon., Dec. 21, 6-7 p.m., at MKE Urban Stables, 143 E. Lincoln Ave.",
                     "https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703")]
-    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, Media Milwaukee reported; we last checked Dec. 16.",
+    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, <a href='https://mediamilwaukee.com/home/alpr-milwaukee-cameras/' rel='noopener'>Media Milwaukee reported</a>; we last checked Dec. 16.",
                       "https://www.wisn.com/article/milwaukee-license-plate-reader-ban-decision-delayed-after-lengthy-commission-debate/74484793")]
     def _safety_box(onpage):
         _sl = [s for s in ALL_STORIES if onpage(s)]
@@ -1489,12 +1489,13 @@ def build():
         return ('<div class="sbox"><h2>Who to call</h2><ul>'
                 '<li><b>Emergency:</b> 911</li>'
                 '<li><b>Police non-emergency:</b> <a href="tel:4149334444">414-933-4444</a> (they send an officer)</li>'
+                '<li><b>City services</b> (missed garbage, potholes, sidewalks, streetlights): <a href="tel:4142862489">414-286-CITY</a> (2489)</li>'
                 '<li><b>District 6 station:</b> 3006 S. 27th St. Front desk <a href="tel:4149357262">414-935-7262</a> (not for sending an officer)</li>'
                 + next((f'<li><b>Next District 6 Crime &amp; Safety meeting:</b> <a href="{e(u_)}" rel="noopener">{e(t_)}</a></li>' for d_, t_, u_ in D6_MEETINGS if d_ >= d["date"]),
                        '<li><b>District 6 Crime &amp; Safety meetings:</b> <a href="https://mkepdpio.org/mc-events/" rel="noopener">MPD&rsquo;s meeting calendar</a></li>')
                 + '</ul><p><a href="https://city.milwaukee.gov/police/districts/District-6" rel="noopener">District 6 page →</a> · '
                 '<a href="https://city.milwaukee.gov/Directory/police/Crime-Maps-and-Statistics.htm" rel="noopener">Crime maps and statistics →</a></p>'
-                + "".join(f'<p><b>Where things stand.</b> {t_} <a href="{e(u_)}" rel="noopener">Source →</a></p>' for d_, t_, u_ in SAFETY_STATUS if d_ >= d["date"])
+                + "".join(f'<p><b>Where things stand.</b> {t_} <a href="{e(u_)}" rel="noopener">WISN&rsquo;s report →</a></p>' for d_, t_, u_ in SAFETY_STATUS if d_ >= d["date"])
                 + _note + '</div>')
     for key, (title, labs) in SECTION_PAGES.items():
         onpage = lambda s: (labs is None or s["section"] in labs or key in (s.get("also") or [])
