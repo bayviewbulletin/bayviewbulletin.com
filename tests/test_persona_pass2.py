@@ -292,3 +292,11 @@ def test_pass7_gap_note_wraps_and_ticker_copy_unfocusable(built_site):
     assert 'class="upd">No edition' not in home
     assert 'class="gapnote">No edition' in home
     assert 'aria-hidden="true"><a tabindex="-1"' in home
+
+
+def test_pass7_kids_pointer_old_edition_and_explainer(built_site):
+    ev = _page(built_site, "events.html")
+    assert 'class="kgf">Free for kids' in ev
+    assert "With kids this weekend" not in _page(built_site, "issues/2026-12-14.html")
+    ex = _page(built_site, "explainer/common-council-and-your-alder.html")
+    assert "7 working days" in ex and "CH4.pdf" in ex

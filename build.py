@@ -1118,12 +1118,12 @@ def build_one(d, newest):
     # screen: the weekend listings that are for kids, and a seasonal kids guide if one is on. Only when the box has room
     # and the morning run didn't already write a weekend line.
     if 2 <= day.weekday() <= 4 and len(brief_items) < 5 and not any(re.search(r"\bweekend\b", b.get("text", ""), re.I) for b in brief_items):
-        _wkk = [ev for ev in d["events"] if "weekend" in ev_when_tags(ev_date(ev, day), day) and not ev["day"].startswith("Today") and ev_kids(ev) == "Kids OK"]
+        _wkk = [ev for ev in d["events"] if "weekend" in ev_when_tags(ev_date(ev, day), day) and not ev["day"].startswith("Today") and ev_kids(ev)]  # pass 7: all-ages daytime listings count too
         _wkk.sort(key=lambda x: (ev_date(x, day), ev_start(x, ev_date(x, day))))
         _kg = next((g for g in GUIDES if g.get("status") != "planned" and g.get("season") and re.search(r"kids|family", g["slug"]) and g["season"]["start"] <= (day + dt.timedelta(days=14)).isoformat() and g["season"]["end"] >= day.isoformat()), None)
         if _wkk or _kg:
-            _parts = [f'{ev["title"]} ({ev_date(ev, day).strftime("%a.")} {ev["when"]})' for ev in _wkk[:2]]
-            _txt = ("This weekend with kids: " + " and ".join(_parts) + "." if _parts else "Planning the weekend with kids?") + (f' Our guide: {_kg["title"].split(":")[0]}.' if _kg else "")
+            _parts = [f'{ev["title"]} ({ev_date(ev, day).strftime("%a.")} {ev["when"]})' for ev in _wkk[:3]]
+            _txt = ("This weekend with kids: " + (", ".join(_parts[:-1]) + " and " + _parts[-1] if len(_parts) > 1 else "".join(_parts)) + "." if _parts else "Planning the weekend with kids?") + (f' Our guide: {_kg["title"].split(":")[0]}.' if _kg else "")
             brief_items.append({"text": _txt, "url": f'/guide/{_kg["slug"]}.html' if _kg else "/weekend.html"})
     brief_html = ('<section class="brief" aria-label="Bay View in 60 seconds"><h2>Bay View in 60 seconds</h2><ul>'
                   + "".join(f'<li>{("<a href=" + chr(34) + e(b["url"]) + chr(34) + ">" + e(b["text"]) + "</a>") if b.get("url") else e(b["text"])}</li>' for b in brief_items[:5]) + "</ul></section>") if brief_items else ""
@@ -1244,7 +1244,7 @@ def build_one(d, newest):
               ' <span class="hs-desk">Bookmark us: press Ctrl+D (⌘D on a Mac)</span>')
     # Dec. 16, 2026 (persona pass 5): the neighborhood basics sit right under the tiles, not three screens down.
     basics_html = ('<p class="basics"><a href="/start.html">New here? Start here</a> · <a href="/section/safety.html">Who to call</a> · '
-                   '<a href="/explainer/common-council-and-your-alder.html">Your alder</a> · <a href="https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules" rel="noopener">Garbage day (city site)</a> · <a href="/weekend.html#kids">With kids this weekend</a></p>')
+                   '<a href="/explainer/common-council-and-your-alder.html">Your alder</a> · <a href="https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules" rel="noopener">Garbage day (city site)</a>' + (' · <a href="/weekend.html#kids">With kids this weekend</a>' if newest else "") + '</p>')  # Dec. 16, 2026 (pass 7): old editions don't point at this weekend
     follow_html = (f'<div class="followbox fb-top"><span>Make the Bulletin a morning habit:</span>{_hooks}</div>')  # no Instagram (Nov. 27)
     follow_low = f'<div class="followbox fb-low"><span>Get Bay View news every morning:</span>{_hooks}</div>' 
     tip_html = (f'<a class="tipstrip" href="{TIPS}"><b>Seen something new in Bay View?</b> A new sign on KK, an empty storefront, a road closure: '
@@ -1360,8 +1360,8 @@ def build_one(d, newest):
     # Dec. 16, 2026 (persona pass 6): a guide item marked "free": true (and not past its "until") is named when Free only is on.
     _evfree = next((it for sec in (_evkg or {}).get("sections", []) for it in sec["items"] if it.get("free") and it.get("until", "9999") >= day.isoformat()), None)
     filt_top = ('<p class="pagedek" id="evstat" hidden></p><p class="pagedek" id="evnone" hidden>No events match. Try another day or type.</p>'
-                + (f'<p class="pagedek" id="evkg" hidden><span class="kgn">More for kids that isn&rsquo;t on this list, like open swim, sledding and museums: </span>'
-                   + (f'<span class="kgf" hidden>Free for kids and not on this list: {e(_evfree["name"])}, {e(_evfree["when"].rstrip("."))}. More in </span>' if _evfree else "")
+                # Dec. 16, 2026 (persona pass 7): the dated free item shows whenever With kids is on, not only with Free only.
+                + (f'<p class="pagedek" id="evkg" hidden>' + (f'<span class="kgf">Free for kids and not on this list: {e(_evfree["name"])}, {e(_evfree["when"].rstrip("."))}. More, like sledding and museums, in </span>' if _evfree else '<span class="kgn">More for kids that isn&rsquo;t on this list, like open swim, sledding and museums: </span>')
                    + f'<a href="/guide/{_evkg["slug"]}.html" style="color:var(--lake);font-weight:600">{e(_evkg["title"].split(":")[0])} &rarr;</a></p>' if _evkg else ""))
     whens = [("", "Any day"), ("today", "Today"), ("tomorrow", "Tomorrow"), ("weekend", "This weekend"), ("week", "Next 7 days")]
     filt = ('<div class="filters when" role="group" aria-label="Filter events by date">'
@@ -1377,10 +1377,10 @@ function press(list,attr,val){list.forEach(function(b){var on=b.dataset[attr]===
 function apply(){press(kb,'k',S.k);press(wb,'w',S.w);fb.classList.toggle('on',S.f);fb.setAttribute('aria-pressed',S.f);kd.classList.toggle('on',S.c);kd.setAttribute('aria-pressed',S.c);
 var n=0;evs.forEach(function(x){var v=(!S.k||x.dataset.kind===S.k)&&(!S.w||(' '+x.dataset.when+' ').indexOf(' '+S.w+' ')>=0)&&(!S.f||x.dataset.free==='1')&&(!S.c||x.dataset.kids==='1');x.hidden=!v;if(v)n++});
 days.forEach(function(h){h.hidden=!evs.some(function(x){return !x.hidden&&x.dataset.day===h.dataset.day})});
-document.getElementById('evnone').hidden=n>0;var kg=document.getElementById('evkg');if(kg){kg.hidden=!S.c;var kf=kg.querySelector('.kgf'),kn=kg.querySelector('.kgn');if(kf){kf.hidden=!S.f;kn.hidden=S.f}}
+document.getElementById('evnone').hidden=n>0;var kg=document.getElementById('evkg');if(kg){kg.hidden=!S.c;var kf=kg.querySelector('.kgf'),kn=kg.querySelector('.kgn');if(kf&&kn){kf.hidden=!S.f;kn.hidden=S.f}}
 var on=[].slice.call(document.querySelectorAll('.filters button.on')).filter(function(b){return b.dataset.w!==''&&b.dataset.k!==''}),st=document.getElementById('evstat');
 st.hidden=!on.length;st.textContent=on.length?'Showing: '+on.map(function(b){return b.textContent}).join(' \u00b7 ')+' ('+n+(n==1?' listing)':' listings)'):'';
-on.forEach(function(b){try{b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-12}catch(e){}});
+[].slice.call(document.querySelectorAll('.filters button.on')).forEach(function(b){try{var p=b.parentNode,r=b.getBoundingClientRect(),q=p.getBoundingClientRect();if(r.left<q.left)p.scrollLeft+=r.left-q.left-12;else if(r.right>q.right)p.scrollLeft+=r.right-q.right+12}catch(e){}});
 var parts=[];if(S.w)parts.push(S.w);if(S.k)parts.push(encodeURIComponent(S.k));if(S.f)parts.push('free');if(S.c)parts.push('kids');
 try{history.replaceState(null,'',parts.length?'#'+parts.join('/'):location.pathname)}catch(e){}}
 kb.forEach(function(b){b.addEventListener('click',function(){S.k=b.dataset.k;apply()})});
@@ -1480,7 +1480,7 @@ def build():
     # checked and falls back to the schedule link once it passes. SAFETY_STATUS lines show until their "until" date.
     D6_MEETINGS = [("2026-12-21", "Mon., Dec. 21, 6-7 p.m., at MKE Urban Stables, 143 E. Lincoln Ave.",
                     "https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703")]
-    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19 and hasn&rsquo;t set a new date, WISN reported.",
+    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, Media Milwaukee reported; we last checked Dec. 16.",
                       "https://www.wisn.com/article/milwaukee-license-plate-reader-ban-decision-delayed-after-lengthy-commission-debate/74484793")]
     def _safety_box(onpage):
         _sl = [s for s in ALL_STORIES if onpage(s)]
@@ -1835,7 +1835,7 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     label = "This weekend in Bay View" if today_.weekday() >= 4 else "Coming up this weekend in Bay View"
     wbody = (f'<h1 class="pagehead">{label}</h1><p class="pagedek">{e(wk_meta.get("intro") or "Every show, market, class and gathering in Bay View from Friday through Sunday, in one place.")}</p>'
              + (f'<h2 class="kicker" style="margin:18px 0 0">Our picks</h2><div class="picks">{picks_html}</div>' if picks_html else "")
-             + (f'<h2 class="kicker" id="kids" style="margin:22px 0 0">With kids</h2><p class="pagedek" style="margin:4px 0 0">Listings that say they&rsquo;re for kids and families, plus daytime listings open to all ages. <a href="/events.html#kids" style="color:var(--lake)">Every upcoming listing that takes kids →</a></p><div class="picks">{kids_html}</div>{kids_tease}' if kids_html else kids_tease)
+             + (f'<h2 class="kicker" id="kids" style="margin:22px 0 0;scroll-margin-top:90px">With kids</h2><p class="pagedek" style="margin:4px 0 0">Listings that say they&rsquo;re for kids and families, plus daytime listings open to all ages. <a href="/events.html#kids" style="color:var(--lake)">Every upcoming listing that takes kids →</a></p><div class="picks">{kids_html}</div>{kids_tease}' if kids_html else kids_tease)
              + (f'<h2 class="kicker" style="margin:26px 0 0">Everything this weekend ({len(wk_ev)})</h2>' + "".join(by_day) if wk_ev else '<p class="pagedek">No weekend events listed yet.</p>')
              + '<p class="pagedek" style="margin-top:18px"><a href="/events.html" style="color:var(--lake)">All upcoming events →</a> · <a href="webcal://bayviewbulletin.com/events.ics" style="color:var(--lake)">Subscribe to the calendar</a></p>')
     (OUT / "weekend.html").write_text(shell(label + " · The Bay View Bulletin", wbody, d, "Events", {"title": label, "desc": wk_meta.get("intro") or "Every Bay View event this weekend, Friday through Sunday."}, "/weekend.html"))

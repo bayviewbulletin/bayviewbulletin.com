@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "6:32 p.m.",
+ "updated_at": "6:52 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -135,6 +135,14 @@
      {
       "label": "Bay View Bulletin: at the same meeting, the council passed all five Bay View items 15-0",
       "url": "/story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html"
+     },
+     {
+      "label": "Bay View Bulletin: the council also overrode the mayor's pandemic relief veto",
+      "url": "/story/2026-12-16-council-overrides-mayor-s-veto-on-last-pandemic-relief-money.html"
+     },
+     {
+      "label": "City Charter, Chapter 4: when council actions take effect (section 4-23, PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/CH4.pdf"
      }
     ]
    },
@@ -239,7 +247,7 @@
  },
  "briefing": [
   {
-   "text": "The council passed all five Bay View items 15-0 on Tuesday: the Llewellyn Library apartments, $3 million for the Riverwalk and KK design deals.",
+   "text": "The council passed all five Bay View items 15-0 on Tuesday, including the Llewellyn Library apartments, $3 million for the Riverwalk and KK design deals, and overrode the mayor's veto on the last pandemic relief money.",
    "url": "/story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html"
   },
   {
@@ -591,12 +599,12 @@
   },
   {
    "day": "Sat. Dec. 19",
-   "when": "5 pm",
+   "when": "6 pm-12 am",
    "title": "Wiggle Room Christmas with Tyler Band + Pool Boyz DJs",
    "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
    "link": "https://wiggleroommke.com/event/wiggle-room-christmas-w-tyler-band-and-pool-boyz-djs/",
    "kind": "Music",
-   "desc": "The Wiggle Room's Christmas party with Tyler Band and the Pool Boyz DJs, running 6 pm to midnight."
+   "desc": "The Wiggle Room's Christmas party with Tyler Band and the Pool Boyz DJs, 6 p.m. to midnight."
   },
   {
    "day": "Sat. Dec. 19",
@@ -942,6 +950,13 @@
    "link": "https://tickets.venuepilot.com/e/doss-2026-12-30-cactus-club-milwaukee-c1b977",
    "kind": "Music",
    "desc": "Electronic artist Doss headlines a late-December show with three openers; doors 7 pm, show 7:30 pm. $25 advance, $30 day of show, 18+."
+  }
+ ],
+ "coming_up": [
+  {
+   "date": "2026-12-17",
+   "text": "First accumulating snow expected overnight into the morning commute",
+   "url": "/story/2026-12-16-the-season-s-first-accumulating-snow-is-due-tonight.html"
   }
  ]
 }
