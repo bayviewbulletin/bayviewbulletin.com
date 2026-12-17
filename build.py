@@ -747,6 +747,9 @@ def schools_tile(day):
             while back.weekday() >= 5 or school_off(mps, back):
                 back += dt.timedelta(days=1)
             s_ += f"; back {short_date(back)}"
+    # Dec. 17, 2026 (persona pass 12 leftover): in winter, say that snow days aren't on the calendar.
+    if day.month in (12, 1, 2, 3) and s_.startswith("Next day off"):
+        s_ += " (snow days aren't listed)"
     return v, s_
 
 
@@ -1222,6 +1225,8 @@ def build_one(d, newest):
     # Dec. 16, 2026 (persona pass 6): an older edition shouldn't show news from after its date, so when an entry was
     # rechecked later, the old edition shows its "note_before" (if the tracker kept one) and links the tracker.
     _oc = [o if not o.get("checked") or o["checked"] <= d["date"] else dict(o, note=o.get("note_before") or "Newer details on our tracker.", url="/openings.html") for o in _oc]
+    # Dec. 17, 2026 (persona pass 12 leftover): an older edition never links a story published after it; the tracker stands in.
+    _oc = [dict(o, url="/openings.html") if (o.get("url") or "").startswith("/story/") and o["url"][7:17] > d["date"] else o for o in _oc]
     _ocl = {"opened": "Opened", "closed": "Closed", "coming": "Coming", "seasonal": "Season over", "moved": "Moved", "renamed": "Renamed", "closing": "Closing"}
     # Dec. 16, 2026 (persona pass 3): entries added since the last edition say "New"; when none are, the heading says since when.
     _eds_oc = sorted({x["issue_date"] for x in ALL_STORIES if x.get("issue_date") and x["issue_date"] < d["date"]})
