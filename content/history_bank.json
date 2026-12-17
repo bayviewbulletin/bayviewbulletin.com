@@ -44,44 +44,6 @@
    "banked": "2026-12-06"
   },
   {
-   "run_on": "2026-12-15",
-   "history": {
-    "year": 1890,
-    "date": "1890",
-    "match": "any date",
-    "topic": "place",
-    "title": "South Park: how Bay View got Humboldt Park",
-    "text": "In 1890, Milwaukee's brand-new park board paid about $122,000 for 45 acres of Bay View farmland. It opened as South Park; today we know it as Humboldt Park.",
-    "body": "Milwaukee's Board of Park Commissioners was formed in 1889, and one of its first moves was to buy land for parks on each side of the city. In 1890 it bought 45 acres in Bay View, bounded roughly by Logan and Howell avenues between Idaho Street and Oklahoma Avenue. According to the Bay View Historical Society, the western 30 acres came from Jane Wilcox for $84,383 and the eastern 15 acres from Henry and Mathilda Mann for $37,600.\n\nThe new ground was called South Park. Workers dug a lagoon with an island, finished in the spring of 1893, and added a lily pond in 1894. About 1900 the park was renamed for the Prussian naturalist Alexander von Humboldt; the Wisconsin Historical Society's survey says the new name was in use by 1906, so sources differ on the exact year.\n\nThe lagoon soon became Bay View's winter playground. It was enlarged in 1909-10, and a concrete boathouse built in 1910 had a warming room for skaters. In the early 1920s the city added roughly 28 more acres, much of it former brickyard land. Work-relief crews built a bandshell and field house in 1932. The bandshell burned in 1976 and was rebuilt the next year; it is now home to Chill on the Hill.\n\nThe park's World War I memorial was dedicated on May 22, 1921. In June 2025 the Bay View Historical Society named the whole park its newest landmark, 135 years after the city bought the first fields.",
-    "now": null,
-    "source_name": "Bay View Historian (Bay View Historical Society), December 2024",
-    "source_url": "https://bayviewhistoricalsociety.org/wp-content/uploads/2024/12/BVHS-Historian-2024-12_email.pdf",
-    "links": [
-     {
-      "label": "Bay View Historical Society: Historian, December 2024 (PDF)",
-      "url": "https://bayviewhistoricalsociety.org/wp-content/uploads/2024/12/BVHS-Historian-2024-12_email.pdf"
-     },
-     {
-      "label": "WUWM (2025): Exploring the history of Bay View's Humboldt Park",
-      "url": "https://www.wuwm.com/arts-culture/2025-06-27/exploring-the-history-of-bay-views-humboldt-park"
-     },
-     {
-      "label": "Wisconsin Historical Society: Humboldt Park property record",
-      "url": "https://wisconsinhistory.org/Records/Property/HI27764"
-     }
-    ],
-    "image": {
-     "src": "/photos/hist-humboldt-park-now-2.jpg",
-     "alt": "Humboldt Park's open lawn, ball diamond and shade trees on a sunny day (current photo)",
-     "credit": "Rorr404 / Wikimedia Commons (CC0)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:2024_08_07_Humboldt_Park_4.jpg"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources. Prices are from Ron Winkler's article in the Dec. 2024 Historian; WUWM and WHS confirm the 1890 purchase from the Wilcox and Mann families but give no price. Rename year: 1900 (Historian, WUWM) vs. 'by 1906' (WHS); body says 'about 1900' and notes the difference. Added land: Historian says 28 acres from the Sanderson Brick Works bought in 1922 for $97,593; WHS says 27.5 acres added in 1919; body says 'early 1920s, roughly 28 acres'. Bandshell capacity differs (2,000 vs 10,000), so it's left out. Not a repeat: earlier items covered the 1918 Armistice parade and the 1919 Pershing Park push, not the park's founding. IMAGE reuses hist-humboldt-park-now-2.jpg (used before); Wikimedia refused this workspace (429), so if the daily run can reach Commons, File:2024_08_07_Humboldt_Park_1.jpg or _3.jpg (CC0, Rorr404) would be fresher.",
-   "banked": "2026-12-13"
-  },
-  {
    "run_on": "2026-12-17",
    "history": {
     "year": 1931,
@@ -111,7 +73,7 @@
     },
     "gallery": []
    },
-   "notes": "Free sources; single source (Horne's Bar Exam, from city permit records). The 2015 article is the latest ownership info; CHECK the current owner and that the bar is open before running, and trim the Creed sentence if ownership has changed. PHOTO is Urban Milwaukee's (news outlet): site only with credit; use a typographic panel on social or find a free photo.",
+   "notes": "NEEDS A FREE PHOTO before it runs (Dec. 17 run swapped it out: the Urban Milwaukee photo fails site_check; Wikimedia was rate-limiting). Free sources; single source (Horne's Bar Exam, from city permit records). The 2015 article is the latest ownership info; CHECK the current owner and that the bar is open before running, and trim the Creed sentence if ownership has changed. PHOTO is Urban Milwaukee's (news outlet): site only with credit; use a typographic panel on social or find a free photo.",
    "banked": "2026-12-13"
   },
   {
@@ -1303,6 +1265,44 @@
     ]
    },
    "notes": "Free sources. Opening year differs: construction began 1923 (Milorganite), treating waste 1925 (ASCE), 'built 1926' (Wikipedia infobox); body uses 1923/1925. EMKE says Milorganite has been sold 'since 1925'; Wikipedia, ASCE and the company point to 1926, which the body uses. The Feb. 10, 1926 first railcar is from the company's own 2026 blog only. Dec. 3, 1935 expansion and '115 million gallons a day' are from ASCE. ASCE landmark year 1974 is from Wikipedia citing an ASCE release (Aug. 13, 1974). The HAER photos are undated in the listing ('documentation compiled after 1968'; drawings in the set are dated 1981), so alt text doesn't give a year. Jones Island fishing village ran Dec. 6; this item mentions it only in passing. Milorganite turned 100 in 2026, so this also works as a 'year in review' tie.",
+   "banked": "2026-12-13"
+  },
+  {
+   "run_on": "2026-12-17",
+   "history": {
+    "year": 1890,
+    "date": "1890",
+    "match": "any date",
+    "topic": "place",
+    "title": "South Park: how Bay View got Humboldt Park",
+    "text": "In 1890, Milwaukee's brand-new park board paid about $122,000 for 45 acres of Bay View farmland. It opened as South Park; today we know it as Humboldt Park.",
+    "body": "Milwaukee's Board of Park Commissioners was formed in 1889, and one of its first moves was to buy land for parks on each side of the city. In 1890 it bought 45 acres in Bay View, bounded roughly by Logan and Howell avenues between Idaho Street and Oklahoma Avenue. According to the Bay View Historical Society, the western 30 acres came from Jane Wilcox for $84,383 and the eastern 15 acres from Henry and Mathilda Mann for $37,600.\n\nThe new ground was called South Park. Workers dug a lagoon with an island, finished in the spring of 1893, and added a lily pond in 1894. About 1900 the park was renamed for the Prussian naturalist Alexander von Humboldt; the Wisconsin Historical Society's survey says the new name was in use by 1906, so sources differ on the exact year.\n\nThe lagoon soon became Bay View's winter playground. It was enlarged in 1909-10, and a concrete boathouse built in 1910 had a warming room for skaters. In the early 1920s the city added roughly 28 more acres, much of it former brickyard land. Work-relief crews built a bandshell and field house in 1932. The bandshell burned in 1976 and was rebuilt the next year; it is now home to Chill on the Hill.\n\nThe park's World War I memorial was dedicated on May 22, 1921. In June 2025 the Bay View Historical Society named the whole park its newest landmark, 135 years after the city bought the first fields.",
+    "now": null,
+    "source_name": "Bay View Historian (Bay View Historical Society), December 2024",
+    "source_url": "https://bayviewhistoricalsociety.org/wp-content/uploads/2024/12/BVHS-Historian-2024-12_email.pdf",
+    "links": [
+     {
+      "label": "Bay View Historical Society: Historian, December 2024 (PDF)",
+      "url": "https://bayviewhistoricalsociety.org/wp-content/uploads/2024/12/BVHS-Historian-2024-12_email.pdf"
+     },
+     {
+      "label": "WUWM (2025): Exploring the history of Bay View's Humboldt Park",
+      "url": "https://www.wuwm.com/arts-culture/2025-06-27/exploring-the-history-of-bay-views-humboldt-park"
+     },
+     {
+      "label": "Wisconsin Historical Society: Humboldt Park property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI27764"
+     }
+    ],
+    "image": {
+     "src": "/photos/hist-humboldt-park-now-2.jpg",
+     "alt": "Humboldt Park's open lawn, ball diamond and shade trees on a sunny day (current photo)",
+     "credit": "Rorr404 / Wikimedia Commons (CC0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:2024_08_07_Humboldt_Park_4.jpg"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Prices are from Ron Winkler's article in the Dec. 2024 Historian; WUWM and WHS confirm the 1890 purchase from the Wilcox and Mann families but give no price. Rename year: 1900 (Historian, WUWM) vs. 'by 1906' (WHS); body says 'about 1900' and notes the difference. Added land: Historian says 28 acres from the Sanderson Brick Works bought in 1922 for $97,593; WHS says 27.5 acres added in 1919; body says 'early 1920s, roughly 28 acres'. Bandshell capacity differs (2,000 vs 10,000), so it's left out. Not a repeat: earlier items covered the 1918 Armistice parade and the 1919 Pershing Park push, not the park's founding. IMAGE reuses hist-humboldt-park-now-2.jpg (used before); Wikimedia refused this workspace (429), so if the daily run can reach Commons, File:2024_08_07_Humboldt_Park_1.jpg or _3.jpg (CC0, Rorr404) would be fresher. | Ran Dec. 17, 2026 in place of The Newport (its only photo is Urban Milwaukee's, which site_check refuses).",
    "banked": "2026-12-13"
   }
  ]
