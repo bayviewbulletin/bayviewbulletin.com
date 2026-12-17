@@ -1837,7 +1837,11 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     if _wkg:
         _pat = re.compile(r"\b(?:Dec|Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov)\.? (?:%d|%d)\b" % (_sat.day, (_sat + dt.timedelta(days=1)).day))
         _gn = [it["name"] for sec in _wkg["sections"] for it in sec["items"] if _pat.search(it.get("when", "")) and not it.get("until", "9999") < today_.isoformat() and it.get("tease", True)]
-        kids_tease = (f'<a class="guidetease" href="/guide/{_wkg["slug"]}.html"><span class="k">Guide</span><b>{e(_wkg["title"])}</b>'
+        # Dec. 16, 2026 (persona pass 9): the free guide item the home kids line names (the free swim) shows here too.
+        _fri_ = (_sat - dt.timedelta(days=1)).isoformat()
+        _gf = [it for sec in _wkg["sections"] for it in sec["items"] if it.get("free") and it.get("until", "") >= max(_fri_, today_.isoformat())]
+        _gfree_html = "".join(f'<p class="pagedek" style="margin:12px 0 0"><b>Free, and not an Events listing:</b> {e(it["name"])}, {e(it["when"])}{("" if not it.get("where") or it["where"] in it["name"] else ", " + e(it["where"]))}{"" if it["when"].endswith(".") else "."} <a href="/guide/{_wkg["slug"]}.html" style="color:var(--lake)">Details in the guide →</a></p>' for it in _gf[:2])
+        kids_tease = _gfree_html + (f'<a class="guidetease" href="/guide/{_wkg["slug"]}.html"><span class="k">Guide</span><b>{e(_wkg["title"])}</b>'
                       f'<span class="go">{("This weekend: " + e(", ".join(_gn[:3])) + " and more") if _gn else e(_wkg.get("tease") or "Open the guide")} →</span></a>')
     label = "This weekend in Bay View" if today_.weekday() >= 4 else "Coming up this weekend in Bay View"
     wbody = (f'<h1 class="pagehead">{label}</h1><p class="pagedek">{e(wk_meta.get("intro") or "Every show, market, class and gathering in Bay View from Friday through Sunday, in one place.")}</p>'

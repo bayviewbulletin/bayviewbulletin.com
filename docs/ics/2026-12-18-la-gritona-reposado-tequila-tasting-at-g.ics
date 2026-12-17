@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-la-gritona-reposado-tequila-tasting-at-g@bayviewbulletin.com
-DTSTAMP:20261217T012958Z
+DTSTAMP:20261217T013835Z
 DTSTART;TZID=America/Chicago:20261218T170000
 DTEND;TZID=America/Chicago:20261218T190000
 SUMMARY:La Gritona reposado tequila tasting at Groppi's
