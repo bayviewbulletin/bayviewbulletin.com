@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "7:02 p.m.",
+ "updated_at": "7:08 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -955,8 +955,8 @@
  "coming_up": [
   {
    "date": "2026-12-17",
-   "text": "First accumulating snow expected overnight into the morning commute",
-   "url": "/story/2026-12-16-the-season-s-first-accumulating-snow-is-due-tonight.html"
+   "text": "Snow through the morning commute; the city's snow page posts any snow emergency",
+   "url": "https://city.milwaukee.gov/Snow"
   }
  ]
 }
