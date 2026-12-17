@@ -307,3 +307,10 @@ def test_pass8_halftime_show_not_a_kids_pick(built_site):
     kids = wk.split('id="kids"', 1)[1].split("</div></div>", 1)[0] if 'id="kids"' in wk else ""
     assert "Halftime Show" not in kids
     assert "This weekend with kids" not in _page(built_site, "index.html") or "Halftime" not in _page(built_site, "index.html").split("This weekend with kids", 1)[1].split("</a>", 1)[0]
+
+
+def test_pass8_kids_line_names_free_guide_item(built_site):
+    # Dec. 16, 2026 (persona pass 8): the free swim from the winter break guide can take the third spot in the kids line.
+    html = _page(built_site, "index.html")
+    if "This weekend with kids:" in html:
+        assert "open swim at Bay View High School" in html

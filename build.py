@@ -1123,6 +1123,12 @@ def build_one(d, newest):
         _kg = next((g for g in GUIDES if g.get("status") != "planned" and g.get("season") and re.search(r"kids|family", g["slug"]) and g["season"]["start"] <= (day + dt.timedelta(days=14)).isoformat() and g["season"]["end"] >= day.isoformat()), None)
         if _wkk or _kg:
             _parts = [f'{ev["title"]} ({ev_date(ev, day).strftime("%a.")} {ev["when"]})' for ev in _wkk[:3]]
+            # Dec. 16, 2026 (persona pass 8): a free kids item from the season guide that runs this weekend (the free swim)
+            # takes the third slot, because it's often the best free option and isn't an Events listing.
+            _fri = (day + dt.timedelta(days=(4 - day.weekday()) % 7)).isoformat()
+            _gfree = [it for s_ in (_kg or {}).get("sections", []) for it in s_.get("items", []) if it.get("free") and it.get("until", "") >= _fri]
+            if _gfree:
+                _parts = _parts[:2] + [f'{_gfree[0]["name"][:1].lower() + _gfree[0]["name"][1:] if _parts else _gfree[0]["name"]} ({_gfree[0]["when"]})']
             _txt = ("This weekend with kids: " + (", ".join(_parts[:-1]) + " and " + _parts[-1] if len(_parts) > 1 else "".join(_parts)) + "." if _parts else "Planning the weekend with kids?" + (f' Our guide: {_kg["title"].split(":")[0]}.' if _kg else ""))
             brief_items.append({"text": _txt, "url": "/weekend.html#kids" if _parts else (f'/guide/{_kg["slug"]}.html' if _kg else "/weekend.html")})  # pass 8: the picks live on the weekend page
     brief_html = ('<section class="brief" aria-label="Bay View in 60 seconds"><h2>Bay View in 60 seconds</h2><ul>'

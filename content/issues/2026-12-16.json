@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "7:25 p.m.",
+ "updated_at": "7:29 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -401,7 +401,7 @@
   },
   "pickup": {
    "v": "Winter parking rules in effect",
-   "s": "No parking 2 to 6 a.m. on highways and bus routes through March 1; side streets need a night permit all year",
+   "s": "No parking 2 to 6 a.m. on highways and bus routes through March 1; side streets need a night permit all year; after snow stops, clear your sidewalk within 24 hours",
    "href": "https://city.milwaukee.gov/ImageLibrary/User/mpdclo/D2/Documents/WINTERPARKINGREGULATIONS.pdf",
    "class": "warm"
   },
@@ -516,7 +516,7 @@
    "where": "Healium Restore, 435 E. Lincoln Ave.",
    "link": "https://www.healiumhotyoga.com/happenings/candleslowflowdec26",
    "kind": "Community",
-   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too.",
+   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too. The studio's class pages end in \"dec26,\" its label for December, not the date.",
    "image": "/photos/ev-healium-candle-flow-1218.jpg"
   },
   {
@@ -681,7 +681,7 @@
    "where": "Healium Restore, 435 E. Lincoln Ave.",
    "link": "https://www.healiumhotyoga.com/happenings/communitymeditationdec26",
    "kind": "Community",
-   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome.",
+   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome. The studio's class pages end in \"dec26,\" its label for December, not the date.",
    "image": "/photos/ev-healium-meditation-1220.jpg"
   },
   {
@@ -940,7 +940,7 @@
    "when": "12 pm",
    "title": "Solidarity Supper Club + 10-4 Good Buddy",
    "where": "Cactus+ at Cactus Club, 2496 S. Wentworth Ave.",
-   "link": "https://cactusclubmilwaukee.com/",
+   "link": "https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/",
    "kind": "Community",
    "desc": "A supper club gathering at Cactus+, presented by Community Resilience at Cactus. Free, all ages."
   },
@@ -976,7 +976,7 @@
  "coming_up": [
   {
    "date": "2026-12-17",
-   "text": "Snow through the morning commute; the city's snow page posts any snow emergency",
+   "text": "Snow through the morning commute; Thursday's edition will have the totals and whether a snow emergency was called",
    "url": "https://city.milwaukee.gov/Snow"
   }
  ]
