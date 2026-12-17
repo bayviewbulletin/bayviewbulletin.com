@@ -290,5 +290,5 @@ def test_pass6_old_edition_and_openings_and_guides(built_site):
 def test_pass7_gap_note_wraps_and_ticker_copy_unfocusable(built_site):
     home = _page(built_site, "index.html")
     assert 'class="upd">No edition' not in home
-    assert ".greet .gapnote{display:block" in home or ".greet .gapnote{display:block" in (built_site / "style.css").read_text() if (built_site / "style.css").exists() else True
+    assert 'class="gapnote">No edition' in home
     assert 'aria-hidden="true"><a tabindex="-1"' in home
