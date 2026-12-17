@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-24-twas-the-nite-hot-chocolate-pop-up@bayviewbulletin.com
-DTSTAMP:20261217T013835Z
+DTSTAMP:20261217T014619Z
 DTSTART;TZID=America/Chicago:20261224T180000
-DTEND;TZID=America/Chicago:20261224T200000
+DTEND;TZID=America/Chicago:20261225T000000
 SUMMARY:'Twas the Nite hot chocolate pop-up
 LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
 DESCRIPTION:Valrhona hot chocolate with toasted meringue inside Busby's\, 6 p.m. to midnight\, with fire pits on the patio\; spiking it is optional. https://twasthenite.com/ (via The Bay View Bulletin)

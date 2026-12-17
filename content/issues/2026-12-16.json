@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "7:29 p.m.",
+ "updated_at": "7:46 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -184,6 +184,10 @@
      {
       "label": "Bay View Bulletin: at the same meeting, the council passed all five Bay View items 15-0",
       "url": "/story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html"
+     },
+     {
+      "label": "Bay View Bulletin: at the same meeting, the council asked for an outside I-794 review, 14-1",
+      "url": "/story/2026-12-16-council-asks-for-an-outside-review-of-the-state-s-i-794-plan.html"
      }
     ],
     "image": {
@@ -199,7 +203,7 @@
    {
     "title": "The season's first accumulating snow is due tonight",
     "dek": "Forecasters expect about half an inch to an inch and a half by Thursday morning's commute.",
-    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Wednesday stayed dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 7:25 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb. Once the snow stops, the city aims to have main streets plowed to pavement within 12 hours and side streets passable within 24 to 48 hours, and it says garbage and recycling pickup may run late, so leave carts out until they're emptied. Property owners get 24 hours to clear their sidewalks, and it asks people not to shovel or blow snow back into the street. If a snow emergency is called overnight, the city's free parking text alerts are the fastest way to hear; the sign-up link is below. During a snow emergency, cars must follow the one-side parking rule by 10 p.m., and the closest emergency lot is at Parkside School of the Arts, 2969 S. Howell Ave.\n\nIf enough snow sticks, Humboldt Park's county sledding hill is lit until 8:30 p.m. when conditions allow; our winter break guide, linked below, has the details.",
+    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Wednesday stayed dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 7:25 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb.\n\nOnce the snow stops, the city aims to have main streets plowed to pavement within 12 hours and side streets passable within 24 to 48 hours, and it says garbage and recycling pickup may run late, so leave carts out until they're emptied.\n\nProperty owners get 24 hours after the snow stops to clear their sidewalks, and the city asks people not to shovel or blow snow back into the street. If a snow emergency is called overnight, the city's free parking text alerts are the fastest way to hear; the sign-up link is below.\n\nDuring a snow emergency, cars must follow the one-side parking rule by 10 p.m., and the closest emergency lot is at Parkside School of the Arts, 2969 S. Howell Ave.\n\nIf enough snow sticks, Humboldt Park's county sledding hill is lit until 8:30 p.m. when conditions allow; our winter break guide, linked below, has the details.",
     "tag": "Weather",
     "source_name": "FOX6 News",
     "source_url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121626",
@@ -516,12 +520,12 @@
    "where": "Healium Restore, 435 E. Lincoln Ave.",
    "link": "https://www.healiumhotyoga.com/happenings/candleslowflowdec26",
    "kind": "Community",
-   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too. The studio's class pages end in \"dec26,\" its label for December, not the date.",
+   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too. Healium files this class under its December schedule.",
    "image": "/photos/ev-healium-candle-flow-1218.jpg"
   },
   {
    "day": "Fri. Dec. 18",
-   "when": "6 pm",
+   "when": "6 pm-12 am",
    "title": "'Twas the Nite hot chocolate pop-up",
    "where": "Busby's, 3475 S. Kinnickinnic Ave.",
    "link": "https://twasthenite.com/",
@@ -681,7 +685,7 @@
    "where": "Healium Restore, 435 E. Lincoln Ave.",
    "link": "https://www.healiumhotyoga.com/happenings/communitymeditationdec26",
    "kind": "Community",
-   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome. The studio's class pages end in \"dec26,\" its label for December, not the date.",
+   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome. Healium files this class under its December schedule.",
    "image": "/photos/ev-healium-meditation-1220.jpg"
   },
   {
@@ -870,7 +874,7 @@
   },
   {
    "day": "Thu. Dec. 24",
-   "when": "6 pm",
+   "when": "6 pm-12 am",
    "title": "'Twas the Nite hot chocolate pop-up",
    "where": "Busby's, 3475 S. Kinnickinnic Ave.",
    "link": "https://twasthenite.com/",

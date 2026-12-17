@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-20-community-meditation@bayviewbulletin.com
-DTSTAMP:20261217T013835Z
+DTSTAMP:20261217T014619Z
 DTSTART;TZID=America/Chicago:20261220T090000
 DTEND;TZID=America/Chicago:20261220T100000
 SUMMARY:Community Meditation
 LOCATION:Healium Restore\, 435 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:A guided meditation for all experience levels\, in the studio or online\; the studio asks people to sign up by email. Free\, donations welcome. The studio's class pages end in "dec26\," its label for December\, not the date. https://www.healiumhotyoga.com/happenings/communitymeditationdec26 (via The Bay View Bulletin)
+DESCRIPTION:A guided meditation for all experience levels\, in the studio or online\; the studio asks people to sign up by email. Free\, donations welcome. Healium files this class under its December schedule. https://www.healiumhotyoga.com/happenings/communitymeditationdec26 (via The Bay View Bulletin)
 URL:https://www.healiumhotyoga.com/happenings/communitymeditationdec26
 END:VEVENT
 END:VCALENDAR

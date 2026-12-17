@@ -25,9 +25,12 @@
   "status": "closing",
   "name": "Semolina",
   "address": "2474 S. Kinnickinnic Ave.",
-  "note": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
-  "url": "https://www.facebook.com/SemolinaMKE",
-  "source": "Semolina on Facebook"
+  "note": "The pasta shop lost its lease when the building sold. Its owners told Milwaukee Record they plan to stay open through New Year's Eve and hope to reopen nearby; no new spot has been named.",
+  "url": "https://milwaukeerecord.com/food-drink/its-sad-and-im-upset-semolina-to-leave-current-site-by-end-of-year-seeks-new-location/",
+  "source": "Milwaukee Record",
+  "note_before": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
+  "expected": "2026-12-31",
+  "checked": "2026-12-16"
  },
  {
   "date": "2026-12-15",
