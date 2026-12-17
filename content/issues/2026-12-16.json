@@ -203,7 +203,7 @@
    {
     "title": "The season's first accumulating snow is due tonight",
     "dek": "Forecasters expect about half an inch to an inch and a half by Thursday morning's commute.",
-    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Wednesday stayed dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 7:25 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb.\n\nOnce the snow stops, the city aims to have main streets plowed to pavement within 12 hours and side streets passable within 24 to 48 hours, and it says garbage and recycling pickup may run late, so leave carts out until they're emptied.\n\nProperty owners get 24 hours after the snow stops to clear their sidewalks, and the city asks people not to shovel or blow snow back into the street. If a snow emergency is called overnight, the city's free parking text alerts are the fastest way to hear; the sign-up link is below.\n\nDuring a snow emergency, cars must follow the one-side parking rule by 10 p.m., and the closest emergency lot is at Parkside School of the Arts, 2969 S. Howell Ave.\n\nIf enough snow sticks, Humboldt Park's county sledding hill is lit until 8:30 p.m. when conditions allow; our winter break guide, linked below, has the details.",
+    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Wednesday stayed dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 7:25 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb.\n\nOnce the snow stops, the city aims to have main streets plowed to pavement within 12 hours and side streets passable within 24 to 48 hours, and it says garbage and recycling pickup may run late, so leave carts out until they're emptied.\n\nProperty owners get 24 hours after the snow stops to clear their sidewalks, and the city asks people not to shovel or blow snow back into the street.\n\nDuring a snow emergency, cars must follow the one-side parking rule by 10 p.m., and the closest emergency lot is at Parkside School of the Arts, 2969 S. Howell Ave. If a snow emergency is called overnight, the city's free parking text alerts are the fastest way to hear; the sign-up link is below.\n\nIf enough snow sticks, Humboldt Park's county sledding hill is lit until 8:30 p.m. when conditions allow; our winter break guide, linked below, has the details.",
     "tag": "Weather",
     "source_name": "FOX6 News",
     "source_url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121626",
@@ -468,7 +468,7 @@
   },
   {
    "day": "Thu. Dec. 17",
-   "when": "7 pm",
+   "when": "7-9 pm",
    "title": "Bay View Table Tennis Club",
    "where": "Puddler's Hall, 2461 S. St. Clair St.",
    "link": "https://puddlershall.com/calendar/",
@@ -520,7 +520,7 @@
    "where": "Healium Restore, 435 E. Lincoln Ave.",
    "link": "https://www.healiumhotyoga.com/happenings/candleslowflowdec26",
    "kind": "Community",
-   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too. Healium files this class under its December schedule.",
+   "desc": "A slower-paced, candlelit yoga flow for all levels; included in Healium memberships and packages, with single-class pricing too.",
    "image": "/photos/ev-healium-candle-flow-1218.jpg"
   },
   {
@@ -685,7 +685,7 @@
    "where": "Healium Restore, 435 E. Lincoln Ave.",
    "link": "https://www.healiumhotyoga.com/happenings/communitymeditationdec26",
    "kind": "Community",
-   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome. Healium files this class under its December schedule.",
+   "desc": "A guided meditation for all experience levels, in the studio or online; the studio asks people to sign up by email. Free, donations welcome.",
    "image": "/photos/ev-healium-meditation-1220.jpg"
   },
   {
@@ -884,7 +884,7 @@
   },
   {
    "day": "Thu. Dec. 24",
-   "when": "7 pm",
+   "when": "7-9 pm",
    "title": "Bay View Table Tennis Club",
    "where": "Puddler's Hall, 2461 S. St. Clair St.",
    "link": "https://puddlershall.com/calendar/",

@@ -1208,6 +1208,10 @@ def build_one(d, newest):
     _spot = groups.pop("Business spotlight", None)
     # Ben, Nov. 26: the spotlight is its own full-width band mid-page; the news blocks follow the lead.
     spot_html = (f'<section class="spotband"><h2><span>Business spotlight</span><a href="/spotlight.html">Read the spotlight →</a></h2>{spot_card(_spot[0])}</section>') if _spot else ""
+    # Dec. 16, 2026 (persona pass 10): a section whose only stories are weather or snow stories already linked in the
+    # 60-second box doesn't get a second teaser lower on the page (the weather card, the box and Coming up cover it).
+    _bu_ = {b.get("url") for b in brief_items if b.get("url")}
+    groups = {k_: v_ for k_, v_ in groups.items() if not (v_ and all(x_["url"] in _bu_ and (is_weather(x_) or re.search(r"\bsnow\b", x_.get("title", ""), re.I)) for x_ in v_))}
     topics = "".join(f'<section class="topic{" w" if sec in WARM else ""}"><h2>{e(sec)}<a href="{LABEL_PAGE.get(sec, "/section/" + slug(sec) + ".html")}">More →</a></h2>{"".join(row(x, False) for x in xs[:3])}</section>' for sec, xs in groups.items())
     # Nov. 25: in-season guides get a tease under the lead; the openings tracker gets a strip of its latest entries.
     # Dec. 16, 2026 (persona pass 2): a guide shows up on the front page up to a week before its season starts, so families can plan.
@@ -1301,7 +1305,7 @@ def build_one(d, newest):
     for x in ALL_STORIES:
         v_ = x.get("vote_on")
         if v_ and d["date"] < v_ <= _end and x.get("issue_date", "") <= d["date"]:
-            _cu.append((v_, f'Up for a vote: {x["title"]}', x["url"]))
+            _cu.append((v_, (f'Council or committee vote: {x["title"]}' if re.search(r"council|committee|commission|board|vote", x["title"], re.I) else f'Next step due: {x["title"]}'), x["url"]))
     _mps = SCHOOLS[0] if SCHOOLS else None
     for a_, b_, lab_ in (_mps or {}).get("off", []):
         if d["date"] < a_ <= _end:

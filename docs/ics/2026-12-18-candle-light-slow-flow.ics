@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-18-candle-light-slow-flow@bayviewbulletin.com
-DTSTAMP:20261217T015220Z
+DTSTAMP:20261217T015908Z
 DTSTART;TZID=America/Chicago:20261218T180000
 DTEND;TZID=America/Chicago:20261218T191500
 SUMMARY:Candle Light Slow Flow
 LOCATION:Healium Restore\, 435 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:A slower-paced\, candlelit yoga flow for all levels\; included in Healium memberships and packages\, with single-class pricing too. Healium files this class under its December schedule. https://www.healiumhotyoga.com/happenings/candleslowflowdec26 (via The Bay View Bulletin)
+DESCRIPTION:A slower-paced\, candlelit yoga flow for all levels\; included in Healium memberships and packages\, with single-class pricing too. https://www.healiumhotyoga.com/happenings/candleslowflowdec26 (via The Bay View Bulletin)
 URL:https://www.healiumhotyoga.com/happenings/candleslowflowdec26
 END:VEVENT
 END:VCALENDAR
