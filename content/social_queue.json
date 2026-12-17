@@ -836,7 +836,9 @@
       "https://bayviewbulletin.com/fb/2026-12-17/08.jpg"
     ],
     "caption": "Neighbors' petition asks the city to keep the Army Reserve site green\n\nBay View in 60 seconds, Thursday (news for Milwaukee's Bay View neighborhood):\n→ The Vanguard will revive one retired dish a month starting Jan. 1, beginning with its South Buffalo Poutine.\n→ Holiday hours are in from Tenuta's, Three Brothers, Ela Mari, Fiber Fever and Heirloom.\n→ Bay View Library has canceled both of today's kids' programs, Story Time with Play Group and Read, Play, Create!\n→ Today: Clementines' holiday party with a pantry food drive, trivia at Happy Dough Lucky and table tennis at Puddler's Hall.\n→ In the Buzz: 1800s fire department buttons dug up in a Wentworth Avenue yard.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122114111073562745",
+    "done_at": "2026-12-17T16:05:04+00:00"
   },
   {
     "id": "2026-12-17-story-01",
@@ -872,6 +874,8 @@
       "https://bayviewbulletin.com/fb/2026-12-17-weekend/07.jpg"
     ],
     "caption": "The last full weekend before Christmas is packed: holiday shows, Santa, a vegan market and plenty of free stuff. Here are a few picks.\n\n1. Fri. Dec. 18, 6:30 pm: The Holiday Show: Lake Drive, Rematch + Hot Mess (Cactus Club)\n2. Sat. Dec. 19, 12-2 pm: Take One final showcase (Avalon Atmospheric Theater)\n3. Sat. Dec. 19, 3-6 pm: Santa visits Torzala Brewing (Torzala Brewing Co.)\n4. Sat. Dec. 19, 2 pm: Holiday Trivia & Cookie Exchange at Busby's (Busby's)\n5. Sun. Dec. 20, 12-4 pm: Milwaukee Vegan Holiday Pop-Up (Beulah Brinton Community Center)\n\nEvery event this weekend is on our site. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122114111487562745",
+    "done_at": "2026-12-17T16:05:04+00:00"
   }
 ]
