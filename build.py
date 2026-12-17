@@ -769,6 +769,11 @@ def schools_page(d):
             up.append(f"<li><b>{e(when)}</b> · {e(lab)}{e(back)}</li>")
         today_lab = school_off(x, day) if day.weekday() < 5 else "Weekend"
         status = (f"No school {e(short_date(day))} ({e(today_lab)})" if today_lab else f"In session {e(short_date(day))}")  # pass 8: dated, so it reads right in the evening
+        # Dec. 16, 2026 (persona pass 9): name the next school day, so the line also answers "is there school tomorrow?"
+        _nx = day + dt.timedelta(days=1)
+        while (_nx.weekday() >= 5 or school_off(x, _nx)) and (_nx - day).days < 30:
+            _nx += dt.timedelta(days=1)
+        status += f" · Next school day {e(short_date(_nx))}, unless a snow day is called"
         addr = f' · {e(x["address"])}' if x.get("address") else ""
         note = f'<p class="pagedek">{e(x["note"])}</p>' if x.get("note") else ""
         last = f'<li><b>{e(short_date(dt.date.fromisoformat(x["last_day"])))}</b> · Last day of school</li>' if x.get("last_day") and x["last_day"] >= day.isoformat() else ""
