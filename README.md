@@ -273,3 +273,13 @@ Ben, Dec. 3: the Sunday "This week in Bay View" Reel has **no music**: a silent 
 - Events: today's ended events move to the end of today's list.
 - The catch-up box and the City Hall page show a preview's result update; on the City page an updated preview sits below the results.
 - Archive rows for quiet editions show the lead and spotlight, not the greeting. Buzz links say "visit their site" when they don't go to a social post.
+
+### PASS 6
+- Story pages say what the site is under the headline; link lists are titled "Links for this story"; a second or third "Follow this story" timeline folds up.
+- Buzz links to a social page (not a post) say "visit their page".
+- Weather tile: after 5 p.m. the line under tonight's forecast shows `utilities.weather.tonight` when the day file sets it.
+- Safety box names the next District 6 meeting (D6_MEETINGS) and "Where things stand" lines (SAFETY_STATUS), each until its date.
+- Archive and the home gap note give the reason in NO_EDITION_WHY. Openings rows show "Added" and "Not rechecked yet". Older editions don't show tracker notes checked after their date.
+- Start page puts Safety and garbage day second and third; the home basics line adds "With kids this weekend" (/weekend.html#kids).
+- Events: with Free only and With kids on, the kids-guide pointer names a guide item marked "free" (until its "until" date). Kids guides link Events with kids and School days off under the intro. Guide items with "tease": false stay out of the weekend teaser. "Everyone welcome" counts as all ages (daytime rule still applies).
+- Updated previews can carry "update_url"; the story page and catch-up box link it.

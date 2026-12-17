@@ -269,7 +269,7 @@ def ev_when_tags(dd, today):
 # "Kids OK" when its own wording says it's for kids or families, and "All ages" when the listing says all ages.
 # A day file can set "kids": "Kids OK", "All ages" or "no" on an event to override the wording.
 KIDS_RE = re.compile(r"\b(kids?|children|child's|family|families|toddlers?|story ?time|storytime|tweens?|preschool|santa|ages \d+ ?(and|to|-) ?(up|\d+)|grades? k)\b", re.I)
-ALLAGES_RE = re.compile(r"\ball[- ]ages\b", re.I)
+ALLAGES_RE = re.compile(r"\ball[- ]ages\b|\beveryone (?:is )?welcome\b", re.I)
 ADULT_RE = re.compile(r"(\b21\+|\b18\+|21 and (over|up)|18 and (over|up)|adults? only|for adults|\bburlesque\b|drag brunch|bar crawl)", re.I)
 
 
@@ -291,6 +291,11 @@ def ev_kids(ev):
             return ""
         return "All ages"
     return ""
+
+
+# Dec. 16, 2026 (persona pass 6): days with no edition say why when we know.
+NO_EDITION_WHY = {"2026-12-12": "a technical problem stopped our publishing",
+                  "2026-12-15": "a technical problem stopped our publishing"}
 
 
 def ev_free(ev):
@@ -574,7 +579,7 @@ footer a{color:var(--lake);display:inline-block;padding:3px 0}.evcal a{display:i
 .rmkt{display:flex;flex-wrap:wrap;gap:12px 28px;padding:14px 16px;margin:10px 0;background:var(--lake-soft);border-left:4px solid var(--lake)}.rmkt div{display:flex;flex-direction:column}.rmkt b{font:900 26px var(--plate);color:var(--lake)}.rmkt span{font:600 13px var(--sans);color:var(--muted)}.rmkt p{flex-basis:100%;margin:0;font:13px var(--sans);color:var(--muted)}
 .remap-wrap{margin:14px 0 4px}#remap{height:380px;border:1px solid var(--rule);z-index:0}@media(max-width:600px){#remap{height:300px}}.remap-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px;font:13px var(--sans);color:var(--muted)}.remap-key .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:2px solid #fff;box-shadow:0 0 0 1px var(--rule)}.dot.r{background:#1F4E79}.dot.c{background:#C4511D}.leaflet-popup-content{font:14px/1.4 var(--sans)}
 /* Nov. 25: guides, openings tracker, City Hall this week */
-.guidetease{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:14px 0 4px;padding:12px 16px;border:1px solid var(--rule);border-left:4px solid var(--warm);background:var(--warm-soft);color:var(--ink);text-decoration:none}.guidetease .k{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--on-color);background:var(--warm);padding:3px 7px;border-radius:2px}.guidetease b{font:700 19px/1.3 var(--serif)}.guidetease .go{font:600 14px var(--sans);color:var(--warm-ink);margin-left:auto}.ocstrip{margin:18px 0 0;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--lake)}.ocstrip h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;font:800 18px var(--serif)}.ocstrip h2 a{font:600 14px var(--sans);color:var(--lake)}.ocstrip ul{list-style:none;margin:0;padding:0}.ocstrip li{padding:5px 0;font:16px/1.4 var(--serif)}.ocstrip li span{color:var(--muted);font-size:15px}.ocstrip b,.ocrow b{display:inline-block;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:2px;margin-right:6px;color:var(--on-color);background:var(--lake)}.ocstrip b.closed,.ocrow b.closed,.ocstrip b.seasonal,.ocrow b.seasonal{background:var(--muted)}.ocstrip b.coming,.ocrow b.coming,.ocstrip b.closing,.ocrow b.closing{background:var(--warm)}.ocrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}.ocrow b{justify-self:start;height:fit-content}.ocrow h3{font:700 19px/1.3 var(--serif);margin:0}.ocrow h3 a{color:inherit}.ocrow .w{font:600 13px var(--sans);color:var(--muted);margin:2px 0}.ocrow p{margin:2px 0 0}.ocrow .src{color:var(--muted);font-size:14px}@media(max-width:520px){.ocrow{grid-template-columns:1fr;gap:4px}}.chw{display:block;margin:14px 0 20px;padding:14px 16px;border:1px solid var(--rule);border-left:4px solid var(--lake);background:var(--lake-soft);color:var(--ink);text-decoration:none}.chw h3{font:700 21px/1.25 var(--serif);margin:2px 0 4px}.chw p{margin:0;color:var(--muted)}.story .body ul{margin:0 0 14px;padding-left:22px}.story .body li{margin:0 0 6px}.gsec{margin:26px 0 0}.gsec>h2{font:800 22px var(--serif);margin:0 0 6px;padding-top:10px;border-top:4px solid var(--warm)}.gitem{padding:12px 0;border-bottom:1px solid var(--rule)}.gitem h3{font:700 19px/1.3 var(--serif);margin:0}.gitem h3 a{color:inherit}.gitem .gwhen{font:700 13px var(--sans);color:var(--warm);margin:3px 0}.gitem p{margin:2px 0 0}.gitem .meta{font:13px var(--sans);color:var(--muted);margin-top:4px}.gitem .meta a{color:var(--lake)}.comingup{margin:26px 0 0;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--ink)}.comingup h2{font:800 18px var(--serif);margin:0 0 6px}.comingup ul{list-style:none;margin:0;padding:0}.comingup li{padding:5px 0;font:16px/1.4 var(--serif);border-bottom:1px solid var(--rule)}.comingup li:last-child{border-bottom:0}.comingup li span{display:inline-block;min-width:110px;font:700 13px var(--sans);color:var(--muted)}.comingup li a{color:var(--ink)}.startgrid{display:grid;gap:10px;margin:14px 0}.startgrid a{display:block;padding:12px 14px;border:1px solid var(--rule);border-left:4px solid var(--lake);color:var(--ink);text-decoration:none}.startgrid a b{display:block;font:700 18px/1.3 var(--serif)}.startgrid a span{font:15px/1.4 var(--sans);color:var(--muted)}.newtag{display:inline-block;font:700 10px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--warm-ink);border:1px solid var(--warm);padding:1px 5px;border-radius:2px;margin-left:4px;vertical-align:2px}.ev.over{opacity:.5}.ev.over .t::after{content:" · ended"}.chip.over{opacity:.45}.chip.over .t::after{content:" · ended"}.aboutline{margin:22px 0 0;padding:12px 14px;border:1px solid var(--rule);font:15px/1.45 var(--sans);color:var(--muted)}.aboutline a{color:var(--lake);font-weight:600}.gsec.past>h2{border-top-color:var(--rule);color:var(--muted)}.gsec.past ul{margin:0;padding-left:20px;color:var(--muted)}.gsec.past li{margin:0 0 4px}.basics{margin:10px 0 4px;font:600 14px/1.6 var(--sans);color:var(--muted)}.basics a{color:var(--lake)}.sbox{margin:14px 0 22px;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--lake)}.sbox h2{font:800 18px var(--serif);margin:0 0 6px}.sbox ul{margin:0 0 8px;padding-left:20px}.sbox li{margin:0 0 4px;font:16px/1.4 var(--serif)}.sbox a{color:var(--lake);font-weight:600}.sbox p{margin:4px 0 0;font:15px/1.45 var(--sans)}.sbox .sbnote{color:var(--muted)}.morelinks a{color:var(--lake);text-decoration:underline;font-weight:600}
+.guidetease{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin:14px 0 4px;padding:12px 16px;border:1px solid var(--rule);border-left:4px solid var(--warm);background:var(--warm-soft);color:var(--ink);text-decoration:none}.guidetease .k{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--on-color);background:var(--warm);padding:3px 7px;border-radius:2px}.guidetease b{font:700 19px/1.3 var(--serif)}.guidetease .go{font:600 14px var(--sans);color:var(--warm-ink);margin-left:auto}.ocstrip{margin:18px 0 0;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--lake)}.ocstrip h2{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;font:800 18px var(--serif)}.ocstrip h2 a{font:600 14px var(--sans);color:var(--lake)}.ocstrip ul{list-style:none;margin:0;padding:0}.ocstrip li{padding:5px 0;font:16px/1.4 var(--serif)}.ocstrip li span{color:var(--muted);font-size:15px}.ocstrip b,.ocrow b{display:inline-block;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:2px 6px;border-radius:2px;margin-right:6px;color:var(--on-color);background:var(--lake)}.ocstrip b.closed,.ocrow b.closed,.ocstrip b.seasonal,.ocrow b.seasonal{background:var(--muted)}.ocstrip b.coming,.ocrow b.coming,.ocstrip b.closing,.ocrow b.closing{background:var(--warm)}.ocrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--rule)}.ocrow b{justify-self:start;height:fit-content}.ocrow h3{font:700 19px/1.3 var(--serif);margin:0}.ocrow h3 a{color:inherit}.ocrow .w{font:600 13px var(--sans);color:var(--muted);margin:2px 0}.ocrow p{margin:2px 0 0}.ocrow .src{color:var(--muted);font-size:14px}@media(max-width:520px){.ocrow{grid-template-columns:1fr;gap:4px}}.chw{display:block;margin:14px 0 20px;padding:14px 16px;border:1px solid var(--rule);border-left:4px solid var(--lake);background:var(--lake-soft);color:var(--ink);text-decoration:none}.chw h3{font:700 21px/1.25 var(--serif);margin:2px 0 4px}.chw p{margin:0;color:var(--muted)}.story .body ul{margin:0 0 14px;padding-left:22px}.story .body li{margin:0 0 6px}.gsec{margin:26px 0 0}.gsec>h2{font:800 22px var(--serif);margin:0 0 6px;padding-top:10px;border-top:4px solid var(--warm)}.gitem{padding:12px 0;border-bottom:1px solid var(--rule)}.gitem h3{font:700 19px/1.3 var(--serif);margin:0}.gitem h3 a{color:inherit}.gitem .gwhen{font:700 13px var(--sans);color:var(--warm);margin:3px 0}.gitem p{margin:2px 0 0}.gitem .meta{font:13px var(--sans);color:var(--muted);margin-top:4px}.gitem .meta a{color:var(--lake)}.comingup{margin:26px 0 0;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--ink)}.comingup h2{font:800 18px var(--serif);margin:0 0 6px}.comingup ul{list-style:none;margin:0;padding:0}.comingup li{padding:5px 0;font:16px/1.4 var(--serif);border-bottom:1px solid var(--rule)}.comingup li:last-child{border-bottom:0}.comingup li span{display:inline-block;min-width:110px;font:700 13px var(--sans);color:var(--muted)}.comingup li a{color:var(--ink)}.startgrid{display:grid;gap:10px;margin:14px 0}.startgrid a{display:block;padding:12px 14px;border:1px solid var(--rule);border-left:4px solid var(--lake);color:var(--ink);text-decoration:none}.startgrid a b{display:block;font:700 18px/1.3 var(--serif)}.startgrid a span{font:15px/1.4 var(--sans);color:var(--muted)}.newtag{display:inline-block;font:700 10px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--warm-ink);border:1px solid var(--warm);padding:1px 5px;border-radius:2px;margin-left:4px;vertical-align:2px}.ev.over{opacity:.5}.ev.over .t::after{content:" · ended"}.chip.over{opacity:.45}.chip.over .t::after{content:" · ended"}.aboutline{margin:22px 0 0;padding:12px 14px;border:1px solid var(--rule);font:15px/1.45 var(--sans);color:var(--muted)}.aboutline a{color:var(--lake);font-weight:600}.gsec.past>h2{border-top-color:var(--rule);color:var(--muted)}.gsec.past ul{margin:0;padding-left:20px;color:var(--muted)}.gsec.past li{margin:0 0 4px}.basics{margin:10px 0 4px;font:600 14px/1.6 var(--sans);color:var(--muted)}.basics a{color:var(--lake)}.sbox{margin:14px 0 22px;padding:14px 16px;border:1px solid var(--rule);border-top:4px solid var(--lake)}.sbox h2{font:800 18px var(--serif);margin:0 0 6px}.sbox ul{margin:0 0 8px;padding-left:20px}.sbox li{margin:0 0 4px;font:16px/1.4 var(--serif)}.sbox a{color:var(--lake);font-weight:600}.sbox p{margin:4px 0 0;font:15px/1.45 var(--sans)}.sbox .sbnote{color:var(--muted)}.morelinks a{color:var(--lake);text-decoration:underline;font-weight:600}.sitetag{margin:4px 0 10px;font:14px/1.45 var(--sans);color:var(--muted)}.sitetag a{color:var(--lake);font-weight:600}details.follow>summary{cursor:pointer;font:700 15px var(--sans);color:var(--lake);margin:18px 0 0}
 .dateline .mk{width:26px;height:26px;display:block}.foot-brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;margin-bottom:8px;font:700 15px var(--sans);color:var(--ink)}.foot-brand img{width:28px;height:28px}.foot-brand em{font:italic 400 15px var(--serif);color:var(--muted)}
 """
 # Dec. 3, 2026 (Ben): fonts are self-hosted from static/fonts/ (OFL, from Fontsource), so there's no render-blocking Google Fonts request.
@@ -661,6 +666,7 @@ THREAD_NAMES = {}
 # Dec. 16, 2026 (persona audit): civic stories land on City Hall by their tag too, not only by section; safety stories
 # land on Safety by tag.
 CIVIC_TAGS = {"City Hall", "Development", "Government", "On the agenda", "Hoan Bridge / I-794", "Transportation", "Elections", "Taxes"}
+SOCIAL_POST_RE = re.compile(r"/posts?/|/p/|/reels?/|/status/|/videos?/|/events/|/permalink|/photos?/|story_fbid|/comments/|/share/")
 SOCIAL_RE = re.compile(r"facebook\.com|instagram\.com|fb\.com|threads\.net|(?<![a-z])x\.com|twitter\.com|reddit\.com")
 SAFETY_TAGS = {"Safety", "Public safety", "Crime", "Fire"}
 
@@ -783,7 +789,7 @@ def buzz_card(b, big=False):
            f'<figcaption>{cap_label(im)}<a href="{e(im.get("credit_url") or "#")}" rel="noopener">{e(im.get("credit", ""))}</a></figcaption></figure>') if im else ""
     return (f'<article class="bz{" hot" if b.get("tone") == "hot" else ""}">{stamp}{pic}<span class="bk">{e(b["kicker"])}</span>'
             f'<h3>{e(b["headline"])}</h3><p>{e(b["body"])}</p>'
-            f'<a class="via" href="{e(b["source_url"])}" rel="noopener">— {who} · {"see the post" if SOCIAL_RE.search(b["source_url"]) else "visit their site"} →</a></article>')
+            f'<a class="via" href="{e(b["source_url"])}" rel="noopener">— {who} · {("see the post" if SOCIAL_POST_RE.search(b["source_url"]) else "visit their page") if SOCIAL_RE.search(b["source_url"]) else "visit their site"} →</a></article>')
 
 
 BUZZ_NOTE = ("The Bay View Buzz rounds up what neighbors are posting about local businesses, events and oddities in public groups and on social media "
@@ -842,8 +848,9 @@ def links_html(s):
     ls = s.get("links") or []
     if not ls:
         return ""
-    name = s["title"].replace("Spotlight: ", "")
-    return (f'<section class="morelinks"><h2>More about {e(name)}</h2><ul>'
+    # Dec. 16, 2026 (persona pass 6): spotlights keep the business name; other stories get a short heading, not the headline again.
+    name = s["title"].replace("Spotlight: ", "") if s["title"].startswith("Spotlight: ") else ""
+    return (f'<section class="morelinks"><h2>{"More about " + e(name) if name else "Links for this story"}</h2><ul>'
             + "".join(f'<li><a href="{e(l["url"])}" rel="noopener">{e(l["label"])}</a></li>' for l in ls) + "</ul></section>")
 
 ALL_HISTORY = []  # one Bay View history item per day (Ben, Nov. 13)
@@ -976,9 +983,13 @@ def build_one(d, newest):
                         f'<b>{e(_n["title"])} →</b></a>')
             _li = "".join((f'<li class="here"><span>{e(x["display_date"].split(",", 1)[-1].strip())}</span> {e(x["title"])} <em>(this story)</em></li>' if x["url"] == s["url"]
                            else f'<li><span>{e(x["display_date"].split(",", 1)[-1].strip())}</span> <a href="{x["url"]}">{e(x["title"])}</a></li>') for x in _steps)
-            _follow += f'<section class="follow"><h2>Follow this story: {e(THREAD_NAMES.get(_t, _t))}</h2><ol>{_li}</ol></section>'
-        body = (f'<article class="story"><span class="kicker">{"Ask the Bulletin · " if s.get("ask") else ""}{e(s["section"])}{" · Citywide" if s.get("citywide") else ""} · {e(d["display_date"])}</span><h1>{e(s["title"])}</h1>{_pub}{_fwd}{img}'
-                f'<div class="body">{paras(s.get("body"))}</div>{_xbox}' + (f'<p class="corr"><strong>{"Update" if s.get("correction_type") == "update" else "Correction"}:</strong> {e(s["correction"])}</p>' if s.get("correction") else "") + f'{_follow}{gallery_html(s)}{links_html(s)}{src}<p class="aboutline">The Bay View Bulletin is a free daily roundup of news from Bay View, Milwaukee, with every item linked to its source. <a href="/">Today&rsquo;s front page →</a> · <a href="/start.html">New to Bay View? Start here</a> · <a href="/about.html">About us</a></p><section class="more side"><h2>More from Bay View today</h2>{others}</section></article>')
+            # Dec. 16, 2026 (persona pass 6): a story in several threads shows the first timeline open and folds the rest.
+            if _follow:
+                _follow += f'<details class="follow"><summary>Also follow: {e(THREAD_NAMES.get(_t, _t))} ({len(_steps)} stories)</summary><section class="follow"><ol>{_li}</ol></section></details>'
+            else:
+                _follow += f'<section class="follow"><h2>Follow this story: {e(THREAD_NAMES.get(_t, _t))}</h2><ol>{_li}</ol></section>'
+        body = (f'<article class="story"><span class="kicker">{"Ask the Bulletin · " if s.get("ask") else ""}{e(s["section"])}{" · Citywide" if s.get("citywide") else ""} · {e(d["display_date"])}</span><h1>{e(s["title"])}</h1><p class="sitetag">From The Bay View Bulletin, free daily news for Milwaukee&rsquo;s Bay View neighborhood. <a href="/">Today&rsquo;s edition</a> · <a href="/start.html">New here?</a></p>{_pub}{_fwd}{img}'
+                f'<div class="body">{paras(s.get("body"))}</div>{_xbox}' + (f'<p class="corr"><strong>{"Update" if s.get("correction_type") == "update" else "Correction"}:</strong> {e(s["correction"])}' + (f' <a href="{e(s["update_url"])}">Read it &rarr;</a>' if s.get("update_url") else "") + '</p>' if s.get("correction") else "") + f'{_follow}{gallery_html(s)}{links_html(s)}{src}<p class="aboutline">The Bay View Bulletin is a free daily roundup of news from Bay View, Milwaukee, with every item linked to its source. <a href="/">Today&rsquo;s front page →</a> · <a href="/start.html">New to Bay View? Start here</a> · <a href="/about.html">About us</a></p><section class="more side"><h2>More from Bay View today</h2>{others}</section></article>')
         (OUT / s["url"].lstrip("/")).write_text(shell(s["title"] + " · The Bay View Bulletin", body, d, "", {"title": s["title"], "desc": dek(s), "image": og_img((s.get("image") or {}).get("src"), s.get("section", "")), "type": "article"}, s["url"], story_ld(s, d)))
 
     # utilities
@@ -1021,6 +1032,11 @@ def build_one(d, newest):
     _w[3] = (str(_w[3]) + " wx").strip()
     utils[0] = tuple(_w)
     util_html = "".join((f'<a class="util {c}" href="{e(h)}">' if h else f'<div class="util {c}">') + f'<span class="k">{k}</span><span class="v">{e(v)}</span><span class="s">{e(s_)}</span>' + ("</a>" if h else "</div>") for k, v, s_, c, h in utils)
+    # Dec. 16, 2026 (persona pass 6): an optional utilities.weather.tonight line ("Tonight: low near 22, snow after midnight")
+    # replaces the morning reading on the tile after 5 p.m.
+    _tn = (U.get("weather") or {}).get("tonight")
+    if _tn:
+        util_html = util_html.replace('class="util wx"', f'class="util wx" data-tonight="{e(_tn)}"', 1)
     # Headline ticker: the day's most important news, in story order (top section first), each linking to its story.
 
     tops = [s for s in rest if s["key"] == "top"]; side_items = (tops + [s for s in rest if s["key"] not in ("top", "spotlight")])[:max(3, len(tops))]
@@ -1141,10 +1157,12 @@ def build_one(d, newest):
         _gl = " and ".join(short_date(g_) for g_ in _gap) if len(_gap) <= 2 else f"{short_date(_gap[0])} to {short_date(_gap[-1])}"
         _pl = [x for x in reversed(ALL_STORIES) if x["issue_date"] == _prev_ed and x["key"] != "spotlight" and not x.get("hold")][:3]
         # Dec. 16, 2026 (persona pass 4): the box sits low on the page, so the greeting carries a one-line pointer to it.
-        _gap_note = f' <span class="upd">No edition {e(_gl)}. <a href="#catchup" style="color:var(--lake)">What you missed &darr;</a></span>'
+        _whys = {NO_EDITION_WHY.get(g_.isoformat()) for g_ in _gap}
+        _why1 = f" ({next(iter(_whys))})" if len(_whys) == 1 and None not in _whys else ""
+        _gap_note = f' <span class="upd">No edition {e(_gl)}{e(_why1)}. <a href="#catchup" style="color:var(--lake)">What you missed &darr;</a></span>'
         earlier_html = (f'<section class="topic catchup" id="catchup"><h2>Since our last edition<a href="/issues/{_prev_ed}.html">{e(short_date(dt.date.fromisoformat(_prev_ed)))} edition →</a></h2>'
                         f'<p class="pagedek" style="margin:2px 0 6px">There was no edition on {e(_gl)}. Today&rsquo;s stories cover what happened; here&rsquo;s what led the last one.</p>'
-                        + "".join(f'<a class="row noimg" href="{x["url"]}"><div><span class="kicker">{e(x["section"])} · {e(x["display_date"].split(",")[0])}</span><h3>{e(x["title"])}</h3><p>{("<b>Update:</b> " + e(x["correction"])) if x.get("correction_type") == "update" and x.get("correction") else e(dek(x))}</p></div></a>' for x in _pl) + "</section>")
+                        + "".join(f'<a class="row noimg" href="{(x.get("update_url") if x.get("correction_type") == "update" else None) or x["url"]}"><div><span class="kicker">{e(x["section"])} · {e(x["display_date"].split(",")[0])}</span><h3>{e(x["title"])}</h3><p>{("<b>Update:</b> " + e(x["correction"])) if x.get("correction_type") == "update" and x.get("correction") else e(dek(x))}</p></div></a>' for x in _pl) + "</section>")
     if len(news) < 6 and not earlier_html:
         prev = [x for x in reversed(ALL_STORIES) if x["issue_date"] < d["date"] and x["issue_date"] >= (day - dt.timedelta(days=3)).isoformat() and x["key"] != "spotlight"]
         prev = sorted(prev, key=lambda x: (bool(x.get("citywide")), x["key"] != "top"))  # Nov. 26: local first (stable: newest first within each group)
@@ -1185,6 +1203,9 @@ def build_one(d, newest):
     _in.sort(key=lambda g: g["season"]["start"], reverse=True)
     guide_html = "".join(f'<a class="guidetease" href="/guide/{g["slug"]}.html"><span class="k">Guide</span><b>{e(g["title"])}</b><span class="go">{e(g.get("tease") or "Open the guide")} →</span></a>' for g in _in[:2])
     _oc = [o for o in sorted(OPENINGS, key=lambda o: o["date"], reverse=True) if o["date"] <= d["date"]][:3]
+    # Dec. 16, 2026 (persona pass 6): an older edition shouldn't show news from after its date, so when an entry was
+    # rechecked later, the old edition shows its "note_before" (if the tracker kept one) and links the tracker.
+    _oc = [o if not o.get("checked") or o["checked"] <= d["date"] else dict(o, note=o.get("note_before") or "Newer details on our tracker.", url="/openings.html") for o in _oc]
     _ocl = {"opened": "Opened", "closed": "Closed", "coming": "Coming", "seasonal": "Season over", "moved": "Moved", "renamed": "Renamed", "closing": "Closing"}
     # Dec. 16, 2026 (persona pass 3): entries added since the last edition say "New"; when none are, the heading says since when.
     _eds_oc = sorted({x["issue_date"] for x in ALL_STORIES if x.get("issue_date") and x["issue_date"] < d["date"]})
@@ -1222,7 +1243,7 @@ def build_one(d, newest):
               ' <span class="hs-desk">Bookmark us: press Ctrl+D (⌘D on a Mac)</span>')
     # Dec. 16, 2026 (persona pass 5): the neighborhood basics sit right under the tiles, not three screens down.
     basics_html = ('<p class="basics"><a href="/start.html">New here? Start here</a> · <a href="/section/safety.html">Who to call</a> · '
-                   '<a href="/explainer/common-council-and-your-alder.html">Your alder</a> · <a href="https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules" rel="noopener">Garbage and recycling day</a></p>')
+                   '<a href="/explainer/common-council-and-your-alder.html">Your alder</a> · <a href="https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules" rel="noopener">Garbage day (city site)</a> · <a href="/weekend.html#kids">With kids this weekend</a></p>')
     follow_html = (f'<div class="followbox fb-top"><span>Make the Bulletin a morning habit:</span>{_hooks}</div>')  # no Instagram (Nov. 27)
     follow_low = f'<div class="followbox fb-low"><span>Get Bay View news every morning:</span>{_hooks}</div>' 
     tip_html = (f'<a class="tipstrip" href="{TIPS}"><b>Seen something new in Bay View?</b> A new sign on KK, an empty storefront, a road closure: '
@@ -1239,7 +1260,7 @@ def build_one(d, newest):
     later_js = ('<script>(function(){try{var T=' + json.dumps(d["date"]) + ',n=new Date(),f=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(n),o={};'
                 'f.forEach(function(x){o[x.type]=x.value});if(o.year+"-"+o.month+"-"+o.day!==T)return;var m=+o.hour*60+(+o.minute);'
                 'var g=document.querySelector(".greet");if(g&&m>=720&&g.firstChild&&g.firstChild.nodeType===3){g.firstChild.nodeValue=g.firstChild.nodeValue.replace(/^Good morning, Bay View[.!]\\s*/,"From this morning\u2019s edition: ")}'
-                'var wx=document.querySelector(".util.wx");if(wx&&m>=720){var wv=wx.querySelector(".v"),ws=wx.querySelector(".s");if(wv&&ws&&/^Today: /.test(ws.textContent)){var r=wv.textContent.replace(/^This morning /,"");var t=ws.textContent.replace(/^Today: /,"");if(m>=1020){var pt=t.split(" \u00b7 ").filter(function(x){return /tonight|overnight/i.test(x)});if(pt.length)t=pt.join(" \u00b7 ")}wv.textContent=t.charAt(0).toUpperCase()+t.slice(1);ws.textContent="This morning: "+r}}'
+                'var wx=document.querySelector(".util.wx");if(wx&&m>=720){var wv=wx.querySelector(".v"),ws=wx.querySelector(".s");if(wv&&ws&&/^Today: /.test(ws.textContent)){var r=wv.textContent.replace(/^This morning /,"");var t=ws.textContent.replace(/^Today: /,"");if(m>=1020){var pt=t.split(" \u00b7 ").filter(function(x){return /tonight|overnight/i.test(x)});if(pt.length)t=pt.join(" \u00b7 ")}wv.textContent=t.charAt(0).toUpperCase()+t.slice(1);ws.textContent=m>=1020?(wx.dataset.tonight||"Tonight\u2019s details from the Weather Service \u2192"):"This morning: "+r}}'
                 '[].slice.call(document.querySelectorAll(".chip[data-end]")).forEach(function(c){if(+c.dataset.end<=m){c.classList.add("over");c.parentNode.appendChild(c)}})}catch(e){}})();</script>')
 
     # Dec. 3, 2026 (Ben): "New since your last visit" strip under the greeting. The last edition a reader saw is kept
@@ -1335,8 +1356,12 @@ def build_one(d, newest):
     # Dec. 16, 2026 (persona pass 4): "Family" listings are covered by the "With kids" button, so there's no second Family button.
     kinds = sorted({ev["kind"] for ev in d["events"]} - {"Family"})
     _evkg = next((g for g in GUIDES if g.get("status") != "planned" and g.get("season") and re.search(r"kids|family", g["slug"]) and g["season"]["start"] <= (day + dt.timedelta(days=14)).isoformat() and g["season"]["end"] >= day.isoformat()), None)
+    # Dec. 16, 2026 (persona pass 6): a guide item marked "free": true (and not past its "until") is named when Free only is on.
+    _evfree = next((it for sec in (_evkg or {}).get("sections", []) for it in sec["items"] if it.get("free") and it.get("until", "9999") >= day.isoformat()), None)
     filt_top = ('<p class="pagedek" id="evstat" hidden></p><p class="pagedek" id="evnone" hidden>No events match. Try another day or type.</p>'
-                + (f'<p class="pagedek" id="evkg" hidden>More for kids that isn&rsquo;t on this list, like open swim, sledding and museums: <a href="/guide/{_evkg["slug"]}.html" style="color:var(--lake);font-weight:600">{e(_evkg["title"].split(":")[0])} &rarr;</a></p>' if _evkg else ""))
+                + (f'<p class="pagedek" id="evkg" hidden><span class="kgn">More for kids that isn&rsquo;t on this list, like open swim, sledding and museums: </span>'
+                   + (f'<span class="kgf" hidden>Free for kids and not on this list: {e(_evfree["name"])}, {e(_evfree["when"].rstrip("."))}. More in </span>' if _evfree else "")
+                   + f'<a href="/guide/{_evkg["slug"]}.html" style="color:var(--lake);font-weight:600">{e(_evkg["title"].split(":")[0])} &rarr;</a></p>' if _evkg else ""))
     whens = [("", "Any day"), ("today", "Today"), ("tomorrow", "Tomorrow"), ("weekend", "This weekend"), ("week", "Next 7 days")]
     filt = ('<div class="filters when" role="group" aria-label="Filter events by date">'
             + "".join(f'<button type="button" data-w="{w}"{" class=on" if not w else ""} aria-pressed="{"true" if not w else "false"}">{lab}</button>' for w, lab in whens)
@@ -1351,7 +1376,7 @@ function press(list,attr,val){list.forEach(function(b){var on=b.dataset[attr]===
 function apply(){press(kb,'k',S.k);press(wb,'w',S.w);fb.classList.toggle('on',S.f);fb.setAttribute('aria-pressed',S.f);kd.classList.toggle('on',S.c);kd.setAttribute('aria-pressed',S.c);
 var n=0;evs.forEach(function(x){var v=(!S.k||x.dataset.kind===S.k)&&(!S.w||(' '+x.dataset.when+' ').indexOf(' '+S.w+' ')>=0)&&(!S.f||x.dataset.free==='1')&&(!S.c||x.dataset.kids==='1');x.hidden=!v;if(v)n++});
 days.forEach(function(h){h.hidden=!evs.some(function(x){return !x.hidden&&x.dataset.day===h.dataset.day})});
-document.getElementById('evnone').hidden=n>0;var kg=document.getElementById('evkg');if(kg)kg.hidden=!S.c;
+document.getElementById('evnone').hidden=n>0;var kg=document.getElementById('evkg');if(kg){kg.hidden=!S.c;var kf=kg.querySelector('.kgf'),kn=kg.querySelector('.kgn');if(kf){kf.hidden=!S.f;kn.hidden=S.f}}
 var on=[].slice.call(document.querySelectorAll('.filters button.on')).filter(function(b){return b.dataset.w!==''&&b.dataset.k!==''}),st=document.getElementById('evstat');
 st.hidden=!on.length;st.textContent=on.length?'Showing: '+on.map(function(b){return b.textContent}).join(' \u00b7 ')+' ('+n+(n==1?' listing)':' listings)'):'';
 on.forEach(function(b){try{b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.offsetLeft-12}catch(e){}});
@@ -1449,6 +1474,13 @@ def build():
     _chw_upd = (_chw or {}).get("correction") if (_chw or {}).get("correction_type") == "update" else ""
     chw_box = (f'<a class="chw" href="{_chw["url"]}"><span class="kicker">City Hall this week · {e(_chw["display_date"])}{" · Updated" if _chw_upd else ""}</span><h3>{e(_chw["title"])}</h3>'
                + (f'<p><b>Update:</b> {e(_chw_upd)}</p>' if _chw_upd else f'<p>{e(dek(_chw))}</p>') + '</a>') if _chw else ""
+    # Dec. 16, 2026 (persona pass 6): MPD's 2026 District 6 schedule (mkepdpio.org) lists the meetings; the city's
+    # District 6 page still says "first Tuesday", which the schedule doesn't follow, so the box names the next date we
+    # checked and falls back to the schedule link once it passes. SAFETY_STATUS lines show until their "until" date.
+    D6_MEETINGS = [("2026-12-21", "Mon., Dec. 21, 6-7 p.m., at MKE Urban Stables, 143 E. Lincoln Ave.",
+                    "https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703")]
+    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19 and hasn&rsquo;t set a new date, WISN reported.",
+                      "https://www.wisn.com/article/milwaukee-license-plate-reader-ban-decision-delayed-after-lengthy-commission-debate/74484793")]
     def _safety_box(onpage):
         _sl = [s for s in ALL_STORIES if onpage(s)]
         _newest = max(_sl, key=lambda s: s["issue_date"]) if _sl else None
@@ -1457,9 +1489,11 @@ def build():
                 '<li><b>Emergency:</b> 911</li>'
                 '<li><b>Police non-emergency:</b> <a href="tel:4149334444">414-933-4444</a> (they send an officer)</li>'
                 '<li><b>District 6 station:</b> 3006 S. 27th St. Front desk <a href="tel:4149357262">414-935-7262</a> (not for sending an officer)</li>'
-                '<li><b>District 6 Crime &amp; Safety meeting:</b> first Tuesday of the month, 6 p.m.</li>'
-                '</ul><p><a href="https://city.milwaukee.gov/police/districts/District-6" rel="noopener">District 6 page →</a> · '
+                + next((f'<li><b>Next District 6 Crime &amp; Safety meeting:</b> <a href="{e(u_)}" rel="noopener">{e(t_)}</a></li>' for d_, t_, u_ in D6_MEETINGS if d_ >= d["date"]),
+                       '<li><b>District 6 Crime &amp; Safety meetings:</b> <a href="https://mkepdpio.org/mc-events/" rel="noopener">MPD&rsquo;s meeting calendar</a></li>')
+                + '</ul><p><a href="https://city.milwaukee.gov/police/districts/District-6" rel="noopener">District 6 page →</a> · '
                 '<a href="https://city.milwaukee.gov/Directory/police/Crime-Maps-and-Statistics.htm" rel="noopener">Crime maps and statistics →</a></p>'
+                + "".join(f'<p><b>Where things stand.</b> {t_} <a href="{e(u_)}" rel="noopener">Source →</a></p>' for d_, t_, u_ in SAFETY_STATUS if d_ >= d["date"])
                 + _note + '</div>')
     for key, (title, labs) in SECTION_PAGES.items():
         onpage = lambda s: (labs is None or s["section"] in labs or key in (s.get("also") or [])
@@ -1497,7 +1531,8 @@ def build():
         if _i:
             _gap = dt.date.fromisoformat(issues[_i - 1]["date"]) + dt.timedelta(days=1)
             while _gap < dt.date.fromisoformat(x["date"]):
-                _arch.append(f'<div style="padding:12px 0;border-bottom:1px solid var(--rule);color:var(--muted)"><h3 style="margin:2px 0">{_gap:%A, %B %-d, %Y}</h3><p style="margin:0">No edition this day.</p></div>')
+                _gap_why = (": " + NO_EDITION_WHY[_gap.isoformat()]) if _gap.isoformat() in NO_EDITION_WHY else ""
+                _arch.append(f'<div style="padding:12px 0;border-bottom:1px solid var(--rule);color:var(--muted)"><h3 style="margin:2px 0">{_gap:%A, %B %-d, %Y}</h3><p style="margin:0">No edition this day{e(_gap_why)}.</p></div>')
                 _gap += dt.timedelta(days=1)
         # Dec. 16, 2026 (persona pass 2): each edition lists its top headlines, so readers can find a story by day.
         _heads = [st.get("title", "") for k_, v_ in (x.get("sections") or {}).items() if k_ not in ("spotlight",) for st in (v_ or []) if isinstance(st, dict) and st.get("title")][:3]
@@ -1594,15 +1629,15 @@ def build():
     # Dec. 16, 2026 (persona pass 2, Ben: "go with your picks"): a Start here page for new neighbors. It only points to
     # the site's own pages and explainers, which carry their sources, so it needs no upkeep of its own.
     _tiles = [("/", "Today&rsquo;s front page", "Every morning by 6:30. Start with &ldquo;Bay View in 60 seconds&rdquo; for the short version."),
+              ("/section/safety.html", "Safety and who to call", "The numbers for emergencies, non-emergencies and the District 6 station, plus police and fire news when there is some."),
+              ("https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules", "Garbage and recycling day", "The city&rsquo;s own lookup for your pickup schedule (city website)."),
               ("/weekend.html", "This weekend", "Every show, market and class Friday through Sunday, with a row for kids."),
               ("/events.html", "All events", "Filter by today, the weekend or listings that take kids, and add any event to your calendar."),
               ("/section/city.html", "City Hall", "Votes and plans that touch Bay View, previewed on Mondays and followed to the result."),
               ("/schools.html", "School days off", "Breaks and days off for MPS and Bay View&rsquo;s private schools, with when class starts again."),
               ("/openings.html", "Opened &amp; closed", "New shops and restaurants, what&rsquo;s on the way and what has closed."),
               ("/guides.html", "Seasonal guides", "Where to go this season, from holiday markets to winter break with kids."),
-              ("/directory.html", "Business directory", "The shops, venues and institutions we watch, with their sites and socials."),
-              ("/section/safety.html", "Safety and who to call", "Police and fire news, plus the numbers for emergencies, non-emergencies and the District 6 station."),
-              ("https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules", "Garbage and recycling day", "The city&rsquo;s own lookup for your pickup schedule (city website).")]
+              ("/directory.html", "Business directory", "The shops, venues and institutions we watch, with their sites and socials.")]
     _start_x = "".join(f'<a href="/explainer/{x["slug"]}.html"><b>{e(x["title"])}</b><span>{e(x.get("dek", ""))}</span></a>' for x in sorted(EXPLAINERS, key=lambda x: x["updated"], reverse=True))
     start = (f'<article class="story"><h1>New to Bay View? Start here</h1><div class="body">'
              f'<p>The Bay View Bulletin is a free morning roundup of what&rsquo;s happening in Milwaukee&rsquo;s Bay View neighborhood: news, events, new businesses and City Hall, '
@@ -1681,7 +1716,10 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
         img = g.get("image")
         pic = f'<figure><img src="{e(img["src"])}" alt="{e(img["alt"])}"><div class="cap">{cap_label(img)}<a href="{e(img.get("credit_url", "#"))}">{e(img["credit"])}</a></div></figure>' if img else ""
         gbody = (f'<article class="story guide"><span class="kicker">Guide · Updated {e(dt.date.fromisoformat(g["updated"]).strftime("%b. %-d, %Y"))}</span><h1>{e(g["title"])}</h1>{pic}'
-                 f'<div class="body">{paras(g.get("intro"))}</div>{secs}<div class="body">{paras(g.get("outro"))}</div>'
+                 f'<div class="body">{paras(g.get("intro"))}</div>'
+                 # Dec. 16, 2026 (persona pass 6): guide intros are plain text, so a kids guide gets its two most-used links here.
+                 + ('<p class="basics"><a href="/events.html#kids">Events that take kids →</a> · <a href="/schools.html">School days off →</a></p>' if re.search(r"kids|family", g["slug"]) else "")
+                 + f'{secs}<div class="body">{paras(g.get("outro"))}</div>'
                  f'<p class="pagedek" style="margin-top:22px">We update this guide as plans are announced. Know something we missed? <a href="{TIPS}" style="color:var(--lake)">Tell us</a>. <a href="/guides.html" style="color:var(--lake)">All guides →</a> · <a href="/events.html" style="color:var(--lake)">All events →</a></p></article>')
         (OUT / "guide" / f'{g["slug"]}.html').write_text(shell(g["title"] + " · The Bay View Bulletin", gbody, d, "", {"title": g["title"], "desc": g.get("dek", ""), "image": abs_url((img or {}).get("src"))}, f'/guide/{g["slug"]}.html'))
     gl = "".join(f'<a href="/guide/{g["slug"]}.html"><span class="kicker">{"In season · " if g.get("season") and g["season"]["start"] <= d["date"] <= g["season"]["end"] else ""}Updated {e(dt.date.fromisoformat(g["updated"]).strftime("%b. %-d, %Y"))}</span><h3>{e(g["title"])}</h3><p>{e(g.get("dek", ""))}</p></a>' for g in sorted(live_guides, key=lambda g: g["updated"], reverse=True))
@@ -1692,9 +1730,9 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     _ocl = {"opened": "Opened", "closed": "Closed", "coming": "Coming soon", "seasonal": "Closed for the season", "moved": "Moved", "renamed": "Renamed", "closing": "Closing soon"}
     def _ocrow(o):
         # Dec. 16, 2026 (persona pass 2): a "checked" date (YYYY-MM-DD) shows when we last confirmed the entry.
-        _chk = f' · Last checked {dt.date.fromisoformat(o["checked"]).strftime("%b. %-d")}' if o.get("checked") else ""
+        _chk = f' · Last checked {dt.date.fromisoformat(o["checked"]).strftime("%b. %-d")}' if o.get("checked") else (" · Not rechecked yet" if o["status"] in ("coming", "closing") else "")
         return (f'<div class="ocrow"><b class="{e(o["status"])}">{_ocl.get(o["status"], o["status"].title())}</b><div><h3>' + (f'<a href="{e(o["url"])}">{e(o["name"])}</a>' if o.get("url") else e(o["name"]))
-                + f'</h3><div class="w">{e(o.get("address", ""))}' + (" · " if o.get("address") else "") + f'{e(dt.date.fromisoformat(o["date"]).strftime("%b. %-d, %Y"))}{e(_chk)}</div><p>{e(o.get("note", ""))}' + (f' <span class="src">({e(o["source"])})</span>' if o.get("source") else "") + '</p></div></div>')
+                + f'</h3><div class="w">{e(o.get("address", ""))}' + (" · " if o.get("address") else "") + f'{"Added " if o["status"] in ("coming", "closing") else ""}{e(dt.date.fromisoformat(o["date"]).strftime("%b. %-d, %Y"))}{e(_chk)}</div><p>{e(o.get("note", ""))}' + (f' <span class="src">({e(o["source"])})</span>' if o.get("source") else "") + '</p></div></div>')
     oc_sorted = sorted(OPENINGS, key=lambda o: o["date"], reverse=True)
     # Dec. 16, 2026 (persona pass 2): closings no longer sit under "Coming soon", and plans with no news in six months get their own group.
     _stale = (dt.date.fromisoformat(d["date"]) - dt.timedelta(days=183)).isoformat()
@@ -1790,13 +1828,13 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     kids_tease = ""
     if _wkg:
         _pat = re.compile(r"\b(?:Dec|Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov)\.? (?:%d|%d)\b" % (_sat.day, (_sat + dt.timedelta(days=1)).day))
-        _gn = [it["name"] for sec in _wkg["sections"] for it in sec["items"] if _pat.search(it.get("when", "")) and not it.get("until", "9999") < today_.isoformat()]
+        _gn = [it["name"] for sec in _wkg["sections"] for it in sec["items"] if _pat.search(it.get("when", "")) and not it.get("until", "9999") < today_.isoformat() and it.get("tease", True)]
         kids_tease = (f'<a class="guidetease" href="/guide/{_wkg["slug"]}.html"><span class="k">Guide</span><b>{e(_wkg["title"])}</b>'
                       f'<span class="go">{("This weekend: " + e(", ".join(_gn[:3])) + " and more") if _gn else e(_wkg.get("tease") or "Open the guide")} →</span></a>')
     label = "This weekend in Bay View" if today_.weekday() >= 4 else "Coming up this weekend in Bay View"
     wbody = (f'<h1 class="pagehead">{label}</h1><p class="pagedek">{e(wk_meta.get("intro") or "Every show, market, class and gathering in Bay View from Friday through Sunday, in one place.")}</p>'
              + (f'<h2 class="kicker" style="margin:18px 0 0">Our picks</h2><div class="picks">{picks_html}</div>' if picks_html else "")
-             + (f'<h2 class="kicker" style="margin:22px 0 0">With kids</h2><p class="pagedek" style="margin:4px 0 0">Listings that say they&rsquo;re for kids and families, or open to all ages. <a href="/events.html#kids" style="color:var(--lake)">Every upcoming listing that takes kids →</a></p><div class="picks">{kids_html}</div>{kids_tease}' if kids_html else kids_tease)
+             + (f'<h2 class="kicker" id="kids" style="margin:22px 0 0">With kids</h2><p class="pagedek" style="margin:4px 0 0">Listings that say they&rsquo;re for kids and families, plus daytime listings open to all ages. <a href="/events.html#kids" style="color:var(--lake)">Every upcoming listing that takes kids →</a></p><div class="picks">{kids_html}</div>{kids_tease}' if kids_html else kids_tease)
              + (f'<h2 class="kicker" style="margin:26px 0 0">Everything this weekend ({len(wk_ev)})</h2>' + "".join(by_day) if wk_ev else '<p class="pagedek">No weekend events listed yet.</p>')
              + '<p class="pagedek" style="margin-top:18px"><a href="/events.html" style="color:var(--lake)">All upcoming events →</a> · <a href="webcal://bayviewbulletin.com/events.ics" style="color:var(--lake)">Subscribe to the calendar</a></p>')
     (OUT / "weekend.html").write_text(shell(label + " · The Bay View Bulletin", wbody, d, "Events", {"title": label, "desc": wk_meta.get("intro") or "Every Bay View event this weekend, Friday through Sunday."}, "/weekend.html"))

@@ -15,7 +15,7 @@
    "credit": "Wheel & Sprocket website",
    "credit_url": "https://www.wheelandsprocket.com/products/christmas-trees-for-sale-in-bay-view-milwaukee-pg835.htm"
   },
-  "intro": "Bay View does the holidays its own way: a stroll down KK instead of a big-box mall, Santa visits at neighborhood taprooms and shops, and cocktails in heated huts on a patio. Here's what's on the neighborhood calendar between Black Friday and New Year's Eve, with a few worth-the-drive picks nearby.\n\nDates and times come from each organizer's own post or listing, linked below. Plans change, so check the link before you head out. New events land on our Events page every morning.",
+  "intro": "Bay View does the holidays its own way: a stroll down KK instead of a big-box mall, a Santa visit at Torzala Brewing's taproom on Dec. 19, and cocktails in heated huts on a patio. Here's what's on the neighborhood calendar between Black Friday and New Year's Eve, with a few worth-the-drive picks nearby.\n\nDates and times come from each organizer's own post or listing, linked below. Plans change, so check the link before you head out. New events land on our Events page every morning.",
   "sections": [
    {
     "heading": "Santa still to come",
@@ -217,7 +217,7 @@
       "name": "Milwaukee Holiday Lights Festival",
       "when": "Through Jan. 1, 2027",
       "where": "Downtown Milwaukee",
-      "text": "Six weeks of light displays around downtown, just across the Hoan.",
+      "text": "Six weeks of light displays in four downtown parks and along Wisconsin Avenue, just across the Hoan. The organizer's page doesn't list nightly hours, so plan on after dark.",
       "url": "https://city.milwaukee.gov/holidays",
       "source": "City of Milwaukee",
       "until": "2027-01-01"
@@ -257,7 +257,8 @@
       "where": "2566 S. Kinnickinnic Ave.",
       "text": "All Milwaukee Public Library branches are closed Dec. 20, 24, 25, 26, 27 and 31, and Jan. 1, 2 and 3. On open days Bay View keeps its usual hours: Monday and Tuesday noon to 8 p.m., Wednesday to Friday 10 a.m. to 6 p.m., Saturday 9 a.m. to 5 p.m. Phone (414) 286-3048.",
       "url": "https://mpl.org/hours",
-      "source": "Milwaukee Public Library"
+      "source": "Milwaukee Public Library",
+      "tease": false
      },
      {
       "name": "Sledding at Humboldt Park",
@@ -276,12 +277,14 @@
       "source": "Milwaukee County Parks"
      },
      {
-      "name": "Open swim at Bay View High School",
+      "name": "Free open swim at Bay View High School",
       "when": "Fri. Dec. 18 and Sat. Dec. 19, 6-8:30 p.m.",
       "where": "Bay View High School",
-      "text": "Milwaukee Recreation's free Twilight Center open swim runs through Dec. 19. Swimmers ages 6 to 14 need to be at least 42 inches tall. No schedule is posted for the rest of break.",
+      "text": "Milwaukee Recreation's free Twilight Center open swim runs through Dec. 19. Swimmers ages 6 to 14 need to be at least 42 inches tall, and children under 7 need an adult in the water within arm's reach. No schedule is posted for the rest of break.",
       "url": "https://www.milwaukeerecreation.net/enrichment-programs/aquatics/lap-open-swim",
-      "source": "Milwaukee Recreation"
+      "source": "Milwaukee Recreation",
+      "free": true,
+      "until": "2026-12-19"
      }
     ]
    },
@@ -292,7 +295,7 @@
       "name": "Holiday show at the Domes",
       "when": "Through Jan. 3; weekdays 9-5, weekends and holidays 9-4",
       "where": "Mitchell Park Domes, 524 S. Layton Blvd.",
-      "text": "\"Season of the Bells\" fills the floral dome. Last entry is an hour before closing. Dec. 24 hours are 9 a.m. to 2 p.m., and it's closed Dec. 25. Admission is $9 for county adults, $10 for non-residents and $6.50 for ages 3 to 12, at the door only. On Saturdays Dec. 19, Dec. 26 and Jan. 2 the Domes stay open until 8 p.m. (last entry 7) for Domes After Dark, included with admission.",
+      "text": "\"Season of the Bells\" fills the floral dome. Last entry is an hour before closing. Dec. 24 hours are 9 a.m. to 2 p.m., and it's closed Dec. 25. Admission is $9 for county adults, $10 for non-residents and $6.50 for ages 3 to 12, at the door only. On Saturdays Dec. 19, Dec. 26 and Jan. 2 the Domes stay open until 8 p.m. (last entry 7) for Domes After Dark (the county's page calls it Late Nights at the Domes), included with admission.",
       "url": "https://county.milwaukee.gov/County-Events/Mitchell-Park-Domes-Holiday-Show",
       "source": "Milwaukee County Parks"
      },
@@ -308,7 +311,7 @@
       "name": "Last days at the Milwaukee Public Museum",
       "when": "Through Sun. Jan. 3; Wed-Mon 10-5",
       "where": "800 W. Wells St.",
-      "text": "Jan. 3 is the last day in the museum's current building before the move. It's closed Tuesdays (Dec. 22 and 29), open until 3 p.m. Dec. 24 and closed Dec. 25. Planetarium Palooza runs through Jan. 3.",
+      "text": "Jan. 3 is the last day in the museum's current building before the move. It's closed Tuesdays (Dec. 22 and 29), open until 3 p.m. Dec. 24 and closed Dec. 25. Planetarium Palooza runs through Jan. 3. Admission is $25 for adults, $24 for ages 14 to 17, $19 for ages 4 to 13 and free for 3 and under.",
       "url": "https://www.mpm.edu/plan-visit/hours",
       "source": "Milwaukee Public Museum"
      },
@@ -316,7 +319,7 @@
       "name": "Discovery World",
       "when": "Dec. 19-23 and 26-31, 9 a.m.-4 p.m.",
       "where": "500 N. Harbor Dr.",
-      "text": "Open every day of break except Dec. 24 and 25, including the Mondays and Tuesdays it's usually closed.",
+      "text": "Open every day of break except Dec. 24 and 25, including the Mondays and Tuesdays it's usually closed. Winter break admission is $27 for adults and $23 for ages 3 to 17, and 2 and under are free; the museum says buying online costs less.",
       "url": "https://discoveryworld.org/visit",
       "source": "Discovery World"
      },

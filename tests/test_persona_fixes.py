@@ -42,7 +42,7 @@ def test_archive_notes_days_with_no_edition(built_site):
     dates = sorted(p.stem for p in (tmp / "content/issues").glob("*.json"))
     first, last = dt.date.fromisoformat(dates[0]), dt.date.fromisoformat(dates[-1])
     missing = (last - first).days + 1 - len(dates)
-    assert (tmp / "docs/archive.html").read_text().count("No edition this day.") == missing
+    assert (tmp / "docs/archive.html").read_text().count("No edition this day") == missing
 
 
 def test_about_button_text_is_visible(built_site):

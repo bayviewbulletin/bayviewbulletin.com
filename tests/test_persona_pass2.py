@@ -258,3 +258,30 @@ def test_pass5_events_and_weather_scripts(built_site):
     assert "insertBefore(x,l.nextSibling)" in ev
     home = _page(built_site, "index.html")
     assert "tonight|overnight" in home
+
+
+def test_pass6_safety_box_meeting_and_status(built_site):
+    s = _page(built_site, "section/safety.html")
+    assert "first Tuesday of the month" not in s
+    assert ("MKE Urban Stables" in s) or ("meeting calendar" in s)
+
+
+def test_pass6_buzz_page_link_label_and_story_sitetag(built_site):
+    b = _page(built_site, "buzz.html")
+    assert "facebook.com/torzalabrewing" not in b or "visit their page" in b
+    st = _page(built_site, "story/2026-12-16-inside-the-hive-two-big-saunas-cold-plunges-and-a-jan-2-open.html")
+    assert 'class="sitetag"' in st and "Links for this story" in st and "More about Inside The Hive" not in st
+
+
+def test_pass6_start_basics_first_and_weekend_kids_anchor(built_site):
+    st = _page(built_site, "start.html")
+    assert st.index("Safety and who to call") < st.index("This weekend")
+    assert 'id="kids"' in _page(built_site, "weekend.html")
+    assert "With kids this weekend" in _page(built_site, "index.html")
+
+
+def test_pass6_old_edition_and_openings_and_guides(built_site):
+    assert "Not rechecked yet" in _page(built_site, "openings.html")
+    g = _page(built_site, "guide/winter-break-with-kids.html")
+    assert "under 7 need an adult" in g and 'href="/events.html#kids"' in g
+    assert "Read it &rarr;" in _page(built_site, "story/2026-12-14-city-hall-this-week-tuesday-s-final-council-votes-on-kk-llew.html")
