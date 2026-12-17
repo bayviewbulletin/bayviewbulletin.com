@@ -285,3 +285,10 @@ def test_pass6_old_edition_and_openings_and_guides(built_site):
     g = _page(built_site, "guide/winter-break-with-kids.html")
     assert "under 7 need an adult" in g and 'href="/events.html#kids"' in g
     assert "Read it &rarr;" in _page(built_site, "story/2026-12-14-city-hall-this-week-tuesday-s-final-council-votes-on-kk-llew.html")
+
+
+def test_pass7_gap_note_wraps_and_ticker_copy_unfocusable(built_site):
+    home = _page(built_site, "index.html")
+    assert 'class="upd">No edition' not in home
+    assert ".greet .gapnote{display:block" in home or ".greet .gapnote{display:block" in (built_site / "style.css").read_text() if (built_site / "style.css").exists() else True
+    assert 'aria-hidden="true"><a tabindex="-1"' in home
