@@ -768,7 +768,7 @@ def schools_page(d):
                 back = f" (back in class {short_date(nxt)})"
             up.append(f"<li><b>{e(when)}</b> · {e(lab)}{e(back)}</li>")
         today_lab = school_off(x, day) if day.weekday() < 5 else "Weekend"
-        status = f"No school today ({e(today_lab)})" if today_lab else "In session today"
+        status = (f"No school {e(short_date(day))} ({e(today_lab)})" if today_lab else f"In session {e(short_date(day))}")  # pass 8: dated, so it reads right in the evening
         addr = f' · {e(x["address"])}' if x.get("address") else ""
         note = f'<p class="pagedek">{e(x["note"])}</p>' if x.get("note") else ""
         last = f'<li><b>{e(short_date(dt.date.fromisoformat(x["last_day"])))}</b> · Last day of school</li>' if x.get("last_day") and x["last_day"] >= day.isoformat() else ""

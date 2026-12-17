@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "7:08 p.m.",
+ "updated_at": "7:15 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -671,7 +671,8 @@
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2/",
    "kind": "Music",
-   "desc": "Milwaukee Record's free Sunday Halftime Show series, this week with The Dollar Generals and Tyler Maas. Free, all ages."
+   "desc": "Milwaukee Record's Halftime Show: Cactus Club shows the Packers game in the bar and the live room, then hosts free live music with The Dollar Generals and Tyler Maas and free pizza at halftime. No cover; the club calls it all ages, but it's a game-day bar crowd.",
+   "kids": "no"
   },
   {
    "day": "Sun. Dec. 20",

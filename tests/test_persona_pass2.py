@@ -300,3 +300,10 @@ def test_pass7_kids_pointer_old_edition_and_explainer(built_site):
     assert "With kids this weekend" not in _page(built_site, "issues/2026-12-14.html")
     ex = _page(built_site, "explainer/common-council-and-your-alder.html")
     assert "7 working days" in ex and "CH4.pdf" in ex
+
+
+def test_pass8_halftime_show_not_a_kids_pick(built_site):
+    wk = _page(built_site, "weekend.html")
+    kids = wk.split('id="kids"', 1)[1].split("</div></div>", 1)[0] if 'id="kids"' in wk else ""
+    assert "Halftime Show" not in kids
+    assert "This weekend with kids" not in _page(built_site, "index.html") or "Halftime" not in _page(built_site, "index.html").split("This weekend with kids", 1)[1].split("</a>", 1)[0]
