@@ -1305,7 +1305,7 @@ def build_one(d, newest):
     for x in ALL_STORIES:
         v_ = x.get("vote_on")
         if v_ and d["date"] < v_ <= _end and x.get("issue_date", "") <= d["date"]:
-            _cu.append((v_, (f'Council or committee vote: {x["title"]}' if re.search(r"council|committee|commission|board|vote", x["title"], re.I) else f'Next step due: {x["title"]}'), x["url"]))
+            _cu.append((v_, (f'Council or committee vote: {x["title"]}' if re.search(r"council|committee|commission|board|vote", x["title"], re.I) else f'Council or committee vote related to: {x["title"]}'), x["url"]))
     _mps = SCHOOLS[0] if SCHOOLS else None
     for a_, b_, lab_ in (_mps or {}).get("off", []):
         if d["date"] < a_ <= _end:
