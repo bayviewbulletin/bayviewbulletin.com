@@ -3,7 +3,7 @@
  "display_date": "Wednesday, December 16, 2026",
  "number": 33,
  "greeting": "Good morning, Bay View. A clear, cold start to Wednesday, with clouds moving in later and the season's first real snow on the way tonight.",
- "updated_at": "7:15 p.m.",
+ "updated_at": "7:25 p.m.",
  "lead": {
   "kind": "story",
   "title": "Radish opens on Delaware Avenue with supper-club plates and a market"
@@ -59,6 +59,14 @@
      {
       "label": "Legistar: the Dec. 15 Common Council meeting, with each file and its vote",
       "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?ID=1348252&GUID=A4753008-CB66-46E2-9E56-B2C5BE4AB9CB"
+     },
+     {
+      "label": "Bay View Bulletin: at the same meeting, the council asked for an outside I-794 review, 14-1",
+      "url": "/story/2026-12-16-council-asks-for-an-outside-review-of-the-state-s-i-794-plan.html"
+     },
+     {
+      "label": "Bay View Bulletin: the council also overrode the mayor's pandemic relief veto",
+      "url": "/story/2026-12-16-council-overrides-mayor-s-veto-on-last-pandemic-relief-money.html"
      },
      {
       "label": "City of Milwaukee charter, chapter 4: the mayor's seven working days to sign or veto (section 4-23)",
@@ -149,7 +157,7 @@
    {
     "title": "Council overrides mayor's veto on last pandemic relief money, 15-0",
     "dek": "The plan, sponsored by Bay View's alder, sends the money to the City Clerk's Office; the mayor wanted it for public works salaries.",
-    "body": "The Common Council voted 15-0 on Tuesday to override Mayor Cavalier Johnson's veto of a plan for the city's remaining federal pandemic relief money, the meeting's minutes on Legistar show. Bay View's alder, Marina Dimitrijevic, sponsored the plan with Ald. Peter Burgelis.\n\nThe plan moves the money, about $1.1 million by WTMJ's count, to the City Clerk's Office. Johnson vetoed it on Dec. 7, saying it \"moves money into an account without any clear spending plan.\" His administration wanted to use the money for Department of Public Works salaries, which could cut how much the city borrows to balance this year's budget, WTMJ reports.\n\nThe money comes from the American Rescue Plan Act, which sent Milwaukee nearly $400 million in 2021. Whatever isn't spent by Dec. 31 goes back to the federal government. WTMJ's story doesn't say what the Clerk's Office plans to do with it.",
+    "body": "The Common Council voted 15-0 on Tuesday to override Mayor Cavalier Johnson's veto of a plan for the city's remaining federal pandemic relief money, the meeting's minutes on Legistar show. Bay View's alder, Marina Dimitrijevic, sponsored the plan with Ald. Peter Burgelis.\n\nThe plan moves the money, about $1.1 million by WTMJ's count, to the City Clerk's Office. Johnson vetoed it on Dec. 7, saying it \"moves money into an account without any clear spending plan.\" His administration wanted to use the money for Department of Public Works salaries, which could cut how much the city borrows to balance this year's budget, WTMJ reports.\n\nThe council first passed the plan in November, after its Finance and Personnel Committee backed it unanimously on Nov. 18; Urban Milwaukee's committee story put the amount at $1.8 million, and we haven't been able to square the two figures.\n\nThe money comes from the American Rescue Plan Act, which sent Milwaukee nearly $400 million in 2021. Whatever isn't spent by Dec. 31 goes back to the federal government. WTMJ's story doesn't say what the Clerk's Office plans to do with it.",
     "tag": "City Hall",
     "citywide": true,
     "source_name": "WTMJ",
@@ -164,6 +172,18 @@
      {
       "label": "WTMJ, Dec. 7: Mayor Johnson vetoes the council's plan for the remaining pandemic funds",
       "url": "https://wtmj.com/news/2026/12/07/mayor-johnson-vetoes-common-council-plan-for-remaining-pandemic-funds/"
+     },
+     {
+      "label": "Bay View Bulletin, Nov. 19: the city must spend its last pandemic dollars by year's end",
+      "url": "/story/2026-11-19-city-must-spend-its-last-federal-pandemic-dollars-by-year-s-.html"
+     },
+     {
+      "label": "Urban Milwaukee, Nov. 18: the committee backs the plan for the last pandemic relief money",
+      "url": "https://urbanmilwaukee.com/2026/11/18/milwaukee-scrambles-to-spend-last-of-400-million-federal-grant/"
+     },
+     {
+      "label": "Bay View Bulletin: at the same meeting, the council passed all five Bay View items 15-0",
+      "url": "/story/2026-12-16-council-oks-llewellyn-apartments-riverwalk-money-and-kk-desi.html"
      }
     ],
     "image": {
@@ -179,7 +199,7 @@
    {
     "title": "The season's first accumulating snow is due tonight",
     "dek": "Forecasters expect about half an inch to an inch and a half by Thursday morning's commute.",
-    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Wednesday stayed dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 6:30 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb. Once the snow stops, the city gives property owners 24 hours to clear their sidewalks, and it asks people not to shovel or blow snow back into the street. If a snow emergency is called overnight, the city's free parking text alerts are the fastest way to hear; the sign-up link is below. During a snow emergency, cars must follow the one-side parking rule by 10 p.m., and the closest emergency lot is at Parkside School of the Arts, 2969 S. Howell Ave.\n\nIf enough snow sticks, Humboldt Park's county sledding hill is lit until 8:30 p.m. when conditions allow; our winter break guide, linked below, has the details.",
+    "body": "After a record-long wait, Milwaukee's first accumulating snow of the season is due tonight. FOX6 meteorologist Rob Haswell expects it to start after midnight and add up to about half an inch to an inch and a half, with the heaviest bands around the Thursday morning commute.\n\nThe National Weather Service in Milwaukee said Tuesday that the heaviest snow should fall between about 3 and 9 a.m. Thursday and that slick spots are possible. Wednesday stayed dry and cold, with a high in the low to mid 30s.\n\nWinter overnight parking rules are in effect through March 1, so check the posted signs on your block before you park tonight.\n\nAs of 7:25 p.m. Wednesday, the city's snow page showed no snow emergency, which is when the city orders cars to one side of the street so plows can reach the curb. Once the snow stops, the city aims to have main streets plowed to pavement within 12 hours and side streets passable within 24 to 48 hours, and it says garbage and recycling pickup may run late, so leave carts out until they're emptied. Property owners get 24 hours to clear their sidewalks, and it asks people not to shovel or blow snow back into the street. If a snow emergency is called overnight, the city's free parking text alerts are the fastest way to hear; the sign-up link is below. During a snow emergency, cars must follow the one-side parking rule by 10 p.m., and the closest emergency lot is at Parkside School of the Arts, 2969 S. Howell Ave.\n\nIf enough snow sticks, Humboldt Park's county sledding hill is lit until 8:30 p.m. when conditions allow; our winter break guide, linked below, has the details.",
     "tag": "Weather",
     "source_name": "FOX6 News",
     "source_url": "https://www.fox6now.com/weather/milwaukee-weather-forecast-today-121626",
@@ -388,7 +408,7 @@
   "snow_emergency": {
    "status": "none",
    "text": "No Snow Emergency",
-   "as_of": "6:30 p.m.",
+   "as_of": "7:25 p.m.",
    "href": "https://city.milwaukee.gov/Snow"
   }
  },
