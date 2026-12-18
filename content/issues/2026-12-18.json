@@ -3,7 +3,7 @@
  "display_date": "Friday, December 18, 2026",
  "number": 35,
  "greeting": "Good morning, Bay View. A few flurries early, then a gray, chilly Friday, with milder air on the way for the weekend.",
- "updated_at": "5:40 a.m.",
+ "updated_at": "5:45 a.m.",
  "lead": {
   "kind": "story",
   "title": "Port asks council to grow and extend a bulk-terminal lease on Bay Street"
@@ -41,10 +41,10 @@
     "source_url": "https://www.facebook.com/photo/?fbid=1599849788849870",
     "date": "2026-12-17",
     "image": {
-     "src": "/photos/n-free-pantry-stock.jpg",
-     "alt": "A small wooden free food pantry cabinet on a post (stock photo)",
-     "credit": "Bart Everson, CC BY 4.0, via Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Little_Free_Pantry,_Mid-City_New_Orleans.jpg"
+     "src": "/photos/ev-cactus-crc-1227.jpg",
+     "alt": "Cactus Club's snowflake flyer for the Dec. 27 Solidarity Supper Club and 10-4 Good Buddy! session, noon to 2 p.m.",
+     "credit": "Cactus Club website",
+     "credit_url": "https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/"
     }
    }
   ],
@@ -759,7 +759,8 @@
    "where": "Cactus+ at Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/",
    "kind": "Community",
-   "desc": "A free community meal and holiday potluck at noon at Cactus+, then online safety tips for the holidays at 1 p.m., presented by Community Resilience at Cactus. Free, all ages."
+   "desc": "A free community meal and holiday potluck at noon at Cactus+, then online safety tips for the holidays at 1 p.m., presented by Community Resilience at Cactus. Free, all ages.",
+   "image": "/photos/ev-cactus-crc-1227.jpg"
   },
   {
    "day": "Sun. Dec. 27",
