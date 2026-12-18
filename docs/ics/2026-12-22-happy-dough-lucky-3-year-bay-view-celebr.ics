@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Trivia-rcade
+X-WR-CALNAME:Happy Dough Lucky 3-Year Bay View Celebration & Holiday Party
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-trivia-rcade@bayviewbulletin.com
-DTSTAMP:20261217T160250Z
-DTSTART;TZID=America/Chicago:20261217T193000
-DTEND;TZID=America/Chicago:20261217T213000
-SUMMARY:Trivia-rcade
+UID:2026-12-22-happy-dough-lucky-3-year-bay-view-celebr@bayviewbulletin.com
+DTSTAMP:20261218T114038Z
+DTSTART;TZID=America/Chicago:20261222T170000
+DTEND;TZID=America/Chicago:20261222T190000
+SUMMARY:Happy Dough Lucky 3-Year Bay View Celebration & Holiday Party
 LOCATION:Happy Dough Lucky\, 2691 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:Thursday-night trivia at the KK donut\, pizza and arcade bar. https://outmke.com/event/trivia-rcade-happy-dough-lucky-2026-12-17/ (via The Bay View Bulletin)
-URL:https://outmke.com/event/trivia-rcade-happy-dough-lucky-2026-12-17/
+DESCRIPTION:Happy Dough Lucky celebrates three years on KK with a holiday party. https://www.facebook.com/events/4839415553052701/ (via The Bay View Bulletin)
+URL:https://www.facebook.com/events/4839415553052701/
 END:VEVENT
 END:VCALENDAR

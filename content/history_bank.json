@@ -77,47 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-18",
-   "history": {
-    "year": 1913,
-    "date": "1913",
-    "match": "any date",
-    "topic": "place",
-    "title": "South Shore Yacht Club: a steelworkers' boat club and its floating clubhouse",
-    "text": "In 1913, a group of mostly Bay View tradesmen organized the South Shore Yacht Club. Its first real clubhouse was an old schooner moored off the shore.",
-    "body": "The South Shore Yacht Club began with working people, not wealthy yachtsmen. According to the club's own history, its founders came mostly from the trades and nearly all lived in Bay View. They organized and incorporated in 1913, with William Barr as the first commodore, after the city built a small protected anchorage on the lakefront between Iron and Nock streets.\n\nThe harbor's first breakwater was built of slag from the Bay View rolling mill. The Wisconsin Marine Historical Society says the Edward Gillen Co., whose owner was a club member, finished the job after the first contractor's barges were damaged in a storm. The point where Gillen worked became known as Gillen's Point, and the club still sits there.\n\nHousing the club was harder. Members first rented a house at 342 Beulah Ave., now South Shore Drive, but had to leave in April 1915. That year they bought the schooner Lily E from Sturgeon Bay and refitted her as a floating clubhouse, ready by 1916. A splinter group formed the Steel Mills Yacht Club for a few years before the two reunited in 1921. The Lily E was wrecked that fall and burned in the summer of 1922; the club says her remains lie under its parking lot.\n\nMembers built a permanent clubhouse that was dedicated in 1938, the same year the Queen's Cup, a sailing trophy the club still races for, was deeded to it. Women became full members in 1988, and in 1996 Helen \"Cookie\" Mueller became the first woman elected commodore. Since 2006 the club has leased its grounds from Milwaukee County, and more than a century on, its boats still fill the harbor off South Shore Park.",
-    "now": {
-     "name": "South Shore Yacht Club",
-     "url": "/directory.html"
-    },
-    "source_name": "South Shore Yacht Club, Our Origins and Our History",
-    "source_url": "https://www.ssyc.org/our-origins",
-    "links": [
-     {
-      "label": "South Shore Yacht Club: Our origins",
-      "url": "https://www.ssyc.org/our-origins"
-     },
-     {
-      "label": "South Shore Yacht Club: Our history",
-      "url": "https://www.ssyc.org/our-history"
-     },
-     {
-      "label": "Wisconsin Marine Historical Society (2026): Bay View's first breakwater",
-      "url": "https://wmhs.org/bay-views-first-breakwater/"
-     }
-    ],
-    "image": {
-     "src": "/photos/news-south-shore-warm.jpg",
-     "alt": "Sailboats moored off South Shore Park under a clear blue sky (current photo)",
-     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:South_Shore_Park_September_2026_1.jpg"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources. Founding year: 1913 per both club pages and WMHS; the Bay View Historical Society's 'important dates' table says 1912, so the body uses 1913. Name discrepancy: the club calls its member Andrew E. Gillen, WMHS says the Edward Gillen Co.; the body names only the company. WMHS says in 1916 the club met in members' homes with no permanent clubhouse, which conflicts with the Lily E being in use from 1916; body says 'ready by 1916' per the club. The club pages disagree slightly on who built the 1938 clubhouse (both credit members). IMAGE reuses news-south-shore-warm.jpg (used for a Nov. 21 news item); Wikimedia refused this workspace (429). File:Milwaukee_-_South_Shore_Park.jpg (Mark J. Heffron, CC BY-SA 3.0, 'boats in the harbor at South Shore Park') would be a fresher choice if the daily run can reach Commons.",
-   "banked": "2026-12-13"
-  },
-  {
    "run_on": "2026-12-19",
    "history": {
     "year": 1993,
@@ -1304,6 +1263,48 @@
    },
    "notes": "Free sources. Prices are from Ron Winkler's article in the Dec. 2024 Historian; WUWM and WHS confirm the 1890 purchase from the Wilcox and Mann families but give no price. Rename year: 1900 (Historian, WUWM) vs. 'by 1906' (WHS); body says 'about 1900' and notes the difference. Added land: Historian says 28 acres from the Sanderson Brick Works bought in 1922 for $97,593; WHS says 27.5 acres added in 1919; body says 'early 1920s, roughly 28 acres'. Bandshell capacity differs (2,000 vs 10,000), so it's left out. Not a repeat: earlier items covered the 1918 Armistice parade and the 1919 Pershing Park push, not the park's founding. IMAGE reuses hist-humboldt-park-now-2.jpg (used before); Wikimedia refused this workspace (429), so if the daily run can reach Commons, File:2024_08_07_Humboldt_Park_1.jpg or _3.jpg (CC0, Rorr404) would be fresher. | Ran Dec. 17, 2026 in place of The Newport (its only photo is Urban Milwaukee's, which site_check refuses).",
    "banked": "2026-12-13"
+  },
+  {
+   "run_on": "2026-12-18",
+   "history": {
+    "year": 1913,
+    "date": "1913",
+    "match": "any date",
+    "topic": "place",
+    "title": "South Shore Yacht Club: a steelworkers' boat club and its floating clubhouse",
+    "text": "In 1913, a group of mostly Bay View tradesmen organized the South Shore Yacht Club. Its first real clubhouse was an old schooner moored off the shore.",
+    "body": "The South Shore Yacht Club began with working people, not wealthy yachtsmen. According to the club's own history, its founders came mostly from the trades and nearly all lived in Bay View. They organized and incorporated in 1913, with William Barr as the first commodore, after the city built a small protected anchorage on the lakefront between Iron and Nock streets.\n\nThe harbor's first breakwater was built of slag from the Bay View rolling mill. The Wisconsin Marine Historical Society says the Edward Gillen Co., whose owner was a club member, finished the job after the first contractor's barges were damaged in a storm. The point where Gillen worked became known as Gillen's Point, and the club still sits there.\n\nHousing the club was harder. Members first rented a house at 342 Beulah Ave., now South Shore Drive, but had to leave in April 1915. That year they bought the schooner Lily E from Sturgeon Bay and refitted her as a floating clubhouse, ready by 1916. A splinter group formed the Steel Mills Yacht Club for a few years before the two reunited in 1921. The Lily E was wrecked that fall and burned in the summer of 1922; the club says her remains lie under its parking lot.\n\nMembers built a permanent clubhouse that was dedicated in 1938, the same year the Queen's Cup, a sailing trophy the club still races for, was deeded to it. Women became full members in 1988, and in 1996 Helen \"Cookie\" Mueller became the first woman elected commodore. Since 2006 the club has leased its grounds from Milwaukee County, and more than a century on, its boats still fill the harbor off South Shore Park.",
+    "now": {
+     "name": "South Shore Yacht Club",
+     "url": "/directory.html"
+    },
+    "source_name": "South Shore Yacht Club, Our Origins and Our History",
+    "source_url": "https://www.ssyc.org/our-origins",
+    "links": [
+     {
+      "label": "South Shore Yacht Club: Our origins",
+      "url": "https://www.ssyc.org/our-origins"
+     },
+     {
+      "label": "South Shore Yacht Club: Our history",
+      "url": "https://www.ssyc.org/our-history"
+     },
+     {
+      "label": "Wisconsin Marine Historical Society (2026): Bay View's first breakwater",
+      "url": "https://wmhs.org/bay-views-first-breakwater/"
+     }
+    ],
+    "image": {
+     "src": "/photos/news-south-shore-warm.jpg",
+     "alt": "Sailboats moored off South Shore Park under a clear blue sky (current photo)",
+     "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:South_Shore_Park_September_2026_1.jpg"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Founding year: 1913 per both club pages and WMHS; the Bay View Historical Society's 'important dates' table says 1912, so the body uses 1913. Name discrepancy: the club calls its member Andrew E. Gillen, WMHS says the Edward Gillen Co.; the body names only the company. WMHS says in 1916 the club met in members' homes with no permanent clubhouse, which conflicts with the Lily E being in use from 1916; body says 'ready by 1916' per the club. The club pages disagree slightly on who built the 1938 clubhouse (both credit members). IMAGE reuses news-south-shore-warm.jpg (used for a Nov. 21 news item); Wikimedia refused this workspace (429). File:Milwaukee_-_South_Shore_Park.jpg (Mark J. Heffron, CC BY-SA 3.0, 'boats in the harbor at South Shore Park') would be a fresher choice if the daily run can reach Commons.",
+   "banked": "2026-12-13",
+   "used_on": "2026-12-18"
   }
  ]
 }

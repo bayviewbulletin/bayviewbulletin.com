@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Year's Sacred Compass: A Journey Through Four Directions
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-new-year-s-sacred-compass-a-journey-thro@bayviewbulletin.com
+DTSTAMP:20261218T114038Z
+DTSTART;TZID=America/Chicago:20261231T183000
+DTEND;TZID=America/Chicago:20261231T213000
+SUMMARY:New Year's Sacred Compass: A Journey Through Four Directions
+LOCATION:Delaware House\, 2499 S. Delaware Ave.\, Milwaukee\, WI
+DESCRIPTION:A New Year's Eve evening of reflection and renewal at Delaware House\; tickets are $127.76 on Eventbrite. https://www.eventbrite.com/e/new-years-sacred-compass-a-journey-through-four-directions-tickets-2005031870298 (via The Bay View Bulletin)
+URL:https://www.eventbrite.com/e/new-years-sacred-compass-a-journey-through-four-directions-tickets-2005031870298
+END:VEVENT
+END:VCALENDAR
