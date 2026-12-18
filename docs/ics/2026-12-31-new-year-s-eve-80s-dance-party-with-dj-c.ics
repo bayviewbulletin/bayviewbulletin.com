@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve-80s-dance-party-with-dj-c@bayviewbulletin.com
-DTSTAMP:20261218T114538Z
+DTSTAMP:20261218T114603Z
 DTSTART;TZID=America/Chicago:20261231T200000
 DTEND;TZID=America/Chicago:20270101T020000
 SUMMARY:New Year's Eve '80s Dance Party with DJ Christreater

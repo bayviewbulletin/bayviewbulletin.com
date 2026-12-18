@@ -881,5 +881,42 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122114111487562745",
     "done_at": "2026-12-17T16:05:04+00:00"
+  },
+  {
+    "id": "2026-12-18",
+    "kind": "feed",
+    "publish_at": "2026-12-18T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-18/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-18/08.jpg"
+    ],
+    "caption": "Port asks council to grow and extend a bulk-terminal lease on Bay Street\n\nBay View in 60 seconds, Friday (news for Milwaukee's Bay View neighborhood):\n→ Cactus Club's free Dec. 27 supper is collecting food for the Bay View Community Center pantry and winter gear.\n→ New on KK this week: Radish is open, The Hive has a date and holiday hours are rolling in.\n→ Today: a tequila tasting at Groppi's, Cactus Club's Holiday Show and a Christmas DJ night at The Wiggle Room.\n→ In the Buzz: Acme Records opens on Mondays and Tuesdays before Christmas.\n→ Spotlight: Swan Song, the Howell Avenue spot pouring Tom & Jerrys and flaming figgy pudding.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-18-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-18T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-18/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-18-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-18T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-18/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
