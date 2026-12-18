@@ -37,7 +37,7 @@ Run `python3 build.py` after adding an issue, then commit and push.
   - `fb_queue_save.py` (Dec. 7, 2026): the workflow's save step; merges the run's queue statuses onto the newest main and retries the push, so a conflict with the daily run can't lose a "published" status and re-post it.
   - `social_reel.py`: the silent Sunday Reel (live since Dec. 6, 2026; prints a skip message only while `weekly.sunday.how` is "paused"; see REELS THROUGH THE PAGES API).
   - `make_og.py`: the 1200x630 link-preview images. `make_social.py`: the Facebook profile picture and cover.
-- `.github/workflows/`: `facebook.yml` (Pages API publisher), `site-check.yml` (site_check on every push to main), `uptime.yml` (hourly uptime and freshness), `tests.yml` (the test suite), `traffic.yml` (the GoatCounter snapshot, about 2:41 a.m. CST, token in the GOATCOUNTER_TOKEN secret), `fb-audit.yml` ("Facebook audit snapshot (read only)", GET requests only, monthly on the 1st and by hand).
+- `.github/workflows/`: `facebook.yml` (Pages API publisher), `site-check.yml` (site_check on every push to main), `uptime.yml` (hourly: site up and HTTPS valid; the daily freshness check is the 6:45 a.m. live check task since Dec. 18), `tests.yml` (the test suite), `traffic.yml` (the GoatCounter snapshot, about 2:41 a.m. CST, token in the GOATCOUNTER_TOKEN secret), `fb-audit.yml` ("Facebook audit snapshot (read only)", GET requests only, monthly on the 1st and by hand).
 - `tests/`: the offline test suite (below).
 - `review/` (git-ignored): held items and social slides for editor review; never published.
 
@@ -54,7 +54,7 @@ Events and Buzz (Nov. 17): build.py writes events.ics (a subscribable calendar o
 
 Content features (Nov. 17): `content/explainers.json` holds evergreen explainers (slug, title, dek, updated, topic, body, links, optional image), built at /explainer/<slug>.html and listed on /explainers.html; a story links one with `"explainer": "<slug>"`. /weekend.html lists every weekend event, plus the editor's picks from a day file's `weekend` field ({intro, picks: [{title, why}]}, titles matching event titles). /ask.html invites reader questions (the tip form prefilled with "Ask the Bulletin: "); stories with `"ask": true` are labeled Ask the Bulletin and listed there.
 
-Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scripts/site_check.py` (run after build; also runs in GitHub Actions on every push), `.github/workflows/uptime.yml` (hourly: site up, HTTPS valid for 14+ days, today's edition published after 7 a.m. Central). build.py writes 640 px phone copies of photos to /photos/sm/ with srcset. The private admin dashboard lives on claude.ai, not in this public repo.
+Back end (Nov. 17): `scripts/weather.py` (NWS API weather tile + alerts), `scripts/site_check.py` (run after build; also runs in GitHub Actions on every push), `.github/workflows/uptime.yml` (hourly: site up, HTTPS valid for 14+ days). build.py writes 640 px phone copies of photos to /photos/sm/ with srcset. The private admin dashboard lives on claude.ai, not in this public repo.
 
 ## DEC. 2, 2026 FIXES
 - **Public records:** `scripts/records.py` now waits only for the liquor-license and MPROP tables. The city's building-permits table has sat empty on the data portal since late November, and waiting on it made the liquor and sales sections come back empty every morning. Permits are checked once and skipped if empty.
