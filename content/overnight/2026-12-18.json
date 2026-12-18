@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-18",
+ "finished_at": "3:22 a.m.",
+ "instagram": {
+  "opened": 61,
+  "of": 61,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles (the Milwaukee Marquee account among them); none clicked, nothing signed in. All 61 profiles opened, one ordinary page load each with the navigate tool, about 20-30 seconds apart, read from the grid's dates and alt text with a short in-page reader on each page (2:53-3:17 a.m.); no login walls, 'Try again later' or other warnings, no 21+ gates, no 'page isn't available'. --record done for all 61 and --finished run. For --fb tomorrow, accounts whose grid shows posts dated Dec. 17: @cactusclubmke, @thesugarmaple, @healiumhotyoga, @delaware_house, @avalontheater, @wiggleroommke, @acmerecords, @afterglow_mke, @bcmodernmke, @brewjascoffeemke, @busbysmke, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goldenhoney_pancakescafe, @healiumhiit, @healiumrestore, @ladiesoftheloon, @lionstoothmke, @lulubayview, @milwaukeemakersmarket, @rethoughtrealestate, @shopursa, @tempesttattoostudio, @wheelandsprocket, @wywopets, @17thwardmke, @craftycowwi, @calogerosmke, @vineyardmilwaukee, @wildworkoutsandwellness, @lostwhalemke, @shopchippysmke."
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 24",
+   "when": "4 pm-2 am",
+   "title": "A Very Cactus Christmas",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/",
+   "kind": "Social",
+   "desc": "Christmas Eve hangout at Cactus Club with drink specials, movies from Saint Jawn Cinema and board games. Free, all ages.",
+   "image": "/photos/ev-cactus-very-cactus-christmas.jpg"
+  },
+  {
+   "day": "Fri. Dec. 25",
+   "when": "4-10 pm",
+   "title": "A Very Cactus Christmas",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/",
+   "kind": "Social",
+   "desc": "Cactus Club opens on Christmas Day for drink specials, holiday movies and board games. Free, all ages.",
+   "image": "/photos/ev-cactus-very-cactus-christmas.jpg"
+  },
+  {
+   "day": "Sat. Dec. 26",
+   "when": "8 pm-12 am",
+   "title": "The Get Down",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/the-get-down-2/",
+   "kind": "Music",
+   "desc": "A Saturday-night DJ dance party at the record-centric corner bar on KK.",
+   "kids": "no"
+  },
+  {
+   "day": "Sun. Dec. 27",
+   "when": "8 pm",
+   "title": "Another Hit: auntie, r3algrl, Cyrus Chrome, Chriad, Blissom + Be3e",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/another-hit-auntie-%e2%88%99-r3algrl-%e2%88%99-cyrus-chrome-%e2%88%99-chriad-%e2%88%99-blissom-%e2%88%99-be3e/",
+   "kind": "Music",
+   "desc": "A Sunday-night lineup of six local DJs and performers at Cactus Club. Free, 18+.",
+   "image": "/photos/ev-cactus-another-hit.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Tue. Dec. 29",
+   "when": "7-11 pm",
+   "title": "Irving Place Records Spin",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/irving-place-records-spin/",
+   "kind": "Music",
+   "desc": "A night of vinyl DJ sets from the Irving Place Records crew at The Wiggle Room.",
+   "kids": "no"
+  },
+  {
+   "day": "Tue. Dec. 29",
+   "when": "7:30-9:30 pm",
+   "title": "BROTH by Jesse Skewes",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://www.eventbrite.com/e/broth-by-jesse-skewes-registration-2006559552637",
+   "kind": "Music",
+   "desc": "A one-person show of music, poetry and musings by Jesse Skewes. Free, donations welcome; RSVP on Eventbrite.",
+   "image": "/photos/ev-sugarmaple-broth.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "6:30-9:30 pm",
+   "title": "New Year's Sacred Compass: A Journey Through Four Directions",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.eventbrite.com/e/new-years-sacred-compass-a-journey-through-four-directions-tickets-2005031870298",
+   "kind": "Community",
+   "desc": "A New Year's Eve evening of reflection and renewal at Delaware House; tickets are $127.76 on Eventbrite."
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "8 pm",
+   "title": "Transport: Dreamscape",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/transport-dreamscape/",
+   "kind": "Music",
+   "desc": "Cactus Club's New Year's Eve dance party with local DJs, a midnight toast (nonalcoholic option) and 1 a.m. pizza. $20, 21+.",
+   "image": "/photos/ev-cactus-transport-dreamscape.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "8 pm-2 am",
+   "title": "New Year's Eve '80s Dance Party with DJ Christreater",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/new-years-eve-80s-dance-party-w-dj-christreater/",
+   "kind": "Music",
+   "desc": "Ring in 2027 with an '80s dance party and DJ Christreater at The Wiggle Room.",
+   "kids": "no"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "7 pm",
+   "title": "Uranium Club, Hair & Skin + Cone Earth",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/uranium-club-%e2%88%99-hair-skin-%e2%88%99-cone-earth/",
+   "kind": "Music",
+   "desc": "A New Year's Day punk show at Cactus Club. $20, all ages.",
+   "image": "/photos/ev-cactus-uranium-club.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "records",
+   "name": "Port lease amendment for Milwaukee Bulk Terminals at 1201 E. Bay St.",
+   "summary": "Common Council file 261244 (introduced Dec. 15, sent to the Public Works Committee; no meeting date posted yet) would amend Milwaukee Bulk Terminals, Inc.'s 2018 lease of Parcel I at Port Milwaukee, 1201 E. Bay St., in the 14th District. The attached amendment adds 0.45 acre of Parcel J to the 4.1-acre site (4.55 acres total), sets base rent at $19,438.79 per acre a year ($88,446.49 a year), adjusts rent every five years, and adds two automatic five-year extensions unless the tenant opts out. The attachments' titles name Kinder Morgan. Drafted as a From the records fill.",
+   "url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75537&GUID=6B21C9F9-9EBC-46F5-8F04-BA89A24ADBCD",
+   "date": "2026-12-15",
+   "image": "/photos/port-south-harbor.jpg",
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "BOZA reappointment for the 14th District seat",
+   "summary": "Common Council file 261286 (introduced Dec. 15, in the Zoning, Neighborhoods & Development Committee): the mayor's reappointment of Eric Lowenberg to the Board of Zoning Appeals, listed for the 14th Aldermanic District. Routine; a one-line City Hall item at most.",
+   "url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75603&GUID=D17A0AD6-5FE9-459F-B0C5-979E78FA176E",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "menu",
+   "name": "Holiday hours: Avalon Atmospheric Theater",
+   "summary": "The Avalon, 2473 S. Kinnickinnic Ave., posted Dec. 17 that it will be open Christmas Eve and closed Christmas Day.",
+   "url": "https://www.instagram.com/p/DhDhXKpyy7V/",
+   "date": "2026-12-17",
+   "image": "/photos/ig-avalontheater-dhdhxk.jpg",
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Holiday hours: Cozy Collective",
+   "summary": "Cozy Collective, 815 E. Potter Ave., posted last-minute shopping hours on Dec. 17: noon-6 pm Fri. Dec. 18; 10 am-6 pm Dec. 19-24 (including Christmas Eve); closed Christmas Day; 10 am-6 pm Sat. Dec. 26; noon-6 pm Sun. Dec. 27.",
+   "url": "https://www.instagram.com/p/DhEHToqo183/",
+   "date": "2026-12-17",
+   "image": "/photos/ig-cozycollective-dhehto.jpg",
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Holiday hours: Rush-Mor Records",
+   "summary": "Rush-Mor Records, 2635 S. Kinnickinnic Ave., lists holiday hours in its Instagram bio: open Monday through Sunday, noon to 6 pm. The bio gives no end date; check before using.",
+   "url": "https://www.instagram.com/rushmorrecords/",
+   "date": "2026-12-18",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Sen. Chris Larson named chair of the Senate Education Committee",
+   "summary": "Sen. Larson (SD 7, which covers Bay View) posted a Dec. 14 release saying he was named chair of the Senate Committee on Education. Statewide role, not a Bay View item; at most a one-line mention.",
+   "url": "https://legis.wisconsin.gov/senate/07/larson/press-releases/press-releases/",
+   "date": "2026-12-14",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Beulah Brinton House open house Jan. 2",
+   "summary": "The Bay View Historical Society lists an open house at the Beulah Brinton House, 2590 S. Superior St., on Sat. Jan. 2, 2027, 1-4 pm. Just past the 14-day events window; add to Events in the next few days.",
+   "url": "https://www.bayviewhistoricalsociety.org/events",
+   "date": "2026-12-18",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Sadurn at Cactus Club is Jan. 29, not Dec. 29",
+   "summary": "OutMKE lists Sadurn at Cactus Club on Dec. 29, but Cactus Club's own event page lists Sadurn with hemlock on Fri. Jan. 29, 2027, 6:30 pm, all ages, $17 advance/$22 at the door. Use the Cactus Club date.",
+   "url": "https://www.cactusclubmilwaukee.com/events/sadurn/",
+   "date": "2026-12-18",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates",
+   "summary": "Active on Instagram this week and not spotlighted in the last 75 days: Cozy Collective (815 E. Potter Ave., 8 posts), Catrina Cafe (11 posts), Healium Hot Yoga (10 posts), Afterglow MKE (6 posts), Buttah and Biscuit (6 posts), Torzala Brewing Co.",
+   "url": "https://www.instagram.com/cozy_collective_mke/",
+   "date": "2026-12-18",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon (new District 14 liquor license)",
+   "summary": "City license data shows a Class B tavern license for Bad Moon Saloon LLC at 4035 S. Clement Ave., effective Dec. 10; not in the directory. Directory candidate for the weekly upkeep.",
+   "url": "https://city.milwaukee.gov/License",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Brew-Jas event at a 13th Street address",
+   "summary": "Brew-Jas posted a 'Flood the Holidays' event (Sun. Dec. 20, 12-3 pm) at Brew-Jas Coffee House, 3062 S. 13th St., not its Howell Avenue shop in the directory. Likely a second location west of I-43 (outside coverage); not added to Events. Weekly upkeep may want to note the second address.",
+   "url": "https://www.instagram.com/p/DhDL8NYvz_C/",
+   "date": "2026-12-17",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "@palomabayview profile name changed",
+   "summary": "The Instagram handle @palomabayview now shows a personal profile name instead of Paloma Taco and Tequila; check whether the handle still belongs to the restaurant.",
+   "url": "https://www.instagram.com/palomabayview/",
+   "date": "2026-12-18",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [
+  {
+   "section": "development",
+   "title": "Port asks council to grow and extend a bulk-terminal lease on Bay Street",
+   "dek": "A lease change at Port Milwaukee would add land, raise rent and allow two five-year extensions.",
+   "body": "A new Common Council file would expand Milwaukee Bulk Terminals' lease at Port Milwaukee's South Harbor Tract, 1201 E. Bay St., in Bay View's 14th District.\n\nThe resolution, requested by the port and introduced Dec. 15, authorizes a first amendment to the company's 2018 lease of the site the port calls Parcel I. The attached amendment adds 0.45 acre of a neighboring parcel to the 4.1-acre lease, for 4.55 acres in all.\n\nIt sets base rent at $19,438.79 per acre a year, which the amendment totals at $88,446.49 a year, with adjustments every five years. It also adds two automatic five-year extensions unless the tenant gives notice. The attachments' titles name Kinder Morgan.\n\nThe file is in the Public Works Committee, which hasn't posted a meeting date for it yet. The full file and lease are on the city's Legistar site.",
+   "tag": "From the records",
+   "source_name": "City of Milwaukee Legistar, file 261244",
+   "source_url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75537&GUID=6B21C9F9-9EBC-46F5-8F04-BA89A24ADBCD",
+   "date": "2026-12-15",
+   "image": {
+    "src": "/photos/port-south-harbor.jpg",
+    "alt": "Rail tracks and storage domes at the Port of Milwaukee (stock photo)",
+    "credit": "Stock photo: Dori, CC BY-SA 3.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Port_of_Milwaukee_7593.jpg"
+   }
+  },
+  {
+   "section": "openings",
+   "title": "New on KK this week: Radish opens on Delaware Avenue",
+   "dek": "A new restaurant and market, a sauna club's opening date, a menu revival and holiday hours.",
+   "body": "Here's what changed around Bay View's shops, bars and kitchens this week, from the posts and pages we followed.\n\n- Radish, the restaurant and small market at 2591 S. Delaware Ave., opened Tuesday, Dec. 15 ([Radish](https://www.radishmke.com/events)).\n- The Hive, the sauna and cold-plunge club at 2160 S. Kinnickinnic Ave., held its ribbon cutting Dec. 14 and opens Jan. 2 ([The Hive](https://hivemke.com/)).\n- The Vanguard will bring back one retired dish a month starting Jan. 1, beginning with its South Buffalo Poutine ([Milwaukee Record](https://milwaukeerecord.com/food-drink/were-working-with-the-vanguard-to-revive-past-menu-items-as-milwaukee-record-reissue-specials/)).\n- The Avalon will be open Christmas Eve and closed Christmas Day ([Avalon](https://www.instagram.com/p/DhDhXKpyy7V/)).\n- Cozy Collective on Potter Avenue is open daily through Christmas Eve for last-minute shopping, closed Christmas Day ([Cozy Collective](https://www.instagram.com/p/DhEHToqo183/)).\n- Golden Honey is closed Christmas Day and open New Year's Day; Chippy's closes Dec. 26 through Jan. 1 for a winter break ([Golden Honey](https://www.instagram.com/goldenhoney_pancakescafe/p/Dg-sPcJo46p/)).\n- Tenuta's, Three Brothers, Ela Mari, Fiber Fever and Heirloom posted their holiday schedules ([Three Brothers](https://www.instagram.com/threebrothersmke/p/Dg9Av4JRFne/)).",
+   "tag": "Weekly roundup",
+   "weekly": "newonkk",
+   "source_name": "Radish",
+   "source_url": "https://www.radishmke.com/events",
+   "date": "2026-12-18",
+   "image": {
+    "src": "/photos/radish-dining-room.jpg",
+    "alt": "Radish's new dining room on Delaware Avenue, with globe lights, a long white counter and wooden stools",
+    "credit": "Radish (@radish_mke) on Instagram",
+    "credit_url": "https://www.instagram.com/p/DgF0vITlNKG/"
+   }
+  }
+ ],
+ "skipped": [
+  "Instagram: nothing skipped (61 of 61), 2:53-3:17 a.m. Downloaded and viewed 9 posts one at a time; kept 2 (Avalon's Christmas hours card, Cozy Collective's last-minute shopping hours). Discarded: Avalon's showtimes graphic (movie posters), Torzala's Dec. 16 talk and Wiggle Room's Dec. 16 show (past), Busby's Christmas Day flyer (already on Events), Sugar Maple's post (a news outlet's graphic), and Brew-Jas's Dec. 20 'Flood the Holidays' event (at a 3062 S. 13th St. address, likely outside coverage; see leads). Sugar Maple's 'call for artists' post was also opened and discarded.",
+  "Events: added 10 (A Very Cactus Christmas Dec. 24 and 25, The Get Down Dec. 26, Another Hit Dec. 27, Irving Place Records Spin and BROTH Dec. 29, Sacred Compass, Transport: Dreamscape and the Wiggle Room '80s party on New Year's Eve, Uranium Club Jan. 1). Each checked on the venue's own page or Eventbrite. A Very Cactus Christmas hours come from its flyer (4 pm-2 am Christmas Eve, 4-10 pm Christmas Day). BROTH's flyer says \"Tuesday Dec 28th\"; Eventbrite lists Tue. Dec. 29, which matches the weekday, so Dec. 29 is used. Sacred Compass has no image: its Eventbrite photo shows participants, so it was not kept. Read: OutMKE's Bay View page, Cactus Club, Wiggle Room event pages, Eventbrite's Bay View listings, BVNA (no upcoming events), the Bay View Historical Society (Jan. 2 open house, see leads). Not added: Blackbird's 'monthly pinball tournament' Dec. 20 (OutMKE lists it, but Blackbird's own page says tournaments are the 1st Sunday and 3rd Wednesday, so Dec. 20 doesn't match); Gentle Stretch and Movement at the Bay View Library Dec. 22 and 29 (OutMKE lists it, but the branch is closed Dec. 20-Jan. 3 per our Dec. 11 story; check MPL before using); Metal Monday with Chad Medrow Dec. 28 (Wiggle Room's page for it is an old August date); Sadurn (Cactus Club says Jan. 29, not Dec. 29). Bandsintown and the Gallery Night site were not read tonight (nothing in the window on Dec. 16). The MPL events calendar wasn't reopened (our Dec. 11 story covers the branch's holiday closure). Flyers for Wiggle Room events don't exist on its site; build.py's venue photo covers them.",
+  "records.py: finished (liquor and MPROP tables loaded; building-permits table empty on the city portal, expected). Leads: Legistar file 261244 (Milwaukee Bulk Terminals lease at 1201 E. Bay St., new, drafted as a From the records fill) and 261286 (BOZA reappointment, routine); 7 District 14 licenses (only Bad Moon Saloon missing from the directory, as last night; the rest are renewals or already listed); 6 MPROP sales, none new or newsworthy. site_events.py: ran; no new dated Bay View events beyond the above.",
+  "Legistar (API in Chrome): the only city meeting posted from Dec. 18 to Jan. 19 is the Bronzeville Advisory Committee on Jan. 4 (nothing for Bay View); the county's only posting is today's Commission on Aging. No On the agenda item. The Public Works Committee hasn't scheduled file 261244.",
+  "Officials (Chrome): Ald. Dimitrijevic's District 14 news page (newest Nov. 6), the mayor's news page, County Executive Crowley's releases (newest Oct. 9), Rep. Clancy's and Rep. Sinicki's pages and Sen. Larson's releases (Dec. 14: named Senate Education Committee chair; statewide, see leads). Rep. Moore's news page didn't load. Sup. Eckblad's board page loaded but its district filter wasn't applied; not read. MPS board page not opened.",
+  "Fills: two. From the records (the Bay Street port lease) and New on KK (Friday). No On the agenda (no Bay View items on posted agendas). No By the numbers (one ran Dec. 13; next allowed Dec. 20). New on KK recaps items that ran Dec. 16-17 in one line each, as that roundup does; re-check against the no-repeats rule."
+ ],
+ "alerts": []
+}
