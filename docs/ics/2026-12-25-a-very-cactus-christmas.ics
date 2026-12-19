@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-25-a-very-cactus-christmas@bayviewbulletin.com
-DTSTAMP:20261218T114603Z
-DTSTART;TZID=America/Chicago:20261225T160000
-DTEND;TZID=America/Chicago:20261225T220000
+DTSTAMP:20261219T114012Z
+DTSTART;TZID=America/Chicago:20261225T120000
+DTEND;TZID=America/Chicago:20261225T160000
 SUMMARY:A Very Cactus Christmas
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:Cactus Club opens on Christmas Day for drink specials\, holiday movies and board games. Free\, all ages. https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/
+DESCRIPTION:Cactus Club shows Packers vs. Bears from noon to 4 p.m.\, then reopens 6-10 p.m. for night two of its Christmas hangout\, hosted by Gavin Holt. https://www.facebook.com/photo/?fbid=1600941008740748 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1600941008740748
 END:VEVENT
 END:VCALENDAR

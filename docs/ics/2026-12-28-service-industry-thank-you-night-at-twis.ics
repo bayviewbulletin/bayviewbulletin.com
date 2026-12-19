@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Service-industry thank-you night at Twisted Path Distillery
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-28-service-industry-thank-you-night-at-twis@bayviewbulletin.com
+DTSTAMP:20261219T114012Z
+DTSTART;TZID=America/Chicago:20261228T170000
+DTEND;TZID=America/Chicago:20261228T220000
+SUMMARY:Service-industry thank-you night at Twisted Path Distillery
+LOCATION:Twisted Path Distillery\, 2018 S. 1st St.\, Milwaukee\, WI
+DESCRIPTION:A farewell thank-you for Milwaukee bartenders and service-industry workers\, with a welcome gimlet and first cocktail free\; RSVP through Eventbrite. https://www.facebook.com/photo/?fbid=1849003253895122 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1849003253895122
+END:VEVENT
+END:VCALENDAR

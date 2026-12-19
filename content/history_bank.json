@@ -77,47 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-19",
-   "history": {
-    "year": 1993,
-    "date": "1993",
-    "match": "any date",
-    "topic": "business",
-    "title": "Barnacle Bud's: a boatyard snack shack becomes Bay View's Key West",
-    "text": "In the early 1990s, a little shack serving boaters at a Kinnickinnic River boatyard got new owners. It grew into Barnacle Bud's, Bay View's hard-to-find riverside seafood bar.",
-    "body": "Barnacle Bud's sits at the end of Hilbert Street among stacked boats, on the Kinnickinnic River just south of the harbor. It began as an amenity for boaters. OnMilwaukee reports that the owners of Skipper Bud's, the boat storage and repair yard next door, set up a small spot to feed and water the people who kept their boats there.\n\nIn the early 1990s Gene and Victoria McKiernan took it over. Sources differ on the year: TMJ4 says 1992, while OnMilwaukee says 1993. At first it was little more than a shack with an ordering window and picnic tables looking out at the river.\n\nWord spread slowly. Gene McKiernan told OnMilwaukee in 2019, \"For the first six years, I didn't even have an open sign.\" Over time the shack added an oyster bar, a small dining room with about 25 seats and a covered deck with its own bar. Seafood and a beach-bar look, with lights strung over the deck and signs on every wall, earned it comparisons to Key West.\n\nThe bar celebrated 30 years in business in 2022 and is still run by McKiernan. In summer the deck can hold about 100 people; in the off-season it keeps shorter hours. For a place that never had much of a sign, it has become one of the best-known hidden spots in the city.",
-    "now": {
-     "name": "Barnacle Bud's",
-     "url": "/directory.html"
-    },
-    "source_name": "OnMilwaukee, Aug. 9, 2019",
-    "source_url": "https://onmilwaukee.com/articles/barnacle-buds-key-west-in-bay-view",
-    "links": [
-     {
-      "label": "OnMilwaukee (2019): Barnacle Bud's, Key West in Bay View",
-      "url": "https://onmilwaukee.com/articles/barnacle-buds-key-west-in-bay-view"
-     },
-     {
-      "label": "OnMilwaukee: Hidden gem Barnacle Bud's",
-      "url": "https://onmilwaukee.com/articles/hidden-gem-barnacle-buds"
-     },
-     {
-      "label": "TMJ4: Barnacle Bud's celebrates 30 years",
-      "url": "https://tmj4.com/open/were-open-barnacle-buds-in-bay-view-celebrates-30-years-of-business"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-barnacle-buds-shack.jpg",
-     "alt": "The wooden bar shack at Barnacle Bud's lit up at night under strings of lights (current photo)",
-     "credit": "Barnacle Bud's website",
-     "credit_url": "https://www.barnaclebuds.com/"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources. Year disagreement: TMJ4 (2022, '30 years') says the McKiernans bought it in 1992; OnMilwaukee 2019 says they signed a lease in 1993 and OnMilwaukee 2024 says purchased in 1993. Body gives both. The assessor lists the building as 1984, which doesn't fit the 'small shack' description, so the body leaves the build year out. Winter hours vary by year (2019: fall/winter hours sometimes through December; 2024: closed for winter); body says only 'shorter hours'; check current hours before running in December. 'Still run by McKiernan' is from the 2024 OnMilwaukee piece; re-check. Hilbert Street is north of Lincoln Ave. but inside the coverage area (KK River, east of I-43). Photo is from the business's own website (OK for social).",
-   "banked": "2026-12-13"
-  },
-  {
    "run_on": "2026-12-20",
    "history": {
     "year": 1888,
@@ -1305,6 +1264,48 @@
    "notes": "Free sources. Founding year: 1913 per both club pages and WMHS; the Bay View Historical Society's 'important dates' table says 1912, so the body uses 1913. Name discrepancy: the club calls its member Andrew E. Gillen, WMHS says the Edward Gillen Co.; the body names only the company. WMHS says in 1916 the club met in members' homes with no permanent clubhouse, which conflicts with the Lily E being in use from 1916; body says 'ready by 1916' per the club. The club pages disagree slightly on who built the 1938 clubhouse (both credit members). IMAGE reuses news-south-shore-warm.jpg (used for a Nov. 21 news item); Wikimedia refused this workspace (429). File:Milwaukee_-_South_Shore_Park.jpg (Mark J. Heffron, CC BY-SA 3.0, 'boats in the harbor at South Shore Park') would be a fresher choice if the daily run can reach Commons.",
    "banked": "2026-12-13",
    "used_on": "2026-12-18"
+  },
+  {
+   "run_on": "2026-12-19",
+   "history": {
+    "year": 1993,
+    "date": "1993",
+    "match": "any date",
+    "topic": "business",
+    "title": "Barnacle Bud's: a boatyard snack shack becomes Bay View's Key West",
+    "text": "In the early 1990s, a little shack serving boaters at a Kinnickinnic River boatyard got new owners. It grew into Barnacle Bud's, Bay View's hard-to-find riverside seafood bar.",
+    "body": "Barnacle Bud's sits at the end of Hilbert Street among stacked boats, on the Kinnickinnic River just south of the harbor. It began as an amenity for boaters. OnMilwaukee reports that the owners of Skipper Bud's, the boat storage and repair yard next door, set up a small spot to feed and water the people who kept their boats there.\n\nIn the early 1990s Gene and Victoria McKiernan took it over. Sources differ on the year: TMJ4 says 1992, while OnMilwaukee says 1993. At first it was little more than a shack with an ordering window and picnic tables looking out at the river.\n\nWord spread slowly. Gene McKiernan told OnMilwaukee in 2019, \"For the first six years, I didn't even have an open sign.\" Over time the shack added an oyster bar, a small dining room with about 25 seats and a covered deck with its own bar. Seafood and a beach-bar look, with lights strung over the deck and signs on every wall, earned it comparisons to Key West.\n\nThe bar celebrated 30 years in business in 2022 and is still run by McKiernan. In summer the deck can hold about 100 people; in the off-season it keeps shorter hours. For a place that never had much of a sign, it has become one of the best-known hidden spots in the city.",
+    "now": {
+     "name": "Barnacle Bud's",
+     "url": "/directory.html"
+    },
+    "source_name": "OnMilwaukee, Aug. 9, 2019",
+    "source_url": "https://onmilwaukee.com/articles/barnacle-buds-key-west-in-bay-view",
+    "links": [
+     {
+      "label": "OnMilwaukee (2019): Barnacle Bud's, Key West in Bay View",
+      "url": "https://onmilwaukee.com/articles/barnacle-buds-key-west-in-bay-view"
+     },
+     {
+      "label": "OnMilwaukee: Hidden gem Barnacle Bud's",
+      "url": "https://onmilwaukee.com/articles/hidden-gem-barnacle-buds"
+     },
+     {
+      "label": "TMJ4: Barnacle Bud's celebrates 30 years",
+      "url": "https://tmj4.com/open/were-open-barnacle-buds-in-bay-view-celebrates-30-years-of-business"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-barnacle-buds-shack.jpg",
+     "alt": "The wooden bar shack at Barnacle Bud's lit up at night under strings of lights (current photo)",
+     "credit": "Barnacle Bud's website",
+     "credit_url": "https://www.barnaclebuds.com/"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Year disagreement: TMJ4 (2022, '30 years') says the McKiernans bought it in 1992; OnMilwaukee 2019 says they signed a lease in 1993 and OnMilwaukee 2024 says purchased in 1993. Body gives both. The assessor lists the building as 1984, which doesn't fit the 'small shack' description, so the body leaves the build year out. Winter hours vary by year (2019: fall/winter hours sometimes through December; 2024: closed for winter); body says only 'shorter hours'; check current hours before running in December. 'Still run by McKiernan' is from the 2024 OnMilwaukee piece; re-check. Hilbert Street is north of Lincoln Ave. but inside the coverage area (KK River, east of I-43). Photo is from the business's own website (OK for social).",
+   "banked": "2026-12-13",
+   "used_on": "2026-12-19"
   }
  ]
 }

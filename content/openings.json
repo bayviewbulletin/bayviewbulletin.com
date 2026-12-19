@@ -18,19 +18,20 @@
   "note": "The distillery closes Dec. 31 after a New Year's Eve farewell party and moves to San Diego as a private-event space.",
   "url": "https://www.milwaukeemag.com/twisted-paths-distillery-is-closing-after-13-years/",
   "source": "Milwaukee Magazine",
-  "expected": "2026-12-31"
+  "expected": "2026-12-31",
+  "checked": "2026-12-19"
  },
  {
   "date": "2026-12-03",
   "status": "closing",
   "name": "Semolina",
   "address": "2474 S. Kinnickinnic Ave.",
-  "note": "The pasta shop lost its lease when the building sold. Its owners told Milwaukee Record they plan to stay open through New Year's Eve and hope to reopen nearby; no new spot has been named.",
-  "url": "https://milwaukeerecord.com/food-drink/its-sad-and-im-upset-semolina-to-leave-current-site-by-end-of-year-seeks-new-location/",
-  "source": "Milwaukee Record",
+  "note": "The pasta shop lost its lease when the building sold. It posted its final two weeks of hours and says New Year's Eve is its last day in the shop; its owners hope to reopen nearby.",
+  "url": "https://www.facebook.com/photo/?fbid=1855783539881162",
+  "source": "Semolina on Facebook",
   "note_before": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
   "expected": "2026-12-31",
-  "checked": "2026-12-16"
+  "checked": "2026-12-19"
  },
  {
   "date": "2026-12-15",
