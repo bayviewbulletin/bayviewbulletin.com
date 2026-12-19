@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-19",
+ "finished_at": "3:18 a.m.",
+ "instagram": {
+  "opened": 61,
+  "of": 61,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles (the Milwaukee Marquee account among them); none clicked, nothing signed in. All 61 profiles opened, one ordinary page load each with the navigate tool, about 20-30 seconds apart, read from the grid's dates and alt text with a short in-page reader on each page (2:53-3:12 a.m.); no login walls, 'Try again later' or other warnings, no 21+ gates, no 'page isn't available'. --record done for all 61 and --finished run. For --fb, accounts whose grid shows posts dated Dec. 18 (dates decoded from shortcodes in UTC, so a late Dec. 17 evening post can show as Dec. 18): @cactusclubmke, @outpost_coop, @lostwhalemke, @delaware_house, @fiberfeverco, @wiggleroommke, @acmerecords, @bcmodernmke, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goldenhoney_pancakescafe, @healiumhiit, @healiumhotyoga, @healiumrestore, @ianspizzamke, @ladiesoftheloon, @lionstoothmke, @milwaukeemakersmarket, @rethoughtrealestate, @shopursa, @tempesttattoostudio, @wheelandsprocket, @wywopets, @arteryink, @barnaclebuds, @gordosbubblewaffles, @meltchocolatesltd, @omenaltco, @plume_vtg, @rishitea."
+ },
+ "events": [
+  {
+   "day": "Today, Sat. Dec. 19",
+   "when": "1-10 pm",
+   "title": "Countdown to the Polish New Year at Component Brewing",
+   "where": "Component Brewing Co., 2018 S. 1st St.",
+   "link": "https://www.componentbrewing.com/event-details-registration/countdown-to-the-polish-new-year-2026-12-19-13-00",
+   "kind": "Food",
+   "desc": "Component's run-up to Polish New Year: $2 off a full pour or $4 off to-go four-packs of the day's featured beer (Made in M'waukee today), plus raffles. More dates Dec. 20, 23 and 26.",
+   "image": "/photos/ev-component-polish-newyear.jpg"
+  },
+  {
+   "day": "Wed. Dec. 23",
+   "when": "5 pm-1 am",
+   "title": "Christmas Eve Eve at Revel Bar with Mr. New York",
+   "where": "Revel Bar, 2246 S. Kinnickinnic Ave.",
+   "link": "https://www.instagram.com/p/DhD3r6ZkoeO/",
+   "kind": "Social",
+   "desc": "Revel Bar's Christmas Eve Eve party with music by DJ Mr. New York. The flyer gives no start time; Revel opens at 5 p.m. on Wednesdays.",
+   "image": "/photos/ev-revel-christmas-eve-eve.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "1-4 pm",
+   "title": "Beulah Brinton House open house",
+   "where": "Beulah Brinton House, 2590 S. Superior St.",
+   "link": "https://bayviewhistoricalsociety.org/event/beulah-brinton-house-open-house-7/",
+   "kind": "Community",
+   "desc": "The Bay View Historical Society opens the 1872 home of Bay View pioneers Beulah and Warren Brinton for its monthly first-Saturday open house.",
+   "image": "/photos/ev-bvhs-open-house-0102.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "menu",
+   "name": "Holiday hours: Melt Chocolates",
+   "summary": "Melt Chocolates, 2018 S. 1st St., posted extended holiday hours on Dec. 18: Sat. Dec. 19 noon-7 pm; Sun. Dec. 20 noon-5 pm; Mon. Dec. 21 and Tue. Dec. 22 noon-8 pm; Wed. Dec. 23 11 am-6 pm. The card lists nothing after Dec. 23.",
+   "url": "https://www.instagram.com/p/DhGFs_HT_y0/",
+   "date": "2026-12-18",
+   "image": "/photos/ig-melt-1218.jpg",
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates",
+   "summary": "Active on Instagram this week and not spotlighted in the last 75 days: Cozy Collective (815 E. Potter Ave., 7 posts; a new in-shop photo of its tree and gift certificate is saved at /photos/ig-cozy-1218.jpg, credit Cozy Collective (@cozy_collective_mke) on Instagram, https://www.instagram.com/p/DhG1EuOGzU_/), Catrina Cafe (11 posts), Ladies of the Loon (12), Healium Hot Yoga (10), Tempest Tattoo (9), Outpost (7), Afterglow MKE (4), Revel Bar.",
+   "url": "https://www.instagram.com/cozy_collective_mke/",
+   "date": "2026-12-18",
+   "image": "/photos/ig-cozy-1218.jpg",
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "Port lease file 261244: no committee date yet",
+   "summary": "Common Council file 261244 (Milwaukee Bulk Terminals lease amendment at 1201 E. Bay St., which ran Dec. 18) still has no Public Works Committee date: Legistar's only city meeting posted from Dec. 19 to Jan. 19 is the Bronzeville Advisory Committee on Jan. 4. Watch for a January agenda as an On the agenda item.",
+   "url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75537&GUID=6B21C9F9-9EBC-46F5-8F04-BA89A24ADBCD",
+   "date": "2026-12-15",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "4-unit sale at 2421 S. 5th Pl. (coverage unclear)",
+   "summary": "MPROP shows a 4-unit building at 2421 S. 5th Pl. sold Nov. 3 for about $195,000 (estimated from the transfer fee) to an LLC. Not run so far. The address sits just east of I-43 near Lincoln Avenue; check whether it falls north of the KK River (outside coverage) before using it as a From the records item. Census geocoder puts it at 43.0012, -87.9180 (just south of Lincoln Avenue, west of S. 1st St.).",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-11-03",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon license: existing bar, outside coverage",
+   "summary": "The Class B tavern license for Bad Moon Saloon LLC at 4035 S. Clement Ave. (effective Dec. 10) belongs to an established bar covered by OnMilwaukee and Urban Milwaukee years ago; 4035 S. Clement is south of Morgan Avenue, outside coverage (our Nov. 23 issue called it 'just south of Bay View'). Not a new business and not a directory candidate.",
+   "url": "https://urbanmilwaukee.com/business/bad-moon-saloon/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Instagram profile names that no longer match the directory",
+   "summary": "@neutral_ground_milwaukee (Neutral Ground Academy) now shows a personal profile name; @bcmodernmke (BC Modern) shows a first name only; @astraeasalon (Astraea Salon) shows 'MKE SALON'. Check whether the handles still belong to these businesses.",
+   "url": "https://www.instagram.com/neutral_ground_milwaukee/",
+   "date": "2026-12-19",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Club Garibaldi donation to the Milwaukee Public Library",
+   "summary": "Club Garibaldi posted on Dec. 17 a photo of a $1,248 check from the club to the Milwaukee Public Library, memo 'From local Milwaukee musicians + Dolly Parton' (check dated Oct. 7). The caption couldn't be read signed out, so what raised the money is unconfirmed; the photo shows a signed check and shouldn't be used.",
+   "url": "https://www.instagram.com/p/DhDb4QiFQHE/",
+   "date": "2026-12-17",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Instagram: nothing skipped (61 of 61), 2:53-3:12 a.m. Downloaded and viewed 14 posts one at a time; kept 3 (Melt Chocolates' holiday hours card, Revel Bar's Christmas Eve Eve flyer, a Cozy Collective shop photo). Discarded: Fiber Fever's December hours (ran Dec. 17), Wiggle Room's Dec. 18 flyer (past), Brew-Jas's Elf drink menu (movie still), Goodkind, Ladies of the Loon and LuLu gift-card ads, Healium's holiday greeting, Lion's Tooth's shared shopping graphic, Milwaukee Makers Market's art print, Barnacle Bud's Dec. 18 reservations, Gordo's meme video and Club Garibaldi's check photo (see leads). Catrina Cafe's Dec. 18 post was too small to download.",
+  "Events: added 3 (Component Brewing's Polish New Year countdown today, Revel Bar's Christmas Eve Eve Dec. 23, the Beulah Brinton House open house Jan. 2), each checked on the business's own page or flyer. Revel's flyer has no time; 5 pm-1 am is the bar's posted Wednesday hours. Read: OutMKE's Bay View page (everything in the window already on Events; Lost Whale's Elf Pop-Up ran Nov. 26-Dec. 3), Cactus Club's site (all shows through Dec. 24 already listed), Eventbrite's Bay View listings (nothing new in the window; the Cooperage NYE party is in the Third Ward), the Bay View Historical Society calendar (the Dec. 19 David HB Drake concert is at the Mitchell Park Domes, outside coverage), site_events.py (Groppi's, Wiggle Room, Healium, Vendetta and MPS items already listed or outside coverage; Vendetta's jazz nights are at its Walker's Point shop). Not read: Bandsintown (venue page didn't resolve), BVNA and Bay View Gallery Night (nothing seasonal in December), the MPL calendar (the Bay View branch is closed Dec. 20-Jan. 3 per our Dec. 11 story). site_events.py couldn't load Cactus Club (checked in Chrome), Calogero's, Rush-Mor, Vanguard, Gordo's and a few non-event sites; Checked in Chrome: Vanguard and Calogero's sites list no events (Calogero's site now says 'Now Open'; its opening was covered in November). Rush-Mor wasn't checked.",
+  "records.py: finished (liquor and MPROP tables loaded; building-permits table empty on the city portal, expected). Leads: same as last night: files 261244 (ran Dec. 18) and 261286 (routine BOZA reappointment); 7 District 14 licenses (Bad Moon Saloon is an existing bar south of Morgan, outside coverage; the rest renewals or listed); 6 MPROP sales (only 2421 S. 5th Pl. is a possible item; coverage unclear, see leads).",
+  "Legistar (API in Chrome): the only city meeting posted from Dec. 19 to Jan. 19 is the Bronzeville Advisory Committee on Jan. 4; the county has nothing posted in that window. MPS board: no meeting notices after Dec. 10. No On the agenda item.",
+  "Officials (Chrome): Ald. Dimitrijevic's news page (newest Nov. 6), the mayor's news page, County Executive Crowley's releases (newest Oct. 9), Sup. Eckblad's district releases (newest items: the Nov. 9 MMSD audit release and a board resolution on the Dec. 11 Dawah Center attack, citywide), Rep. Clancy's and Rep. Sinicki's pages (nothing dated), Sen. Larson's releases (newest Dec. 14, already in last night's leads). Rep. Moore's news page didn't load again. Nothing new for Bay View.",
+  "Fills: none. No From the records item checks out (the new liquor-license name is an existing bar outside coverage; the one possible sale needs a coverage check, see leads). No On the agenda (no Bay View items on posted agendas). By the numbers next allowed Dec. 20. Not Monday or Friday, so no City Hall this week or New on KK."
+ ],
+ "alerts": []
+}
