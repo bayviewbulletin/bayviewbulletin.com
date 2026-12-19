@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-19-countdown-to-the-polish-new-year-at-comp@bayviewbulletin.com
-DTSTAMP:20261219T114012Z
+DTSTAMP:20261219T114416Z
 DTSTART;TZID=America/Chicago:20261219T130000
 DTEND;TZID=America/Chicago:20261219T220000
 SUMMARY:Countdown to the Polish New Year at Component Brewing
 LOCATION:Component Brewing Co.\, 2018 S. 1st St.\, Milwaukee\, WI
-DESCRIPTION:Component's run-up to Polish New Year: $2 off a full pour or $4 off to-go four-packs of the day's featured beer (Made in M'waukee today)\, plus raffles. More dates Dec. 20\, 23 and 26. https://www.componentbrewing.com/event-details-registration/countdown-to-the-polish-new-year-2026-12-19-13-00 (via The Bay View Bulletin)
+DESCRIPTION:Component's Polish New Year run-up: $2 off pours or $4 off to-go four-packs of the day's featured beer\, plus raffles. Also Dec. 20\, 23 and 26. https://www.componentbrewing.com/event-details-registration/countdown-to-the-polish-new-year-2026-12-19-13-00 (via The Bay View Bulletin)
 URL:https://www.componentbrewing.com/event-details-registration/countdown-to-the-polish-new-year-2026-12-19-13-00
 END:VEVENT
 END:VCALENDAR
