@@ -924,5 +924,42 @@
     "status": "published",
     "post_id": "1646936976746867",
     "done_at": "2026-12-18T13:00:05+00:00"
+  },
+  {
+    "id": "2026-12-19",
+    "kind": "feed",
+    "publish_at": "2026-12-19T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-19/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-19/08.jpg"
+    ],
+    "caption": "EsterEv's owners file for bankruptcy; the KK restaurant stays open\n\nBay View in 60 seconds, Saturday (news for Milwaukee's Bay View neighborhood):\n→ Free holiday gifts for families at the Bay View Community Center: today, Monday and Wednesday.\n→ Twisted Path will host a thank-you night for Milwaukee's bartenders and restaurant workers on Dec. 28.\n→ Holiday hours: Melt Chocolates stays open late through Dec. 23, and The Sugar Maple is open Christmas night.\n→ Today: Polish New Year deals at Component, a free Take One showcase at the Avalon and holiday trivia at Busby's.\n→ In the Buzz: every tree on Wheel & Sprocket's Becher Street lot is now $40.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-19-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-19T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-19/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-19-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-19T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-19/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
