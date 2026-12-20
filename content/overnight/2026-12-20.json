@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-20",
+ "finished_at": "3:38 a.m.",
+ "instagram": {
+  "opened": 77,
+  "of": 77,
+  "stopped_after": null,
+  "warning": null
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 31",
+   "when": "7-9 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup at the historic tavern goes on as usual on New Year's Eve."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Jalisco's Cantina",
+   "summary": "Jalisco's Cantina, 2018 S. 1st St., lists itself open on Christmas Day, Fri. Dec. 25, and New Year's Eve, Thu. Dec. 31, 11 a.m. to midnight both days, on its events page. Possible line for a holiday-hours roundup; not in the Dec. 14, 16 or 17 holiday-hours items.",
+   "url": "https://jaliscoscantina.com/events",
+   "date": "2026-12-20",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Lion's Tooth",
+   "summary": "Lion's Tooth's events page lists holiday hours: Christmas Eve 9 a.m.-5 p.m., Christmas Day 9 a.m.-noon; weekdays 11 a.m.-8 p.m. Dec. 21-23. Check that it hasn't already run before using.",
+   "url": "https://www.lionstoothmke.com/events.html",
+   "date": "2026-12-20",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "2421 S. 5th Pl. four-unit sale",
+   "summary": "Same as last night: MPROP lists a Nov. 3 warranty-deed sale of a four-unit building at 2421 S. 5th Pl. to an LLC, about $195,000 by the transfer fee. Whether it's inside the coverage area (east of I-43) still needs a map check; not used as a fill.",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-11-03",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "agenda",
+   "name": "Legistar: nothing new for Bay View",
+   "summary": "City Legistar shows only the Bronzeville Advisory Committee (Jan. 4) from Dec. 20 through Jan. 31; Milwaukee County Legistar has nothing posted from Dec. 20 to Jan. 20. Files 261244 (Port lease, ran Dec. 18) and 261286 (routine BOZA reappointment) are still in committee.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-20",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Bay View Quick Mart (@bayviewquickmart)",
+   "summary": "The Instagram profile loaded but showed no posts on its grid tonight. Weekly upkeep: check whether the handle is still the right one.",
+   "url": "https://www.instagram.com/bayviewquickmart/",
+   "date": "2026-12-20",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [
+  {
+   "title": "By the numbers: $285,200, the typical Bay View-area house assessment",
+   "dek": "The city's 2026 assessments put the median single-family home in Bay View's district at $285,200.",
+   "body": "The median 2026 assessed value of the 7,562 single-family homes in Aldermanic District 14, which covers Bay View, is $285,200, according to the city's Master Property File. The same homes' median assessment the year before was $266,000, a rise of about 7 percent.\n\nTaken together, the district's single-family assessments rose about 6 percent from 2025 to 2026. The file also marks 6,736 of the 7,562 homes, about 89 percent, as owner-occupied.\n\nAssessments are the city's estimates for property taxes, not sale prices. The district's lines also reach a little beyond Bay View itself.",
+   "tag": "By the numbers",
+   "source_name": "City of Milwaukee Master Property File (MPROP)",
+   "source_url": "https://data.milwaukee.gov/dataset/mprop#assessments",
+   "date": "2026-12-20",
+   "image": {
+    "src": "/photos/bn-superior-st-houses.jpg",
+    "alt": "Small frame houses along S. Superior Street in Bay View on a sunny winter day, with a high-rise behind them (stock photo)",
+    "credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_January_2025_06_(S._Superior_Street).jpg"
+   },
+   "notes": "Computed overnight from MPROP (data.milwaukee.gov datastore, GEO_ALDER 14, LAND_USE 8810 single-family, YR_ASSMT 2026): median C_A_TOTAL $285,200; median P_A_TOTAL $266,000; total C_A_TOTAL / P_A_TOTAL for parcels with both = +6.2%; OWN_OCPD 'O' on 6,736 of 7,562. A citywide comparison wasn't possible (the datastore SQL caps results at 32,000 rows). Last By the numbers ran Dec. 13, so this is allowed today.",
+   "for_section": "realestate"
+  }
+ ],
+ "skipped": [
+  "Instagram: 77 of 77 opened signed out (instagram.com showed the login page with saved profiles, which were not touched), one ordinary load each about 20-25 seconds apart, about 2:55-3:27 a.m. No warnings. Post counts recorded with --record for 76; LuLu's (lulubayview) grid count couldn't be read (the page script's output was filtered), so it wasn't recorded. Bay View Quick Mart (bayviewquickmart) showed no posts on its grid. Grid alt text carries no captions, so flyers were checked by downloading: 6 posts fetched one at a time and viewed (Wiggle Room's Dec. 18 and Dec. 19 flyers, Torzala's Dec. 16 Lady on the Moon talk: all past; Club Garibaldi's check photo: already in Dec. 19 leads; Avalon's movie-poster graphic: movie stills; Sugar Maple's Frogwater flyer: already on Events with its flyer). All discarded, none kept.",
+  "Events: added 1 (Bay View Table Tennis Club on Dec. 31, from Puddler's Hall's calendar; no flyer, venue photo fallback). Read: OutMKE's Bay View page (all listed events already on Events), Eventbrite's Bay View listings (new ones are outside the window: Honeypie biscuit class Feb. 10 at Palomino, Note to Self Live Jan. 15, Delaware House's Elemental Alchemy Jan. 10; Groove Theory is in Whitefish Bay), Sugar Maple's events calendar through Jan. 4 (all three shows listed), Cactus Club's site (shows through Dec. 27 already listed; its list wouldn't load past Dec. 27, so Jan. 2-3 shows weren't checked), Puddler's Hall, Jalisco's events page, site_events.py (everything in the window already listed, or holiday hours). Not read: Bandsintown, BVNA and Bay View Gallery Night (nothing seasonal in December), the Bay View Historical Society calendar beyond site_events (only the Jan. 2 open house, already listed). MPL: the Bay View branch is closed today, Dec. 20, per the holiday schedule we ran Dec. 11; its Dec. 21-22 programs are on days it's open. site_events.py couldn't load Bay Street Tattoo, China King, Clementines, Collector's Edge, Fernwood and Riley/Trowbridge school pages, Gordo's, MAP Realty, Rollup, Rush-Mor and Vanguard; none checked in Chrome tonight (Vanguard and Calogero's were checked last night and list no events).",
+  "records.py: finished (liquor and MPROP tables loaded; building-permits table empty on the city portal, expected). Leads: the same two Legistar files as last night (261244 ran Dec. 18; 261286 routine); 11 District 14 licenses, all renewals or businesses already listed (Bad Moon Saloon is outside coverage; Brew-Jas and Machuggys are west of I-43); 5 MPROP sales, only 2421 S. 5th Pl. possible (coverage unclear, see leads).",
+  "Legistar (API in Chrome): city: only the Bronzeville Advisory Committee on Jan. 4 through Jan. 31; county: nothing posted Dec. 20-Jan. 20. MPS board not rechecked (no notices after Dec. 10 as of last night). No On the agenda item.",
+  "Officials (Chrome): Ald. Dimitrijevic's news page (newest still Nov. 6), the mayor's news page (nothing new), the County Board news page (newest is the Dawah Center resolution, citywide, already noted), Sen. Larson's releases (newest Dec. 14, already noted). Not reread tonight: Sup. Eckblad's district page, County Executive Crowley, Reps. Clancy, Sinicki and Moore. Nothing new for Bay View.",
+  "Fills: 1, By the numbers (2026 single-family assessments in District 14, computed from MPROP; photo from Wikimedia Commons, checked). No From the records (nothing new checks out) or On the agenda (no Bay View items posted). Sunday, so no City Hall this week or New on KK."
+ ],
+ "alerts": []
+}
