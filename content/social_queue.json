@@ -975,7 +975,10 @@
     "images": [],
     "video": "https://bayviewbulletin.com/fb/2026-12-20-reel/reel.mp4",
     "caption": "This week in Bay View, Milwaukee (week of Dec. 14):\n→ Christmas on KK raises more than $1,000 for the Bay View Community Center\n→ Buzz: Bay View United Methodist's cookie walk sells all 197 dozen\n→ Radish opens on Delaware Avenue with supper-club plates and a market\n→ Weekend pick: The Holiday Show: Lake Drive, Rematch + Hot Mess\n→ Neighbors' petition asks the city to keep the Army Reserve site green\n→ Buzz: Fire department buttons from the 1800s turn up in a Wentworth yard\n\nThe Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "122115186585562745",
+    "done_at": "2026-12-20T11:43:57+00:00",
+    "video_id": "1564530402171565"
   },
   {
     "id": "2026-12-20",
@@ -992,7 +995,9 @@
       "https://bayviewbulletin.com/fb/2026-12-20/08.jpg"
     ],
     "caption": "Gift pickups at Bay View Community Center now favor four ZIP codes\n\nBay View in 60 seconds, Sunday (news for Milwaukee's Bay View neighborhood):\n→ Holiday hours: At Random, Jalisco's and Bay View Bowl posted their Christmas and New Year's schedules.\n→ Forecasters expect a warm Tuesday, then rain that could turn wintry Wednesday, Dec. 23.\n→ By the numbers: the typical 2026 house assessment in Bay View's district is $285,200.\n→ Today: $2 bowling at Bay View Bowl, the free Vegan Holiday Pop-Up at Beulah Brinton and The Local Honeys at Cactus Club.\n→ In the Buzz: a hidden Homer Lego figure at Happy Dough Lucky is worth a $50 tab.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122115187053562745",
+    "done_at": "2026-12-20T11:43:57+00:00"
   },
   {
     "id": "2026-12-20-story-01",
