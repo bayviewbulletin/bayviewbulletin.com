@@ -35,6 +35,13 @@
    "source_name": "OnMilwaukee, Aug. 9, 2019; TMJ4, 2022",
    "source_url": "https://onmilwaukee.com/articles/barnacle-buds-key-west-in-bay-view",
    "added": "2026-12-13"
+  },
+  {
+   "business": "At Random",
+   "facts": "Back room is an 1884 cottage; tavern/store wing added in front in 1893. Saloon, drugstore and beer hall over the years; a Prohibition 'soft drink parlor'; the Delaware Tap in the 1950s under William Buss. Ron and Shirley Zeller took it over in January 1964, renamed it At Random, and in 1968 made the cottage a back lounge with green booths; known for ice cream drinks and shareable 'Tiki Love Bowls'. John Dye (Bryant's, the Jazz Estate) bought it in 2018 and reopened it that December with the decor kept. Contributing building in the Bay View Historic District (National Register, 1982). Free sources.",
+   "source_name": "OnMilwaukee, March 4, 2019; Historic Milwaukee Doors Open; Milwaukee Magazine, June 8, 2017",
+   "source_url": "https://onmilwaukee.com/articles/urban-spelunking-at-random",
+   "added": "2026-12-20"
   }
  ],
  "spotlight_backstory_fields": {
@@ -141,6 +148,33 @@
    "source_name": "Urban Milwaukee, July 30, 2015; Cream City Catholic",
    "source_url": "https://urbanmilwaukee.com/2015/07/30/dining-tenutas-offers-cozy-italian-dining/",
    "added": "2026-12-13"
+  },
+  {
+   "address": "2496 S. Wentworth Ave.",
+   "now": "Cactus Club",
+   "then": "Yates family home and grocery (1887, then 300 Bishop Ave.); briefly a hardware store (1893); Italian saloon by 1907, when a frame tavern building from the Russell/Superior corner was moved and attached; Chiaverotti family tavern from about 1919 ('Belina's' after repeal); Cliff and Alice Rose's country-western Cactus Club by 1958. WHS survey photo (1980s) cropped at /photos/h-cactus-club-survey.jpg. Free sources.",
+   "source_name": "OnMilwaukee, Urban Spelunking: Bay View's Cactus Club; Wisconsin Historical Society HI27662",
+   "source_url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club",
+   "image": "/photos/h-cactus-club-survey.jpg",
+   "added": "2026-12-20"
+  },
+  {
+   "address": "2501 S. Delaware Ave.",
+   "now": "At Random",
+   "then": "1884 cottage plus an 1893 tavern/store wing; saloon, drugstore (about 1898-1901) and beer hall; Prohibition soft drink parlor; the Delaware Tap in the 1950s; At Random since 1964. WHS survey photo cropped at /photos/h-at-random-survey.jpg. Free sources.",
+   "source_name": "OnMilwaukee, March 4, 2019; Wisconsin Historical Society HI99321",
+   "source_url": "https://onmilwaukee.com/articles/urban-spelunking-at-random",
+   "image": "/photos/h-at-random-survey.jpg",
+   "added": "2026-12-20"
+  },
+  {
+   "address": "2893-2895 S. Delaware Ave.",
+   "now": "(not in directory) former Lake/Bay Theatre",
+   "then": "Lake Theatre, built 1925 (Peacock & Frank, about 970 seats), opened 1926; renamed the Bay in the 1940s; movies ended in the 1950s; photographer Mark Gubin's studio from 1972 and his home from 1986. Free sources.",
+   "source_name": "Wisconsin Historical Society HI27761; Cinema Treasures",
+   "source_url": "https://wisconsinhistory.org/Records/Property/HI27761",
+   "image": "/photos/h-lake-theatre-survey.jpg",
+   "added": "2026-12-20"
   }
  ],
  "then_and_now_fields": {
@@ -288,6 +322,22 @@
    "source_name": "Milorganite blog, Feb. 26, 2026",
    "source_url": "https://www.milorganite.com/blog/milorganite/milorganite-turns-100",
    "added": "2026-12-13"
+  },
+  {
+   "date": "07-31",
+   "year": "1921",
+   "what": "Joseph Brown & Son photographs crowds at South Shore Park's bathing beach (WHS W01349T); a 1914 beach photo (July 26) is also in the WHS collection (free sources)",
+   "source_name": "Wisconsin Historical Society",
+   "source_url": "https://wisconsinhistory.org/record/image/W01349T",
+   "added": "2026-12-20"
+  },
+  {
+   "date": "09-01",
+   "year": "1914",
+   "what": "Bay View High School opens in September 1914 in a wooden barracks, 150 students and 7 teachers (exact day unknown; free sources)",
+   "source_name": "Wikipedia: Bay View High School (Milwaukee)",
+   "source_url": "https://en.wikipedia.org/wiki/Bay_View_High_School_(Milwaukee)",
+   "added": "2026-12-20"
   }
  ],
  "anniversaries_fields": {

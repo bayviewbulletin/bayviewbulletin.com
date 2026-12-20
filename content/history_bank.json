@@ -75,6 +75,321 @@
    },
    "notes": "NEEDS A FREE PHOTO before it runs (Dec. 17 run swapped it out: the Urban Milwaukee photo fails site_check; Wikimedia was rate-limiting). Free sources; single source (Horne's Bar Exam, from city permit records). The 2015 article is the latest ownership info; CHECK the current owner and that the bar is open before running, and trim the Creed sentence if ownership has changed. PHOTO is Urban Milwaukee's (news outlet): site only with credit; use a typographic panel on social or find a free photo.",
    "banked": "2026-12-13"
+  },
+  {
+   "run_on": "2026-12-21",
+   "history": {
+    "year": 1926,
+    "date": "1926",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Lake Theatre: Bay View's 970-seat movie house on Delaware Avenue",
+    "text": "In 1926 the Lake Theatre opened on Delaware Avenue, a 970-seat neighborhood movie house that later became the Bay and, after 1972, a photographer's studio and home.",
+    "body": "The brick building at 2893-2895 S. Delaware Ave. went up in 1925 as a full neighborhood entertainment block: a movie theater, three storefronts and apartments upstairs. The Milwaukee firm of Peacock & Frank designed it, and the state's historic survey puts the cost at about $90,000. The auditorium held roughly 970 seats, about 300 of them in the balcony, with two small stages flanking the screen.\n\nIt opened as the Lake Theatre in 1926 and later ran under several chains, including Warner Bros. and Standard Theaters. In the 1940s it was renamed the Bay. Like many corner movie houses, it struggled once television arrived, and regular movies ended in the 1950s (sources give both 1951 and 1956). A sound studio, a youth club and other small tenants used the space into the early 1970s.\n\nIn 1972 photographer Mark Gubin bought the building and made it his studio, with his name on the old marquee. In 1986 he rebuilt the balcony as his home, keeping a dozen original theater seats in a private screening room. The building made news again in 2005 when \"Welcome to Cleveland\" turned up painted on its roof, an apparent prank visible only from the air.\n\nThe Lake is one of several Bay View theaters from the silent and early sound era, along with the Avalon on Kinnickinnic Avenue and the early storefront nickelodeons. Its tall brick front still stands out on Delaware's quiet residential stretch.",
+    "now": null,
+    "source_name": "Wisconsin Historical Society, 2893-2895 S. Delaware Ave. property record",
+    "source_url": "https://wisconsinhistory.org/Records/Property/HI27761",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: 2893-2895 S. Delaware Ave. (Lake Theater) property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI27761"
+     },
+     {
+      "label": "Cinema Treasures: Bay Theatre (Jim Rankin, 2004)",
+      "url": "https://www.cinematreasures.org/theaters/7978"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-lake-theatre-survey.jpg",
+     "alt": "Black-and-white survey photo of the former Lake Theatre, a tall brick theater front with a marquee, beside a frame house on Delaware Avenue",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://wisconsinhistory.org/Records/Property/HI27761"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Build 1925 (WHS) vs. Lake name from 1926; rename to Bay is 'early 1940s' (Cinema Treasures) vs. about 1945 (WHS), so the body says 'in the 1940s'. Last regular movies 1951 or 1956. archive_research anniversaries has a formal opening on March 3, 1926: if this hasn't run by then, it could move to March 3 as an on-this-day item. CHECK current status of the building and Mark Gubin before running (no claim about today's use is made; keep it that way unless confirmed). Not in our directory, so no 'now' line.",
+   "banked": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-22",
+   "history": {
+    "year": 1914,
+    "date": "1914",
+    "match": "any date",
+    "topic": "place",
+    "title": "Bay View High: from wooden barracks to the 'Castle on the Hill'",
+    "text": "Bay View High started in 1914 in a drafty wooden barracks. By 1922 students had moved into the brick 'Castle on the Hill' on Lenox Street, with more than 160 carved stone faces.",
+    "body": "Bay View's high school began modestly. When it opened in September 1914, about 150 students and seven teachers met in a portable wooden barracks with no central heating, with German teacher Gustav Fritsche as principal. The student paper, the Oracle, first came out in 1915.\n\nThe permanent building at 2751 S. Lenox St. was designed by Van Ryn & DeGelleke, the Milwaukee firm behind several of the city's high schools. Work started around 1917 but World War I slowed it, and classes moved into the four-story building in 1922. (The state survey lists 1915 as its design date, so sources differ on the timeline.) The survey puts the cost at about $800,000.\n\nThe school is Collegiate Gothic, dark red tapestry brick trimmed with Bedford limestone, and neighbors have long called it the Castle on the Hill. Its oddest feature is up high: more than 160 carved stone faces line the roof edge and doorways, some holding scrolls or musical instruments. Technically they are grotesques, not gargoyles, since they carry no water. Ron Winkler of the Bay View Historical Society, who wrote the school's centennial history, told WUWM in 2016 that he never found out why they were added.\n\nA large gym addition came in the 1970s. The school's long list of graduates includes Medal of Honor recipient Lance Sijan and Yankees infielder Tony Kubek.",
+    "now": {
+     "name": "Bay View High School",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Historical Society, 2751 S. Lenox St. property record",
+    "source_url": "https://www.wisconsinhistory.org/Records/Property/HI27765",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Bay View High School property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
+     },
+     {
+      "label": "WUWM Bubbler Talk (2016): Stone faces stand guard over Bay View High",
+      "url": "https://www.wuwm.com/regional/2016-09-09/stone-faces-stand-guard-over-milwaukees-bay-view-high-school"
+     },
+     {
+      "label": "Wikipedia: Bay View High School (Milwaukee)",
+      "url": "https://en.wikipedia.org/wiki/Bay_View_High_School_(Milwaukee)"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-bay-view-high-survey.jpg",
+     "alt": "Black-and-white survey photo of Bay View High School, a four-story brick Collegiate Gothic building with a tall smokestack",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-bay-view-high-2010s.jpg",
+      "alt": "Bay View High School's long brick front seen across a snowy field",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
+     }
+    ]
+   },
+   "notes": "Free sources. Dates differ: opened Sept. 1914 in barracks (Wikipedia); building year 1915 (WHS) vs. construction 1917-1922 (WUWM); gym 1974 (WHS) vs. 1976 (Wikipedia), so the body says 'the 1970s'. Lance Sijan had his own item Nov. 25; he's only mentioned here. The BVHS has 1914/1919/1921 photos of the barracks and construction (seen on WUWM's 2016 page); not used because they're hosted by a news outlet.",
+   "banked": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-23",
+   "history": {
+    "year": 1907,
+    "date": "1907",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Cactus Club: a Wentworth Avenue corner tavern for more than a century",
+    "text": "The Cactus Club corner has poured drinks since at least 1907, from an Italian saloon to Belina's to a country-western bar, and since the 1990s it's been one of Milwaukee's best-known small rock clubs.",
+    "body": "Long before touring bands loaded in at Wentworth and Russell, the corner building was a home and grocery. City records cited by OnMilwaukee put Jacob Yates's family there in 1887, when the address was 300 Bishop Ave. A hardware store came and went in the 1890s.\n\nBy 1907 it was a saloon run by Italian immigrants. That year a small frame tavern building was moved across the street from the Russell and Superior corner, where Club Garibaldi stands now, and attached to the east end. From 1914 to 1917 an Italian radical study and theater circle rented the back room, and after a 1917 clash with police the place drew a raid, with one newspaper calling it \"a nest of anarchists.\"\n\nAugust and Belina Chiaverotti took over around 1919. After he died in 1930, Belina kept the bar going after repeal under her own name. Cliff and Alice Rose had it by 1958 and remade it as a country-and-western bar called the Cactus Club, with live music in the back. The Rose family ran it for decades and bought the building in 1977.\n\nAround 1996 Eric Uecke took over and turned the back room into a stop for touring indie bands; the White Stripes, Queens of the Stone Age and Bright Eyes all played there. In 2020 he sold it to Kelsey Kaufmann, a longtime staffer, who added book clubs, film nights and all-ages shows. The building is part of the state's survey of historic Bay View properties.",
+    "now": {
+     "name": "Cactus Club",
+     "url": "/directory.html"
+    },
+    "source_name": "OnMilwaukee, Urban Spelunking: Bay View's Cactus Club (Bobby Tanzilo)",
+    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club",
+    "links": [
+     {
+      "label": "OnMilwaukee: Urban Spelunking, Bay View's Cactus Club",
+      "url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2494 S. Wentworth Ave. (Cactus Club) property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27662"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-cactus-club-survey.jpg",
+     "alt": "Black-and-white survey photo of the Cactus Club, a two-story frame corner tavern with a one-story wing and a tree on Russell Avenue",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27662"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources; mostly one source (OnMilwaukee's Urban Spelunking piece, which reads city permits and newspapers; the article's date wasn't shown, it mentions nonprofit status approved after an October 2022 application). LEFT OUT on purpose: a 1910 shooting in the tavern (crime victim) and the article's 'likely' link between the 1917 raid and a later police-station bombing (unproven). The 1917 quote is under 15 words. CHECK the club is still operating under Kaufmann before running.",
+   "banked": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-24",
+   "history": {
+    "year": 1871,
+    "date": "1871",
+    "match": "any date",
+    "topic": "place",
+    "title": "Immaculate Conception: the mill workers' parish at Russell and KK",
+    "text": "Bay View's Irish mill workers started Immaculate Conception parish around 1870 on land the rolling mill gave them. Its 1907 church at Russell and Kinnickinnic still fills up on Christmas Eve.",
+    "body": "Immaculate Conception grew out of Bay View's rolling-mill boom. Many of the skilled workers the Milwaukee Iron Co. brought in were Irish Catholics, and with Bishop John Martin Henni's backing they organized a parish around 1870. The mill's owners donated three lots at Russell and Kinnickinnic avenues, and a small wooden church went up in November 1871. Sources differ on whether to date the founding to 1870 or 1871.\n\nThe parish incorporated in 1885 and opened a school. In 1907 it replaced the wooden church with the present cream-brick building, designed by Milwaukee architects Buemming & Dick in a Neoclassical style, with a domed bell tower that still marks the corner.\n\nThe church's biggest change came in 1958-59. Brust & Brust drew plans that turned the building around: the main entrance moved from Russell Avenue to a new columned porch facing Kinnickinnic, and the old Russell entrance became a shrine. The addition raised seating to about 1,000. Stained glass windows came from Conrad Schmitt Studios, and a tall mosaic of Christ's family tree later went in behind the altar.\n\nMore than 150 years after the mill donated its land, the parish is still at Russell and KK, and its Christmas Eve Masses remain a neighborhood tradition.",
+    "now": {
+     "name": "Immaculate Conception Church",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Historical Society, Church of the Immaculate Conception property record",
+    "source_url": "https://www.wisconsinhistory.org/Records/Property/HI27651",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Church of the Immaculate Conception property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
+     },
+     {
+      "label": "OnMilwaukee (2016): Urban Spelunking, Immaculate Conception",
+      "url": "https://onmilwaukee.com/articles/vipmkeimmaculateconception"
+     },
+     {
+      "label": "Churches on Sundays (2012): Immaculate Conception",
+      "url": "https://churchesonsundays.blogspot.com/2012/06/1023-east-russell-avenue-immaculate.html"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-immaculate-conception-survey.jpg",
+     "alt": "Black-and-white survey photo of Immaculate Conception Church's brick front and domed bell tower",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-immaculate-conception-kk.jpg",
+      "alt": "Immaculate Conception Church from Kinnickinnic Avenue, with its bell tower and the columned entrance added in 1958-59",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
+     }
+    ]
+   },
+   "notes": "Free sources. Disagreements: founding 1870 (OnMilwaukee, parish directory per Churches on Sundays) vs. 1871 (WHS); expansion 1958 (OnMilwaukee) vs. 1959 (WHS), body says 1958-59; window designer Felix Senger (OnMilwaukee) vs. Conrad Schmitt (WHS), body says only that the glass came from Conrad Schmitt Studios. Written for Christmas Eve. CHECK the parish's 2026 Christmas Eve Mass schedule exists before keeping the last line (or soften it).",
+   "banked": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-25",
+   "history": {
+    "year": 1964,
+    "date": "1964",
+    "match": "any date",
+    "topic": "business",
+    "title": "At Random: a 1964 cocktail lounge in an 1884 cottage",
+    "text": "In 1964 Ron and Shirley Zeller took over a Delaware Avenue tavern and made it At Random, the green-booth lounge famous for ice cream drinks. The building itself dates to 1884.",
+    "body": "At Random's back room is the oldest part of the place: a cottage built in 1884 at what is now 2501 S. Delaware Ave. In 1893 a tavern and store wing went up in front, and the corner spent the next 70 years as a mix of saloon, drugstore and beer hall. During Prohibition it ran as a \"soft drink parlor,\" as so many Bay View taverns did. One holiday detail from OnMilwaukee's research: in the 1940s the owner rented part of the corner lot to a Christmas tree seller.\n\nBy the 1950s it was the Delaware Tap. In January 1964 owner William Buss handed it to Ron Zeller, a bartender who had worked at Bryant's on the south side, and Ron and Shirley Zeller soon renamed it At Random. In 1968 they turned the old cottage into a back lounge with deep booths in absinthe green and built the menu around creamy blended drinks, including bowls meant for sharing.\n\nThe Zellers ran it for more than half a century, and very little changed. In 2018 John Dye, who had already revived Bryant's and the Jazz Estate, bought At Random. He closed it briefly, repaired the booths and wallpaper, and reopened it in December with the old look intact, clown paintings included.\n\nThe building is a contributing property in the Bay View Historic District, listed on the National Register in 1982.",
+    "now": {
+     "name": "At Random",
+     "url": "/directory.html"
+    },
+    "source_name": "OnMilwaukee, Urban Spelunking: At Random (Bobby Tanzilo, March 4, 2019)",
+    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-at-random",
+    "links": [
+     {
+      "label": "OnMilwaukee (2019): Urban Spelunking, At Random",
+      "url": "https://onmilwaukee.com/articles/urban-spelunking-at-random"
+     },
+     {
+      "label": "Historic Milwaukee Doors Open: At Random Cocktail Lounge",
+      "url": "https://historicmilwaukee.org/doors-open/buildings/at-random-cocktail-lounge/"
+     },
+     {
+      "label": "Milwaukee Magazine (2017): The intertwining histories of Bryant's and At Random",
+      "url": "https://www.milwaukeemag.com/intertwining-histories-bryants-cocktail-lounge-at-random/"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2501 S. Delaware Ave. (At Random) property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-at-random-survey.jpg",
+     "alt": "Black-and-white survey photo of At Random, a low white corner building with striped awnings and a script 'At Random' sign",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-at-random-2010s.jpg",
+      "alt": "The side entrance of At Random at 2501 S. Delaware Ave., with green steps and an At Random sign",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
+     }
+    ]
+   },
+   "notes": "Free sources. Written for Christmas Day (light Christmas-tree-lot tie; OnMilwaukee dates it about December 1946, body says 'the 1940s'). Historic Milwaukee says the Zellers opened it in 1964; OnMilwaukee says they took over the existing Delaware Tap in January 1964 (body follows OnMilwaukee). Dye's reopening year isn't stated; December 2018 fits. Earlier private tavern keepers named in OnMilwaukee left out except Buss (business owner, public role). 'Bryant's on the south side' per Milwaukee Magazine. CHECK At Random is open/ownership unchanged before running.",
+   "banked": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-26",
+   "history": {
+    "year": 1921,
+    "date": "1921",
+    "match": "any date",
+    "topic": "place",
+    "title": "South Shore Park: Bay View's beach on the old Estes farm",
+    "text": "A century ago, summer crowds packed South Shore Park's beach, on land that was once pioneer Elijah Estes's farm. Its 1930s bathhouse is now a beer garden.",
+    "body": "South Shore Park sits on some of Bay View's oldest settled ground. Elijah Estes, one of the neighborhood's first settlers, farmed the lakefront here in the 1830s. In the early 20th century the city's Park Commission began buying up the old Estes farm for a lakeshore park; the state's survey says the city acquired the land in 1909, and the Estes house was torn down in 1922 to clear the park's north edge.\n\nThe beach drew crowds before the park was finished. The first South Shore bathhouse opened around 1912, south of today's building, and a 1921 photo by Milwaukee's Joseph Brown & Son shows the sand and lawn packed with swimmers and families. Much of the park was graded and landscaped in the 1920s, while the harbor breakwater was built out offshore and the shallow area behind it was filled in for what became Cupertino Park, the parking lot and the yacht club grounds.\n\nIn 1933 work started on the current stone bathhouse, built with Depression relief labor. In 1936 the city's parks, South Shore included, were turned over to Milwaukee County.\n\nThe bathhouse now holds the South Shore Terrace beer garden, the farmers market sets up on the lawn on summer Saturdays, and the beach is still Bay View's place to cool off.",
+    "now": {
+     "name": "South Shore Terrace",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Marine Historical Society, \"Bay View's filled-in breakwater\" (John Dillon, June 2026)",
+    "source_url": "https://wmhs.org/bay-views-filled-in-breakwater/",
+    "links": [
+     {
+      "label": "Wisconsin Marine Historical Society (2026): Bay View's filled-in breakwater",
+      "url": "https://wmhs.org/bay-views-filled-in-breakwater/"
+     },
+     {
+      "label": "Wisconsin Historical Society: South Shore Park property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI209101"
+     },
+     {
+      "label": "Living New Deal: South Shore Park Pavilion",
+      "url": "https://livingnewdeal.org/sites/south-shore-park-pavilion/"
+     },
+     {
+      "label": "Wisconsin Historical Society: South Shore Beach, 1921 (Joseph Brown & Son)",
+      "url": "https://wisconsinhistory.org/record/image/W01349T"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-south-shore-beach-1921.jpg",
+     "alt": "A 1921 black-and-white photo of crowds of swimmers and picnickers on South Shore Park's beach, with the harbor in the distance",
+     "credit": "Joseph Brown & Son, July 31, 1921, Wisconsin Historical Society W01349T (public domain)",
+     "credit_url": "https://wisconsinhistory.org/record/image/W01349T"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-south-shore-park-2011.jpg",
+      "alt": "South Shore Park's lawn and young trees with Lake Michigan beyond",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://wisconsinhistory.org/Records/Property/HI209101"
+     }
+    ]
+   },
+   "notes": "Free sources; thin and partly conflicting. Land: WHS says acquired 1909 'from the Village of Bay View' (odd, since the village joined Milwaukee in 1887), the 1969 Pagel/Palmer guide says the park was founded in 1922; body says 'the state's survey says the city acquired the land in 1909'. Bathhouse: Living New Deal says the pavilion was built in 1933 with relief labor (CCC listed); WHS says 1934; WMHS says construction began 1933. CCC role unconfirmed, so body says only 'Depression relief labor'. Estes 'in the 1830s' is from WMHS (settled about 93 years before 1928). 1921 photo: WHS lists 'No copyright - United States' but asks for credit and permission for use; same practice as earlier WHS public-domain credits. South Shore Yacht Club had its own item Dec. 18; mentioned only in passing. CHECK South Shore Terrace is still the pavilion's tenant.",
+   "banked": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-27",
+   "history": {
+    "year": 1894,
+    "date": "1894",
+    "match": "any date",
+    "topic": "business",
+    "title": "Burnhearts: a Logan Avenue corner tap since the 1890s",
+    "text": "The Logan and Potter corner that's now Burnhearts shows up as a tavern on an 1894 map. It's been Carl's, O'Brien's Call Box and, since 2007, Burnhearts.",
+    "body": "The two-story building at 2599 S. Logan Ave., at Potter Avenue, is the classic Bay View pattern: a tavern on the ground floor and the owner's home upstairs. City records date it to 1900, but it appears on an 1894 map, and when the city surveyed taverns in 1934 the clerk noted it had been a tavern since it was built. Its first known owner, Carl Mielhardt, also put up a big livery barn next door in 1889.\n\nLike its neighbors, it was licensed as a \"soft drink parlor\" during Prohibition. In 1934, as beer came back, the owner leased it out as a tavern again. By the late 1940s Carl Radomski owned it, and for two decades it was Carl's Bar, then Carl's Cocktail Bar and, by 1967, Carl's Supper Club.\n\nThe 1980s brought Sud's Tavern and then O'Brien's Call Box, a name that stuck through a later owner's Flanigan's Call Box. In late 2006 William and Jessica Seidel bought the building and gutted it, and in July 2007 they reopened it as Burnhearts. Writing for the bar's ninth anniversary in 2016, Urban Milwaukee's Michael Horne praised how lived-in the rehab already looked.\n\nThe 1980s survey photo and a recent one show how little the corner's shape has changed, with new siding, a solar roof and a row of barrels out front.",
+    "now": {
+     "name": "Burnhearts",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, June 15, 2016 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2016): Burnhearts builds on 122-year history",
+      "url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2599 S. Logan Ave. property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI100508"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-burnhearts-survey.jpg",
+     "alt": "Black-and-white survey photo of the two-story corner tavern at Logan and Potter, with a shingled awning and bare trees",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://wisconsinhistory.org/Records/Property/HI100508"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-burnhearts-2010s.jpg",
+      "alt": "Burnhearts today, a blue two-story corner tavern with barrels and picnic tables out front",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://wisconsinhistory.org/Records/Property/HI100508"
+     }
+    ]
+   },
+   "notes": "Free sources; single main source (Horne's Bar Exam, from city permit records), plus WHS photos. The article mentions the bar's playful claims of a brothel/gambling past and says there's no evidence; left out. Private early tenants/lessees left unnamed except owners in a business role. The archive_research then_and_now entry for 2599 S. Logan matches. CHECK current ownership (2016 info) before running; the body only says the Seidels opened it in 2007.",
+   "banked": "2026-12-20"
   }
  ],
  "spares": [
