@@ -75,62 +75,6 @@
    },
    "notes": "NEEDS A FREE PHOTO before it runs (Dec. 17 run swapped it out: the Urban Milwaukee photo fails site_check; Wikimedia was rate-limiting). Free sources; single source (Horne's Bar Exam, from city permit records). The 2015 article is the latest ownership info; CHECK the current owner and that the bar is open before running, and trim the Creed sentence if ownership has changed. PHOTO is Urban Milwaukee's (news outlet): site only with credit; use a typographic panel on social or find a free photo.",
    "banked": "2026-12-13"
-  },
-  {
-   "run_on": "2026-12-20",
-   "history": {
-    "year": 1888,
-    "date": "1888",
-    "match": "any date",
-    "topic": "place",
-    "title": "St. Lucas Lutheran: the German church with Bay View's tallest steeple",
-    "text": "Founded by German Lutherans in 1872 on land given by the rolling mill, St. Lucas built its tall Gothic church on Kinnickinnic Avenue in 1888. It's still a Bay View landmark.",
-    "body": "St. Lucas Evangelical Lutheran Church grew out of Bay View's mill-town years. German immigrants organized the congregation in 1872, and the Milwaukee Iron Co., which ran the rolling mill, donated land at Kinnickinnic Avenue and Russell Street. On Oct. 6, 1872, according to a parish history quoted by the Churches on Sundays blog, members dedicated a modest building that served as church and school in front and parsonage in back.\n\nIn 1877 the congregation bought the lot at what is now 2605 S. Kinnickinnic Ave. The present church was completed in 1888 in the Gothic Revival style, of brick from a local brickyard. The Wisconsin Historical Society's survey names H. Paul Schnetzky as architect. Its spire, about 145 feet tall, still rises over KK, and three bells were added in 1901.\n\nFor its first decades St. Lucas worshiped in German; the state survey says German services continued until 1919. The congregation built a four-room school on Dover Street in 1891 and in 1919 added an auditorium and gym with four bowling alleys in the basement. The old school was replaced with a 10-room building in 1962, and a newer school was dedicated in 1999.\n\nThe Bay View Historical Society named the church a landmark on Oct. 16, 1988. A 1913 postcard by photographer F.L. Battell shows the church much as it looks today, with a horse and wagon passing on Kinnickinnic Avenue.",
-    "now": {
-     "name": "St. Lucas Lutheran Church",
-     "url": "/directory.html"
-    },
-    "source_name": "Wisconsin Historical Society, St. Lucas Lutheran Church property record",
-    "source_url": "https://wisconsinhistory.org/Records/Property/HI27768",
-    "links": [
-     {
-      "label": "Wisconsin Historical Society: St. Lucas Lutheran Church property record",
-      "url": "https://wisconsinhistory.org/Records/Property/HI27768"
-     },
-     {
-      "label": "Historic Milwaukee: St. Lucas Evangelical Lutheran Church (Doors Open)",
-      "url": "https://historicmilwaukee.org/doors-open/buildings/st-lucas-evangelical-lutheran-church"
-     },
-     {
-      "label": "Churches on Sundays (2016): St. Lucas",
-      "url": "https://churchesonsundays.blogspot.com/2016/02/st_14.html"
-     },
-     {
-      "label": "Bay View Historical Society: landmarks list",
-      "url": "https://bayviewhistoricalsociety.org/highlights-of-successes/"
-     },
-     {
-      "label": "Library of Congress: St. Luca's Church postcard, 1913",
-      "url": "https://www.loc.gov/pictures/item/2024694202/"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-st-lucas-church-1913.jpg",
-     "alt": "A 1913 postcard of St. Lucas Church, a brick Gothic church with a tall pointed spire, above Kinnickinnic Avenue",
-     "credit": "F.L. Battell postcard, 1913, via Library of Congress (public domain)",
-     "credit_url": "https://www.loc.gov/pictures/item/2024694202/"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-st-lucas-school-1913.jpg",
-      "alt": "A 1913 postcard of the St. Lucas school, a brick schoolhouse with a bell tower",
-      "credit": "F.L. Battell postcard, 1913, via Library of Congress (public domain)",
-      "credit_url": "https://www.loc.gov/pictures/item/2024694199/"
-     }
-    ]
-   },
-   "notes": "Free sources. Build year: WHS lists 'Year Built 1872, additions 1896' but its own notes cite the parish anniversary book for 1888, which Historic Milwaukee and the blog also give; body uses 1888. Cost not used: WHS says $16,000 (building unclear) and the blog says the 1872 building cost $1,600. WHS says the first church was later a school and demolished; the blog says church and school moved to the 2605 lot in 1877; body avoids the first building's fate. Architect (Schnetzky) and German services to 1919 are WHS only; steeple height (145 ft) is the blog only, hence 'about'. Landmark date Oct. 16, 1988 is from BVHS's landmark list. The 1891 Dover Street school and the 1919 bowling alleys come from the blog quoting the parish's own history. Postcards are 1913 publications, public domain; LOC 'r' size only (640 px) because the larger file kept truncating; the daily run can try the 'v' jpg for a sharper copy.",
-   "banked": "2026-12-13"
   }
  ],
  "spares": [
@@ -1306,6 +1250,63 @@
    "notes": "Free sources. Year disagreement: TMJ4 (2022, '30 years') says the McKiernans bought it in 1992; OnMilwaukee 2019 says they signed a lease in 1993 and OnMilwaukee 2024 says purchased in 1993. Body gives both. The assessor lists the building as 1984, which doesn't fit the 'small shack' description, so the body leaves the build year out. Winter hours vary by year (2019: fall/winter hours sometimes through December; 2024: closed for winter); body says only 'shorter hours'; check current hours before running in December. 'Still run by McKiernan' is from the 2024 OnMilwaukee piece; re-check. Hilbert Street is north of Lincoln Ave. but inside the coverage area (KK River, east of I-43). Photo is from the business's own website (OK for social).",
    "banked": "2026-12-13",
    "used_on": "2026-12-19"
+  },
+  {
+   "run_on": "2026-12-20",
+   "history": {
+    "year": 1888,
+    "date": "1888",
+    "match": "any date",
+    "topic": "place",
+    "title": "St. Lucas Lutheran: the German church with Bay View's tallest steeple",
+    "text": "Founded by German Lutherans in 1872 on land given by the rolling mill, St. Lucas built its tall Gothic church on Kinnickinnic Avenue in 1888. It's still a Bay View landmark.",
+    "body": "St. Lucas Evangelical Lutheran Church grew out of Bay View's mill-town years. German immigrants organized the congregation in 1872, and the Milwaukee Iron Co., which ran the rolling mill, donated land at Kinnickinnic Avenue and Russell Street. On Oct. 6, 1872, according to a parish history quoted by the Churches on Sundays blog, members dedicated a modest building that served as church and school in front and parsonage in back.\n\nIn 1877 the congregation bought the lot at what is now 2605 S. Kinnickinnic Ave. The present church was completed in 1888 in the Gothic Revival style, of brick from a local brickyard. The Wisconsin Historical Society's survey names H. Paul Schnetzky as architect. Its spire, about 145 feet tall, still rises over KK, and three bells were added in 1901.\n\nFor its first decades St. Lucas worshiped in German; the state survey says German services continued until 1919. The congregation built a four-room school on Dover Street in 1891 and in 1919 added an auditorium and gym with four bowling alleys in the basement. The old school was replaced with a 10-room building in 1962, and a newer school was dedicated in 1999.\n\nThe Bay View Historical Society named the church a landmark on Oct. 16, 1988. A 1913 postcard by photographer F.L. Battell shows the church much as it looks today, with a horse and wagon passing on Kinnickinnic Avenue.",
+    "now": {
+     "name": "St. Lucas Lutheran Church",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Historical Society, St. Lucas Lutheran Church property record",
+    "source_url": "https://wisconsinhistory.org/Records/Property/HI27768",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: St. Lucas Lutheran Church property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI27768"
+     },
+     {
+      "label": "Historic Milwaukee: St. Lucas Evangelical Lutheran Church (Doors Open)",
+      "url": "https://historicmilwaukee.org/doors-open/buildings/st-lucas-evangelical-lutheran-church"
+     },
+     {
+      "label": "Churches on Sundays (2016): St. Lucas",
+      "url": "https://churchesonsundays.blogspot.com/2016/02/st_14.html"
+     },
+     {
+      "label": "Bay View Historical Society: landmarks list",
+      "url": "https://bayviewhistoricalsociety.org/highlights-of-successes/"
+     },
+     {
+      "label": "Library of Congress: St. Luca's Church postcard, 1913",
+      "url": "https://www.loc.gov/pictures/item/2024694202/"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-st-lucas-church-1913.jpg",
+     "alt": "A 1913 postcard of St. Lucas Church, a brick Gothic church with a tall pointed spire, above Kinnickinnic Avenue",
+     "credit": "F.L. Battell postcard, 1913, via Library of Congress (public domain)",
+     "credit_url": "https://www.loc.gov/pictures/item/2024694202/"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-st-lucas-school-1913.jpg",
+      "alt": "A 1913 postcard of the St. Lucas school, a brick schoolhouse with a bell tower",
+      "credit": "F.L. Battell postcard, 1913, via Library of Congress (public domain)",
+      "credit_url": "https://www.loc.gov/pictures/item/2024694199/"
+     }
+    ]
+   },
+   "notes": "Free sources. Build year: WHS lists 'Year Built 1872, additions 1896' but its own notes cite the parish anniversary book for 1888, which Historic Milwaukee and the blog also give; body uses 1888. Cost not used: WHS says $16,000 (building unclear) and the blog says the 1872 building cost $1,600. WHS says the first church was later a school and demolished; the blog says church and school moved to the 2605 lot in 1877; body avoids the first building's fate. Architect (Schnetzky) and German services to 1919 are WHS only; steeple height (145 ft) is the blog only, hence 'about'. Landmark date Oct. 16, 1988 is from BVHS's landmark list. The 1891 Dover Street school and the 1919 bowling alleys come from the blog quoting the parish's own history. Postcards are 1913 publications, public domain; LOC 'r' size only (640 px) because the larger file kept truncating; the daily run can try the 'v' jpg for a sharper copy.",
+   "banked": "2026-12-13",
+   "used": "2026-12-20"
   }
  ]
 }
