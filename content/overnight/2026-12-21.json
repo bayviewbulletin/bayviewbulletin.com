@@ -1,0 +1,325 @@
+{
+ "date": "2026-12-21",
+ "finished_at": "3:37 a.m.",
+ "instagram": {
+  "opened": 78,
+  "of": 78,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles, none clicked. A 'continue with Facebook' pop-up covered profiles and was left alone. One ordinary page load per profile with the navigate tool, about 2:53-3:33 a.m. No login walls, warnings or 21+ gates. --record and --finished done. For --fb, accounts with posts dated Dec. 20 (UTC dates, so late Dec. 19 posts can show as Dec. 20): @cactusclubmke, @thesugarmaple, @healiumhotyoga, @outpost_coop, @lostwhalemke, @delaware_house, @fiberfeverco, @wiggleroommke, @strange.scene.mke, @shopchippysmke, @vendettacoffeebar, @acmerecords, @arteryink, @bayviewmethodist, @bayviewprintingco, @bcmodernmke, @brewjascoffeemke, @busbysmke, @buttahandbiscuit, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goldenhoney_pancakescafe, @ladiesoftheloon, @lulubayview, @milwaukeemakersmarket, @plume_vtg, @shopursa, @wheelandsprocket, @wywopets, @afterglow_mke, @bridgewatermke, @calogerosmke, @wildworkoutsandwellness, @happydoughlucky."
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 24",
+   "when": "4 pm",
+   "title": "Family Christmas Eve service at Bay View United Methodist",
+   "where": "Bay View United Methodist Church, 2772 S. Kinnickinnic Ave.",
+   "link": "https://bayviewmethodist.church/",
+   "kind": "Community",
+   "desc": "A family-friendly hour with songs, Communion and Silent Night by candlelight; candle-shaped glow sticks are available instead of candles.",
+   "image": "/photos/vn-bvumc.jpg",
+   "kids": "Kids OK"
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "4 pm",
+   "title": "Christmas Eve Mass at Immaculate Conception",
+   "where": "Immaculate Conception Church, 1023 E. Russell Ave.",
+   "link": "https://www.southshorecatholic.org/holy-day-mass-times",
+   "kind": "Community",
+   "desc": "The South Shore Catholic parishes' Christmas Eve Mass in Bay View, at the church on Russell Avenue.",
+   "image": "/photos/h-immaculate-conception-kk.jpg"
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "4 pm",
+   "title": "Christmas Eve worship at Lutheran Chapel of the Cross",
+   "where": "Lutheran Chapel of the Cross, 3353 S. Whitnall Ave.",
+   "link": "https://lutheranchapelofthecross.org/",
+   "kind": "Community",
+   "desc": "A Christmas Eve worship service at the Whitnall Avenue chapel, listed on its online calendar."
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "7 pm",
+   "title": "Christmas Eve candlelight service at Christ Church UCC",
+   "where": "Christ Church UCC, 915 E. Oklahoma Ave.",
+   "link": "https://www.uccmke.org/",
+   "kind": "Community",
+   "desc": "A Christmas Eve candlelight service at the Oklahoma Avenue church, listed in its December newsletter."
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "7 pm",
+   "title": "Christmas Eve worship at Unity Lutheran",
+   "where": "Unity Lutheran Church, 1025 E. Oklahoma Ave.",
+   "link": "https://www.unitymilwaukee.org/worship.html",
+   "kind": "Community",
+   "desc": "Unity's Christmas Eve service on Oklahoma Avenue, in person or online."
+  },
+  {
+   "day": "Thu. Dec. 24",
+   "when": "9 pm",
+   "title": "Traditional candlelight service at Bay View United Methodist",
+   "where": "Bay View United Methodist Church, 2772 S. Kinnickinnic Ave.",
+   "link": "https://bayviewmethodist.church/",
+   "kind": "Community",
+   "desc": "Choirs and handbells lead the late Christmas Eve service, with carol singing for early arrivals at 8:45 p.m.",
+   "image": "/photos/ev-bvumc-candlelight-1224.jpg"
+  },
+  {
+   "day": "Fri. Dec. 25",
+   "when": "12 am",
+   "title": "Midnight Mass at St. Augustine of Hippo",
+   "where": "St. Augustine of Hippo, 2530 S. Howell Ave.",
+   "link": "https://www.southshorecatholic.org/holy-day-mass-times",
+   "kind": "Community",
+   "desc": "Midnight Mass in the first minutes of Christmas Day, so plan to arrive late on Thursday, Christmas Eve."
+  },
+  {
+   "day": "Fri. Dec. 25",
+   "when": "10 am, 12 pm",
+   "title": "Christmas Day worship at Unity Lutheran",
+   "where": "Unity Lutheran Church, 1025 E. Oklahoma Ave.",
+   "link": "https://www.unitymilwaukee.org/worship.html",
+   "kind": "Community",
+   "desc": "Christmas Day services at 10 a.m. in English and at noon in Spanish (Navidad en Español)."
+  },
+  {
+   "day": "Tue. Dec. 29",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16955863",
+   "kind": "Community",
+   "desc": "A guided, gentle hour of stretching for adults, focused on balance and range of motion, in the Llewellyn Community Room.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "10-11:15 am",
+   "title": "New Year Gentle Flow & Meditation at Healium Restore",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://healiumhotyoga.com/happenings/newyeargentleflow27",
+   "kind": "Community",
+   "desc": "A slow-paced New Year's Day yoga class and meditation; donations support Healium's teacher-training scholarship.",
+   "image": "/photos/ev-healium-gentle-flow-0101.jpg"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "12-2 pm",
+   "title": "New Year's Day mala: 108 sun salutations",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://healiumhotyoga.com/happenings/newyearmala2027",
+   "kind": "Community",
+   "desc": "A two-hour New Year's yoga challenge of 108 sun salutations; donations support Healium's teacher-training scholarship.",
+   "image": "/photos/ev-healium-mala-0101.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "2-3:45 pm",
+   "title": "Ritual Rest: restorative yoga + sound bath",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://healiumhotyoga.com/happenings/ritualrest27",
+   "kind": "Community",
+   "desc": "A 105-minute restorative yoga class and sound bath for easing into the new year.",
+   "image": "/photos/ev-healium-ritual-rest-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "7 pm",
+   "title": "Primitive Broadcast Service, Or Does It Explode + Resurrectionists",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/",
+   "kind": "Music",
+   "desc": "Two Milwaukee bands and a Madison post-hardcore act; music at 7:30 p.m., $10 in advance, $15 at the door. All ages.",
+   "image": "/photos/ev-cactus-primitive-0102.jpg"
+  },
+  {
+   "day": "Sun. Jan. 3",
+   "when": "7 pm",
+   "title": "Offtide, Gun Metal Grey, Safekeeping + Hiking Journal",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/offtide-%e2%88%99-gun-metal-grey-%e2%88%99-safekeeping-%e2%88%99-hiking-journal/",
+   "kind": "Music",
+   "desc": "A four-band bill, all ages until 10 p.m.; $15 in advance, $20 at the door.",
+   "image": "/photos/ev-cactus-offtide-0103.jpg"
+  },
+  {
+   "day": "Mon. Jan. 4",
+   "when": "7 pm",
+   "title": "Milwaukee Record Halftime Show: TNGNT + La Totale",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Music",
+   "desc": "The Packers game on the screens, with free live music and free pizza at halftime. Free, all ages."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Holiday hours, round five: Bridgewater, Vendetta, Ian's, Wheel & Sprocket, Lion's Tooth",
+   "summary": "None of these five has run. Bridgewater Modern Grill (2011 S. 1st St.): closed Dec. 24 and 25; 11 am-10 pm Dec. 31; closed Jan. 1 and Mon. Jan. 4 (https://www.instagram.com/p/DhLfx1WoXpo/). Vendetta Coffee Bar (2268 S. KK): closes at 3 pm Christmas Eve and New Year's Eve; closed Christmas Day; 10 am-5 pm New Year's Day (https://www.instagram.com/p/DhLzilNy6BX/). Ian's Pizza, Harbor District shop (2055 S. 1st St.): closed Dec. 24 and 25; 11 am-8:30 pm Dec. 31; 11 am-9 pm Jan. 1 (https://www.instagram.com/p/DhGGZj5FDmw/). Wheel & Sprocket (187 E. Becher St.): 10 am-2 pm Dec. 24 and 31; closed Dec. 25 and Jan. 1 (https://www.instagram.com/p/DhMP2TQjeGI/; the card is for the whole chain). Lion's Tooth (2421 S. KK): 11 am-8 pm Dec. 21-23; 9 am-5 pm Christmas Eve; 9 am-noon Christmas Day; closed New Year's Day (https://www.lionstoothmke.com/events.html). Photo: Bridgewater's decorated dining room, credit 'The Bridgewater Modern Grill (@bridgewatermke) on Instagram', https://www.instagram.com/p/DhGPY3fFCa6/.",
+   "url": "https://www.instagram.com/p/DhLfx1WoXpo/",
+   "date": "2026-12-20",
+   "image": "/photos/ig-bridgewater-dining-room.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Tonight: Busby's Darkest Day of Beer, full lineup",
+   "summary": "Already on Events with a stand-in photo; Busby's has now posted the flyer (saved). Mon. Dec. 21, 5 pm-midnight: a flight of four dark Midwestern beers (3 Floyds Dark Lord 30th Anniversary, Revolution Gravedigger, Perennial Vanilla Abraxas, Central Waters 28th Anniversary Stout), handmade hot chocolate from 'Twas the Nite with crullers while they last, and patio fire pits. Update the event's time to 5 pm-12 am, its image and its link.",
+   "url": "https://www.instagram.com/p/DhMMbKWHxRi/",
+   "date": "2026-12-20",
+   "image": "/photos/ev-busbys-darkest-day-1221.jpg",
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Happy Dough Lucky: half-off mini donuts at Packers halftime",
+   "summary": "Happy Dough Lucky (2691 S. KK) says classic mini donuts are half off during halftime of every Packers game, classics only. Buzz candidate; the shop was already in the Buzz on Dec. 17 and 20, so weigh that.",
+   "url": "https://www.instagram.com/p/DhLfmUYxddY/",
+   "date": "2026-12-20",
+   "image": "/photos/ig-hdl-packers-halftime.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Library: tomorrow's Gentle Stretch class is cancelled",
+   "summary": "The Bay View branch's Tue. Dec. 22 Gentle Stretch and Movement class is marked cancelled on the library's calendar (OutMKE still lists it). The Dec. 29 class is on and is in 'events'; Jan. 5 also has Gentle Stretch at 2 pm and Teen Zone at 4 pm.",
+   "url": "https://mpl.libnet.info/event/16955862",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Garbage pickup and parking over Christmas: city schedule not found yet",
+   "summary": "No 2026 Christmas schedule from Milwaukee DPW turned up overnight. Last year's came out Dec. 23, so watch for it today through Wednesday. Don't reuse last year's dates.",
+   "url": "https://city.milwaukee.gov/sanitation/GarbageRecyclingSchedules",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "January dates past the two-week events window",
+   "summary": "Sugar Maple: Holy Joke + Crewneck, Fri. Jan. 8, 6 pm, from $12.51 (https://www.eventbrite.com/e/holy-joke-crewneck-live-at-sugar-maple-mke-tickets-2007538366295) and Animayhem, an anime and manga pop-up market by Graveyard Gallery, Sat. Jan. 16, noon-5 pm (flyer saved). Cactus Club: a Versiti blood drive, Tue. Jan. 5, 4 pm. Healium has more January classes on its happenings page.",
+   "url": "https://www.instagram.com/p/DhMPdsDhc_o/",
+   "date": "2026-12-20",
+   "image": "/photos/ev-sugarmaple-animayhem-0116.jpg",
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates",
+   "summary": "Active on Instagram this week and not in the spotlight log: Catrina Cafe (9 posts), Ladies of the Loon (12), Happy Dough Lucky (5), Vendetta Coffee Bar, Calogero's and Crafty Cow (3). Check ownership and the no-chains rule first.",
+   "url": "https://www.instagram.com/catrinacafemke/",
+   "date": "2026-12-20",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new to run",
+   "summary": "The same two council files as the last two nights (261244 ran Dec. 18; 261286 is a routine BOZA reappointment). The 11 recent liquor licenses are renewals or places already listed or outside coverage. Of five property sales, only the four-unit at 2421 S. 5th Pl. (Nov. 3, about $195,000 by the transfer fee) is a possible item, and whether it's inside coverage, just east of I-43, is still unsettled.",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Rep. Gwen Moore's web address is wrong in officials.json",
+   "summary": "content/officials.json has moore.house.gov, which doesn't exist. The working address is https://gwenmoore.house.gov/news/ (newest release Nov. 13). That's why her page kept failing on earlier nights.",
+   "url": "https://gwenmoore.house.gov/news/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Urban Milwaukee photos in the directory",
+   "summary": "Four directory entries carry venue photos credited to Urban Milwaukee: Burnhearts, Heirloom MKE, Hi-Fi Cafe and Paloma. News-outlet photos aren't allowed anywhere, so the weekly upkeep should replace them.",
+   "url": "https://bayviewbulletin.com/directory.html",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Instagram handles to check",
+   "summary": "@palomabayview shows a personal profile name but still posts Paloma's drinks, so it looks right. @bcmodernmke shows a first name only and @astraeasalon shows 'MKE SALON', as noted Dec. 19. No 'page isn't available' handles tonight.",
+   "url": "https://www.instagram.com/palomabayview/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "for_section": "schools",
+   "title": "Three candidates file for Bay View's open school board seat",
+   "dek": "MPS District 8 Director Megan O'Halloran isn't running again; the filing deadline is Jan. 5.",
+   "body": "Bay View will elect a new Milwaukee school board member this spring. District 8 Director Megan O'Halloran has filed a non-candidacy form, and three people had filed to run for her seat as of early Monday, according to the Milwaukee Election Commission's candidate filings page.\n\nThe page lists Gabriele Green, Isiah King and Steve Midthun (shown here alphabetically). All three are marked \"pending\" for the ballot, meaning the city hasn't certified them yet.\n\nMore candidates can still join. Nomination papers, with 400 to 800 signatures, are due by 5 p.m. Tuesday, Jan. 5, [Milwaukee NNS reported](https://milwaukeenns.org/2026/12/20/marva-herndon-becomes-fourth-incumbent-school-board-member-who-wont-run-for-re-election-in-2027/) Sunday. If more than two candidates qualify, a Feb. 16 primary will narrow the field to two for the April 6 election.\n\nDistrict 8 is one of five seats on the nine-member board up this spring. The incumbents in Districts 1 and 2 and the citywide at-large seat aren't running either.",
+   "tag": "From the records",
+   "source_name": "City of Milwaukee Election Commission, candidate filings",
+   "source_url": "https://city.milwaukee.gov/election/howtorunforlocaloffice/candidate-filings",
+   "date": "2026-12-21",
+   "image": {
+    "src": "/photos/h-dover-street-school.jpg",
+    "alt": "The red brick former Dover Street School in Bay View behind bare trees",
+    "credit": "Freekee / Wikimedia Commons (CC BY-SA 4.0)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Dover_Street_School_front_1-Apr-17.jpg"
+   },
+   "notes": "Read in Chrome overnight on the city's own page: District 8 rows are O'Halloran (i) non-candidacy; Midthun, King and Green with declarations of candidacy, ballot status PENDING. O'Halloran's non-candidacy date is printed as 04/06/2026, which looks like a typo, so it isn't cited. Recheck the page before publishing (it changes as papers come in). Signature range and the 5 p.m. deadline: Milwaukee NNS, Dec. 20. The primary rule and dates: Journal Sentinel via Yahoo News (Nov. 20 and Dec. 3) and the Election Commission page. Neutral official-record item: names are declared candidates from the public filing, listed alphabetically, no positions or campaign material. Urban Milwaukee's Dec. 17 story on all five races is members-only: don't cite it. Not run before in the Bulletin. Use the photo only if it isn't confusing: Dover is no longer a school."
+  },
+  {
+   "for_section": "top",
+   "title": "Christmas Eve in Bay View: service times at six churches",
+   "dek": "Candlelight, carols, a family service and midnight Mass, with times from each church.",
+   "body": "Looking for a Christmas service close to home? These Bay View churches have posted their times.\n\n- Bay View United Methodist, 2772 S. Kinnickinnic Ave.: a family service at 4 p.m. on Christmas Eve, then carols at 8:45 p.m. and a candlelight service at 9 p.m. The church is collecting men's winter gloves for Father Gene's Help Center ([details](https://bayviewmethodist.church/)).\n- Immaculate Conception, 1023 E. Russell Ave.: Christmas Eve Mass at 4 p.m. ([schedule](https://www.southshorecatholic.org/holy-day-mass-times)).\n- Lutheran Chapel of the Cross, 3353 S. Whitnall Ave.: Christmas Eve worship at 4 p.m. ([calendar](https://lutheranchapelofthecross.org/)).\n- Christ Church UCC, 915 E. Oklahoma Ave.: a candlelight service at 7 p.m. on Christmas Eve ([church site](https://www.uccmke.org/)).\n- Unity Lutheran, 1025 E. Oklahoma Ave.: 7 p.m. on Christmas Eve; on Christmas Day, 10 a.m. in English and noon in Spanish ([schedule](https://www.unitymilwaukee.org/worship.html)).\n- St. Augustine of Hippo, 2530 S. Howell Ave.: midnight Mass as Christmas Eve turns to Christmas Day ([schedule](https://www.southshorecatholic.org/holy-day-mass-times)).\n\nIf your church isn't here, we didn't find its times posted online; send them through our tip form. Times can change, so check before you go.",
+   "tag": "Community",
+   "source_name": "Bay View United Methodist Church",
+   "source_url": "https://bayviewmethodist.church/",
+   "date": "2026-12-21",
+   "image": {
+    "src": "/photos/vn-bvumc.jpg",
+    "alt": "The sanctuary at Bay View United Methodist, with wooden pews, stained-glass windows and a cross behind the altar",
+    "credit": "Bay View United Methodist Church website",
+    "credit_url": "https://bayviewumc.org/about"
+   },
+   "notes": "Each time read overnight on the church's own site or newsletter. Christ Church's 7 p.m. is from its December newsletter PDF, linked from its homepage. Lutheran Chapel of the Cross's calendar also shows a 'Christmas Day Worship' at 8 a.m. dated Dec. 24, which looks like an entry error, so it's left out. No Christmas times found for Grace Presbyterian, St. Luke's Episcopal, St. Lucas Lutheran or Lutheran Church of the Great Spirit. Vineyard Milwaukee's 3 and 4:30 p.m. services appear to be at its Grafton campus, so they're left out. All services are also in 'events'."
+  },
+  {
+   "for_section": "development",
+   "weekly": "cityhall",
+   "title": "City Hall this week: a quiet holiday stretch, with zoning appeals back Jan. 14",
+   "dek": "No council or committee meetings with Bay View items are posted for Christmas week.",
+   "body": "City Hall slows down for the holidays. As of early Monday, the city's meeting calendar showed no Common Council or committee meeting this week, and nothing with a Bay View item through early January. Here's what to know:\n\n- Now: there's no snow emergency, but winter parking rules are in effect, with no parking on through highways from 2 to 6 a.m. ([DPW](https://city.milwaukee.gov/dpw/operations/snowoperationstatus)).\n- Dec. 24-27: every Milwaukee Public Library branch is closed, including Bay View's.\n- Jan. 5: nomination papers are due for the spring election, which includes Bay View's school board seat ([city filings](https://city.milwaukee.gov/election/howtorunforlocaloffice/candidate-filings)).\n- Jan. 14, 4 p.m.: the Board of Zoning Appeals meets next, in Room 301-B at City Hall, 200 E. Wells St. The agenda isn't posted yet ([BOZA](https://city.milwaukee.gov/boza)).\n- Still waiting: Port Milwaukee's lease change at 1201 E. Bay St. is in the Public Works Committee without a hearing date ([file 261244](https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75537&GUID=6B21C9F9-9EBC-46F5-8F04-BA89A24ADBCD)).\n\nThe Milwaukee County Board has no meetings posted yet through Feb. 1.",
+   "tag": "City Hall",
+   "source_name": "City of Milwaukee meeting calendar (Legistar)",
+   "source_url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-21",
+   "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Milwaukee_June_2022_19_(Milwaukee_City_Hall).jpg?width=800",
+    "alt": "Milwaukee City Hall",
+    "credit": "Michael Barera, CC BY-SA 4.0 / Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_19_(Milwaukee_City_Hall).jpg"
+   },
+   "notes": "Checked overnight: Legistar's December calendar page and events API (city: Administrative Review Board of Appeals Dec. 29 with no agenda, Bronzeville Advisory Committee Jan. 4; county: nothing posted Dec. 21-Feb. 1), the city events calendar, and BOZA's page. Recheck the snow-emergency line in the morning. The image is the Commons link earlier issues used; Wikimedia refused workspace downloads tonight (429). If the school board story runs the same day, keep its bullet to this one line."
+  }
+ ],
+ "skipped": [
+  "Instagram: nothing skipped (78 of 78). Captions can't be read signed out, so only posts that looked like flyers or notices were downloaded, one at a time, and viewed; not every new post was opened. Catrina Cafe's two posts were too small to download.",
+  "Events: added 15, each checked on the organizer's own page, newsletter or flyer. Cactus Club's site lists 6:30 pm for Jan. 2 and 3, but the flyers say doors at 7, so those use 7 pm. Four have no image (Lutheran Chapel of the Cross, Christ Church UCC, Unity Lutheran twice) and neither do St. Augustine's midnight Mass or the Jan. 4 halftime show; use the venue fallback or a directory photo.",
+  "Calendars read: OutMKE's Bay View page (first 15 or so listings; the rest are behind a 'see all' link), Cactus Club, Eventbrite's Bay View page, the library calendar through Jan. 5, Healium. Not read: Bandsintown, BVNA, Bay View Gallery Night, the Historical Society calendar (its Jan. 2 open house is already listed).",
+  "site_events.py finished. Sites it couldn't load include Sprocket Cafe, St. Luke's, Unity Lutheran, Trowbridge School and Vanguard; St. Luke's and Unity were read in Chrome, the others weren't.",
+  "records.py: finished; the city's building-permits table is still empty (expected).",
+  "Agendas: Legistar (city and county) and BOZA checked; no agenda with a Bay View item is posted, so no On the agenda item. The MPS board's page (it now redirects to milwaukeepublicschools.org/about/board) loaded without any meeting details, so MPS board meetings weren't confirmed; the Plan Commission's page wasn't opened. The city events calendar lists Chase and Howard avenue meetings in 2027 on dates that look like old events with the wrong year; not used.",
+  "Officials (Chrome): Ald. Dimitrijevic (newest release Nov. 6; newest e-newsletter October), the mayor, County Executive Crowley (newest Oct. 9), Sen. Larson (newest Dec. 14), Rep. Moore (newest Nov. 13), and Reps. Sinicki and Clancy (nothing dated): nothing new for Bay View. The County Board news page (which covers Sup. Eckblad) had no Bay View item among its newest releases; his own district page wasn't opened.",
+  "Fills: 3 drafted (school board seat, Christmas Eve services, City Hall this week). By the numbers ran Dec. 20, so it isn't due. The holiday-hours roundup is in 'leads' with all its facts, as a fourth item if needed.",
+  "One stray page: clicking a story link on Urban Milwaukee opened an ad tab for a browser extension ('Get Web Navigator'). It was closed right away; nothing on it was clicked and nothing was installed."
+ ],
+ "alerts": []
+}
