@@ -1022,5 +1022,42 @@
     "status": "published",
     "post_id": "4738325696455884",
     "done_at": "2026-12-20T14:00:05+00:00"
+  },
+  {
+    "id": "2026-12-21",
+    "kind": "feed",
+    "publish_at": "2026-12-21T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-21/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-21/08.jpg"
+    ],
+    "caption": "Three candidates file for Bay View's open school board seat\n\nBay View in 60 seconds, Monday (news for Milwaukee's Bay View neighborhood):\n→ Six Bay View churches have posted Christmas Eve and Christmas Day service times.\n→ Extra donated toys are part of today's 4 to 6 p.m. gift pickup at the Bay View Community Center.\n→ Seven more Bay View spots, including Calogero's and Vendetta, posted holiday hours.\n→ Today: The Darkest Day of Beer at Busby's, Gremlins at the Bay View Library and trivia at Puddler's Hall.\n→ In the Buzz: Tenuta's celebrates 23 years in Bay View.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-21-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-21T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-21/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-21-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-21T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-21/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
