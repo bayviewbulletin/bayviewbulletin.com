@@ -17,7 +17,8 @@
   "lat": 42.98821,
   "lon": -87.90944,
   "website": "https://ptplus.com/locations/bay-view/",
-  "note": "In the suite A Space for Change Movement Studio used (same phone); renamed Dec. 7, 2026"
+  "note": "In the suite A Space for Change Movement Studio used (same phone); renamed Dec. 7, 2026",
+  "facebook": "ptpluswisconsin"
  },
  {
   "name": "Acme Records",
@@ -289,14 +290,14 @@
   "website": "https://mps.school/bayview/"
  },
  {
-  "name": "Bay View Laundromat",
+  "name": "Bayview Laundromat MKE",
   "type": "Laundromat",
   "address": "2510 S. Kinnickinnic Ave.",
   "lat": 42.99925,
   "lon": -87.90108,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "website": "https://www.bayviewlaundromatmke.com",
+  "instagram": "bayviewlaundromatmke",
+  "facebook": "profile.php?id=61550870723490"
  },
  {
   "name": "Bay View Library",
@@ -419,16 +420,6 @@
   }
  },
  {
-  "name": "Beyond Beauty Head Spa & Salon",
-  "type": "Hair salon & head spa",
-  "address": "2385 S. Kinnickinnic Ave.",
-  "lat": 43.00132,
-  "lon": -87.90299,
-  "verify": true,
-  "note": "From the sources doc candidate list; booking listing found, storefront not yet confirmed (Nov. 15)",
-  "links_checked": 1
- },
- {
   "name": "Bike & Body",
   "type": "Bike fitting & physical therapy",
   "address": "2995 S. Delaware Ave.",
@@ -448,16 +439,6 @@
   "website": "https://www.blackbirdbayview.com",
   "events_page_hint": true,
   "facebook": "blackbird.bar"
- },
- {
-  "name": "Bleeding Heart Holistic Healing",
-  "type": "Holistic healing",
-  "address": "2625 S. Greeley St.",
-  "lat": 42.9962,
-  "lon": -87.90981,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
  },
  {
   "name": "Bona Drag",
@@ -618,16 +599,6 @@
   "note": "City secondhand license (current) lists \"MKE Outdoor Indoor Exchange/The Canteen\" at 3040-3044 S. Delaware Ave. (checked Nov. 21)."
  },
  {
-  "name": "Car-Ferz Auto Repair",
-  "type": "Auto repair",
-  "address": "214 E. Lincoln Ave.",
-  "lat": 43.00304,
-  "lon": -87.90745,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
- },
- {
   "name": "Casera Cafe & Bakery",
   "type": "Cafe & bakery",
   "address": "2067 S. 1st St.",
@@ -659,15 +630,6 @@
   "events_page_hint": true
  },
  {
-  "name": "Chadwick & Crouse",
-  "type": "Law office",
-  "address": "3056 S. Delaware Ave.",
-  "lat": 42.98848,
-  "lon": -87.87792,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
- },
- {
   "name": "Chase Cell Phone & Tobacco",
   "type": "Phone & tobacco shop",
   "address": "108 E. Dakota St.",
@@ -695,16 +657,6 @@
   "lon": -87.90207,
   "links_checked": 1,
   "social_note": "No Facebook page confirmed from its website or a facebook.com search (checked Nov. 28)"
- },
- {
-  "name": "Chiropractic Health & Wellness",
-  "type": "Chiropractic & acupuncture",
-  "address": "3101 S. Delaware Ave.",
-  "lat": 42.98808,
-  "lon": -87.87709,
-  "verify": true,
-  "note": "Dr. Julie Vance, DC; (414) 481-8683 per WebMD. Facebook bayviewhealthwellness and IG chirohealthwellness seen in search, not yet confirmed",
-  "links_checked": 1
  },
  {
   "name": "Christ Church UCC",
@@ -766,12 +718,11 @@
   "facebook": "Club-Garibaldis-344845918293"
  },
  {
-  "name": "Coin Laundry",
+  "name": "C A Coin Laundries",
   "type": "Laundromat",
   "address": "3310 S. Howell Ave.",
   "lat": 42.98428,
   "lon": -87.90564,
-  "verify": true,
   "links_checked": 1,
   "social_note": "No website or social accounts found (checked Nov. 13)"
  },
@@ -794,16 +745,6 @@
   "links_checked": 2,
   "social_note": "Website collectorsedgecomics.com fails (TLS hostname mismatch); Facebook p/Collectors-Edge-Comics-100057381081141 seen in search, address not confirmed (checked Nov. 22)",
   "website": "https://collectorsedgecomics.com/"
- },
- {
-  "name": "Commonplace",
-  "type": "Home goods shop",
-  "address": "3074 S. Delaware Ave.",
-  "lat": 42.98833,
-  "lon": -87.8774,
-  "verify": true,
-  "note": "Website now points to an unrelated spam site (Nov. 15); shares 3074 S. Delaware with Tasha Rae Jewelry.",
-  "links_checked": 1
  },
  {
   "name": "Community Bark Bay View",
@@ -1035,7 +976,7 @@
   "address": "3239 S. Pennsylvania Ave.",
   "lat": 42.98575,
   "lon": -87.88097,
-  "website": "https://mps.milwaukee.k12.wi.us/Schools/Fernwood-Montessori-School.htm"
+  "website": "https://mps.school/fernwood/"
  },
  {
   "name": "Fiber Fever",
@@ -1047,7 +988,7 @@
   "website": "https://fiberfeverco.com"
  },
  {
-  "name": "Finishing & Plating Co.",
+  "name": "Refinishing & Plating Co.",
   "type": "Metal finishing",
   "address": "305 E. Lincoln Ave.",
   "lat": 43.00277,
@@ -1063,16 +1004,6 @@
   "lat": 42.98795,
   "lon": -87.88296,
   "facebook": "p/Franciscos-Pizza-A-Bay-View-Original-Since-1964-61550569944820"
- },
- {
-  "name": "Frank's Modern Barber Shop",
-  "type": "Barbershop",
-  "address": "3459 S. Kinnickinnic Ave.",
-  "lat": 42.98153,
-  "lon": -87.88015,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
  },
  {
   "name": "Freya Salon",
@@ -1157,9 +1088,8 @@
   "address": "3205 S. Howell Ave.",
   "lat": 42.98634,
   "lon": -87.90523,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "instagram": "theglamroom_mke",
+  "facebook": "theglamroommke"
  },
  {
   "name": "Gold Rush Chicken",
@@ -1243,9 +1173,8 @@
   "address": "2215 S. Kinnickinnic Ave.",
   "lat": 43.00433,
   "lon": -87.90547,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "website": "https://mkehair.com",
+  "facebook": "HairExperienceBayView"
  },
  {
   "name": "Happy Dough Lucky",
@@ -1407,9 +1336,8 @@
   "address": "2505 S. Howell Ave.",
   "lat": 42.99911,
   "lon": -87.9049,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "instagram": "inkspottattoo_mke",
+  "facebook": "p/The-Ink-Spot-Tattoo-Studio-100063613060095"
  },
  {
   "name": "Integrative Wellness Center for Holistic Health",
@@ -1426,9 +1354,9 @@
   "address": "2657 S. Howell Ave.",
   "lat": 42.99553,
   "lon": -87.90472,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "website": "https://www.ironfisttattoo.com",
+  "instagram": "ironfisttattoo",
+  "facebook": "p/Iron-Fist-Tattoo-61572353290029"
  },
  {
   "name": "Jalisco's Cantina",
@@ -1535,9 +1463,7 @@
   "address": "2892 S. Kinnickinnic Ave.",
   "lat": 42.99236,
   "lon": -87.88834,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "website": "https://knepperbros.com"
  },
  {
   "name": "La Salsa",
@@ -1612,9 +1538,7 @@
   "address": "2326 S. Kinnickinnic Ave.",
   "lat": 43.00249,
   "lon": -87.90369,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "facebook": "LinearSalon"
  },
  {
   "name": "Lion's Tooth",
@@ -1698,9 +1622,8 @@
   "address": "3064 S. Kinnickinnic Ave.",
   "lat": 42.98901,
   "lon": -87.88381,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "website": "https://maedkechiro.com",
+  "facebook": "p/Maedke-Chiropractic-Center-100057388722789"
  },
  {
   "name": "MAP Realty Group",
@@ -1792,8 +1715,7 @@
   "lat": 42.98701,
   "lon": -87.90503,
   "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "facebook": "minnesotaleeches"
  },
  {
   "name": "MKE Mindbody Wellness",
@@ -1850,7 +1772,8 @@
   "lat": 42.98821,
   "lon": -87.90944,
   "verify": true,
-  "note": "Website is now an empty WordPress install (Dec. 7, 2026)"
+  "note": "Website is now an empty WordPress install (Dec. 7, 2026)",
+  "facebook": "MusicMannStudios"
  },
  {
   "name": "Neutral Ground Academy",
@@ -1976,7 +1899,8 @@
   "lat": 42.99929,
   "lon": -87.88992,
   "instagram": "palominobar",
-  "website": "https://www.palominobar.com/"
+  "website": "https://www.palominobar.com/",
+  "facebook": "palominobar"
  },
  {
   "name": "Patti's Power Plant",
@@ -2139,7 +2063,7 @@
   "address": "2424 S. 4th St.",
   "lat": 43.00131,
   "lon": -87.91503,
-  "website": "https://www5.milwaukee.k12.wi.us/school/riley/"
+  "website": "https://mps.school/riley/"
  },
  {
   "name": "Riley's Bar + Burger",
@@ -2265,17 +2189,6 @@
   "facebook": "SemolinaMKE"
  },
  {
-  "name": "Serpentine Salvage",
-  "type": "Vintage",
-  "address": "2625 S. Greeley St.",
-  "instagram": "serpentinesalvage",
-  "website": "https://serpentinesalvage.com",
-  "note": "Hide House, Unit 235",
-  "lat": 42.99652,
-  "lon": -87.90935,
-  "facebook": "serpentinesalvage"
- },
- {
   "name": "Shape Up Shoppe",
   "type": "Women's gym",
   "address": "2697 S. Kinnickinnic Ave.",
@@ -2359,15 +2272,6 @@
   "instagram": "sorella_mke",
   "note": "Restaurant inside Kinn Guesthouse",
   "facebook": "SorellaMKE"
- },
- {
-  "name": "The Soup Market",
-  "type": "Soup restaurant",
-  "address": "2211 S. Kinnickinnic Ave.",
-  "lat": 43.00419,
-  "lon": -87.90564,
-  "links_checked": 2,
-  "social_note": "Facebook people/The-Soup-Market/100076312717999 seen in search, not confirmed as the Bay View location (checked Nov. 22)"
  },
  {
   "name": "South Shore Farmers Market",
@@ -2649,8 +2553,7 @@
   "address": "2813 S. Howell Ave.",
   "lat": 42.99343,
   "lon": -87.90466,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "instagram": "tonismoodyblues"
  },
  {
   "name": "Top Shelf Guitar Shop",
@@ -2688,7 +2591,9 @@
   "lat": 42.98247,
   "lon": -87.91302,
   "website": "https://tcnb.com/bay-view-holt-ave-inside-pick-n-save.html",
-  "note": "Inside Pick 'n Save"
+  "note": "Inside Pick 'n Save",
+  "instagram": "tricitynationalbank",
+  "facebook": "TriCityNationalBank"
  },
  {
   "name": "Trowbridge Street School",
@@ -2696,7 +2601,7 @@
   "address": "1943 E. Trowbridge St.",
   "lat": 42.99177,
   "lon": -87.88498,
-  "website": "https://www5.milwaukee.k12.wi.us/school/trowbridge/"
+  "website": "https://mps.school/trowbridge/"
  },
  {
   "name": "Twisted Path Distillery",
@@ -2796,8 +2701,7 @@
   "address": "2230 S. Kinnickinnic Ave.",
   "lat": 43.00396,
   "lon": -87.90499,
-  "website": "https://www.vermillioncounselingllc.com",
-  "verify": true
+  "website": "https://www.vermillioncounselingllc.com"
  },
  {
   "name": "The Vine Humboldt",
@@ -2806,7 +2710,8 @@
   "lat": 42.99092,
   "lon": -87.90132,
   "note": "Seasonal, at the Humboldt Park pavilion",
-  "website": "https://www.thevinehumboldt.com/"
+  "website": "https://www.thevinehumboldt.com/",
+  "facebook": "thevinehumboldt"
  },
  {
   "name": "Vineyard Milwaukee Church",
@@ -2827,8 +2732,7 @@
   "facebook": "voyagerMKE",
   "lat": 43.00297,
   "lon": -87.90377,
-  "social_note": "Website removed Dec. 7, 2026: voyagermke.com shows Wix's 'domain isn't connected' page.",
-  "verify": true
+  "social_note": "Website removed Dec. 7, 2026: voyagermke.com shows Wix's 'domain isn't connected' page."
  },
  {
   "name": "Voyageur Book Shop",
@@ -2838,15 +2742,6 @@
   "website": "https://www.voyageurbookshop.com/",
   "lat": 43.00429,
   "lon": -87.90525
- },
- {
-  "name": "Wander & Co.",
-  "type": "Clothing",
-  "address": "2018 S. 1st St.",
-  "lat": 43.00781,
-  "lon": -87.91114,
-  "website": "https://wanderand.co",
-  "verify": true
  },
  {
   "name": "Wheel & Sprocket and Joy Ride Cafe",
@@ -2945,7 +2840,7 @@
   "website": "https://www.wroughtwasher.com"
  },
  {
-  "name": "Dale Z's",
+  "name": "Dale Z's On Tour",
   "type": "Bar & restaurant",
   "address": "3585 S. Howell Ave.",
   "lat": 42.97938,
@@ -2959,8 +2854,8 @@
   "address": "3631 S. Clement Ave.",
   "lat": 42.97856,
   "lon": -87.8948,
-  "links_checked": 1,
-  "note": "Added Nov. 18 from a current city restaurant and alcohol license"
+  "note": "Added Nov. 18 from a current city restaurant and alcohol license",
+  "facebook": "p/BACKDRAUGHT-100063807630326"
  },
  {
   "name": "Buddy's Meat Market",
@@ -3076,6 +2971,122 @@
   "lon": -87.88389,
   "website": "https://www.noinstructs.com/",
   "note": "Opened May 2025; a fall 2026 Gallery Night venue",
-  "links_checked": 1
+  "instagram": "no_instructs",
+  "facebook": "noinstructs"
+ },
+ {
+  "name": "Hairys Hair Bar",
+  "type": "Hair salon",
+  "address": "2385 S. Kinnickinnic Ave.",
+  "facebook": "hairyshairbar",
+  "lat": 43.00132,
+  "lon": -87.90299
+ },
+ {
+  "name": "Bay View Beauty Salon",
+  "type": "Hair salon",
+  "address": "2631 S. Kinnickinnic Ave.",
+  "links_checked": 1,
+  "lat": 42.99722,
+  "lon": -87.89917
+ },
+ {
+  "name": "MKE Classic Pizza",
+  "type": "Pizza",
+  "address": "3929 S. Howell Ave.",
+  "website": "https://www.mkeclassicpizza.com",
+  "instagram": "mkeclassicpizza",
+  "note": "Also called Milwaukee Classic Pizza",
+  "lat": 42.97301,
+  "lon": -87.90961
+ },
+ {
+  "name": "New Hope Bayview",
+  "type": "Church",
+  "address": "2644 S. Pine Ave.",
+  "instagram": "nhbayview",
+  "facebook": "nhbayview",
+  "note": "New Hope Church of God; free food pantry Tuesday evenings",
+  "lat": 42.99631,
+  "lon": -87.89916
+ },
+ {
+  "name": "Brewery Credit Union",
+  "type": "Credit union",
+  "address": "2863 S. Kinnickinnic Ave.",
+  "website": "https://brewerycu.com/about-us/hours-locations/",
+  "instagram": "brewerycreditunion",
+  "facebook": "BreweryCU",
+  "lat": 42.99244,
+  "lon": -87.88948
+ },
+ {
+  "name": "ayọ Bay View",
+  "type": "Fragrance & candle shop",
+  "address": "2625 S. Greeley St.",
+  "website": "https://ayostudios.com/pages/locations",
+  "instagram": "ayobayview",
+  "note": "Hide House, Space 210; by appointment",
+  "lat": 42.99652,
+  "lon": -87.90935
+ },
+ {
+  "name": "Sky High Skateboard Shop",
+  "type": "Skateboard shop & gallery",
+  "address": "2501 S. Howell Ave.",
+  "website": "https://www.skyhighskateboardshop.com",
+  "instagram": "skyhigh1988",
+  "facebook": "skyhighskates1988",
+  "lat": 42.99922,
+  "lon": -87.9049
+ },
+ {
+  "name": "Best Eyebrowz",
+  "type": "Eyebrow threading salon",
+  "address": "2680 S. Kinnickinnic Ave.",
+  "facebook": "p/Best-Eyebrowz-100054512287433",
+  "lat": 42.99629,
+  "lon": -87.89724
+ },
+ {
+  "name": "Studio Nails",
+  "type": "Nail salon",
+  "address": "2235 S. Kinnickinnic Ave.",
+  "website": "https://www.studionailsbayview.com/",
+  "instagram": "studionails_bayview",
+  "facebook": "Studio-Nails-LLC-939594889421120",
+  "note": "Suite 1",
+  "lat": 43.00415,
+  "lon": -87.90532
+ },
+ {
+  "name": "Revive Body Day Spa",
+  "type": "Day spa",
+  "address": "2625 S. Greeley St.",
+  "website": "https://www.revivebody-dayspa.com/",
+  "instagram": "revivebodydayspa",
+  "facebook": "revivebodydayspa",
+  "note": "Hide House, Unit 100",
+  "lat": 42.99652,
+  "lon": -87.90935
+ },
+ {
+  "name": "Forgotten Muscles Massage and Bodywork",
+  "type": "Massage therapy",
+  "address": "2363 S. Kinnickinnic Ave.",
+  "website": "https://www.forgotten-muscles.com/",
+  "instagram": "forgotten.muscles",
+  "facebook": "ForgottenMuscles",
+  "lat": 43.00161,
+  "lon": -87.90324
+ },
+ {
+  "name": "Elevated Healing",
+  "type": "Massage therapy",
+  "address": "2625 S. Greeley St.",
+  "facebook": "YourElevatedHealing",
+  "note": "Hide House; by appointment",
+  "lat": 42.99652,
+  "lon": -87.90935
  }
 ]

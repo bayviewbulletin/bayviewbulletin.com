@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-21-army-reserve-site-petition-signing-at-su@bayviewbulletin.com
-DTSTAMP:20261221T114401Z
+DTSTAMP:20261221T190718Z
 DTSTART;TZID=America/Chicago:20261221T170000
 DTEND;TZID=America/Chicago:20261221T200000
 SUMMARY:Army Reserve site petition signing at Sugar Maple

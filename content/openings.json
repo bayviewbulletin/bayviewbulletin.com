@@ -1,14 +1,24 @@
 [
  {
+  "date": "2026-12-15",
+  "status": "opened",
+  "name": "Radish",
+  "address": "2591 S. Delaware Ave.",
+  "note": "Chef Micaela Erickson's restaurant and small market opened Tuesday, Dec. 15, with holiday supper-club plates.",
+  "url": "/story/2026-12-16-radish-opens-on-delaware-avenue-with-supper-club-plates-and-.html",
+  "source": "Urban Milwaukee",
+  "checked": "2026-12-16"
+ },
+ {
   "date": "2026-12-07",
   "status": "coming",
   "name": "The Hive Wellness & Social",
   "address": "2160 S. Kinnickinnic Ave.",
   "note": "The sauna and cold-plunge club in the KinetiK building held its ribbon cutting Dec. 14 and opens Jan. 2, 2027. Members who sign up by Dec. 31 get 15% off.",
-  "url": "/story/2026-12-16-inside-the-hive-two-big-saunas-cold-plunges-and-a-jan-2-open.html",
-  "source": "Urban Milwaukee and The Hive website",
+  "url": "https://hivemke.com/",
+  "source": "The Hive website",
   "expected": "2027-01-02",
-  "checked": "2026-12-16"
+  "checked": "2026-12-21"
  },
  {
   "date": "2026-12-05",
@@ -31,17 +41,7 @@
   "source": "Semolina on Facebook",
   "note_before": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
   "expected": "2026-12-31",
-  "checked": "2026-12-19"
- },
- {
-  "date": "2026-12-15",
-  "status": "opened",
-  "name": "Radish",
-  "address": "2591 S. Delaware Ave.",
-  "note": "Chef Micaela Erickson's restaurant and small market opened Tuesday, Dec. 15, with holiday supper-club plates.",
-  "url": "/story/2026-12-16-radish-opens-on-delaware-avenue-with-supper-club-plates-and-.html",
-  "source": "Urban Milwaukee",
-  "checked": "2026-12-16"
+  "checked": "2026-12-21"
  },
  {
   "date": "2026-11-22",
@@ -51,15 +51,6 @@
   "note": "The seasonal scoop shop wrapped up its year with buy-one-get-one specials; no reopening date posted yet.",
   "url": "https://www.instagram.com/p/DgBK9qlO7Be/",
   "source": "Babe's Ice Cream on Instagram"
- },
- {
-  "date": "2026-11-21",
-  "status": "coming",
-  "name": "Buttah and Biscuit",
-  "address": "",
-  "note": "The biscuit bakery, now baking in the Bay View Community Center kitchen, showed off the empty room it is turning into its first storefront. Location and opening date not announced yet.",
-  "url": "https://www.instagram.com/reel/DgAxxQ1jV4c/",
-  "source": "Buttah and Biscuit on Instagram"
  },
  {
   "date": "2026-10-02",
@@ -89,13 +80,34 @@
   "source": "Urban Milwaukee"
  },
  {
+  "date": "2026-07-30",
+  "status": "coming",
+  "name": "The Seafood Shack Cocktail Lounge",
+  "address": "3954 S. Howell Ave.",
+  "note": "The East Side seafood restaurant plans a second spot with a full bar in the former Pat's Niche. The city issued its tavern, food and entertainment licenses Dec. 15; no opening found as of Dec. 21.",
+  "url": "https://urbanmilwaukee.com/2026/07/30/the-crab-shack-plans-expanding-to-bay-view/",
+  "source": "Urban Milwaukee and city license records",
+  "checked": "2026-12-21"
+ },
+ {
+  "date": "2026-07-20",
+  "status": "closed",
+  "name": "The Soup Market",
+  "address": "2211 S. Kinnickinnic Ave.",
+  "note": "The soup shop announced in July that it was closing all three of its Milwaukee-area locations after more than 20 years. The KK space is listed for lease.",
+  "url": "https://shepherdexpress.com/food/eat-drink/july-2026-milwaukee-restaurant-news/",
+  "source": "Shepherd Express",
+  "checked": "2026-12-21"
+ },
+ {
   "date": "2025-10-24",
   "status": "coming",
   "name": "Solemn Oath Brewery taproom",
   "address": "342 E. Ward St.",
-  "note": "The Illinois brewery is taking over the former 1840 Brewing space for a taproom and production brewery; it had targeted mid-2026.",
+  "note": "The Illinois brewery is taking over the former 1840 Brewing space for a taproom and production brewery; it had targeted mid-2026. No opening found as of Dec. 21.",
   "url": "https://urbanmilwaukee.com/2025/10/24/new-brewery-will-replace-1840/",
-  "source": "Urban Milwaukee"
+  "source": "Urban Milwaukee",
+  "checked": "2026-12-21"
  },
  {
   "date": "2025-04-17",
@@ -104,6 +116,7 @@
   "address": "2375 S. Howell Ave.",
   "note": "The sourdough pizza maker plans a counter-service restaurant, plus its production kitchen, a few doors from its current space.",
   "url": "https://urbanmilwaukee.com/2025/04/17/pizza-purveyor-cedar-teeth-plans-bay-view-restaurant/",
-  "source": "Urban Milwaukee"
+  "source": "Urban Milwaukee",
+  "checked": "2026-12-21"
  }
 ]
