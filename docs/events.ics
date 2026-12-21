@@ -23,128 +23,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-20-community-meditation@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T090000
-DTEND;TZID=America/Chicago:20261220T100000
-SUMMARY:Community Meditation
-LOCATION:Healium Restore\, 435 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:A guided meditation for all experience levels\, in the studio or online\; the studio asks people to sign up by email. Free\, donations welcome. https://www.healiumhotyoga.com/happenings/communitymeditationdec26 (via The Bay View Bulletin)
-URL:https://www.healiumhotyoga.com/happenings/communitymeditationdec26
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-milwaukee-record-halftime-show-the-dolla@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T110000
-DTEND;TZID=America/Chicago:20261220T143000
-SUMMARY:Milwaukee Record Halftime Show: The Dollar Generals + Tyler Maas
-LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:The Packers game on Cactus Club's screens\, then free halftime music from The Dollar Generals and Tyler Maas\, plus free pizza. No cover. https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-a-campy-christmas-drag-show@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T120000
-DTEND;TZID=America/Chicago:20261220T140000
-SUMMARY:A Campy Christmas Drag Show
-LOCATION:Centraal Grand Cafe & Tappery\, 2306 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:A holiday drag brunch show with lip-syncs and Christmas hits at Centraal\; $15 admission\, 18+. https://toast.app/r/cafe-centraal-2306-s-kinnickinnic-ave/events/a-campy-christmas-drag-show-copy (via The Bay View Bulletin)
-URL:https://toast.app/r/cafe-centraal-2306-s-kinnickinnic-ave/events/a-campy-christmas-drag-show-copy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-milwaukee-vegan-holiday-pop-up@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T120000
-DTEND;TZID=America/Chicago:20261220T160000
-SUMMARY:Milwaukee Vegan Holiday Pop-Up
-LOCATION:Beulah Brinton Community Center\, 2555 S. Bay St.\, Milwaukee\, WI
-DESCRIPTION:A holiday market of vegan food and goods vendors at the Beulah Brinton center. Free to attend. https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673 (via The Bay View Bulletin)
-URL:https://www.eventbrite.com/e/milwaukee-vegan-holiday-pop-up-tickets-2002582669673
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-2-sunday-bowling-at-bay-view-bowl@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T120000
-DTEND;TZID=America/Chicago:20261220T160000
-SUMMARY:$2 Sunday bowling at Bay View Bowl
-LOCATION:Bay View Bowl\, 2416 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:Sunday bowling specials return: $2 games and $2.50 Miller Lite taps every Sunday afternoon. https://www.facebook.com/1560244900907769 (via The Bay View Bulletin)
-URL:https://www.facebook.com/1560244900907769
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-primal-awakening-shamanic-journey-and-re@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T140000
-DTEND;TZID=America/Chicago:20261220T160000
-SUMMARY:Primal Awakening: shamanic journey and Reiki sound bath
-LOCATION:Delaware House\, 2499 S. Delaware Ave.\, Milwaukee\, WI
-DESCRIPTION:High Vibes MKE leads a power-animal shamanic journey with Reiki and a sound bath\; tickets on Eventbrite. https://www.eventbrite.com/e/primal-awakening-power-animal-retrieval-tickets-2005031363783 (via The Bay View Bulletin)
-URL:https://www.eventbrite.com/e/primal-awakening-power-animal-retrieval-tickets-2005031363783
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-emerging-poet-fellowship-celebration-and@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T160000
-DTEND;TZID=America/Chicago:20261220T180000
-SUMMARY:Emerging Poet Fellowship celebration and anthology launch
-LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:Woodland Pattern marks the end of a Milwaukee Emerging Poet Fellow's term with readings and a new anthology. Free. https://www.cactusclubmilwaukee.com/events/emerging-poet-fellow-celebration-presented-by-woodland-pattern/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/emerging-poet-fellow-celebration-presented-by-woodland-pattern/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-frogwater@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T160000
-DTEND;TZID=America/Chicago:20261220T180000
-SUMMARY:Frogwater
-LOCATION:Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:The duo's third-Sunday set of Celtic\, Delta blues and classical tunes. Free\, all ages. https://mysugarmaple.com/event/frogwater/ (via The Bay View Bulletin)
-URL:https://mysugarmaple.com/event/frogwater/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-the-local-honeys@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T190000
-DTEND;TZID=America/Chicago:20261220T210000
-SUMMARY:The Local Honeys
-LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:The Local Honeys play Cactus Club\; $15 in advance\, $20 at the door. All ages. https://www.cactusclubmilwaukee.com/events/the-local-honeys/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/the-local-honeys/
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-destinny-one-woman-show-and-art-exhibiti@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T190000
-DTEND;TZID=America/Chicago:20261220T210000
-SUMMARY:Destinny: one-woman show and art exhibition
-LOCATION:Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:A one-night theatrical one-woman show paired with an art exhibition\; doors at 7\, tickets on Eventbrite. https://www.eventbrite.com/e/destinny-registration-2003590264416 (via The Bay View Bulletin)
-URL:https://www.eventbrite.com/e/destinny-registration-2003590264416
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-21-free-holiday-gifts-for-families-at-the-b@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T160000
 DTEND;TZID=America/Chicago:20261221T180000
 SUMMARY:Free holiday gifts for families at the Bay View Community Center
 LOCATION:Bay View Community Center\, 1320 E. Oklahoma Ave.\, Milwaukee\, WI
-DESCRIPTION:Free gifts for families in need\, up to four per household while limited supplies last\; priority to 53207\, 53215\, 53221 and 53235 (bring proof of address). https://www.facebook.com/BayViewCommunityCenter (via The Bay View Bulletin)
-URL:https://www.facebook.com/BayViewCommunityCenter
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-21-the-darkest-day-of-beer-at-busby-s@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261221T170000
-DTEND;TZID=America/Chicago:20261221T190000
-SUMMARY:The Darkest Day of Beer at Busby's
-LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:A winter-solstice flight of dark Midwestern beers from 5 p.m.\, with hot chocolate poured alongside. https://twasthenite.com/ (via The Bay View Bulletin)
-URL:https://twasthenite.com/
+DESCRIPTION:Free gifts for families in need\, up to four per household while limited supplies last\; priority to 53207\, 53215\, 53221 and 53235 (bring proof of address). https://www.facebook.com/photo/?fbid=1636059301881822 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1636059301881822
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-army-reserve-site-petition-signing-at-su@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T170000
 DTEND;TZID=America/Chicago:20261221T200000
 SUMMARY:Army Reserve site petition signing at Sugar Maple
@@ -153,8 +43,18 @@ DESCRIPTION:Neighbors collect District 14 residents' signatures on a paper petit
 URL:https://www.facebook.com/groups/bayviewtownhall/posts/29561421436834024/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-the-darkest-day-of-beer-at-busby-s@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261221T170000
+DTEND;TZID=America/Chicago:20261222T000000
+SUMMARY:The Darkest Day of Beer at Busby's
+LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:A solstice-night flight of four dark Midwestern beers\, plus handmade hot chocolate from 'Twas the Nite and fire pits on the patio. https://www.instagram.com/p/DhMMbKWHxRi/ (via The Bay View Bulletin)
+URL:https://www.instagram.com/p/DhMMbKWHxRi/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-adult-movie-night-gremlins@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T173000
 DTEND;TZID=America/Chicago:20261221T193000
 SUMMARY:Adult Movie Night: Gremlins
@@ -164,7 +64,7 @@ URL:https://mpl.libnet.info/event/17145563
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-holiday-bravo-game-night-at-blackbird@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T180000
 DTEND;TZID=America/Chicago:20261221T210000
 SUMMARY:Holiday Bravo Game Night at Blackbird
@@ -173,8 +73,18 @@ DESCRIPTION:A reality-TV trivia night with a classic episode screening and Bravo
 URL:https://www.eventbrite.com/e/a-very-special-holiday-bravo-game-night-at-blackbird-tickets-2005928874261
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-21-police-district-6-crime-safety-meeting@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261221T180000
+DTEND;TZID=America/Chicago:20261221T190000
+SUMMARY:Police District 6 Crime & Safety meeting
+LOCATION:MKE Urban Stables\, 143 E. Lincoln Ave.\, Milwaukee\, WI
+DESCRIPTION:Milwaukee police from the district that covers Bay View meet with residents to share crime updates and take questions. https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703 (via The Bay View Bulletin)
+URL:https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-21-geeks-who-drink-pub-trivia@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T193000
 DTEND;TZID=America/Chicago:20261221T213000
 SUMMARY:Geeks Who Drink Pub Trivia
@@ -184,7 +94,7 @@ URL:https://outmke.com/event/geeks-who-drink-pub-trivia-puddler-s-hall-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-21-metal-monday-with-mike-gamm@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T200000
 DTEND;TZID=America/Chicago:20261221T220000
 SUMMARY:Metal Monday with Mike Gamm
@@ -194,7 +104,7 @@ URL:https://wiggleroommke.com/event/metal-monday-w-mike-gamm-force-pigs-blood/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-happy-dough-lucky-3-year-bay-view-celebr@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261222T170000
 DTEND;TZID=America/Chicago:20261222T190000
 SUMMARY:Happy Dough Lucky 3-Year Bay View Celebration & Holiday Party
@@ -204,7 +114,7 @@ URL:https://www.facebook.com/events/4839415553052701/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-sharks-4-sale-casual-sex-remora-coraline@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261222T190000
 DTEND;TZID=America/Chicago:20261222T210000
 SUMMARY:Sharks 4 Sale\, Casual Sex + Remora Coraline
@@ -213,18 +123,8 @@ DESCRIPTION:A three-band local rock bill at the Sugar Maple\; doors at 6:30\, $1
 URL:https://mysugarmaple.com/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-22-malcom-wright-nuke-plant-chickens-new-wr@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261222T200000
-DTEND;TZID=America/Chicago:20261222T220000
-SUMMARY:Malcom Wright\, Nuke Plant Chickens + New Wrongs
-LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:A three-band local bill at Cactus Club\; $10 in advance\, $15 at the door. 18+. https://www.cactusclubmilwaukee.com/events/malcom-wright-%e2%88%99-nuke-plant-chickens-%e2%88%99-new-wrongs/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/malcom-wright-%e2%88%99-nuke-plant-chickens-%e2%88%99-new-wrongs/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-22-franjo-beats-rhymes-and-mushroom-jazz-on@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261222T200000
 DTEND;TZID=America/Chicago:20261222T220000
 SUMMARY:Franjo: beats\, rhymes and mushroom jazz on vinyl
@@ -233,8 +133,28 @@ DESCRIPTION:DJ Franjo spins beats\, hip-hop and Ninja Tune-style grooves at the 
 URL:https://wiggleroommke.com/event/franjo-beats-rhymes-mushroom-jazz-ninja-tune-vibes/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-22-malcom-wright-nuke-plant-chickens-new-wr@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261222T200000
+DTEND;TZID=America/Chicago:20261222T220000
+SUMMARY:Malcom Wright\, Nuke Plant Chickens + New Wrongs
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:A three-band local bill at Cactus Club\; $10 in advance\, $15 at the door. 18+. https://www.cactusclubmilwaukee.com/events/malcom-wright-%e2%88%99-nuke-plant-chickens-%e2%88%99-new-wrongs/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/malcom-wright-%e2%88%99-nuke-plant-chickens-%e2%88%99-new-wrongs/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-free-holiday-gifts-for-families-at-the-b@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261223T160000
+DTEND;TZID=America/Chicago:20261223T180000
+SUMMARY:Free holiday gifts for families at the Bay View Community Center
+LOCATION:Bay View Community Center\, 1320 E. Oklahoma Ave.\, Milwaukee\, WI
+DESCRIPTION:Free gifts for families in need\, up to four per household while limited supplies last\; priority to 53207\, 53215\, 53221 and 53235 (bring proof of address). https://www.facebook.com/photo/?fbid=1636059301881822 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1636059301881822
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-tightknit-cactus-fibers-club@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261223T160000
 DTEND;TZID=America/Chicago:20261223T190000
 SUMMARY:tightknit: Cactus fibers club
@@ -243,18 +163,8 @@ DESCRIPTION:A monthly meetup for knitters and other fiber crafters of every skil
 URL:https://www.cactusclubmilwaukee.com/events/tightknit-cactus-fibers-club-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-23-free-holiday-gifts-for-families-at-the-b@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261223T160000
-DTEND;TZID=America/Chicago:20261223T180000
-SUMMARY:Free holiday gifts for families at the Bay View Community Center
-LOCATION:Bay View Community Center\, 1320 E. Oklahoma Ave.\, Milwaukee\, WI
-DESCRIPTION:Free gifts for families in need\, up to four per household while limited supplies last\; priority to 53207\, 53215\, 53221 and 53235 (bring proof of address). https://www.facebook.com/BayViewCommunityCenter (via The Bay View Bulletin)
-URL:https://www.facebook.com/BayViewCommunityCenter
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-christmas-eve-eve-at-revel-bar-with-mr-n@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261223T170000
 DTEND;TZID=America/Chicago:20261224T010000
 SUMMARY:Christmas Eve Eve at Revel Bar with Mr. New York
@@ -263,8 +173,18 @@ DESCRIPTION:Revel Bar's Christmas Eve Eve party with music by DJ Mr. New York. T
 URL:https://www.instagram.com/p/DhD3r6ZkoeO/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-holiday-lites-on-the-hoan-bridge-opening@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261223T170000
+DTEND;TZID=America/Chicago:20261223T210000
+SUMMARY:Holiday Lites on the Hoan Bridge: opening night
+LOCATION:Hoan Bridge\, best seen from the South Shore and Bay View lakefront\, Milwaukee\, WI
+DESCRIPTION:Free light shows set to music every half hour\, nightly through Dec. 30\; play the soundtrack on your phone at LightTheHoan.com. https://lightthehoan.com/ (via The Bay View Bulletin)
+URL:https://lightthehoan.com/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-23-milwaukee-guitar-club@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261223T190000
 DTEND;TZID=America/Chicago:20261223T203000
 SUMMARY:Milwaukee Guitar Club
@@ -273,18 +193,8 @@ DESCRIPTION:The Milwaukee Guitar Club's open jam session at the historic Bay Vie
 URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-23-queer-karaoke@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261223T190000
-DTEND;TZID=America/Chicago:20261223T210000
-SUMMARY:Queer Karaoke
-LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:Cactus Club's regular queer karaoke night\, two days before Christmas. Free\, all ages. https://www.cactusclubmilwaukee.com/events/queer-karaoke-43-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/queer-karaoke-43-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-nirvana-xmas@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261223T190000
 DTEND;TZID=America/Chicago:20261223T230000
 SUMMARY:Nirvana Xmas
@@ -293,8 +203,18 @@ DESCRIPTION:A Nirvana-themed night at the all-vinyl KK bar before it closes for 
 URL:https://wiggleroommke.com/event/nirvana-xmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-queer-karaoke@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261223T190000
+DTEND;TZID=America/Chicago:20261223T210000
+SUMMARY:Queer Karaoke
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:Cactus Club's regular queer karaoke night\, two days before Christmas. Free\, all ages. https://www.cactusclubmilwaukee.com/events/queer-karaoke-43-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/queer-karaoke-43-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-christmas-eve-holiday-happy-hour-at-grop@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261224T100000
 DTEND;TZID=America/Chicago:20261224T150000
 SUMMARY:Christmas Eve holiday happy hour at Groppi's
@@ -304,7 +224,7 @@ URL:https://groppis.com/event/thursday-december-24th-christmas-eve-at-groppis/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-a-very-cactus-christmas@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261224T160000
 DTEND;TZID=America/Chicago:20261225T020000
 SUMMARY:A Very Cactus Christmas
@@ -313,8 +233,38 @@ DESCRIPTION:Christmas Eve hangout at Cactus Club with drink specials\, movies fr
 URL:https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-24-christmas-eve-mass-at-immaculate-concept@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261224T160000
+DTEND;TZID=America/Chicago:20261224T180000
+SUMMARY:Christmas Eve Mass at Immaculate Conception
+LOCATION:Immaculate Conception Church\, 1023 E. Russell Ave.\, Milwaukee\, WI
+DESCRIPTION:The South Shore Catholic parishes' Christmas Eve Mass in Bay View\, at the church on Russell Avenue. https://www.southshorecatholic.org/holy-day-mass-times (via The Bay View Bulletin)
+URL:https://www.southshorecatholic.org/holy-day-mass-times
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-christmas-eve-worship-at-lutheran-chapel@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261224T160000
+DTEND;TZID=America/Chicago:20261224T180000
+SUMMARY:Christmas Eve worship at Lutheran Chapel of the Cross
+LOCATION:Lutheran Chapel of the Cross\, 3353 S. Whitnall Ave.\, Milwaukee\, WI
+DESCRIPTION:A Christmas Eve worship service at the Whitnall Avenue chapel\, listed on its online calendar. https://lutheranchapelofthecross.org/ (via The Bay View Bulletin)
+URL:https://lutheranchapelofthecross.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-family-christmas-eve-service-at-bay-view@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261224T160000
+DTEND;TZID=America/Chicago:20261224T180000
+SUMMARY:Family Christmas Eve service at Bay View United Methodist
+LOCATION:Bay View United Methodist Church\, 2772 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:A family-friendly hour with songs\, Communion and Silent Night by candlelight\; candle-shaped glow sticks are available instead of candles. https://bayviewmethodist.church/ (via The Bay View Bulletin)
+URL:https://bayviewmethodist.church/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-twas-the-nite-hot-chocolate-pop-up@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261224T180000
 DTEND;TZID=America/Chicago:20261225T000000
 SUMMARY:'Twas the Nite hot chocolate pop-up
@@ -324,7 +274,7 @@ URL:https://twasthenite.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-bay-view-table-tennis-club@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261224T190000
 DTEND;TZID=America/Chicago:20261224T210000
 SUMMARY:Bay View Table Tennis Club
@@ -333,18 +283,58 @@ DESCRIPTION:The weekly table tennis meetup in the historic tavern's back room\, 
 URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-25-christmas-day-tailgate-and-merry-hairy-c@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261225T120000
-DTEND;TZID=America/Chicago:20261225T140000
-SUMMARY:Christmas Day tailgate and Merry Hairy Christmas at Busby's
-LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:Christmas Day football tailgate with free pulled pork sandwiches until 5 pm\, then a hair-metal night with a guest bartender. https://www.instagram.com/busbysmke/p/DhCG0dwA894/ (via The Bay View Bulletin)
-URL:https://www.instagram.com/busbysmke/p/DhCG0dwA894/
+UID:2026-12-24-christmas-eve-candlelight-service-at-chr@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261224T190000
+DTEND;TZID=America/Chicago:20261224T210000
+SUMMARY:Christmas Eve candlelight service at Christ Church UCC
+LOCATION:Christ Church UCC\, 915 E. Oklahoma Ave.\, Milwaukee\, WI
+DESCRIPTION:A Christmas Eve candlelight service at the Oklahoma Avenue church\, listed in its December newsletter. https://www.uccmke.org/ (via The Bay View Bulletin)
+URL:https://www.uccmke.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-christmas-eve-worship-at-unity-lutheran@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261224T190000
+DTEND;TZID=America/Chicago:20261224T210000
+SUMMARY:Christmas Eve worship at Unity Lutheran
+LOCATION:Unity Lutheran Church\, 1025 E. Oklahoma Ave.\, Milwaukee\, WI
+DESCRIPTION:Unity's Christmas Eve service on Oklahoma Avenue\, in person or online. https://www.unitymilwaukee.org/worship.html (via The Bay View Bulletin)
+URL:https://www.unitymilwaukee.org/worship.html
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-traditional-candlelight-service-at-bay-v@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261224T210000
+DTEND;TZID=America/Chicago:20261224T230000
+SUMMARY:Traditional candlelight service at Bay View United Methodist
+LOCATION:Bay View United Methodist Church\, 2772 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:Choirs and handbells lead the late Christmas Eve service\, with carol singing for early arrivals at 8:45 p.m. https://bayviewmethodist.church/ (via The Bay View Bulletin)
+URL:https://bayviewmethodist.church/
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-midnight-mass-at-st-augustine-of-hippo@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261225T000000
+DTEND;TZID=America/Chicago:20261225T020000
+SUMMARY:Midnight Mass at St. Augustine of Hippo
+LOCATION:St. Augustine of Hippo\, 2530 S. Howell Ave.\, Milwaukee\, WI
+DESCRIPTION:Midnight Mass in the first minutes of Christmas Day\, so plan to arrive late on Thursday\, Christmas Eve. https://www.southshorecatholic.org/holy-day-mass-times (via The Bay View Bulletin)
+URL:https://www.southshorecatholic.org/holy-day-mass-times
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-christmas-day-worship-at-unity-lutheran@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261225T100000
+DTEND;TZID=America/Chicago:20261225T120000
+SUMMARY:Christmas Day worship at Unity Lutheran
+LOCATION:Unity Lutheran Church\, 1025 E. Oklahoma Ave.\, Milwaukee\, WI
+DESCRIPTION:Christmas Day services at 10 a.m. in English and at noon in Spanish (Navidad en Español). https://www.unitymilwaukee.org/worship.html (via The Bay View Bulletin)
+URL:https://www.unitymilwaukee.org/worship.html
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-a-very-cactus-christmas@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261225T120000
 DTEND;TZID=America/Chicago:20261225T160000
 SUMMARY:A Very Cactus Christmas
@@ -353,8 +343,18 @@ DESCRIPTION:Cactus Club shows Packers vs. Bears from noon to 4 p.m.\, then reope
 URL:https://www.facebook.com/photo/?fbid=1600941008740748
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-christmas-day-tailgate-and-merry-hairy-c@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261225T120000
+DTEND;TZID=America/Chicago:20261225T140000
+SUMMARY:Christmas Day tailgate and Merry Hairy Christmas at Busby's
+LOCATION:Busby's\, 3475 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:Christmas Day football tailgate with free pulled pork sandwiches until 5 pm\, then a hair-metal night with a guest bartender. https://www.instagram.com/busbysmke/p/DhCG0dwA894/ (via The Bay View Bulletin)
+URL:https://www.instagram.com/busbysmke/p/DhCG0dwA894/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-25-twas-the-nite-hot-chocolate-pop-up@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261225T170000
 DTEND;TZID=America/Chicago:20261225T190000
 SUMMARY:'Twas the Nite hot chocolate pop-up
@@ -364,7 +364,7 @@ URL:https://twasthenite.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-dj-neonfox-leave-before-10-the-sequel@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261226T180000
 DTEND;TZID=America/Chicago:20261226T200000
 SUMMARY:DJ Neonfox: Leave Before 10 The Sequel
@@ -374,7 +374,7 @@ URL:https://www.cactusclubmilwaukee.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-the-get-down@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261226T200000
 DTEND;TZID=America/Chicago:20261227T000000
 SUMMARY:The Get Down
@@ -384,7 +384,7 @@ URL:https://wiggleroommke.com/event/the-get-down-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-strut-r3algrl-ricki-supernova-thorne-xic@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261226T220000
 DTEND;TZID=America/Chicago:20261227T000000
 SUMMARY:STRUT: r3algrl\, Ricki\, Supernova\, Thorne\, Xica\, Susie\, Blythe + Posie
@@ -393,18 +393,8 @@ DESCRIPTION:A late-night drag and DJ show at Cactus Club. $7\; 18+. https://tick
 URL:https://tickets.venuepilot.com/e/strut-r3algrl-ricki-supernova-thorne-xica-susie-blythe-posie-2026-12-26-cactus-club-milwaukee-ce4f2f
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-solidarity-supper-club-10-4-good-buddy@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261227T120000
-DTEND;TZID=America/Chicago:20261227T140000
-SUMMARY:Solidarity Supper Club + 10-4 Good Buddy
-LOCATION:Cactus+ at Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:A free community meal and holiday potluck at noon at Cactus+\, then online safety tips for the holidays at 1 p.m.\, presented by Community Resilience at Cactus. Free\, all ages. https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-2-sunday-bowling-at-bay-view-bowl@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261227T120000
 DTEND;TZID=America/Chicago:20261227T160000
 SUMMARY:$2 Sunday bowling at Bay View Bowl
@@ -413,8 +403,18 @@ DESCRIPTION:Sunday bowling specials: $2 games and $2.50 Miller Lite taps every S
 URL:https://www.facebook.com/1560244900907769
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-27-solidarity-supper-club-10-4-good-buddy@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261227T120000
+DTEND;TZID=America/Chicago:20261227T140000
+SUMMARY:Solidarity Supper Club + 10-4 Good Buddy
+LOCATION:Cactus+ at Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:A free community meal and holiday potluck at noon at Cactus+\, then online safety tips for the holidays at 1 p.m.\, presented by Community Resilience at Cactus. Free\, all ages. https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/solidarity-supper-club-10-4-good-buddy-presented-by-community-resilience-at-cactus/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-lil-rev@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261227T160000
 DTEND;TZID=America/Chicago:20261227T180000
 SUMMARY:Lil Rev
@@ -424,7 +424,7 @@ URL:https://mysugarmaple.com/event/lil-rev/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-another-hit-auntie-r3algrl-cyrus-chrome-@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261227T200000
 DTEND;TZID=America/Chicago:20261227T220000
 SUMMARY:Another Hit: auntie\, r3algrl\, Cyrus Chrome\, Chriad\, Blissom + Be3e
@@ -434,7 +434,7 @@ URL:https://www.cactusclubmilwaukee.com/events/another-hit-auntie-%e2%88%99-r3al
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-service-industry-thank-you-night-at-twis@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261228T170000
 DTEND;TZID=America/Chicago:20261228T220000
 SUMMARY:Service-industry thank-you night at Twisted Path Distillery
@@ -444,7 +444,7 @@ URL:https://www.facebook.com/photo/?fbid=1849003253895122
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-blonde-eunoia-oh-my-god@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261228T190000
 DTEND;TZID=America/Chicago:20261228T210000
 SUMMARY:Blonde\, eunoia + oh my god
@@ -454,7 +454,7 @@ URL:https://tickets.venuepilot.com/e/blonde-eunoia-oh-my-god-2026-12-28-cactus-c
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-geeks-who-drink-pub-trivia@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261228T193000
 DTEND;TZID=America/Chicago:20261228T213000
 SUMMARY:Geeks Who Drink Pub Trivia
@@ -463,8 +463,18 @@ DESCRIPTION:Weekly Monday team pub trivia hosted by Geeks Who Drink in the histo
 URL:https://outmke.com/event/geeks-who-drink-pub-trivia-puddler-s-hall-2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-29-gentle-stretch-and-movement@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261229T140000
+DTEND;TZID=America/Chicago:20261229T150000
+SUMMARY:Gentle Stretch and Movement
+LOCATION:Bay View Library\, 2566 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:A guided\, gentle hour of stretching for adults\, focused on balance and range of motion\, in the Llewellyn Community Room. https://mpl.libnet.info/event/16955863 (via The Bay View Bulletin)
+URL:https://mpl.libnet.info/event/16955863
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-29-class-the-demonic-divine@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261229T170000
 DTEND;TZID=America/Chicago:20261229T190000
 SUMMARY:Class: The Demonic Divine
@@ -474,7 +484,7 @@ URL:https://www.strangescenemke.com/workshops
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-irving-place-records-spin@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261229T190000
 DTEND;TZID=America/Chicago:20261229T230000
 SUMMARY:Irving Place Records Spin
@@ -484,7 +494,7 @@ URL:https://wiggleroommke.com/event/irving-place-records-spin/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-broth-by-jesse-skewes@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261229T193000
 DTEND;TZID=America/Chicago:20261229T213000
 SUMMARY:BROTH by Jesse Skewes
@@ -494,7 +504,7 @@ URL:https://www.eventbrite.com/e/broth-by-jesse-skewes-registration-200655955263
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-doss-digital-maddie-mowiah-nicci@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261230T190000
 DTEND;TZID=America/Chicago:20261230T210000
 SUMMARY:Doss\, digital.maddie\, mowiah + nicci
@@ -503,8 +513,28 @@ DESCRIPTION:Electronic artist Doss headlines a late-December show with three ope
 URL:https://tickets.venuepilot.com/e/doss-2026-12-30-cactus-club-milwaukee-c1b977
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-new-year-s-eve-at-calogero-s@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20270101T013000
+SUMMARY:New Year's Eve at Calogero's
+LOCATION:Calogero's Wine & Cocktails\, 338 E. Bay St.\, Milwaukee\, WI
+DESCRIPTION:New Year's cocktails\, featured bubbly and a late kitchen at the Italian lounge\; first come\, first served\, upscale attire\, 21+. https://www.facebook.com/photo/?fbid=122158348041181008 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=122158348041181008
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-twisted-path-s-new-year-s-eve-farewell-p@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261231T170000
+DTEND;TZID=America/Chicago:20270101T030000
+SUMMARY:Twisted Path's New Year's Eve farewell party
+LOCATION:Twisted Path Distillery\, 2018 S. 1st St.\, Milwaukee\, WI
+DESCRIPTION:The tasting room's last night before the distillery moves to San Diego\, with a midnight toast\; no cover and no RSVP. https://www.facebook.com/photo/?fbid=1851425333652914 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1851425333652914
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-year-s-sacred-compass-a-journey-thro@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261231T183000
 DTEND;TZID=America/Chicago:20261231T213000
 SUMMARY:New Year's Sacred Compass: A Journey Through Four Directions
@@ -514,7 +544,7 @@ URL:https://www.eventbrite.com/e/new-years-sacred-compass-a-journey-through-four
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-bay-view-table-tennis-club@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261231T190000
 DTEND;TZID=America/Chicago:20261231T210000
 SUMMARY:Bay View Table Tennis Club
@@ -523,18 +553,8 @@ DESCRIPTION:The weekly table tennis meetup at the historic tavern goes on as usu
 URL:https://puddlershall.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-transport-dreamscape@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261231T200000
-DTEND;TZID=America/Chicago:20261231T220000
-SUMMARY:Transport: Dreamscape
-LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:Cactus Club's New Year's Eve dance party with local DJs\, a midnight toast (nonalcoholic option) and 1 a.m. pizza. $20\, 21+. https://www.cactusclubmilwaukee.com/events/transport-dreamscape/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/transport-dreamscape/
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve-80s-dance-party-with-dj-c@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261231T200000
 DTEND;TZID=America/Chicago:20270101T020000
 SUMMARY:New Year's Eve '80s Dance Party with DJ Christreater
@@ -543,8 +563,18 @@ DESCRIPTION:Ring in 2027 with an '80s dance party and DJ Christreater at The Wig
 URL:https://wiggleroommke.com/event/new-years-eve-80s-dance-party-w-dj-christreater/
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-transport-dreamscape@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261231T200000
+DTEND;TZID=America/Chicago:20261231T220000
+SUMMARY:Transport: Dreamscape
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:Cactus Club's New Year's Eve dance party with local DJs\, a midnight toast (nonalcoholic option) and 1 a.m. pizza. $20\, 21+. https://www.cactusclubmilwaukee.com/events/transport-dreamscape/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/transport-dreamscape/
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve-with-dj-saebra-at-the-sug@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261231T230000
 DTEND;TZID=America/Chicago:20270101T020000
 SUMMARY:New Year's Eve with DJ Saebra at The Sugar Maple
@@ -553,8 +583,28 @@ DESCRIPTION:DJ Saebra spins The Sugar Maple into 2027 on New Year's Eve. https:/
 URL:https://www.facebook.com/The-Sugar-Maple-156984738741
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-01-new-year-gentle-flow-meditation-at-heali@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270101T100000
+DTEND;TZID=America/Chicago:20270101T111500
+SUMMARY:New Year Gentle Flow & Meditation at Healium Restore
+LOCATION:Healium Restore\, 435 E. Lincoln Ave.\, Milwaukee\, WI
+DESCRIPTION:A slow-paced New Year's Day yoga class and meditation\; donations support Healium's teacher-training scholarship. https://healiumhotyoga.com/happenings/newyeargentleflow27 (via The Bay View Bulletin)
+URL:https://healiumhotyoga.com/happenings/newyeargentleflow27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-new-year-s-day-mala-108-sun-salutations@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270101T120000
+DTEND;TZID=America/Chicago:20270101T140000
+SUMMARY:New Year's Day mala: 108 sun salutations
+LOCATION:Healium Hot Yoga\, 2534 S. Kinnickinnic Ave.\, Milwaukee\, WI
+DESCRIPTION:A two-hour New Year's yoga challenge of 108 sun salutations\; donations support Healium's teacher-training scholarship. https://healiumhotyoga.com/happenings/newyearmala2027 (via The Bay View Bulletin)
+URL:https://healiumhotyoga.com/happenings/newyearmala2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-01-uranium-club-hair-skin-cone-earth@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20270101T190000
 DTEND;TZID=America/Chicago:20270101T210000
 SUMMARY:Uranium Club\, Hair & Skin + Cone Earth
@@ -564,12 +614,52 @@ URL:https://www.cactusclubmilwaukee.com/events/uranium-club-%e2%88%99-hair-skin-
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-beulah-brinton-house-open-house@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20270102T130000
 DTEND;TZID=America/Chicago:20270102T160000
 SUMMARY:Beulah Brinton House open house
 LOCATION:Beulah Brinton House\, 2590 S. Superior St.\, Milwaukee\, WI
 DESCRIPTION:The Bay View Historical Society opens the 1872 home of Bay View pioneers Beulah and Warren Brinton for its monthly first-Saturday open house. https://bayviewhistoricalsociety.org/event/beulah-brinton-house-open-house-7/ (via The Bay View Bulletin)
 URL:https://bayviewhistoricalsociety.org/event/beulah-brinton-house-open-house-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-ritual-rest-restorative-yoga-sound-bath@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270102T140000
+DTEND;TZID=America/Chicago:20270102T154500
+SUMMARY:Ritual Rest: restorative yoga + sound bath
+LOCATION:Healium Restore\, 435 E. Lincoln Ave.\, Milwaukee\, WI
+DESCRIPTION:A 105-minute restorative yoga class and sound bath for easing into the new year. https://healiumhotyoga.com/happenings/ritualrest27 (via The Bay View Bulletin)
+URL:https://healiumhotyoga.com/happenings/ritualrest27
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-primitive-broadcast-service-or-does-it-e@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270102T190000
+DTEND;TZID=America/Chicago:20270102T210000
+SUMMARY:Primitive Broadcast Service\, Or Does It Explode + Resurrectionists
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:Two Milwaukee bands and a Madison post-hardcore act\; music at 7:30 p.m.\, $10 in advance\, $15 at the door. All ages. https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-offtide-gun-metal-grey-safekeeping-hikin@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270103T190000
+DTEND;TZID=America/Chicago:20270103T210000
+SUMMARY:Offtide\, Gun Metal Grey\, Safekeeping + Hiking Journal
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:A four-band bill\, all ages until 10 p.m.\; $15 in advance\, $20 at the door. https://www.cactusclubmilwaukee.com/events/offtide-%e2%88%99-gun-metal-grey-%e2%88%99-safekeeping-%e2%88%99-hiking-journal/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/offtide-%e2%88%99-gun-metal-grey-%e2%88%99-safekeeping-%e2%88%99-hiking-journal/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-milwaukee-record-halftime-show-tngnt-la-@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270104T190000
+DTEND;TZID=America/Chicago:20270104T210000
+SUMMARY:Milwaukee Record Halftime Show: TNGNT + La Totale
+LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
+DESCRIPTION:The Packers game on the screens\, with free live music and free pizza at halftime. Free\, all ages. https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2-2/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2-2/
 END:VEVENT
 END:VCALENDAR

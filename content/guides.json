@@ -4,7 +4,7 @@
   "title": "Bay View holiday guide: markets, lights and Santa",
   "dek": "Christmas on KK, the tree lighting, pop-up markets, heated cocktail huts and where to give, from Black Friday to New Year's Eve.",
   "tease": "Markets, lights and Santa, Nov. 27 to Dec. 31",
-  "updated": "2026-12-16",
+  "updated": "2026-12-21",
   "season": {
    "start": "2026-11-24",
    "end": "2026-12-31"
@@ -43,6 +43,16 @@
    {
     "heading": "The big nights",
     "items": [
+     {
+      "name": "Christmas Eve services in Bay View",
+      "when": "Thu. Dec. 24, 4 to 9 p.m., with a midnight Mass",
+      "where": "Six neighborhood churches",
+      "text": "Family services, candlelight and carols, with times from each church in our roundup.",
+      "url": "/story/2026-12-21-christmas-eve-in-bay-view-service-times-at-six-churches.html",
+      "source": "The Bay View Bulletin",
+      "until": "2026-12-25",
+      "free": true
+     },
      {
       "name": "Christmas on KK",
       "when": "Fri. Dec. 11, 5-9 pm",
@@ -175,6 +185,15 @@
       "text": "A $10 Valrhona hot chocolate with toasted meringue (dairy-free cocoa; spiking optional), fire pits on the patio, and special nights for Busby's Gingerbread Village Fest (Dec. 13), holiday trivia and a cookie swap (Dec. 19) and a solstice dark-beer flight (Dec. 21).",
       "url": "https://twasthenite.com/",
       "source": "'Twas the Nite website"
+     },
+     {
+      "name": "Twisted Path's New Year's Eve farewell",
+      "when": "Thu. Dec. 31, 5 pm-3 am",
+      "where": "Twisted Path Distillery, 2018 S. 1st St.",
+      "text": "The tasting room's last night, with a midnight toast. No cover, no RSVP.",
+      "url": "https://www.facebook.com/photo/?fbid=1851425333652914",
+      "source": "Twisted Path Distillery on Facebook",
+      "until": "2026-12-31"
      }
     ]
    },

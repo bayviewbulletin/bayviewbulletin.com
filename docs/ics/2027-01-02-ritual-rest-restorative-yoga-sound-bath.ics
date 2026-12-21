@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Community Meditation
+X-WR-CALNAME:Ritual Rest: restorative yoga + sound bath
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-20-community-meditation@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
-DTSTART;TZID=America/Chicago:20261220T090000
-DTEND;TZID=America/Chicago:20261220T100000
-SUMMARY:Community Meditation
+UID:2027-01-02-ritual-rest-restorative-yoga-sound-bath@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20270102T140000
+DTEND;TZID=America/Chicago:20270102T154500
+SUMMARY:Ritual Rest: restorative yoga + sound bath
 LOCATION:Healium Restore\, 435 E. Lincoln Ave.\, Milwaukee\, WI
-DESCRIPTION:A guided meditation for all experience levels\, in the studio or online\; the studio asks people to sign up by email. Free\, donations welcome. https://www.healiumhotyoga.com/happenings/communitymeditationdec26 (via The Bay View Bulletin)
-URL:https://www.healiumhotyoga.com/happenings/communitymeditationdec26
+DESCRIPTION:A 105-minute restorative yoga class and sound bath for easing into the new year. https://healiumhotyoga.com/happenings/ritualrest27 (via The Bay View Bulletin)
+URL:https://healiumhotyoga.com/happenings/ritualrest27
 END:VEVENT
 END:VCALENDAR

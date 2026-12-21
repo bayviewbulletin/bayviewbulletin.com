@@ -77,40 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-21",
-   "history": {
-    "year": 1926,
-    "date": "1926",
-    "match": "any date",
-    "topic": "business",
-    "title": "The Lake Theatre: Bay View's 970-seat movie house on Delaware Avenue",
-    "text": "In 1926 the Lake Theatre opened on Delaware Avenue, a 970-seat neighborhood movie house that later became the Bay and, after 1972, a photographer's studio and home.",
-    "body": "The brick building at 2893-2895 S. Delaware Ave. went up in 1925 as a full neighborhood entertainment block: a movie theater, three storefronts and apartments upstairs. The Milwaukee firm of Peacock & Frank designed it, and the state's historic survey puts the cost at about $90,000. The auditorium held roughly 970 seats, about 300 of them in the balcony, with two small stages flanking the screen.\n\nIt opened as the Lake Theatre in 1926 and later ran under several chains, including Warner Bros. and Standard Theaters. In the 1940s it was renamed the Bay. Like many corner movie houses, it struggled once television arrived, and regular movies ended in the 1950s (sources give both 1951 and 1956). A sound studio, a youth club and other small tenants used the space into the early 1970s.\n\nIn 1972 photographer Mark Gubin bought the building and made it his studio, with his name on the old marquee. In 1986 he rebuilt the balcony as his home, keeping a dozen original theater seats in a private screening room. The building made news again in 2005 when \"Welcome to Cleveland\" turned up painted on its roof, an apparent prank visible only from the air.\n\nThe Lake is one of several Bay View theaters from the silent and early sound era, along with the Avalon on Kinnickinnic Avenue and the early storefront nickelodeons. Its tall brick front still stands out on Delaware's quiet residential stretch.",
-    "now": null,
-    "source_name": "Wisconsin Historical Society, 2893-2895 S. Delaware Ave. property record",
-    "source_url": "https://wisconsinhistory.org/Records/Property/HI27761",
-    "links": [
-     {
-      "label": "Wisconsin Historical Society: 2893-2895 S. Delaware Ave. (Lake Theater) property record",
-      "url": "https://wisconsinhistory.org/Records/Property/HI27761"
-     },
-     {
-      "label": "Cinema Treasures: Bay Theatre (Jim Rankin, 2004)",
-      "url": "https://www.cinematreasures.org/theaters/7978"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-lake-theatre-survey.jpg",
-     "alt": "Black-and-white survey photo of the former Lake Theatre, a tall brick theater front with a marquee, beside a frame house on Delaware Avenue",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://wisconsinhistory.org/Records/Property/HI27761"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources. Build 1925 (WHS) vs. Lake name from 1926; rename to Bay is 'early 1940s' (Cinema Treasures) vs. about 1945 (WHS), so the body says 'in the 1940s'. Last regular movies 1951 or 1956. archive_research anniversaries has a formal opening on March 3, 1926: if this hasn't run by then, it could move to March 3 as an on-this-day item. CHECK current status of the building and Mark Gubin before running (no claim about today's use is made; keep it that way unless confirmed). Not in our directory, so no 'now' line.",
-   "banked": "2026-12-20"
-  },
-  {
    "run_on": "2026-12-22",
    "history": {
     "year": 1914,
@@ -1622,6 +1588,41 @@
    "notes": "Free sources. Build year: WHS lists 'Year Built 1872, additions 1896' but its own notes cite the parish anniversary book for 1888, which Historic Milwaukee and the blog also give; body uses 1888. Cost not used: WHS says $16,000 (building unclear) and the blog says the 1872 building cost $1,600. WHS says the first church was later a school and demolished; the blog says church and school moved to the 2605 lot in 1877; body avoids the first building's fate. Architect (Schnetzky) and German services to 1919 are WHS only; steeple height (145 ft) is the blog only, hence 'about'. Landmark date Oct. 16, 1988 is from BVHS's landmark list. The 1891 Dover Street school and the 1919 bowling alleys come from the blog quoting the parish's own history. Postcards are 1913 publications, public domain; LOC 'r' size only (640 px) because the larger file kept truncating; the daily run can try the 'v' jpg for a sharper copy.",
    "banked": "2026-12-13",
    "used": "2026-12-20"
+  },
+  {
+   "run_on": "2026-12-21",
+   "history": {
+    "year": 1926,
+    "date": "1926",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Lake Theatre: Bay View's 970-seat movie house on Delaware Avenue",
+    "text": "In 1926 the Lake Theatre opened on Delaware Avenue, a 970-seat neighborhood movie house that later became the Bay and, after 1972, a photographer's studio and home.",
+    "body": "The brick building at 2893-2895 S. Delaware Ave. went up in 1925 as a full neighborhood entertainment block: a movie theater, three storefronts and apartments upstairs. The Milwaukee firm of Peacock & Frank designed it, and the state's historic survey puts the cost at about $90,000. The auditorium held roughly 970 seats, about 300 of them in the balcony, with two small stages flanking the screen.\n\nIt opened as the Lake Theatre in 1926 and later ran under several chains, including Warner Bros. and Standard Theaters. In the 1940s it was renamed the Bay. Like many corner movie houses, it struggled once television arrived, and regular movies ended in the 1950s (sources give both 1951 and 1956). A sound studio, a youth club and other small tenants used the space into the early 1970s.\n\nIn 1972 photographer Mark Gubin bought the building and made it his studio, with his name on the old marquee. In 1986 he rebuilt the balcony as his home, keeping a dozen original theater seats in a private screening room. The building made news again in 2005 when \"Welcome to Cleveland\" turned up painted on its roof, an apparent prank visible only from the air.\n\nThe Lake is one of several Bay View theaters from the silent and early sound era, along with the Avalon on Kinnickinnic Avenue and the early storefront nickelodeons. Its tall brick front still stands out on Delaware's quiet residential stretch.",
+    "now": null,
+    "source_name": "Wisconsin Historical Society, 2893-2895 S. Delaware Ave. property record",
+    "source_url": "https://wisconsinhistory.org/Records/Property/HI27761",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: 2893-2895 S. Delaware Ave. (Lake Theater) property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI27761"
+     },
+     {
+      "label": "Cinema Treasures: Bay Theatre (Jim Rankin, 2004)",
+      "url": "https://www.cinematreasures.org/theaters/7978"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-lake-theatre-survey.jpg",
+     "alt": "Black-and-white survey photo of the former Lake Theatre, a tall brick theater front with a marquee, beside a frame house on Delaware Avenue",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://wisconsinhistory.org/Records/Property/HI27761"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources. Build 1925 (WHS) vs. Lake name from 1926; rename to Bay is 'early 1940s' (Cinema Treasures) vs. about 1945 (WHS), so the body says 'in the 1940s'. Last regular movies 1951 or 1956. archive_research anniversaries has a formal opening on March 3, 1926: if this hasn't run by then, it could move to March 3 as an on-this-day item. CHECK current status of the building and Mark Gubin before running (no claim about today's use is made; keep it that way unless confirmed). Not in our directory, so no 'now' line.",
+   "banked": "2026-12-20",
+   "used": "2026-12-21"
   }
  ]
 }

@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-21-free-holiday-gifts-for-families-at-the-b@bayviewbulletin.com
-DTSTAMP:20261220T114500Z
+DTSTAMP:20261221T114025Z
 DTSTART;TZID=America/Chicago:20261221T160000
 DTEND;TZID=America/Chicago:20261221T180000
 SUMMARY:Free holiday gifts for families at the Bay View Community Center
 LOCATION:Bay View Community Center\, 1320 E. Oklahoma Ave.\, Milwaukee\, WI
-DESCRIPTION:Free gifts for families in need\, up to four per household while limited supplies last\; priority to 53207\, 53215\, 53221 and 53235 (bring proof of address). https://www.facebook.com/BayViewCommunityCenter (via The Bay View Bulletin)
-URL:https://www.facebook.com/BayViewCommunityCenter
+DESCRIPTION:Free gifts for families in need\, up to four per household while limited supplies last\; priority to 53207\, 53215\, 53221 and 53235 (bring proof of address). https://www.facebook.com/photo/?fbid=1636059301881822 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=1636059301881822
 END:VEVENT
 END:VCALENDAR

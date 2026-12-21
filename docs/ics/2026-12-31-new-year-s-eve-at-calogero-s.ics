@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Year's Eve at Calogero's
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-new-year-s-eve-at-calogero-s@bayviewbulletin.com
+DTSTAMP:20261221T114025Z
+DTSTART;TZID=America/Chicago:20261231T160000
+DTEND;TZID=America/Chicago:20270101T013000
+SUMMARY:New Year's Eve at Calogero's
+LOCATION:Calogero's Wine & Cocktails\, 338 E. Bay St.\, Milwaukee\, WI
+DESCRIPTION:New Year's cocktails\, featured bubbly and a late kitchen at the Italian lounge\; first come\, first served\, upscale attire\, 21+. https://www.facebook.com/photo/?fbid=122158348041181008 (via The Bay View Bulletin)
+URL:https://www.facebook.com/photo/?fbid=122158348041181008
+END:VEVENT
+END:VCALENDAR
