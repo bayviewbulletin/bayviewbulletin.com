@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-22",
+ "finished_at": "3:25 a.m.",
+ "instagram": {
+  "opened": 79,
+  "of": 79,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles listed, none clicked. One ordinary page load per profile with the navigate tool, about 2:54-3:22 a.m., read with one short in-page script per page (grid links and dates). No login walls, warnings or 21+ gates. --record (79 accounts) and --finished done. For --fb, accounts with posts dated Dec. 21 (UTC dates): @cactusclubmke, @thesugarmaple, @healiumhotyoga, @outpost_coop, @delaware_house, @wiggleroommke, @strange.scene.mke, @happydoughlucky, @vendettacoffeebar, @acmerecords, @arteryink, @bayviewmethodist, @bayviewprintingco, @brewjascoffeemke, @catrinacafemke, @elamariboutique, @goldenhoney_pancakescafe, @healiumhiit, @healiumrestore, @ladiesoftheloon, @milwaukeemakersmarket, @plume_vtg, @wheelandsprocket, @wywopets, @anodynecoffee, @brewerycreditunion, @lulubayview, @smallchange.milwaukee, @semolinamke. No 'Sorry, this page isn't available' profiles tonight."
+ },
+ "events": [
+  {
+   "day": "Mon. Dec. 28",
+   "when": "8 pm-12 am",
+   "title": "Metal Monday with Chad Medrow",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/metal-monday-w-chad-medrow-2/",
+   "kind": "Music",
+   "desc": "The Wiggle Room's weekly metal night, with a guest DJ spinning records until midnight.",
+   "image": "/photos/vn-wiggle-room.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "9-10 am",
+   "title": "Dance Party Cardio: New Year kickoff",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.instagram.com/p/DhNsLs1vogQ/",
+   "kind": "Community",
+   "desc": "An hour of dance workout to start the year; the class meets Saturday mornings at Delaware House through January, except Jan. 16.",
+   "image": "/photos/ev-dance-party-cardio-jan.jpg"
+  },
+  {
+   "day": "Mon. Jan. 4",
+   "when": "6:30 pm",
+   "title": "Drag King Bingo at Sugar Maple",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/drag-king-bingo/",
+   "kind": "Community",
+   "desc": "Free bingo hosted by a drag king, with jokes and prizes; open to all ages, first Monday of every month.",
+   "image": "/photos/ev-sugar-maple-drag-king-bingo.jpg",
+   "kids": "Kids OK"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Holiday hours, round six: Brew-Jas (Howell), Small Change, Happy Dough Lucky, Jalisco's, Wiggle Room",
+   "summary": "None of these has run as holiday hours. Brew-Jas Coffee House, Howell Ave. shop (2721 S. Howell Ave.): 8 am-4 pm Dec. 22 and 23; 7:30 am-noon Christmas Eve; closed Christmas Day (its 13th St. shop is outside coverage). This updates the Dec. 21 Buzz line that said the post didn't list hours (https://www.instagram.com/p/DhOoUZYC7QA/, card saved as /photos/brewjas-holiday-hours-2026.jpg). Small Change (2625 S. Greeley St.): 7 am-1 pm Christmas Eve; closed Christmas Day; closed Dec. 26 and 27 for a winter break; 7 am-2 pm New Year's Eve; closed New Year's Day; regular winter hours resume Jan. 2 (https://www.instagram.com/p/DhOB1uMxPG_/, card saved as /photos/smallchange-holiday-hours-2026.jpg). Happy Dough Lucky (2691 S. KK): holiday donut orders by call or text, pickup 7-10 am Dec. 24 or 25; now open until 10 pm daily and midnight Fridays and Saturdays (https://www.instagram.com/p/DhOkZXQTOUB/ and https://www.instagram.com/p/DhPA7b_TXxe/; cards saved as /photos/hdl-holiday-pickup.jpg and /photos/hdl-open-late.jpg). Jalisco's Cantina (2018 S. 1st St.): its events page lists Christmas Day and New Year's Eve, 11 am-midnight both days (https://jaliscoscantina.com/events). The Wiggle Room (2988 S. KK): closed Christmas Eve and Christmas Day per its event calendar (https://wiggleroommke.com/event/closed-xmas-eve/ and https://wiggleroommke.com/event/closed-christmas/). Images are each business's own Instagram card; credit '<Name> (@handle) on Instagram'.",
+   "url": "https://www.instagram.com/p/DhOB1uMxPG_/",
+   "date": "2026-12-21",
+   "image": "/photos/smallchange-holiday-hours-2026.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Revel Bar's New Year's Eve party: 'The Grinch Who Stole New Year's'",
+   "summary": "Revel Bar (2246 S. KK) posted a flyer for its Thu. Dec. 31 party: a DJ, two hosts, a complimentary champagne toast at midnight and a $10 cover; table reservations by Instagram message. The flyer gives no start time and revelbayview.com doesn't list the event, so it's not in 'events'; the morning run could add it with Revel's usual opening time if confirmed (the Dec. 23 event ran 5 pm-1 am).",
+   "url": "https://www.instagram.com/p/DhMEWliKi7w/",
+   "date": "2026-12-20",
+   "image": "/photos/ev-revel-nye-2026.jpg",
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Wheel & Sprocket: free Christmas trees",
+   "summary": "Wheel & Sprocket's Bay View store (187 E. Becher St.) posted a photo of its leftover Christmas trees outside the shop with the word 'FREE' over it (and a joke that the dogs aren't free). The caption can't be read signed out, so how long the giveaway runs and any limits are unconfirmed; check the post before using.",
+   "url": "https://www.instagram.com/p/DhN7gMhkt5S/",
+   "date": "2026-12-21",
+   "image": "/photos/ws-free-trees-2026.jpg",
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "January dates past the two-week events window",
+   "summary": "Sugar Maple with Graveyard Gallery: 'AniMayhem: Milwaukee Magika,' an anime-themed event, Thu.-Sat. Jan. 14-16 (https://www.instagram.com/p/DhOED3pBfG6/, flyer saved as /photos/ev-sugar-maple-animayhem.jpg; times not on the flyer). Sugar Maple calendar: Hablar Con Amigos Wed. Jan. 6, Play Mahjong Thu. Jan. 7, Wine Down Mon. Jan. 11, Frogwater Sun. Jan. 17 (https://mysugarmaple.com). Dance Party Cardio at Delaware House: Saturdays 9-10 am Jan. 9, 23 and 30, no class Jan. 16. Healium Hot Yoga: Yoga + Marma, Tue. Jan. 5, 6 pm (https://www.healiumhotyoga.com/happenings).",
+   "url": "https://www.instagram.com/p/DhOED3pBfG6/",
+   "date": "2026-12-21",
+   "image": "/photos/ev-sugar-maple-animayhem.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Christmas Eve at Bay View United Methodist: 8:45 pm caroling",
+   "summary": "Already on Events (4 pm family service and 9 pm candlelight). The church's newest card adds 8:45 pm caroling before the 9 pm service and calls the 4 pm hour 'Family Stories'; the 9 pm listing's desc already mentions carols at 8:45, so no change is needed.",
+   "url": "https://www.instagram.com/p/DhOL5keh6Pg/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates",
+   "summary": "Active on Instagram this week (posts in the last 7 days): Ladies of the Loon (12), Bay View Printing Co. (7), Fiber Fever (6), Plume Vintage (9), Ela Mari Boutique (10), Artery Ink (9), Catrina Cafe (9), BC Modern (11). Check content/spotlights.json before choosing.",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new to run",
+   "summary": "Three council files since Dec. 8: 261244 (Milwaukee Bulk Terminals lease, ran Dec. 18 and 21), 261286 (routine BOZA reappointment) and new 26188, an Administrative Review Board of Appeals appeal of vacant-building registration fees at 3366 S. 8th St. It names the private owners and the address is west of I-43, so it isn't a fill. The board meets Tue. Dec. 29 at 9 am (no agenda posted yet). The 11 District 14 liquor licenses are renewals, listed businesses or outside coverage (Bad Moon Saloon, 4035 S. Clement Ave., is south of coverage; Brew-Jas 13th St. and Machuggys are west of I-43). Property sales: the same five as last night; nothing new.",
+   "url": "https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75696&GUID=ABCE1BE0-5844-4D29-BEC9-AB6052F417E6",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "No Bay View agenda items posted",
+   "summary": "City Legistar's calendar shows no council or committee meetings until the Administrative Review Board of Appeals on Dec. 29 (agenda not posted). The County Board's calendar shows only the Combined Community Services Board on Dec. 23; nothing for Bay View. So no On the agenda item.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-22",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon license (outside coverage)",
+   "summary": "New Class B tavern license effective Dec. 10 for Bad Moon Saloon, 4035 S. Clement Ave. It isn't in the directory, but the address is south of Morgan Ave., outside coverage, so likely no action.",
+   "url": "https://data.milwaukee.gov/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Instagram: nothing skipped (79 of 79). Captions can't be read signed out, so only new posts that looked like flyers or notices were downloaded one at a time and viewed (about 25); unused downloads were deleted.",
+  "Fills: none drafted. records.py turned up nothing new and usable (see the records lead), no Bay View item is on any posted agenda, and By the numbers ran Dec. 20 so it isn't due. Tuesday's Safety this week is left to the morning run. The holiday-hours round six lead is the best fourth item if one is needed.",
+  "Events: added 3, each checked on the organizer's own page or flyer. Revel Bar's New Year's Eve party is in leads because no start time is posted.",
+  "Calendars read: Cactus Club (via site_events.py), OutMKE's Bay View page (only the first 14 or so listings load; all already listed or past), Sugar Maple, The Wiggle Room, Healium, Jalisco's. Not read tonight: Bandsintown, Eventbrite, the Bay View Library calendar (read through Jan. 5 last night), BVNA, Bay View Gallery Night, the Historical Society (its Jan. 2 open house is listed).",
+  "site_events.py finished. Sites it couldn't load (403 or certificate errors) include Chippy's, Club Garibaldi, Lion's Tooth, Karma Cafe, Gordo's, Iron Fist, Knepper Brothers, Bay Street Tattoo and Collector's Edge; these weren't opened in Chrome tonight.",
+  "records.py: finished; the city's building-permits table is still empty (expected).",
+  "Agendas: city and county Legistar calendars checked; BOZA, Plan Commission and the MPS board's pages weren't opened.",
+  "Officials: Ald. Dimitrijevic's news page (newest release Nov. 6) checked; nothing new. The other officials' pages weren't opened tonight (all were checked last night with nothing new).",
+  "Chrome checks of failing sites: Lion's Tooth (holiday hours already ran) and Club Garibaldi (shows are only on its Instagram) opened; nothing new. Club Garibaldi's newest post is the same $1,248 library check noted on Dec. 19."
+ ],
+ "alerts": []
+}
