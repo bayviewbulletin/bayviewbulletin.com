@@ -1080,7 +1080,9 @@
       "https://bayviewbulletin.com/fb/2026-12-22/07.jpg"
     ],
     "caption": "Holiday hours: Honeypie, Small Change, New Barons and 10 more\n\nBay View in 60 seconds, Tuesday (news for Milwaukee's Bay View neighborhood):\n→ The Bay View Community Center ran out of holiday gifts and is collecting donations today and Wednesday.\n→ Christmas Eve now looks windier, with gusts to 45 mph and single-digit wind chills after a quick freeze.\n→ Today: Happy Dough Lucky's third-birthday party with caroling at 7:30, plus shows at Sugar Maple and Cactus Club.\n→ In the Buzz: Wheel & Sprocket's leftover trees are now free with any purchase.\n→ Spotlight: Plume, the bird-themed vintage shop on KK.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122116176339562745",
+    "done_at": "2026-12-22T11:43:48+00:00"
   },
   {
     "id": "2026-12-22-story-01",
@@ -1111,6 +1113,8 @@
       "https://bayviewbulletin.com/fb/2026-12-22-history/02.jpg"
     ],
     "caption": "Bay View then: Bay View High: from wooden barracks to the 'Castle on the Hill'\n\nBay View High started in 1914 in a drafty wooden barracks. By 1922 students had moved into the brick 'Castle on the Hill' on Lenox Street, with more than 160 carved stone faces.\n\nThe whole story is on our History page. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122116176489562745",
+    "done_at": "2026-12-22T11:43:48+00:00"
   }
 ]
