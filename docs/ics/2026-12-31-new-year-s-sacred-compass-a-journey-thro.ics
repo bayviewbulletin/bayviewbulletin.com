@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-sacred-compass-a-journey-thro@bayviewbulletin.com
-DTSTAMP:20261222T114031Z
+DTSTAMP:20261222T114120Z
 DTSTART;TZID=America/Chicago:20261231T183000
 DTEND;TZID=America/Chicago:20261231T213000
 SUMMARY:New Year's Sacred Compass: A Journey Through Four Directions

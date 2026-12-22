@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-01-new-year-gentle-flow-meditation-at-heali@bayviewbulletin.com
-DTSTAMP:20261222T114031Z
+DTSTAMP:20261222T114120Z
 DTSTART;TZID=America/Chicago:20270101T100000
 DTEND;TZID=America/Chicago:20270101T111500
 SUMMARY:New Year Gentle Flow & Meditation at Healium Restore
