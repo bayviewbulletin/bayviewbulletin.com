@@ -816,6 +816,10 @@ def feature_html(url, img, kicker, title, dk, meta, internal=True):
 
 
 def paras(text):
+    # Dec. 22, 2026: story bodies write links as [label](https://...); they showed as raw text, so turn them into links
+    import html as _h, re as _re
+    _md = _re.compile(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)")
+    e = lambda t: _md.sub(lambda m: f'<a href="{m.group(2)}" rel="noopener">{m.group(1)}</a>', _h.escape(str(t or ""), quote=True))
     out = []
     for p in (text or "").split("\n\n"):
         p = p.strip()
@@ -1500,7 +1504,7 @@ def build():
     # checked and falls back to the schedule link once it passes. SAFETY_STATUS lines show until their "until" date.
     D6_MEETINGS = [("2026-12-21", "Mon., Dec. 21, 6-7 p.m., at MKE Urban Stables, 143 E. Lincoln Ave.",
                     "https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703")]
-    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, <a href='https://mediamilwaukee.com/home/alpr-milwaukee-cameras/' rel='noopener'>Media Milwaukee reported</a>; we last checked Dec. 16.",
+    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, <a href='https://mediamilwaukee.com/home/alpr-milwaukee-cameras/' rel='noopener'>Media Milwaukee reported</a>; we last checked Dec. 22.",
                       "https://www.wisn.com/article/milwaukee-license-plate-reader-ban-decision-delayed-after-lengthy-commission-debate/74484793")]
     def _safety_box(onpage):
         _sl = [s for s in ALL_STORIES if onpage(s)]

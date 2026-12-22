@@ -77,54 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-22",
-   "history": {
-    "year": 1914,
-    "date": "1914",
-    "match": "any date",
-    "topic": "place",
-    "title": "Bay View High: from wooden barracks to the 'Castle on the Hill'",
-    "text": "Bay View High started in 1914 in a drafty wooden barracks. By 1922 students had moved into the brick 'Castle on the Hill' on Lenox Street, with more than 160 carved stone faces.",
-    "body": "Bay View's high school began modestly. When it opened in September 1914, about 150 students and seven teachers met in a portable wooden barracks with no central heating, with German teacher Gustav Fritsche as principal. The student paper, the Oracle, first came out in 1915.\n\nThe permanent building at 2751 S. Lenox St. was designed by Van Ryn & DeGelleke, the Milwaukee firm behind several of the city's high schools. Work started around 1917 but World War I slowed it, and classes moved into the four-story building in 1922. (The state survey lists 1915 as its design date, so sources differ on the timeline.) The survey puts the cost at about $800,000.\n\nThe school is Collegiate Gothic, dark red tapestry brick trimmed with Bedford limestone, and neighbors have long called it the Castle on the Hill. Its oddest feature is up high: more than 160 carved stone faces line the roof edge and doorways, some holding scrolls or musical instruments. Technically they are grotesques, not gargoyles, since they carry no water. Ron Winkler of the Bay View Historical Society, who wrote the school's centennial history, told WUWM in 2016 that he never found out why they were added.\n\nA large gym addition came in the 1970s. The school's long list of graduates includes Medal of Honor recipient Lance Sijan and Yankees infielder Tony Kubek.",
-    "now": {
-     "name": "Bay View High School",
-     "url": "/directory.html"
-    },
-    "source_name": "Wisconsin Historical Society, 2751 S. Lenox St. property record",
-    "source_url": "https://www.wisconsinhistory.org/Records/Property/HI27765",
-    "links": [
-     {
-      "label": "Wisconsin Historical Society: Bay View High School property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
-     },
-     {
-      "label": "WUWM Bubbler Talk (2016): Stone faces stand guard over Bay View High",
-      "url": "https://www.wuwm.com/regional/2016-09-09/stone-faces-stand-guard-over-milwaukees-bay-view-high-school"
-     },
-     {
-      "label": "Wikipedia: Bay View High School (Milwaukee)",
-      "url": "https://en.wikipedia.org/wiki/Bay_View_High_School_(Milwaukee)"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-bay-view-high-survey.jpg",
-     "alt": "Black-and-white survey photo of Bay View High School, a four-story brick Collegiate Gothic building with a tall smokestack",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-bay-view-high-2010s.jpg",
-      "alt": "Bay View High School's long brick front seen across a snowy field",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
-     }
-    ]
-   },
-   "notes": "Free sources. Dates differ: opened Sept. 1914 in barracks (Wikipedia); building year 1915 (WHS) vs. construction 1917-1922 (WUWM); gym 1974 (WHS) vs. 1976 (Wikipedia), so the body says 'the 1970s'. Lance Sijan had his own item Nov. 25; he's only mentioned here. The BVHS has 1914/1919/1921 photos of the barracks and construction (seen on WUWM's 2016 page); not used because they're hosted by a news outlet.",
-   "banked": "2026-12-20"
-  },
-  {
    "run_on": "2026-12-23",
    "history": {
     "year": 1907,
@@ -1623,6 +1575,55 @@
    "notes": "Free sources. Build 1925 (WHS) vs. Lake name from 1926; rename to Bay is 'early 1940s' (Cinema Treasures) vs. about 1945 (WHS), so the body says 'in the 1940s'. Last regular movies 1951 or 1956. archive_research anniversaries has a formal opening on March 3, 1926: if this hasn't run by then, it could move to March 3 as an on-this-day item. CHECK current status of the building and Mark Gubin before running (no claim about today's use is made; keep it that way unless confirmed). Not in our directory, so no 'now' line.",
    "banked": "2026-12-20",
    "used": "2026-12-21"
+  },
+  {
+   "run_on": "2026-12-22",
+   "history": {
+    "year": 1914,
+    "date": "1914",
+    "match": "any date",
+    "topic": "place",
+    "title": "Bay View High: from wooden barracks to the 'Castle on the Hill'",
+    "text": "Bay View High started in 1914 in a drafty wooden barracks. By 1922 students had moved into the brick 'Castle on the Hill' on Lenox Street, with more than 160 carved stone faces.",
+    "body": "Bay View's high school began modestly. When it opened in September 1914, about 150 students and seven teachers met in a portable wooden barracks with no central heating, with German teacher Gustav Fritsche as principal. The student paper, the Oracle, first came out in 1915.\n\nThe permanent building at 2751 S. Lenox St. was designed by Van Ryn & DeGelleke, the Milwaukee firm behind several of the city's high schools. Work started around 1917 but World War I slowed it, and classes moved into the four-story building in 1922. (The state survey lists 1915 as its design date, so sources differ on the timeline.) The survey puts the cost at about $800,000.\n\nThe school is Collegiate Gothic, dark red tapestry brick trimmed with Bedford limestone, and neighbors have long called it the Castle on the Hill. Its oddest feature is up high: more than 160 carved stone faces line the roof edge and doorways, some holding scrolls or musical instruments. Technically they are grotesques, not gargoyles, since they carry no water. Ron Winkler of the Bay View Historical Society, who wrote the school's centennial history, told WUWM in 2016 that he never found out why they were added.\n\nA large gym addition came in the 1970s. The school's long list of graduates includes Medal of Honor recipient Lance Sijan and Yankees infielder Tony Kubek.",
+    "now": {
+     "name": "Bay View High School",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Historical Society, 2751 S. Lenox St. property record",
+    "source_url": "https://www.wisconsinhistory.org/Records/Property/HI27765",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Bay View High School property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
+     },
+     {
+      "label": "WUWM Bubbler Talk (2016): Stone faces stand guard over Bay View High",
+      "url": "https://www.wuwm.com/regional/2016-09-09/stone-faces-stand-guard-over-milwaukees-bay-view-high-school"
+     },
+     {
+      "label": "Wikipedia: Bay View High School (Milwaukee)",
+      "url": "https://en.wikipedia.org/wiki/Bay_View_High_School_(Milwaukee)"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-bay-view-high-survey.jpg",
+     "alt": "Black-and-white survey photo of Bay View High School, a four-story brick Collegiate Gothic building with a tall smokestack",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-bay-view-high-2010s.jpg",
+      "alt": "Bay View High School's long brick front seen across a snowy field",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27765"
+     }
+    ]
+   },
+   "notes": "Free sources. Dates differ: opened Sept. 1914 in barracks (Wikipedia); building year 1915 (WHS) vs. construction 1917-1922 (WUWM); gym 1974 (WHS) vs. 1976 (Wikipedia), so the body says 'the 1970s'. Lance Sijan had his own item Nov. 25; he's only mentioned here. The BVHS has 1914/1919/1921 photos of the barracks and construction (seen on WUWM's 2016 page); not used because they're hosted by a news outlet.",
+   "banked": "2026-12-20",
+   "used": "2026-12-22"
   }
  ]
 }

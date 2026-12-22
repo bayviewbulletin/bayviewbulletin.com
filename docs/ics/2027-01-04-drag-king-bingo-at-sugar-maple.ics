@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drag King Bingo at Sugar Maple
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-04-drag-king-bingo-at-sugar-maple@bayviewbulletin.com
+DTSTAMP:20261222T114031Z
+DTSTART;TZID=America/Chicago:20270104T183000
+DTEND;TZID=America/Chicago:20270104T203000
+SUMMARY:Drag King Bingo at Sugar Maple
+LOCATION:Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
+DESCRIPTION:Free bingo hosted by a drag king\, with jokes and prizes\; open to all ages\, first Monday of every month. https://mysugarmaple.com/event/drag-king-bingo/ (via The Bay View Bulletin)
+URL:https://mysugarmaple.com/event/drag-king-bingo/
+END:VEVENT
+END:VCALENDAR

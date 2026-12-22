@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-22-happy-dough-lucky-3-year-bay-view-celebr@bayviewbulletin.com
-DTSTAMP:20261221T190718Z
+DTSTAMP:20261222T114031Z
 DTSTART;TZID=America/Chicago:20261222T170000
-DTEND;TZID=America/Chicago:20261222T190000
+DTEND;TZID=America/Chicago:20261222T210000
 SUMMARY:Happy Dough Lucky 3-Year Bay View Celebration & Holiday Party
 LOCATION:Happy Dough Lucky\, 2691 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:Happy Dough Lucky celebrates three years on KK with a holiday party. https://www.facebook.com/events/4839415553052701/ (via The Bay View Bulletin)
+DESCRIPTION:Happy Dough Lucky's third Bay View birthday party with a DJ\, food\, drink deals\, games and prizes\, plus caroling with Shape Up Shoppe at 7:30 pm. https://www.facebook.com/events/4839415553052701/ (via The Bay View Bulletin)
 URL:https://www.facebook.com/events/4839415553052701/
 END:VEVENT
 END:VCALENDAR
