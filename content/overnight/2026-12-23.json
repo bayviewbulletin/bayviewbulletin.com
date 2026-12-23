@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-23",
+ "finished_at": "3:37 a.m.",
+ "instagram": {
+  "opened": 80,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles listed, none clicked. One ordinary page load per profile with the navigate tool, about 2:54-3:27 a.m., 15-20 seconds of waiting between loads plus page time, read with one short in-page script per page (grid links, dates and alt text). No login walls, warnings or 21+ gates. --finished and --record (80 accounts) done. About 36 promising posts downloaded one at a time and viewed; 5 kept, the rest deleted. For --fb, accounts with posts dated Dec. 22 (UTC dates): @cactusclubmke, @thesugarmaple, @healiumhotyoga, @outpost_coop, @lostwhalemke, @delaware_house, @wiggleroommke, @shopchippysmke, @happydoughlucky, @acmerecords, @afterglow_mke, @arteryink, @bayviewmethodist, @bayviewprintingco, @bcmodernmke, @brewjascoffeemke, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goldenhoney_pancakescafe, @healiumhiit, @ianspizzamke, @ladiesoftheloon, @lionstoothmke, @lulubayview, @milwaukeemakersmarket, @plume_vtg, @rethoughtrealestate, @wywopets, @bikefed, @botanas2mexican, @colectivocoffee, @dohpmke, @esterev.mke, @gordosbubblewaffles, @jaliscos_cantina, @mkeurbanstables, @radish_mke, @santinoslittleitaly, @shopcival, @skalpx_mke, @wildworkoutsandwellness. Post counts for the first ~60 accounts compared month-day only, so an old pinned December post could add one to a count."
+ },
+ "events": [
+  {
+   "day": "Thu. Dec. 24",
+   "when": "11 am-3 pm",
+   "title": "Christmas Eve holiday happy hour at LuLu",
+   "where": "LuLu Cafe & Bar, 2265 S. Howell Ave.",
+   "link": "https://www.instagram.com/p/DhQfTqJDIKh/",
+   "kind": "Food",
+   "desc": "LuLu's Christmas Eve holiday happy hour, posted for 11 a.m. to 3 p.m.; the flyer doesn't list the specials.",
+   "image": "/photos/lulu-xmas-eve-happy-hour.jpg",
+   "kids": "no"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Holiday hours, round seven: Omen Alternative, doh'p, Milwaukee Makers Marketplace",
+   "summary": "None of these has run as holiday hours (checked the last 7 issues). Omen Alternative (2649 S. KK): Christmas Eve noon-5 pm, closed Christmas Day, New Year's Eve noon-5 pm, New Year's Day noon-8 pm (https://www.instagram.com/p/DhMU7IuhjVs/, card saved as /photos/omen-holiday-hours-2026.jpg). doh'p Wood-Fired Fare (2509 E. Oklahoma Ave.): Christmas Eve 4-10 pm, closed Christmas Day, New Year's Eve 4-10 pm, closed New Year's Day (https://www.instagram.com/p/DhQtlYLn6zG/, card saved as /photos/dohp-holiday-hours-2026.jpg). Milwaukee Makers Marketplace (2625 S. Greeley St.): 'last chance' hours Wed. Dec. 23 and Thu. Dec. 24 11 am-6 pm, Saturday 11 am-7 pm, Sunday 11 am-4 pm, closed Christmas Day (https://www.instagram.com/p/DhQXsIERfdu/, card saved as /photos/makers-holiday-hours-2026.jpg). Each image is the business's own Instagram card; credit '<Name> (@handle) on Instagram'.",
+   "url": "https://www.instagram.com/p/DhMU7IuhjVs/",
+   "date": "2026-12-21",
+   "image": "/photos/omen-holiday-hours-2026.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Barnacle Bud's: a few Dec. 23 reservations left",
+   "summary": "Barnacle Bud's (1955 S. Hilbert St.) posted on Dec. 23 that it still has reservations for tonight: 6:15 and 8:15 for 3-4 people, and 8:15 and 8:30 for two. Small, same-day item; fits a Buzz-style line or the 60-seconds box if still timely.",
+   "url": "https://www.instagram.com/p/DhRZT80O3AO/",
+   "date": "2026-12-23",
+   "image": "/photos/barnaclebuds-dec23-reservations.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Already listed, no action: Busby's Christmas Day, Cactus Club Dec. 30, EsterEv closures",
+   "summary": "New flyers tonight repeat items already in the Dec. 20-22 issues: Busby's 'A Hairy Merry Xmas' with 'Twas the Nite on Christmas Day (Packers at Bears 11 am; hot cocoa and hair metal 5 pm-midnight), the Doss / digital.maddie / mowiah + nicci show at Cactus Club Dec. 30, and EsterEv's Dec. 24-25 and 28-29 closures (ran Dec. 22). Busby's flyer gives an 11 am kickoff time, while the listed event says 12 pm; the morning run may want to check.",
+   "url": "https://www.instagram.com/p/DhRpTk1gh_o/",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Later than 14 days: AniMayhem at Sugar Maple (Jan. 16) and Sadurn at Cactus Club (Jan. 29)",
+   "summary": "The Sugar Maple (441 E. Lincoln Ave.) posted 'AniMayhem: Milwaukee Magika', an anime-inspired pop-up market Sat. Jan. 16, 2027, noon-5 pm, with free cosplay photo shoots by Bugen Photography (https://www.instagram.com/p/DhOBWg0hgJh/). Cactus Club posted Sadurn with hemlock, Fri. Jan. 29, 2027 (https://www.instagram.com/p/DhRV5FWEbLs/). Both are outside the 14-day events window; add them when they come in range.",
+   "url": "https://www.instagram.com/p/DhOBWg0hgJh/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new to run",
+   "summary": "Same three council files as last night (261244 Milwaukee Bulk Terminals lease, already ran Dec. 18 and 21; 261286 routine BOZA reappointment; 26188 vacant-building fee appeal at 3366 S. 8th St., west of I-43 and naming private owners, so not a fill). The 11 District 14 liquor licenses are renewals, listed businesses or outside coverage. Property sales: the same five as last night. Permits table still empty (expected).",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "No Bay View agenda items posted",
+   "summary": "The city Legistar calendar (read in Chrome) shows only the Administrative Review Board of Appeals on Tue. Dec. 29 at 9 am, Room 301-B, City Hall, agenda not yet posted; no council or committee meetings before then. No On the agenda item.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates",
+   "summary": "Active on Instagram this week (posts in the last 7 days): Ladies of the Loon (12), Bay View Printing Co. (7), Plume Vintage (9), Ela Mari Boutique (10), Artery Ink (9), Catrina Cafe (10), BC Modern (11), Cozy Collective (7), CIVAL Jewelry Studio (5), Milwaukee Makers Marketplace (11). Check content/spotlights.json before choosing.",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Instagram handle check",
+   "summary": "No 'Sorry, this page isn't available' profiles tonight. @bayviewlaundromatmke now shows a personal name as the profile title and no posts in the last 7 days; the weekly upkeep may want to confirm it's still the laundromat's account.",
+   "url": "https://www.instagram.com/bayviewlaundromatmke/",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Fills: none drafted. records.py turned up nothing new, no Bay View item is on any posted agenda, and By the numbers ran Dec. 20 so it isn't due until Dec. 27. The holiday-hours round seven lead is the best extra item if one is needed.",
+  "WebFetch was unavailable tonight: every page fetch from the workspace was refused because an earlier permission prompt went unanswered. So the Bay View Library, BVNA, Bay View Historical Society, Bandsintown and Eventbrite calendars weren't read, and neither were the County Board calendar or the officials' pages (Eckblad, Clancy, Sinicki, Larson, Moore). The city Legistar calendar was read in Chrome; Ald. Dimitrijevic's page loaded in Chrome but showed no dated news. Last night's checks found nothing new from officials.",
+  "Calendars read: Cactus Club, Sugar Maple, Healium, Puddler's Hall, Component, Groppi's, MKE Brewing and the MPS school calendars via site_events.py (all upcoming items already listed or routine). The Historical Society's Jan. 2 open house is already listed.",
+  "site_events.py finished. Sites it couldn't load (403 or connection resets) include Karma Cafe, Knepper Brothers, Lion's Tooth, Omen Alternative, Nonfiction Natural Wines, Rollup MKE, Rush-Mor Records, Sprocket Cafe, St. Luke's, Unity Lutheran, Vanguard and Revive Body; these weren't opened in Chrome tonight (time).",
+  "Events: added 1 (LuLu's Christmas Eve happy hour, from its own flyer). Everything else on tonight's flyers was already listed.",
+  "build.py and site_check.py: passed. One warning for the morning run: the Dec. 22 events list two Cactus Club items on Wed. Dec. 23, 4-7 pm (tightknit fibers club and Holiday Happy Hour); check whether they are one event."
+ ],
+ "alerts": [
+  "Overnight WebFetch refused every page because a permission prompt went unanswered, so several calendars and the officials' pages weren't checked; if that prompt is still waiting in this session, answering it (or allowing those sites) would let tomorrow's gather read them again."
+ ]
+}
