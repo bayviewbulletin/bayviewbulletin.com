@@ -1135,7 +1135,9 @@
       "https://bayviewbulletin.com/fb/2026-12-23/07.jpg"
     ],
     "caption": "Holiday hours: Heirloom, doh'p, Paloma and four more\n\nBay View in 60 seconds, Wednesday (news for Milwaukee's Bay View neighborhood):\n→ Two holiday Alcathons at Bay View United Methodist offer AA support from noon Christmas Eve and noon New Year's Eve.\n→ Storms are possible this afternoon, and wet roads may freeze tonight as temperatures crash.\n→ Today: Cactus Club's Holiday Happy Hour, Christmas Eve Eve at Revel and Nirvana Xmas at The Wiggle Room.\n→ In the Buzz: The Mothership hid gift cards around the bar, and some around the neighborhood.\n→ Spotlight: CIVAL, the custom jewelry studio on KK.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122116500735562745",
+    "done_at": "2026-12-23T11:43:19+00:00"
   },
   {
     "id": "2026-12-23-story-01",
@@ -1170,6 +1172,8 @@
       "https://bayviewbulletin.com/fb/2026-12-23-spotlight/06.jpg"
     ],
     "caption": "Business spotlight: CIVAL, 2159 S. Kinnickinnic Ave.\n\nA jewelry studio that grew from makers-market tables into a custom-ring showroom on KK.\n\nThe full spotlight is on our site. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122116501089562745",
+    "done_at": "2026-12-23T11:43:19+00:00"
   }
 ]
