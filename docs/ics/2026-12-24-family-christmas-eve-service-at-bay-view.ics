@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-24-family-christmas-eve-service-at-bay-view@bayviewbulletin.com
-DTSTAMP:20261223T114059Z
+DTSTAMP:20261223T114455Z
 DTSTART;TZID=America/Chicago:20261224T160000
 DTEND;TZID=America/Chicago:20261224T180000
 SUMMARY:Family Christmas Eve service at Bay View United Methodist
