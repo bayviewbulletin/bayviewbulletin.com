@@ -77,43 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-23",
-   "history": {
-    "year": 1907,
-    "date": "1907",
-    "match": "any date",
-    "topic": "business",
-    "title": "The Cactus Club: a Wentworth Avenue corner tavern for more than a century",
-    "text": "The Cactus Club corner has poured drinks since at least 1907, from an Italian saloon to Belina's to a country-western bar, and since the 1990s it's been one of Milwaukee's best-known small rock clubs.",
-    "body": "Long before touring bands loaded in at Wentworth and Russell, the corner building was a home and grocery. City records cited by OnMilwaukee put Jacob Yates's family there in 1887, when the address was 300 Bishop Ave. A hardware store came and went in the 1890s.\n\nBy 1907 it was a saloon run by Italian immigrants. That year a small frame tavern building was moved across the street from the Russell and Superior corner, where Club Garibaldi stands now, and attached to the east end. From 1914 to 1917 an Italian radical study and theater circle rented the back room, and after a 1917 clash with police the place drew a raid, with one newspaper calling it \"a nest of anarchists.\"\n\nAugust and Belina Chiaverotti took over around 1919. After he died in 1930, Belina kept the bar going after repeal under her own name. Cliff and Alice Rose had it by 1958 and remade it as a country-and-western bar called the Cactus Club, with live music in the back. The Rose family ran it for decades and bought the building in 1977.\n\nAround 1996 Eric Uecke took over and turned the back room into a stop for touring indie bands; the White Stripes, Queens of the Stone Age and Bright Eyes all played there. In 2020 he sold it to Kelsey Kaufmann, a longtime staffer, who added book clubs, film nights and all-ages shows. The building is part of the state's survey of historic Bay View properties.",
-    "now": {
-     "name": "Cactus Club",
-     "url": "/directory.html"
-    },
-    "source_name": "OnMilwaukee, Urban Spelunking: Bay View's Cactus Club (Bobby Tanzilo)",
-    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club",
-    "links": [
-     {
-      "label": "OnMilwaukee: Urban Spelunking, Bay View's Cactus Club",
-      "url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club"
-     },
-     {
-      "label": "Wisconsin Historical Society: 2494 S. Wentworth Ave. (Cactus Club) property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI27662"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-cactus-club-survey.jpg",
-     "alt": "Black-and-white survey photo of the Cactus Club, a two-story frame corner tavern with a one-story wing and a tree on Russell Avenue",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27662"
-    },
-    "gallery": []
-   },
-   "notes": "Free sources; mostly one source (OnMilwaukee's Urban Spelunking piece, which reads city permits and newspapers; the article's date wasn't shown, it mentions nonprofit status approved after an October 2022 application). LEFT OUT on purpose: a 1910 shooting in the tavern (crime victim) and the article's 'likely' link between the 1917 raid and a later police-station bombing (unproven). The 1917 quote is under 15 words. CHECK the club is still operating under Kaufmann before running.",
-   "banked": "2026-12-20"
-  },
-  {
    "run_on": "2026-12-24",
    "history": {
     "year": 1871,
@@ -1624,6 +1587,44 @@
    "notes": "Free sources. Dates differ: opened Sept. 1914 in barracks (Wikipedia); building year 1915 (WHS) vs. construction 1917-1922 (WUWM); gym 1974 (WHS) vs. 1976 (Wikipedia), so the body says 'the 1970s'. Lance Sijan had his own item Nov. 25; he's only mentioned here. The BVHS has 1914/1919/1921 photos of the barracks and construction (seen on WUWM's 2016 page); not used because they're hosted by a news outlet.",
    "banked": "2026-12-20",
    "used": "2026-12-22"
+  },
+  {
+   "run_on": "2026-12-23",
+   "history": {
+    "year": 1907,
+    "date": "1907",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Cactus Club: a Wentworth Avenue corner tavern for more than a century",
+    "text": "The Cactus Club corner has poured drinks since at least 1907, from an Italian saloon to Belina's to a country-western bar, and since the 1990s it's been one of Milwaukee's best-known small rock clubs.",
+    "body": "Long before touring bands loaded in at Wentworth and Russell, the corner building was a home and grocery. City records cited by OnMilwaukee put Jacob Yates's family there in 1887, when the address was 300 Bishop Ave. A hardware store came and went in the 1890s.\n\nBy 1907 it was a saloon run by Italian immigrants. That year a small frame tavern building was moved across the street from the Russell and Superior corner, where Club Garibaldi stands now, and attached to the east end. From 1914 to 1917 an Italian radical study and theater circle rented the back room, and after a 1917 clash with police the place drew a raid, with one newspaper calling it \"a nest of anarchists.\"\n\nAugust and Belina Chiaverotti took over around 1919. After he died in 1930, Belina kept the bar going after repeal under her own name. Cliff and Alice Rose had it by 1958 and remade it as a country-and-western bar called the Cactus Club, with live music in the back. The Rose family ran it for decades and bought the building in 1977.\n\nAround 1996 Eric Uecke took over and turned the back room into a stop for touring indie bands; the White Stripes, Queens of the Stone Age and Bright Eyes all played there. In 2020 he sold it to Kelsey Kaufmann, a longtime staffer, who added book clubs, film nights and all-ages shows. The building is part of the state's survey of historic Bay View properties.",
+    "now": {
+     "name": "Cactus Club",
+     "url": "/directory.html"
+    },
+    "source_name": "OnMilwaukee, Urban Spelunking: Bay View's Cactus Club (Bobby Tanzilo)",
+    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club",
+    "links": [
+     {
+      "label": "OnMilwaukee: Urban Spelunking, Bay View's Cactus Club",
+      "url": "https://onmilwaukee.com/articles/urban-spelunking-bay-view-cactus-club"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2494 S. Wentworth Ave. (Cactus Club) property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27662"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-cactus-club-survey.jpg",
+     "alt": "Black-and-white survey photo of the Cactus Club, a two-story frame corner tavern with a one-story wing and a tree on Russell Avenue",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27662"
+    },
+    "gallery": []
+   },
+   "notes": "Free sources; mostly one source (OnMilwaukee's Urban Spelunking piece, which reads city permits and newspapers; the article's date wasn't shown, it mentions nonprofit status approved after an October 2022 application). LEFT OUT on purpose: a 1910 shooting in the tavern (crime victim) and the article's 'likely' link between the 1917 raid and a later police-station bombing (unproven). The 1917 quote is under 15 words. CHECK the club is still operating under Kaufmann before running.",
+   "banked": "2026-12-20",
+   "used_on": "2026-12-23"
   }
  ]
 }
