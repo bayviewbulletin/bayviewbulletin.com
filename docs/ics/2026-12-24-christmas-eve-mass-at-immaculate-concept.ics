@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-24-christmas-eve-mass-at-immaculate-concept@bayviewbulletin.com
-DTSTAMP:20261224T114316Z
+DTSTAMP:20261224T114345Z
 DTSTART;TZID=America/Chicago:20261224T160000
 DTEND;TZID=America/Chicago:20261224T180000
 SUMMARY:Christmas Eve Mass at Immaculate Conception

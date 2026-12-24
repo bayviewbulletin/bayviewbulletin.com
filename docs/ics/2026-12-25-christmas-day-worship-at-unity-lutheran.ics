@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-25-christmas-day-worship-at-unity-lutheran@bayviewbulletin.com
-DTSTAMP:20261224T114316Z
+DTSTAMP:20261224T114345Z
 DTSTART;TZID=America/Chicago:20261225T100000
 DTEND;TZID=America/Chicago:20261225T120000
 SUMMARY:Christmas Day worship at Unity Lutheran
