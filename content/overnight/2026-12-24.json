@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-24",
+ "finished_at": "3:41 a.m.",
+ "instagram": {
+  "opened": 80,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles listed, none clicked. One ordinary page load per profile with the navigate tool, about 2:54-3:33 a.m., roughly 20-25 seconds between loads, read with one short in-page script per page (grid links, shortcode dates, alt text). No login walls, warnings or 21+ gates. --finished and --record (80 accounts) done. Then 13 single post pages opened one at a time for captions; 1 image downloaded and kept (Jasher's holiday chart). Grid counts use UTC shortcode dates from Dec. 17 on. For --fb, opened accounts with posts dated Dec. 23 (UTC): @cactusclubmke, @thesugarmaple, @healiumhotyoga, @outpost_coop, @lostwhalemke, @delaware_house, @fiberfeverco, @wiggleroommke, @happydoughlucky, @acmerecords, @arteryink, @barnaclebuds, @bayviewmethodist, @bcmodernmke, @brewjascoffeemke, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goldenhoney_pancakescafe, @gordosbubblewaffles, @healiumhiit, @healiumrestore, @ianspizzamke, @ladiesoftheloon, @lionstoothmke, @milwaukeemakersmarket, @plume_vtg, @rethoughtrealestate, @wheelandsprocket, @wywopets, @17thwardmke, @afterglow_mke, @calogerosmke, @community_vetclinic, @craftycowwi, @goodkindbayview, @heirloom.mke, @newbaronsbrewcoop, @rollup_mke, @shopursa, @tempesttattoostudio, @tippecanoe_herbs."
+ },
+ "events": [
+  {
+   "day": "Sat. Dec. 26",
+   "when": "1-10 pm",
+   "title": "Countdown to the Polish New Year at Component Brewing",
+   "where": "Component Brewing Co., 2018 S. 1st St.",
+   "link": "https://www.componentbrewing.com/event-details-registration/countdown-to-the-polish-new-year-2026-12-26-13-00",
+   "kind": "Food",
+   "desc": "Daily beer deals, raffles and prizes: $2 off a full pour or $4 off to-go four-packs; the deals repeat Dec. 27 and 30.",
+   "image": "/photos/component-polish-new-year-countdown.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "7 pm",
+   "title": "Hablar Con Amigos: Spanish conversation night",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/hablar-con-amigos/",
+   "kind": "Community",
+   "desc": "Casual Spanish conversation practice for any age, background or skill level, held the first Wednesday of the month. Free, all ages.",
+   "image": "/photos/sugarmaple-hablar-con-amigos.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7 pm",
+   "title": "Play Mahjong at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/play-mahjong/",
+   "kind": "Social",
+   "desc": "Monthly first-Thursday mahjong night playing Hong Kong and Taiwan style. Free and open to the public, ages 18+.",
+   "image": "/photos/sugarmaple-play-mahjong-jan.jpg",
+   "kids": "no"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Holiday hours, round eight: Jasher's Organic Tea House",
+   "summary": "Jasher's Organic Tea House (2680 S. KK) posted a holiday chart on Dec. 24: closed Dec. 24 and 25; open Sat. Dec. 26, 9 am-5 pm; open Dec. 29 and 30, 4-9 pm; closed Dec. 31 and Jan. 1; open Sat. Jan. 2, 9 am-5 pm. Jasher's hasn't run as holiday hours (checked the last 7 issues). Ian's Pizza (2055 S. 1st St.) posted Dec. 23 that all stores are closed Dec. 24, 25 and 26 and open New Year's Eve; the Dec. 21 issue listed it closed only Dec. 24 and 25, so Dec. 26 is new.",
+   "url": "https://www.instagram.com/p/DhT9vGiOeRu/",
+   "date": "2026-12-24",
+   "image": "/photos/jashers-holiday-hours.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Ian's Pizza adds a Dec. 26 closure",
+   "summary": "Ian's Pizza posted that all its stores will be closed Dec. 24, 25 and 26 for staff time with family, and will be open New Year's Eve. An update to the Dec. 21 holiday-hours line, which said closed Dec. 24 and 25.",
+   "url": "https://www.instagram.com/p/DhTD0XtS8MH/",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Cactus Club New Year's Eve lineup (event already listed)",
+   "summary": "Cactus Club posted artist details for its New Year's Eve night, Thu. Dec. 31, 8 pm-4 am, $20, 21+: DJs brit.anyone and oldoriginal, Ambulante Y Clandestino, Jayxz, Dataexit and Language Models. Its website lists the same night as 'Transport: Dreamscape' (8 pm, $20, 21+), which is already in Events; the morning run could add the 4 am end time and lineup to that listing's desc.",
+   "url": "https://www.instagram.com/p/DhT9-AUEd7-/",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Heirloom MKE takes New Year's Eve dinner reservations",
+   "summary": "Heirloom MKE posted (Dec. 22) that it will have festive cocktail, dinner and dessert specials for New Year's Eve, with reservations through its website. No times or prices in the post.",
+   "url": "https://www.instagram.com/p/DhRLsGHBx6m/",
+   "date": "2026-12-22",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "menu",
+   "name": "Happy Dough Lucky pushes hot late-night donuts",
+   "summary": "Happy Dough Lucky (2691 S. KK) posted Dec. 24 that it makes hot, made-to-order donuts every night, until 10 pm Sunday-Thursday and midnight Friday-Saturday. Unclear whether this is new; possible Buzz or New on KK line.",
+   "url": "https://www.instagram.com/p/DhUI1QFDz9V/",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Milwaukee Zine Fest lottery opens Jan. 14 (beyond 14 days)",
+   "summary": "A Milwaukee Zine Fest post shared on Lion's Tooth's grid says vendor lottery applications open Jan. 14, 2027. Not checked whether the fest is held in Bay View.",
+   "url": "https://www.instagram.com/p/DhTmNRjDnYS/",
+   "date": "2026-12-23",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Already listed, no action",
+   "summary": "Tonight's posts repeat items already in the Dec. 23 events: Wiggle Room's Nirvana Xmas (Dec. 23), Healium Restore's New Year gentle flow (Jan. 1), Cactus Club's Christmas hours. OutMKE's Bay View page shows The Wiggle Room closed Dec. 24 and 25 and a Trivia-rcade at Happy Dough Lucky Thu. Dec. 24, 7:30 pm (from a community calendar; not confirmed by the business for Christmas Eve, so not added).",
+   "url": "https://outmke.com/neighborhood/bay-view/",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new to run",
+   "summary": "Same three council files as the last three nights (261244 Milwaukee Bulk Terminals lease, ran Dec. 18; 261286 routine BOZA reappointment; 26188 a vacant-building fee appeal on S. 8th St., west of I-43, filed by private owners). The 12 District 14 liquor licenses are renewals, places already listed, west of I-43, or Bad Moon Saloon (already flagged Dec. 12 as just south of Morgan). Property sales: the same five lines as last night; the four-unit at 2421 S. 5th Pl. is still the only possible item and its coverage status is unsettled. Building-permits table empty (expected).",
+   "url": "https://data.milwaukee.gov/dataset/mprop",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "No Bay View agenda items posted",
+   "summary": "The city Legistar calendar (read in Chrome) shows only the Administrative Review Board of Appeals, Tue. Dec. 29, 9 am, Room 301-B, City Hall, through early January. The County Legistar calendar listed no meetings in the window.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Officials: nothing new from Ald. Dimitrijevic",
+   "summary": "Her council page's newest e-newsletter is still October 2026, and the 2026 council news-release list shows no District 14 release newer than those already covered (MMSD/Veolia overflow statement, the WEPCo objection, the community meeting). The newest release on the list is District 7's free meal giveaway on Mon. Dec. 28 (not Bay View).",
+   "url": "https://city.milwaukee.gov/commoncouncil/news-releases/2026",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates",
+   "summary": "Active on Instagram this week and not spotlighted since October: Ladies of the Loon (11 posts in 7 days), Happy Dough Lucky (11), WYWO Pets (12), Healium Hot Yoga (10), Barnacle Bud's (6), Outpost (9, a co-op; check the spotlight rules).",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Instagram handle check",
+   "summary": "No 'Sorry, this page isn't available' profiles tonight. @palomabayview's profile title now shows a personal name rather than the business name (1 post in 7 days): check whether it's still Paloma's account. No posts in the last 7 days: @componentbeer, @torzalabrewingcompany, @ayobayview, @ironfisttattoo, @motherlion_bayview, @nonfictionwine, @studionails_bayview, @trailerparktavern, @axolotl_cafemke, @bay.street.tattoo.co, @siegelsliquor, @smallpiemke, @southshorefarmersmarket, @stagbarbershop. No new liquor-license names this week.",
+   "url": "https://www.instagram.com/palomabayview/",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Fills: none drafted. records.py turned up nothing new, no Bay View item is on any posted agenda, By the numbers ran Dec. 20 (next due Dec. 27), and it's not a Monday or Friday. The best extra item if one is needed is the holiday-hours round eight lead (Jasher's, with its own chart image, plus the Ian's update).",
+  "WebFetch refused every page again tonight (the same unanswered permission prompt as last night), so Eckblad's, Clancy's, Sinicki's, Larson's, Moore's and the mayor's pages weren't read. Ald. Dimitrijevic's page and the council release list were read in Chrome instead.",
+  "Calendars: OutMKE's Bay View page, Cactus Club, Sugar Maple, Component, the city and County Legistar calendars and site_events.py's sites were read. The Bay View Library calendar wasn't (mpl.org/events/ returns a 404; the right URL needs finding), nor were BVNA's site or Bandsintown (the Club Garibaldi venue link opened a Montreal venue, so the stored URL looks wrong). Eventbrite's Bay View page loaded but showed no readable listings.",
+  "site_events.py finished. Sites it couldn't load (403s, resets, certificate errors) include Chippy's, Club Garibaldi, Gordo's, Iron Fist, Karma Cafe, Knepper Brothers, Lion's Tooth, Nonfiction, Omen, Rollup, Sprocket Cafe, St. Luke's, Unity Lutheran, ayo and Revive Body; these weren't opened in Chrome tonight.",
+  "Events: added 3 (Component's Polish New Year countdown on Dec. 26, Sugar Maple's Jan. 6 Spanish conversation night and Jan. 7 mahjong night), each checked on the organizer's own page with its own flyer."
+ ],
+ "alerts": [
+  "WebFetch is still blocked by a permission prompt nobody answered, so for the second night the officials' pages (county, state, federal, mayor) weren't checked. Answering that prompt, or allowing those sites, would let tomorrow's gather read them again."
+ ]
+}
