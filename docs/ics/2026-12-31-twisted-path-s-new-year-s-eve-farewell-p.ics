@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-twisted-path-s-new-year-s-eve-farewell-p@bayviewbulletin.com
-DTSTAMP:20261224T114033Z
+DTSTAMP:20261224T114316Z
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20270101T030000
 SUMMARY:Twisted Path's New Year's Eve farewell party

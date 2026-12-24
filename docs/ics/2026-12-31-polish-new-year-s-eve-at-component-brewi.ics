@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-polish-new-year-s-eve-at-component-brewi@bayviewbulletin.com
-DTSTAMP:20261224T114033Z
+DTSTAMP:20261224T114316Z
 DTSTART;TZID=America/Chicago:20261231T140000
 DTEND;TZID=America/Chicago:20261231T160000
 SUMMARY:Polish New Year's Eve at Component Brewing
