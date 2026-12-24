@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-alcathon-drop-in-aa-support-t@bayviewbulletin.com
-DTSTAMP:20261223T114455Z
+DTSTAMP:20261224T114033Z
 DTSTART;TZID=America/Chicago:20261231T120000
 DTEND;TZID=America/Chicago:20261231T140000
 SUMMARY:New Year's Alcathon: drop-in AA support through New Year's Day

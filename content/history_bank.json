@@ -77,54 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-24",
-   "history": {
-    "year": 1871,
-    "date": "1871",
-    "match": "any date",
-    "topic": "place",
-    "title": "Immaculate Conception: the mill workers' parish at Russell and KK",
-    "text": "Bay View's Irish mill workers started Immaculate Conception parish around 1870 on land the rolling mill gave them. Its 1907 church at Russell and Kinnickinnic still fills up on Christmas Eve.",
-    "body": "Immaculate Conception grew out of Bay View's rolling-mill boom. Many of the skilled workers the Milwaukee Iron Co. brought in were Irish Catholics, and with Bishop John Martin Henni's backing they organized a parish around 1870. The mill's owners donated three lots at Russell and Kinnickinnic avenues, and a small wooden church went up in November 1871. Sources differ on whether to date the founding to 1870 or 1871.\n\nThe parish incorporated in 1885 and opened a school. In 1907 it replaced the wooden church with the present cream-brick building, designed by Milwaukee architects Buemming & Dick in a Neoclassical style, with a domed bell tower that still marks the corner.\n\nThe church's biggest change came in 1958-59. Brust & Brust drew plans that turned the building around: the main entrance moved from Russell Avenue to a new columned porch facing Kinnickinnic, and the old Russell entrance became a shrine. The addition raised seating to about 1,000. Stained glass windows came from Conrad Schmitt Studios, and a tall mosaic of Christ's family tree later went in behind the altar.\n\nMore than 150 years after the mill donated its land, the parish is still at Russell and KK, and its Christmas Eve Masses remain a neighborhood tradition.",
-    "now": {
-     "name": "Immaculate Conception Church",
-     "url": "/directory.html"
-    },
-    "source_name": "Wisconsin Historical Society, Church of the Immaculate Conception property record",
-    "source_url": "https://www.wisconsinhistory.org/Records/Property/HI27651",
-    "links": [
-     {
-      "label": "Wisconsin Historical Society: Church of the Immaculate Conception property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
-     },
-     {
-      "label": "OnMilwaukee (2016): Urban Spelunking, Immaculate Conception",
-      "url": "https://onmilwaukee.com/articles/vipmkeimmaculateconception"
-     },
-     {
-      "label": "Churches on Sundays (2012): Immaculate Conception",
-      "url": "https://churchesonsundays.blogspot.com/2012/06/1023-east-russell-avenue-immaculate.html"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-immaculate-conception-survey.jpg",
-     "alt": "Black-and-white survey photo of Immaculate Conception Church's brick front and domed bell tower",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-immaculate-conception-kk.jpg",
-      "alt": "Immaculate Conception Church from Kinnickinnic Avenue, with its bell tower and the columned entrance added in 1958-59",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
-     }
-    ]
-   },
-   "notes": "Free sources. Disagreements: founding 1870 (OnMilwaukee, parish directory per Churches on Sundays) vs. 1871 (WHS); expansion 1958 (OnMilwaukee) vs. 1959 (WHS), body says 1958-59; window designer Felix Senger (OnMilwaukee) vs. Conrad Schmitt (WHS), body says only that the glass came from Conrad Schmitt Studios. Written for Christmas Eve. CHECK the parish's 2026 Christmas Eve Mass schedule exists before keeping the last line (or soften it).",
-   "banked": "2026-12-20"
-  },
-  {
    "run_on": "2026-12-25",
    "history": {
     "year": 1964,
@@ -1625,6 +1577,55 @@
    "notes": "Free sources; mostly one source (OnMilwaukee's Urban Spelunking piece, which reads city permits and newspapers; the article's date wasn't shown, it mentions nonprofit status approved after an October 2022 application). LEFT OUT on purpose: a 1910 shooting in the tavern (crime victim) and the article's 'likely' link between the 1917 raid and a later police-station bombing (unproven). The 1917 quote is under 15 words. CHECK the club is still operating under Kaufmann before running.",
    "banked": "2026-12-20",
    "used_on": "2026-12-23"
+  },
+  {
+   "run_on": "2026-12-24",
+   "history": {
+    "year": 1871,
+    "date": "1871",
+    "match": "any date",
+    "topic": "place",
+    "title": "Immaculate Conception: the mill workers' parish at Russell and KK",
+    "text": "Bay View's Irish mill workers started Immaculate Conception parish around 1870 on land the rolling mill gave them. Its 1907 church at Russell and Kinnickinnic still fills up on Christmas Eve.",
+    "body": "Immaculate Conception grew out of Bay View's rolling-mill boom. Many of the skilled workers the Milwaukee Iron Co. brought in were Irish Catholics, and with Bishop John Martin Henni's backing they organized a parish around 1870. The mill's owners donated three lots at Russell and Kinnickinnic avenues, and a small wooden church went up in November 1871. Sources differ on whether to date the founding to 1870 or 1871.\n\nThe parish incorporated in 1885 and opened a school. In 1907 it replaced the wooden church with the present cream-brick building, designed by Milwaukee architects Buemming & Dick in a Neoclassical style, with a domed bell tower that still marks the corner.\n\nThe church's biggest change came in 1958-59. Brust & Brust drew plans that turned the building around: the main entrance moved from Russell Avenue to a new columned porch facing Kinnickinnic, and the old Russell entrance became a shrine. The addition raised seating to about 1,000. Stained glass windows came from Conrad Schmitt Studios, and a tall mosaic of Christ's family tree later went in behind the altar.\n\nMore than 150 years after the mill donated its land, the parish is still at Russell and KK, and its Christmas Eve Masses remain a neighborhood tradition.",
+    "now": {
+     "name": "Immaculate Conception Church",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Historical Society, Church of the Immaculate Conception property record",
+    "source_url": "https://www.wisconsinhistory.org/Records/Property/HI27651",
+    "links": [
+     {
+      "label": "Wisconsin Historical Society: Church of the Immaculate Conception property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
+     },
+     {
+      "label": "OnMilwaukee (2016): Urban Spelunking, Immaculate Conception",
+      "url": "https://onmilwaukee.com/articles/vipmkeimmaculateconception"
+     },
+     {
+      "label": "Churches on Sundays (2012): Immaculate Conception",
+      "url": "https://churchesonsundays.blogspot.com/2012/06/1023-east-russell-avenue-immaculate.html"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-immaculate-conception-survey.jpg",
+     "alt": "Black-and-white survey photo of Immaculate Conception Church's brick front and domed bell tower",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-immaculate-conception-kk.jpg",
+      "alt": "Immaculate Conception Church from Kinnickinnic Avenue, with its bell tower and the columned entrance added in 1958-59",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27651"
+     }
+    ]
+   },
+   "notes": "Free sources. Disagreements: founding 1870 (OnMilwaukee, parish directory per Churches on Sundays) vs. 1871 (WHS); expansion 1958 (OnMilwaukee) vs. 1959 (WHS), body says 1958-59; window designer Felix Senger (OnMilwaukee) vs. Conrad Schmitt (WHS), body says only that the glass came from Conrad Schmitt Studios. Written for Christmas Eve. CHECK the parish's 2026 Christmas Eve Mass schedule exists before keeping the last line (or soften it).",
+   "banked": "2026-12-20",
+   "ran": "2026-12-24"
   }
  ]
 }
