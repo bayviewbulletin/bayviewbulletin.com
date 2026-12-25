@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-25",
+ "finished_at": "3:40 a.m.",
+ "instagram": {
+  "opened": 76,
+  "of": 76,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles listed, none clicked. One ordinary page load per profile with the navigate tool, about 2:57-3:25 a.m., about 20-25 seconds between loads, read with one short in-page script per page (grid links, shortcode dates, alt text). No login walls, warnings or 21+ gates. --finished and --record (76 accounts) done. Then 11 single post pages opened one at a time for captions; 2 images kept (Happy Dough Lucky, Torzala). Grid counts use UTC shortcode dates from Dec. 18 on. For --fb, opened accounts with posts dated Dec. 24 (UTC): @cactusclubmke, @clubgaribaldi, @healiumhotyoga, @torzalabrewingcompany, @outpost_coop, @lostwhalemke, @delaware_house, @wiggleroommke, @shopchippysmke, @happydoughlucky, @17thwardmke, @acmerecords, @afterglow_mke, @arteryink, @bayviewmethodist, @bayviewprintingco, @bcmodernmke, @cozy_collective_mke, @elamariboutique, @goodkindbayview, @healiumrestore, @milwaukeemakersmarket, @plume_vtg, @rethoughtrealestate, @shopcival, @brewerycreditunion, @burnhearts, @iwbayview, @lulubayview, @revelbarbayview, @rushmorrecords, @tenutasbayview, @voyager_mke. @wywopets posted 10+ Christmas pet photos overnight (possible Buzz)."
+ },
+ "events": [
+  {
+   "day": "Tue. Jan. 5",
+   "when": "6 pm",
+   "title": "Sky High Night!",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/sky-high-night-21-2-2-2-2-2-2-2-2-2-2-2-3/",
+   "kind": "Music",
+   "desc": "Cactus Club's monthly party with skate shop Sky High: DJs, skate videos and drink specials, plus pizza for the new year. Free, all ages.",
+   "image": "/photos/ev-cactus-sky-high-night.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7-9 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup at the historic St. Clair Street tavern, 7-9 pm."
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "5:30-6:30 pm",
+   "title": "Intuitive Reiki Meditation at Healium Hot Yoga",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings",
+   "kind": "Community",
+   "desc": "A guided reiki meditation in the studio's first-floor Cozy Studio; included in Healium packages and memberships."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Happy Dough Lucky's Christmas Day hours",
+   "summary": "The donut shop at 2691 S. Kinnickinnic Ave. posted that it sold out Christmas Eve and will be open Christmas Day 7-10 a.m. for holiday donut pickup, then reopen 5 p.m. to midnight. Same-day and practical for today's edition.",
+   "url": "https://www.instagram.com/p/DhWxepEDwx5/",
+   "date": "2026-12-24",
+   "image": "/photos/happy-dough-lucky-christmas-1225.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Torzala Brewing reopens Saturday",
+   "summary": "Torzala posted that its taproom is closed Dec. 24 and 25 and reopens Sat. Dec. 26, 3-10 p.m., and Sun. Dec. 27, 1-6 p.m. Not in the last 7 issues' holiday-hours lists (checked).",
+   "url": "https://www.instagram.com/p/DhVnfqDxCwf/",
+   "date": "2026-12-24",
+   "image": "/photos/torzala-holiday-hours-1224.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Revel Bar's New Year's Eve party",
+   "summary": "Revel Bar posted a Grinch-themed New Year's Eve party for Dec. 31. The post gives no start time or price, so it isn't in events; the morning run can add it if Revel's own page or a newer post gives a time.",
+   "url": "https://www.instagram.com/p/DhMEWliKi7w/",
+   "date": "2026-12-20",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "No new public-records leads",
+   "summary": "records.py found no new Bay View Legistar files or District 14 liquor licenses since yesterday: the Bulk Terminals lease (261244) already ran Dec. 18, 261286 is a routine BOZA reappointment, 26188 is a vacant-building fee appeal by private owners (not news), and the new licenses are renewals, west of I-43 or already flagged (Bad Moon Saloon, south of Morgan). MPROP sales are 1-2 unit homes or a quitclaim; nothing to run.",
+   "url": "https://milwaukee.legistar.com/Legislation.aspx",
+   "date": "2026-12-25",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidate: Ladies of the Loon",
+   "summary": "Ladies of the Loon posted 9 times in the last week and is not in content/spotlights.json (Bay View Printing Co., Arteryink and BC Modern, also busy this week, already appear there). Check the 75-day rule and its own site before choosing.",
+   "url": "https://www.instagram.com/ladiesoftheloon/",
+   "date": "2026-12-25",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [
+  {
+   "section": "openings",
+   "title": "New on KK this week: Twisted Path and Semolina enter final week",
+   "dek": "Two New Year's Eve farewells, a sauna club's opening date and holiday hours from donuts to beer.",
+   "body": "Here's what changed around Bay View's shops, bars and kitchens this week, from the posts and pages we followed.\n\n- Twisted Path Distillery, 2018 S. 1st St., closes its tasting room after a New Year's Eve party, 5 p.m. to 3 a.m., with a midnight toast and no cover; the distillery is moving to San Diego ([Twisted Path](https://www.facebook.com/photo/?fbid=1851425333652914)).\n- Semolina, the pasta shop at 2474 S. Kinnickinnic Ave., says New Year's Eve is its last day in the shop after losing its lease; its owners hope to reopen nearby ([Semolina](https://www.facebook.com/photo/?fbid=1855783539881162)).\n- EsterEv's owners filed for bankruptcy, and the KK restaurant stays open ([Urban Milwaukee](https://urbanmilwaukee.com/2026/12/18/dandan-esterev-file-for-bankruptcy/)).\n- The Hive, the sauna and cold-plunge club at 2160 S. Kinnickinnic Ave., opens Jan. 2; members who sign up by Dec. 31 get 15% off ([The Hive](https://hivemke.com/)).\n- Happy Dough Lucky is open Christmas Day 7-10 a.m. for donut pickup, then 5 p.m. to midnight ([Happy Dough Lucky](https://www.instagram.com/p/DhWxepEDwx5/)).\n- Torzala Brewing reopens Saturday, Dec. 26, 3-10 p.m., and Sunday 1-6 p.m. ([Torzala](https://www.instagram.com/p/DhVnfqDxCwf/)).\n- Ian's Pizza is closed through Dec. 26 and open New Year's Eve ([Ian's](https://www.instagram.com/p/DhTD0XtS8MH/)).\n- The Sugar Maple and Graveyard Gallery announced AniMayhem, an anime-themed pop-up with cocktails, artists and vendors, Jan. 14-16 ([The Sugar Maple](https://www.instagram.com/p/DhOED3pBfG6/)).",
+   "tag": "Weekly roundup",
+   "weekly": "newonkk",
+   "source_name": "Twisted Path Distillery",
+   "source_url": "https://www.facebook.com/photo/?fbid=1851425333652914",
+   "date": "2026-12-25",
+   "image": {
+    "src": "/photos/vn-twisted-path.jpg",
+    "alt": "Twisted Path Distillery's storefront and sign in the Lincoln Warehouse",
+    "credit": "Twisted Path Distillery website",
+    "credit_url": "https://www.twistedpathdistillery.com"
+   },
+   "repeat_ok": "Friday's New on KK roundup recaps the week in one line each, as the format calls for; Happy Dough Lucky's and Torzala's hours are new."
+  }
+ ],
+ "skipped": [
+  "Officials' pages: the workspace page fetches for all seven primary officials were refused (permission not answered), so only Ald. Dimitrijevic's and Sup. Eckblad's pages were read in Chrome (nothing new). Rep. Clancy, Rep. Sinicki, Sen. Larson, Rep. Moore and MPS board member O'Halloran weren't checked; the morning run should look if time allows.",
+  "Legistar and posted agendas: no new Bay View files beyond records.py's list; no council, committee, BOZA or licensing meetings with Bay View items posted for Christmas week (City Hall this week, Dec. 21, said zoning appeals return Jan. 14). No On the agenda fill.",
+  "Calendars: Cactus Club, Puddler's Hall, Healium happenings and Ex Fabula read in Chrome; OutMKE's month page showed no new Bay View listings; Bandsintown, Eventbrite, Bay View Library, BVNA, Bay View Historical Society and Gallery Night not opened tonight (holiday week; yesterday's issue already lists their events through Jan. 7).",
+  "Healium's Reiki flyer download hit a 429; the event has no image (venue photo fallback).",
+  "Ex Fabula's Jan. 6 StorySlam lists no Bay View venue; Jalisco's Cantina events page shows a template with mismatched weekdays; Healium's Jan. 3 N/A Day is at The Cooperage (out of coverage): not added.",
+  "records.py: building permits table empty on the city portal (expected). Liquor and MPROP tables loaded.",
+  "Bay View by the numbers: already ran Dec. 20 this week, skipped."
+ ],
+ "alerts": []
+}
