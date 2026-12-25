@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-28-service-industry-thank-you-night-at-twis@bayviewbulletin.com
-DTSTAMP:20261225T114118Z
+DTSTAMP:20261225T114436Z
 DTSTART;TZID=America/Chicago:20261228T170000
 DTEND;TZID=America/Chicago:20261228T220000
 SUMMARY:Service-industry thank-you night at Twisted Path Distillery

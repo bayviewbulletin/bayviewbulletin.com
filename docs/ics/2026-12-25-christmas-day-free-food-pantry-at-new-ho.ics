@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-25-christmas-day-free-food-pantry-at-new-ho@bayviewbulletin.com
-DTSTAMP:20261225T114118Z
+DTSTAMP:20261225T114436Z
 DTSTART;TZID=America/Chicago:20261225T083000
 DTEND;TZID=America/Chicago:20261225T103000
 SUMMARY:Christmas Day free food pantry at New Hope Bayview

@@ -1240,5 +1240,42 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122116880469562745",
     "done_at": "2026-12-24T11:45:56+00:00"
+  },
+  {
+    "id": "2026-12-25",
+    "kind": "feed",
+    "publish_at": "2026-12-25T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-25/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-25/08.jpg"
+    ],
+    "caption": "Free food pantry opens at 8:30 this morning on Pine Avenue\n\nBay View in 60 seconds, Friday (news for Milwaukee's Bay View neighborhood):\n→ Open on Christmas: Happy Dough Lucky this morning, then Burnhearts, Revel and The Mothership tonight.\n→ Ald. Dimitrijevic filed a city ordinance on selling chatbot toys.\n→ Today: Christmas Day worship at Unity Lutheran and Packers-Bears at Cactus Club and Busby's.\n→ In the Buzz: Artery Ink passed 100,000 orders this year.\n→ Spotlight: The Mothership, the space-themed bar that came back from a flood.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-25-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-25T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-25/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-25-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-25T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-25/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]
