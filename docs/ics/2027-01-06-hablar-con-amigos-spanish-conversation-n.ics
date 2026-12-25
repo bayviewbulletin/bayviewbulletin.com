@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-06-hablar-con-amigos-spanish-conversation-n@bayviewbulletin.com
-DTSTAMP:20261224T114345Z
+DTSTAMP:20261225T114118Z
 DTSTART;TZID=America/Chicago:20270106T190000
 DTEND;TZID=America/Chicago:20270106T210000
 SUMMARY:Hablar Con Amigos: Spanish conversation night

@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve-with-dj-saebra-at-the-sug@bayviewbulletin.com
-DTSTAMP:20261224T114345Z
+DTSTAMP:20261225T114118Z
 DTSTART;TZID=America/Chicago:20261231T230000
 DTEND;TZID=America/Chicago:20270101T020000
 SUMMARY:New Year's Eve with DJ Saebra at The Sugar Maple

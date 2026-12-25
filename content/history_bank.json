@@ -77,58 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-25",
-   "history": {
-    "year": 1964,
-    "date": "1964",
-    "match": "any date",
-    "topic": "business",
-    "title": "At Random: a 1964 cocktail lounge in an 1884 cottage",
-    "text": "In 1964 Ron and Shirley Zeller took over a Delaware Avenue tavern and made it At Random, the green-booth lounge famous for ice cream drinks. The building itself dates to 1884.",
-    "body": "At Random's back room is the oldest part of the place: a cottage built in 1884 at what is now 2501 S. Delaware Ave. In 1893 a tavern and store wing went up in front, and the corner spent the next 70 years as a mix of saloon, drugstore and beer hall. During Prohibition it ran as a \"soft drink parlor,\" as so many Bay View taverns did. One holiday detail from OnMilwaukee's research: in the 1940s the owner rented part of the corner lot to a Christmas tree seller.\n\nBy the 1950s it was the Delaware Tap. In January 1964 owner William Buss handed it to Ron Zeller, a bartender who had worked at Bryant's on the south side, and Ron and Shirley Zeller soon renamed it At Random. In 1968 they turned the old cottage into a back lounge with deep booths in absinthe green and built the menu around creamy blended drinks, including bowls meant for sharing.\n\nThe Zellers ran it for more than half a century, and very little changed. In 2018 John Dye, who had already revived Bryant's and the Jazz Estate, bought At Random. He closed it briefly, repaired the booths and wallpaper, and reopened it in December with the old look intact, clown paintings included.\n\nThe building is a contributing property in the Bay View Historic District, listed on the National Register in 1982.",
-    "now": {
-     "name": "At Random",
-     "url": "/directory.html"
-    },
-    "source_name": "OnMilwaukee, Urban Spelunking: At Random (Bobby Tanzilo, March 4, 2019)",
-    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-at-random",
-    "links": [
-     {
-      "label": "OnMilwaukee (2019): Urban Spelunking, At Random",
-      "url": "https://onmilwaukee.com/articles/urban-spelunking-at-random"
-     },
-     {
-      "label": "Historic Milwaukee Doors Open: At Random Cocktail Lounge",
-      "url": "https://historicmilwaukee.org/doors-open/buildings/at-random-cocktail-lounge/"
-     },
-     {
-      "label": "Milwaukee Magazine (2017): The intertwining histories of Bryant's and At Random",
-      "url": "https://www.milwaukeemag.com/intertwining-histories-bryants-cocktail-lounge-at-random/"
-     },
-     {
-      "label": "Wisconsin Historical Society: 2501 S. Delaware Ave. (At Random) property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-at-random-survey.jpg",
-     "alt": "Black-and-white survey photo of At Random, a low white corner building with striped awnings and a script 'At Random' sign",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-at-random-2010s.jpg",
-      "alt": "The side entrance of At Random at 2501 S. Delaware Ave., with green steps and an At Random sign",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
-     }
-    ]
-   },
-   "notes": "Free sources. Written for Christmas Day (light Christmas-tree-lot tie; OnMilwaukee dates it about December 1946, body says 'the 1940s'). Historic Milwaukee says the Zellers opened it in 1964; OnMilwaukee says they took over the existing Delaware Tap in January 1964 (body follows OnMilwaukee). Dye's reopening year isn't stated; December 2018 fits. Earlier private tavern keepers named in OnMilwaukee left out except Buss (business owner, public role). 'Bryant's on the south side' per Milwaukee Magazine. CHECK At Random is open/ownership unchanged before running.",
-   "banked": "2026-12-20"
-  },
-  {
    "run_on": "2026-12-26",
    "history": {
     "year": 1921,
@@ -1626,6 +1574,59 @@
    "notes": "Free sources. Disagreements: founding 1870 (OnMilwaukee, parish directory per Churches on Sundays) vs. 1871 (WHS); expansion 1958 (OnMilwaukee) vs. 1959 (WHS), body says 1958-59; window designer Felix Senger (OnMilwaukee) vs. Conrad Schmitt (WHS), body says only that the glass came from Conrad Schmitt Studios. Written for Christmas Eve. CHECK the parish's 2026 Christmas Eve Mass schedule exists before keeping the last line (or soften it).",
    "banked": "2026-12-20",
    "ran": "2026-12-24"
+  },
+  {
+   "run_on": "2026-12-25",
+   "history": {
+    "year": 1964,
+    "date": "1964",
+    "match": "any date",
+    "topic": "business",
+    "title": "At Random: a 1964 cocktail lounge in an 1884 cottage",
+    "text": "In 1964 Ron and Shirley Zeller took over a Delaware Avenue tavern and made it At Random, the green-booth lounge famous for ice cream drinks. The building itself dates to 1884.",
+    "body": "At Random's back room is the oldest part of the place: a cottage built in 1884 at what is now 2501 S. Delaware Ave. In 1893 a tavern and store wing went up in front, and the corner spent the next 70 years as a mix of saloon, drugstore and beer hall. During Prohibition it ran as a \"soft drink parlor,\" as so many Bay View taverns did. One holiday detail from OnMilwaukee's research: in the 1940s the owner rented part of the corner lot to a Christmas tree seller.\n\nBy the 1950s it was the Delaware Tap. In January 1964 owner William Buss handed it to Ron Zeller, a bartender who had worked at Bryant's on the south side, and Ron and Shirley Zeller soon renamed it At Random. In 1968 they turned the old cottage into a back lounge with deep booths in absinthe green and built the menu around creamy blended drinks, including bowls meant for sharing.\n\nThe Zellers ran it for more than half a century, and very little changed. In 2018 John Dye, who had already revived Bryant's and the Jazz Estate, bought At Random. He closed it briefly, repaired the booths and wallpaper, and reopened it in December with the old look intact, clown paintings included.\n\nThe building is a contributing property in the Bay View Historic District, listed on the National Register in 1982.",
+    "now": {
+     "name": "At Random",
+     "url": "/directory.html"
+    },
+    "source_name": "OnMilwaukee, Urban Spelunking: At Random (Bobby Tanzilo, March 4, 2019)",
+    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-at-random",
+    "links": [
+     {
+      "label": "OnMilwaukee (2019): Urban Spelunking, At Random",
+      "url": "https://onmilwaukee.com/articles/urban-spelunking-at-random"
+     },
+     {
+      "label": "Historic Milwaukee Doors Open: At Random Cocktail Lounge",
+      "url": "https://historicmilwaukee.org/doors-open/buildings/at-random-cocktail-lounge/"
+     },
+     {
+      "label": "Milwaukee Magazine (2017): The intertwining histories of Bryant's and At Random",
+      "url": "https://www.milwaukeemag.com/intertwining-histories-bryants-cocktail-lounge-at-random/"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2501 S. Delaware Ave. (At Random) property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-at-random-survey.jpg",
+     "alt": "Black-and-white survey photo of At Random, a low white corner building with striped awnings and a script 'At Random' sign",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-at-random-2010s.jpg",
+      "alt": "The side entrance of At Random at 2501 S. Delaware Ave., with green steps and an At Random sign",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI99321"
+     }
+    ]
+   },
+   "notes": "Free sources. Written for Christmas Day (light Christmas-tree-lot tie; OnMilwaukee dates it about December 1946, body says 'the 1940s'). Historic Milwaukee says the Zellers opened it in 1964; OnMilwaukee says they took over the existing Delaware Tap in January 1964 (body follows OnMilwaukee). Dye's reopening year isn't stated; December 2018 fits. Earlier private tavern keepers named in OnMilwaukee left out except Buss (business owner, public role). 'Bryant's on the south side' per Milwaukee Magazine. CHECK At Random is open/ownership unchanged before running.",
+   "banked": "2026-12-20",
+   "used_on": "2026-12-25"
   }
  ]
 }

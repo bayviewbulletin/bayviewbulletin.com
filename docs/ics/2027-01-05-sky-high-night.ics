@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//The Bay View Bulletin//Events//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:A Very Cactus Christmas
+X-WR-CALNAME:Sky High Night!
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -23,13 +23,13 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-a-very-cactus-christmas@bayviewbulletin.com
-DTSTAMP:20261224T114345Z
-DTSTART;TZID=America/Chicago:20261224T160000
-DTEND;TZID=America/Chicago:20261225T020000
-SUMMARY:A Very Cactus Christmas
+UID:2027-01-05-sky-high-night@bayviewbulletin.com
+DTSTAMP:20261225T114118Z
+DTSTART;TZID=America/Chicago:20270105T180000
+DTEND;TZID=America/Chicago:20270105T200000
+SUMMARY:Sky High Night!
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:Christmas Eve hangout at Cactus Club with drink specials\, movies from Saint Jawn Cinema and board games. Free\, all ages. https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/ (via The Bay View Bulletin)
-URL:https://www.cactusclubmilwaukee.com/events/a-very-cactus-christmas/
+DESCRIPTION:Cactus Club's monthly party with skate shop Sky High: DJs\, skate videos and drink specials\, plus pizza for the new year. Free\, all ages. https://www.cactusclubmilwaukee.com/events/sky-high-night-21-2-2-2-2-2-2-2-2-2-2-2-3/ (via The Bay View Bulletin)
+URL:https://www.cactusclubmilwaukee.com/events/sky-high-night-21-2-2-2-2-2-2-2-2-2-2-2-3/
 END:VEVENT
 END:VCALENDAR
