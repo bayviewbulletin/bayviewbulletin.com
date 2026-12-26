@@ -77,58 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-26",
-   "history": {
-    "year": 1921,
-    "date": "1921",
-    "match": "any date",
-    "topic": "place",
-    "title": "South Shore Park: Bay View's beach on the old Estes farm",
-    "text": "A century ago, summer crowds packed South Shore Park's beach, on land that was once pioneer Elijah Estes's farm. Its 1930s bathhouse is now a beer garden.",
-    "body": "South Shore Park sits on some of Bay View's oldest settled ground. Elijah Estes, one of the neighborhood's first settlers, farmed the lakefront here in the 1830s. In the early 20th century the city's Park Commission began buying up the old Estes farm for a lakeshore park; the state's survey says the city acquired the land in 1909, and the Estes house was torn down in 1922 to clear the park's north edge.\n\nThe beach drew crowds before the park was finished. The first South Shore bathhouse opened around 1912, south of today's building, and a 1921 photo by Milwaukee's Joseph Brown & Son shows the sand and lawn packed with swimmers and families. Much of the park was graded and landscaped in the 1920s, while the harbor breakwater was built out offshore and the shallow area behind it was filled in for what became Cupertino Park, the parking lot and the yacht club grounds.\n\nIn 1933 work started on the current stone bathhouse, built with Depression relief labor. In 1936 the city's parks, South Shore included, were turned over to Milwaukee County.\n\nThe bathhouse now holds the South Shore Terrace beer garden, the farmers market sets up on the lawn on summer Saturdays, and the beach is still Bay View's place to cool off.",
-    "now": {
-     "name": "South Shore Terrace",
-     "url": "/directory.html"
-    },
-    "source_name": "Wisconsin Marine Historical Society, \"Bay View's filled-in breakwater\" (John Dillon, June 2026)",
-    "source_url": "https://wmhs.org/bay-views-filled-in-breakwater/",
-    "links": [
-     {
-      "label": "Wisconsin Marine Historical Society (2026): Bay View's filled-in breakwater",
-      "url": "https://wmhs.org/bay-views-filled-in-breakwater/"
-     },
-     {
-      "label": "Wisconsin Historical Society: South Shore Park property record",
-      "url": "https://wisconsinhistory.org/Records/Property/HI209101"
-     },
-     {
-      "label": "Living New Deal: South Shore Park Pavilion",
-      "url": "https://livingnewdeal.org/sites/south-shore-park-pavilion/"
-     },
-     {
-      "label": "Wisconsin Historical Society: South Shore Beach, 1921 (Joseph Brown & Son)",
-      "url": "https://wisconsinhistory.org/record/image/W01349T"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-south-shore-beach-1921.jpg",
-     "alt": "A 1921 black-and-white photo of crowds of swimmers and picnickers on South Shore Park's beach, with the harbor in the distance",
-     "credit": "Joseph Brown & Son, July 31, 1921, Wisconsin Historical Society W01349T (public domain)",
-     "credit_url": "https://wisconsinhistory.org/record/image/W01349T"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-south-shore-park-2011.jpg",
-      "alt": "South Shore Park's lawn and young trees with Lake Michigan beyond",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://wisconsinhistory.org/Records/Property/HI209101"
-     }
-    ]
-   },
-   "notes": "Free sources; thin and partly conflicting. Land: WHS says acquired 1909 'from the Village of Bay View' (odd, since the village joined Milwaukee in 1887), the 1969 Pagel/Palmer guide says the park was founded in 1922; body says 'the state's survey says the city acquired the land in 1909'. Bathhouse: Living New Deal says the pavilion was built in 1933 with relief labor (CCC listed); WHS says 1934; WMHS says construction began 1933. CCC role unconfirmed, so body says only 'Depression relief labor'. Estes 'in the 1830s' is from WMHS (settled about 93 years before 1928). 1921 photo: WHS lists 'No copyright - United States' but asks for credit and permission for use; same practice as earlier WHS public-domain credits. South Shore Yacht Club had its own item Dec. 18; mentioned only in passing. CHECK South Shore Terrace is still the pavilion's tenant.",
-   "banked": "2026-12-20"
-  },
-  {
    "run_on": "2026-12-27",
    "history": {
     "year": 1894,
@@ -1627,6 +1575,59 @@
    "notes": "Free sources. Written for Christmas Day (light Christmas-tree-lot tie; OnMilwaukee dates it about December 1946, body says 'the 1940s'). Historic Milwaukee says the Zellers opened it in 1964; OnMilwaukee says they took over the existing Delaware Tap in January 1964 (body follows OnMilwaukee). Dye's reopening year isn't stated; December 2018 fits. Earlier private tavern keepers named in OnMilwaukee left out except Buss (business owner, public role). 'Bryant's on the south side' per Milwaukee Magazine. CHECK At Random is open/ownership unchanged before running.",
    "banked": "2026-12-20",
    "used_on": "2026-12-25"
+  },
+  {
+   "run_on": "2026-12-26",
+   "history": {
+    "year": 1921,
+    "date": "1921",
+    "match": "any date",
+    "topic": "place",
+    "title": "South Shore Park: Bay View's beach on the old Estes farm",
+    "text": "A century ago, summer crowds packed South Shore Park's beach, on land that was once pioneer Elijah Estes's farm. Its 1930s bathhouse is now a beer garden.",
+    "body": "South Shore Park sits on some of Bay View's oldest settled ground. Elijah Estes, one of the neighborhood's first settlers, farmed the lakefront here in the 1830s. In the early 20th century the city's Park Commission began buying up the old Estes farm for a lakeshore park; the state's survey says the city acquired the land in 1909, and the Estes house was torn down in 1922 to clear the park's north edge.\n\nThe beach drew crowds before the park was finished. The first South Shore bathhouse opened around 1912, south of today's building, and a 1921 photo by Milwaukee's Joseph Brown & Son shows the sand and lawn packed with swimmers and families. Much of the park was graded and landscaped in the 1920s, while the harbor breakwater was built out offshore and the shallow area behind it was filled in for what became Cupertino Park, the parking lot and the yacht club grounds.\n\nIn 1933 work started on the current stone bathhouse, built with Depression relief labor. In 1936 the city's parks, South Shore included, were turned over to Milwaukee County.\n\nThe bathhouse now holds the South Shore Terrace beer garden, the farmers market sets up on the lawn on summer Saturdays, and the beach is still Bay View's place to cool off.",
+    "now": {
+     "name": "South Shore Terrace",
+     "url": "/directory.html"
+    },
+    "source_name": "Wisconsin Marine Historical Society, \"Bay View's filled-in breakwater\" (John Dillon, June 2026)",
+    "source_url": "https://wmhs.org/bay-views-filled-in-breakwater/",
+    "links": [
+     {
+      "label": "Wisconsin Marine Historical Society (2026): Bay View's filled-in breakwater",
+      "url": "https://wmhs.org/bay-views-filled-in-breakwater/"
+     },
+     {
+      "label": "Wisconsin Historical Society: South Shore Park property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI209101"
+     },
+     {
+      "label": "Living New Deal: South Shore Park Pavilion",
+      "url": "https://livingnewdeal.org/sites/south-shore-park-pavilion/"
+     },
+     {
+      "label": "Wisconsin Historical Society: South Shore Beach, 1921 (Joseph Brown & Son)",
+      "url": "https://wisconsinhistory.org/record/image/W01349T"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-south-shore-beach-1921.jpg",
+     "alt": "A 1921 black-and-white photo of crowds of swimmers and picnickers on South Shore Park's beach, with the harbor in the distance",
+     "credit": "Joseph Brown & Son, July 31, 1921, Wisconsin Historical Society W01349T (public domain)",
+     "credit_url": "https://wisconsinhistory.org/record/image/W01349T"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-south-shore-park-2011.jpg",
+      "alt": "South Shore Park's lawn and young trees with Lake Michigan beyond",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://wisconsinhistory.org/Records/Property/HI209101"
+     }
+    ]
+   },
+   "notes": "Free sources; thin and partly conflicting. Land: WHS says acquired 1909 'from the Village of Bay View' (odd, since the village joined Milwaukee in 1887), the 1969 Pagel/Palmer guide says the park was founded in 1922; body says 'the state's survey says the city acquired the land in 1909'. Bathhouse: Living New Deal says the pavilion was built in 1933 with relief labor (CCC listed); WHS says 1934; WMHS says construction began 1933. CCC role unconfirmed, so body says only 'Depression relief labor'. Estes 'in the 1830s' is from WMHS (settled about 93 years before 1928). 1921 photo: WHS lists 'No copyright - United States' but asks for credit and permission for use; same practice as earlier WHS public-domain credits. South Shore Yacht Club had its own item Dec. 18; mentioned only in passing. CHECK South Shore Terrace is still the pavilion's tenant.",
+   "banked": "2026-12-20",
+   "used": "2026-12-26"
   }
  ]
 }

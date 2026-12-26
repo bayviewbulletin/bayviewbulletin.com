@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holy Joke & Crewneck with Mattea Joy & Devanbach
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-08-holy-joke-crewneck-with-mattea-joy-devan@bayviewbulletin.com
+DTSTAMP:20261226T114017Z
+DTSTART;TZID=America/Chicago:20270108T180000
+DTEND;TZID=America/Chicago:20270108T220000
+SUMMARY:Holy Joke & Crewneck with Mattea Joy & Devanbach
+LOCATION:The Sugar Maple\, 441 E. Lincoln Ave.\, Milwaukee\, WI
+DESCRIPTION:Four acts share a Friday night bill at The Sugar Maple. $10 in advance\, $15 at the door. https://mysugarmaple.com/event/holy-joke-crewneck-with-mattea-joy-devanbach/ (via The Bay View Bulletin)
+URL:https://mysugarmaple.com/event/holy-joke-crewneck-with-mattea-joy-devanbach/
+END:VEVENT
+END:VCALENDAR
