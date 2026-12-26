@@ -1283,5 +1283,42 @@
     "status": "published",
     "post_id": "1649950829702527",
     "done_at": "2026-12-25T13:00:05+00:00"
+  },
+  {
+    "id": "2026-12-26",
+    "kind": "feed",
+    "publish_at": "2026-12-26T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-26/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-26/08.jpg"
+    ],
+    "caption": "Back open today: LuLu, Outpost, Catrina and more after Christmas\n\nBay View in 60 seconds, Saturday (news for Milwaukee's Bay View neighborhood):\n→ The Christmas Day pantry at New Hope Bayview gave away all its food.\n→ Forecast: highs near 40 and no rain or snow through New Year's Eve.\n→ Today: Boxing Day at Busby's, a Polish New Year countdown at Component and DJ nights at Cactus Club.\n→ In the Buzz: The Mothership's winter drink comes topped with figgy pudding foam.\n→ Spotlight: Happy Dough Lucky, the KK donut shop and arcade planning a 24-hour New Year's Eve.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-26-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-26T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-26/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-26-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-26T08:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-26/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
   }
 ]

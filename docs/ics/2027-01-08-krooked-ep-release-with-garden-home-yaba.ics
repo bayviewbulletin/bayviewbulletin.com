@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-08-krooked-ep-release-with-garden-home-yaba@bayviewbulletin.com
-DTSTAMP:20261226T114017Z
+DTSTAMP:20261226T114106Z
 DTSTART;TZID=America/Chicago:20270108T180000
 DTEND;TZID=America/Chicago:20270108T200000
 SUMMARY:Krooked EP release with Garden Home\, Yabai\, Reality Control + Face Erased

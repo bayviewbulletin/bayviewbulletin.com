@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-08-holy-joke-crewneck-with-mattea-joy-devan@bayviewbulletin.com
-DTSTAMP:20261226T114017Z
+DTSTAMP:20261226T114106Z
 DTSTART;TZID=America/Chicago:20270108T180000
 DTEND;TZID=America/Chicago:20270108T220000
 SUMMARY:Holy Joke & Crewneck with Mattea Joy & Devanbach
