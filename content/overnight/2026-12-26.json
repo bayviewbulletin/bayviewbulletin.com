@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-26",
+ "finished_at": "3:28 a.m.",
+ "instagram": {
+  "opened": 74,
+  "of": 74,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles listed, none clicked; no Milwaukee Marquee account signed in. One ordinary page load per profile with the navigate tool, about 2:55-3:21 a.m., roughly 20-25 seconds apart, read with one short in-page script per page (grid links, shortcode dates, alt text). No login walls, warnings or 21+ gates. --finished and --record (74 accounts) done; 62 of 182 accounts are weekly or skipped. Seven profiles showed no grid or no recent posts while signed out (@freyasalon, @inkspottattoo_mke, @revivebodydayspa, @theglamroom_mke, @threebrothersmke, @tonismoodyblues, @bayviewlaundromatmke: 0 recorded); none showed 'Sorry, this page isn't available'. Accounts with posts dated Dec. 25 (UTC), for --fb: @cactusclubmke, @healiumhotyoga, @torzalabrewingcompany, @outpost_coop, @delaware_house, @wiggleroommke, @happydoughlucky, @arteryink, @barnaclebuds, @bayviewmethodist, @bcmodernmke, @brewerycreditunion, @catrinacafemke, @elamariboutique, @goldenhoney_pancakescafe, @lulubayview, @plume_vtg, @rethoughtrealestate, @cafecentraal, @esterev.mke, @gordosbubblewaffles, @jaliscos_cantina, @mkeurbanstables. @wywopets posted a dozen holiday pet photos overnight (possible Buzz)."
+ },
+ "events": [
+  {
+   "day": "Tue. Jan. 5",
+   "when": "4-8 pm",
+   "title": "Blood drive at Cactus Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/blood-drive-3-2-2-2/",
+   "kind": "Give",
+   "desc": "Donate blood in the club's live room, with Jeopardy on the screens, music and free snacks. Free; sign up for a time slot through the event's ticket link.",
+   "image": "/photos/ev-cactus-blood-drive-jan.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "4-5:30 pm",
+   "title": "Teen Zone",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18006442",
+   "kind": "Family",
+   "desc": "Nintendo Switch, board games, mindfulness coloring and snacks for teens 13-18 in the Llewellyn Community Room. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "5:30-7:30 pm",
+   "title": "Cactus Book Club: 'Minor Detail' by Adania Shibli",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/cbc-jan6-2027/",
+   "kind": "Community",
+   "desc": "The U.S. Palestinian Community Network leads a discussion of Adania Shibli's novel at Cactus Club's monthly book club. Free, 18+.",
+   "image": "/photos/ev-cactus-book-club-jan.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "7:30 pm doors, 8 pm show",
+   "title": "Claire Sundbye with Raegan Niemela",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/claire-sundbye/",
+   "kind": "Social",
+   "desc": "Comedian Claire Sundbye headlines a stand-up night with Raegan Niemela. $15 in advance, $20 at the door; 18+.",
+   "image": "/photos/ev-cactus-claire-sundbye.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "10:30-11:30 am",
+   "title": "Toddler Storytime with Play Group",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509740",
+   "kind": "Family",
+   "desc": "Stories, songs, rhymes and movement for kids 3 and under with a caregiver, then open play in the children's room. Free; siblings welcome.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "3:30-5:30 pm",
+   "title": "Read, Play, Create!",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17510754",
+   "kind": "Family",
+   "desc": "Drop-in games, new-book picks and crafts with the children's librarian, for kids 6-12. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7 pm",
+   "title": "Oh Well, Ok, Courtesy Call, Paper Valley + Nothing of Consequence",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/oh-well-ok-courtesy-call-paper-valley/",
+   "kind": "Music",
+   "desc": "A four-band all-ages bill. $15 in advance, $20 at the door.",
+   "image": "/photos/ev-cactus-oh-well-ok.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "10:30-11:30 am",
+   "title": "Baby Storytime",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509916",
+   "kind": "Family",
+   "desc": "Simple stories, songs and gentle movement, then play time, for babies up to 18 months with caregivers. Free; siblings welcome.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "6 pm doors, 6:30 pm show",
+   "title": "Krooked EP release with Garden Home, Yabai, Reality Control + Face Erased",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/krooked-release-show-garden-home-yabai-reality-control-face-erased/",
+   "kind": "Music",
+   "desc": "Krooked celebrates a new EP with four more heavy bands. $10 in advance, $15 at the door; all ages.",
+   "image": "/photos/ev-cactus-krooked-release.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "6-10 pm",
+   "title": "Holy Joke & Crewneck with Mattea Joy & Devanbach",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/holy-joke-crewneck-with-mattea-joy-devanbach/",
+   "kind": "Music",
+   "desc": "Four acts share a Friday night bill at The Sugar Maple. $10 in advance, $15 at the door.",
+   "image": "/photos/ev-sugar-maple-holy-joke.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "The Sugar Maple's holiday hours",
+   "summary": "The Sugar Maple, 441 E. Lincoln Ave., posted that it is open Christmas Eve, Christmas Day, New Year's Eve and New Year's Day, 4 p.m. to close. The New Year's dates are still ahead; not in the last 7 issues (checked). Its New Year's Eve party with DJ Saebra is already in events.",
+   "url": "https://www.instagram.com/p/DhTwwOphOYz/",
+   "date": "2026-12-23",
+   "image": "/photos/sugar-maple-holiday-hours-1223.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Happy Dough Lucky sold out for Christmas, back Saturday at 9 a.m.",
+   "summary": "Happy Dough Lucky, 2691 S. Kinnickinnic Ave., posted Christmas night that it sold out and closed early, and reopens Saturday, Dec. 26, at 9 a.m. A second post says it is open until midnight. Small practical note at most; yesterday's issue already carried its Christmas Day hours.",
+   "url": "https://www.instagram.com/p/DhZf3QUDpiq/",
+   "date": "2026-12-25",
+   "image": "/photos/happy-dough-lucky-sold-out-1225.jpg",
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "14th District office hours, Jan. 26",
+   "summary": "Ald. Marina Dimitrijevic holds in-district office hours Tuesday, Jan. 26, 6-7:30 p.m., in the Llewellyn Community Room of the Bay View Library, 2566 S. Kinnickinnic Ave., per the library's calendar. Outside the 14-day events window; a candidate for coming_up and for Events closer to the date (kind Civic).",
+   "url": "https://mpl.libnet.info/event/18146220",
+   "date": "2026-12-26",
+   "image": "/photos/venues/bay-view-branch.jpg",
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Blackbird Bar pinball tournament, Sun. Jan. 3",
+   "summary": "Blackbird Bar, 3007 S. Kinnickinnic Ave., runs pinball tournaments the first Sunday and third Wednesday of each month at 6 p.m., all welcome (its pinball page); OutMKE lists the Jan. 3 one. Not added to events: no usable photo (no og:image, and the directory entry has no venue photo).",
+   "url": "https://www.blackbirdbayview.com/pinball",
+   "date": "2026-12-26",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "No new public-records leads",
+   "summary": "records.py: the same three council files as recent nights (261244 Milwaukee Bulk Terminals lease, ran Dec. 18; 261286 a routine BOZA reappointment; 26188 a vacant-building fee appeal for a home, heard by the Administrative Review Board of Appeals Dec. 29, not news and names private appellants). District 14 liquor licenses are renewals, places already listed, west of I-43 or south of coverage (Bad Moon Saloon, Kainth Beer & Liquor on E. Howard). The only 4+ unit MPROP sale, 2421 S. 5th Pl. (Nov. 3, about $195,000), maps just west of I-43/94 on the Census geocoder and OpenStreetMap, so it is outside coverage.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-26",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "spotlight",
+   "name": "Spotlight candidates: busy posters this week",
+   "summary": "Busiest directory accounts in tonight's rotation (posts in the last 7 days): Bay View Church (@bayviewmethodist) 12, BC Modern 11, Milwaukee Makers Market 11, Happy Dough Lucky 11, Artery Ink 10, Ela Mari Boutique 10, Catrina Cafe 10. Check content/spotlights.json before picking; Ladies of the Loon (9) was suggested yesterday.",
+   "url": "https://www.instagram.com/bayviewmethodist/",
+   "date": "2026-12-26",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Fills: none drafted. records.py had nothing new and in coverage (see the records lead); no council, committee, BOZA, licensing or Plan Commission meeting with a Bay View item is posted for the next two weeks (Legistar's calendar shows only the Dec. 29 Administrative Review Board of Appeals, whose District 14 item is a private homeowner's fee appeal); Bay View by the numbers already ran Dec. 20 this week; today is Saturday, so no City Hall this week or New on KK.",
+  "Officials' pages read in Chrome: Ald. Dimitrijevic (newest release Nov. 6), the County Board news list (no new Eckblad item), Mayor Johnson (Dec. 21 sales-tax release, citywide, not Bay View), Rep. Clancy, Rep. Sinicki, Sen. Larson (Dec. 14 committee chair release, already old), Rep. Moore (Nov. 13) and County Executive Crowley (Oct. 9): nothing new for Bay View in the last 24 hours. MPS board member O'Halloran's page not opened (no news page).",
+  "Calendars: Cactus Club (homepage and event pages), OutMKE's Bay View page, Bay View Library (MPL event pages), The Sugar Maple, Puddler's Hall, BVNA (only Puzzle Palooza on Feb. 7, already covered Dec. 14) and Eventbrite's Bay View search (nothing new in Bay View in the next two weeks; Honeypie's Jan. 21 pie class at Palomino was flagged Dec. 10) checked. Bandsintown and Bay View Gallery Night not checked tonight; Bay View Historical Society shows only the Jan. 2 open house (already listed) and a June 2027 landmark dedication.",
+  "Events skipped: Happy Dough Lucky's Thursday Trivia-rcade (OutMKE's only source is a Facebook post); Puddler's weekly Table Tennis Club on Jan. 7 (weekly repeat of the Dec. 31 listing); OutMKE's 'Milwaukee Record Halftime Show @ Cactus Club' on Jan. 8 (not on Cactus Club's own calendar, which lists the Krooked show that night); Heirloom MKE's Jan. 8 pop-up (at Lion's Tail Brewing, not Bay View).",
+  "Instagram: images from 8 posts were fetched one at a time to read their text; 2 kept (Sugar Maple holiday hours, Happy Dough Lucky). The Blood drive photo is Cactus Club's own and shows donors from a distance; swap for a crop or the venue photo if it reads as too personal.",
+  "records.py: building permits table empty on the city portal (expected). Liquor and MPROP tables loaded; no rerun needed."
+ ],
+ "alerts": []
+}
