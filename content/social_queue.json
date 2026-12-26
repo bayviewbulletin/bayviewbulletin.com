@@ -1311,7 +1311,9 @@
       "https://bayviewbulletin.com/fb/2026-12-26/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "2252489538810014",
+    "done_at": "2026-12-26T14:00:05+00:00"
   },
   {
     "id": "2026-12-26-story-02",
@@ -1321,6 +1323,8 @@
       "https://bayviewbulletin.com/fb/2026-12-26/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "2245691989493215",
+    "done_at": "2026-12-26T14:00:05+00:00"
   }
 ]
