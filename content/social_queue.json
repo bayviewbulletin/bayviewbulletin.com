@@ -1334,7 +1334,10 @@
     "images": [],
     "video": "https://bayviewbulletin.com/fb/2026-12-27-reel/reel.mp4",
     "caption": "This week in Bay View, Milwaukee (week of Dec. 21):\n→ Three candidates file for Bay View's open school board seat\n→ Buzz: Tenuta's celebrates 23 years in Bay View\n→ Holiday hours: Honeypie, Small Change, New Barons and 10 more\n→ Weekend pick: Boxing Day at Busby's\n→ Holiday hours: Heirloom, doh'p, Paloma and four more\n→ Buzz: Wheel & Sprocket's leftover trees are now free with any purchase\n\nThe Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "122117953503562745",
+    "done_at": "2026-12-27T11:43:39+00:00",
+    "video_id": "2052712345409757"
   },
   {
     "id": "2026-12-27",
@@ -1351,7 +1354,9 @@
       "https://bayviewbulletin.com/fb/2026-12-27/08.jpg"
     ],
     "caption": "New Year's hours: Groppi's, Wioletta's, Goodkind and Santino's\n\nBay View in 60 seconds, Sunday (news for Milwaukee's Bay View neighborhood):\n→ Today: $2 bowling at Bay View Bowl, Lil Rev at Sugar Maple and an 8 p.m. show at Cactus Club.\n→ In the Buzz: a Howard Avenue gas station will put out a free food bin starting Tuesday.\n→ New Year's Day: free Yoga Fest at Beulah Brinton Community Center, 9-11:45 a.m.; register online.\n→ Spotlight: G. Groppi Food Market, selling groceries on Russell Avenue since 1913.\n→ History: the Logan and Potter corner that's now Burnhearts was a tavern by 1894.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
-    "status": "queued"
+    "status": "scheduled",
+    "post_id": "1454123357784815_122117953905562745",
+    "done_at": "2026-12-27T11:43:39+00:00"
   },
   {
     "id": "2026-12-27-story-01",
