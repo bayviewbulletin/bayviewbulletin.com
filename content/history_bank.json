@@ -75,50 +75,6 @@
    },
    "notes": "NEEDS A FREE PHOTO before it runs (Dec. 17 run swapped it out: the Urban Milwaukee photo fails site_check; Wikimedia was rate-limiting). Free sources; single source (Horne's Bar Exam, from city permit records). The 2015 article is the latest ownership info; CHECK the current owner and that the bar is open before running, and trim the Creed sentence if ownership has changed. PHOTO is Urban Milwaukee's (news outlet): site only with credit; use a typographic panel on social or find a free photo.",
    "banked": "2026-12-13"
-  },
-  {
-   "run_on": "2026-12-27",
-   "history": {
-    "year": 1894,
-    "date": "1894",
-    "match": "any date",
-    "topic": "business",
-    "title": "Burnhearts: a Logan Avenue corner tap since the 1890s",
-    "text": "The Logan and Potter corner that's now Burnhearts shows up as a tavern on an 1894 map. It's been Carl's, O'Brien's Call Box and, since 2007, Burnhearts.",
-    "body": "The two-story building at 2599 S. Logan Ave., at Potter Avenue, is the classic Bay View pattern: a tavern on the ground floor and the owner's home upstairs. City records date it to 1900, but it appears on an 1894 map, and when the city surveyed taverns in 1934 the clerk noted it had been a tavern since it was built. Its first known owner, Carl Mielhardt, also put up a big livery barn next door in 1889.\n\nLike its neighbors, it was licensed as a \"soft drink parlor\" during Prohibition. In 1934, as beer came back, the owner leased it out as a tavern again. By the late 1940s Carl Radomski owned it, and for two decades it was Carl's Bar, then Carl's Cocktail Bar and, by 1967, Carl's Supper Club.\n\nThe 1980s brought Sud's Tavern and then O'Brien's Call Box, a name that stuck through a later owner's Flanigan's Call Box. In late 2006 William and Jessica Seidel bought the building and gutted it, and in July 2007 they reopened it as Burnhearts. Writing for the bar's ninth anniversary in 2016, Urban Milwaukee's Michael Horne praised how lived-in the rehab already looked.\n\nThe 1980s survey photo and a recent one show how little the corner's shape has changed, with new siding, a solar roof and a row of barrels out front.",
-    "now": {
-     "name": "Burnhearts",
-     "url": "/directory.html"
-    },
-    "source_name": "Urban Milwaukee, June 15, 2016 (Michael Horne, Bar Exam)",
-    "source_url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/",
-    "links": [
-     {
-      "label": "Urban Milwaukee (2016): Burnhearts builds on 122-year history",
-      "url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/"
-     },
-     {
-      "label": "Wisconsin Historical Society: 2599 S. Logan Ave. property record",
-      "url": "https://wisconsinhistory.org/Records/Property/HI100508"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-burnhearts-survey.jpg",
-     "alt": "Black-and-white survey photo of the two-story corner tavern at Logan and Potter, with a shingled awning and bare trees",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://wisconsinhistory.org/Records/Property/HI100508"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-burnhearts-2010s.jpg",
-      "alt": "Burnhearts today, a blue two-story corner tavern with barrels and picnic tables out front",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://wisconsinhistory.org/Records/Property/HI100508"
-     }
-    ]
-   },
-   "notes": "Free sources; single main source (Horne's Bar Exam, from city permit records), plus WHS photos. The article mentions the bar's playful claims of a brothel/gambling past and says there's no evidence; left out. Private early tenants/lessees left unnamed except owners in a business role. The archive_research then_and_now entry for 2599 S. Logan matches. CHECK current ownership (2016 info) before running; the body only says the Seidels opened it in 2007.",
-   "banked": "2026-12-20"
   }
  ],
  "spares": [
@@ -1628,6 +1584,51 @@
    "notes": "Free sources; thin and partly conflicting. Land: WHS says acquired 1909 'from the Village of Bay View' (odd, since the village joined Milwaukee in 1887), the 1969 Pagel/Palmer guide says the park was founded in 1922; body says 'the state's survey says the city acquired the land in 1909'. Bathhouse: Living New Deal says the pavilion was built in 1933 with relief labor (CCC listed); WHS says 1934; WMHS says construction began 1933. CCC role unconfirmed, so body says only 'Depression relief labor'. Estes 'in the 1830s' is from WMHS (settled about 93 years before 1928). 1921 photo: WHS lists 'No copyright - United States' but asks for credit and permission for use; same practice as earlier WHS public-domain credits. South Shore Yacht Club had its own item Dec. 18; mentioned only in passing. CHECK South Shore Terrace is still the pavilion's tenant.",
    "banked": "2026-12-20",
    "used": "2026-12-26"
+  },
+  {
+   "run_on": "2026-12-27",
+   "history": {
+    "year": 1894,
+    "date": "1894",
+    "match": "any date",
+    "topic": "business",
+    "title": "Burnhearts: a Logan Avenue corner tap since the 1890s",
+    "text": "The Logan and Potter corner that's now Burnhearts shows up as a tavern on an 1894 map. It's been Carl's, O'Brien's Call Box and, since 2007, Burnhearts.",
+    "body": "The two-story building at 2599 S. Logan Ave., at Potter Avenue, is the classic Bay View pattern: a tavern on the ground floor and the owner's home upstairs. City records date it to 1900, but it appears on an 1894 map, and when the city surveyed taverns in 1934 the clerk noted it had been a tavern since it was built. Its first known owner, Carl Mielhardt, also put up a big livery barn next door in 1889.\n\nLike its neighbors, it was licensed as a \"soft drink parlor\" during Prohibition. In 1934, as beer came back, the owner leased it out as a tavern again. By the late 1940s Carl Radomski owned it, and for two decades it was Carl's Bar, then Carl's Cocktail Bar and, by 1967, Carl's Supper Club.\n\nThe 1980s brought Sud's Tavern and then O'Brien's Call Box, a name that stuck through a later owner's Flanigan's Call Box. In late 2006 William and Jessica Seidel bought the building and gutted it, and in July 2007 they reopened it as Burnhearts. Writing for the bar's ninth anniversary in 2016, Urban Milwaukee's Michael Horne praised how lived-in the rehab already looked.\n\nThe 1980s survey photo and a recent one show how little the corner's shape has changed, with new siding, a solar roof and a row of barrels out front.",
+    "now": {
+     "name": "Burnhearts",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, June 15, 2016 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2016): Burnhearts builds on 122-year history",
+      "url": "https://urbanmilwaukee.com/2016/06/15/bar-exam-burnhearts-builds-on-122-year-history/"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2599 S. Logan Ave. property record",
+      "url": "https://wisconsinhistory.org/Records/Property/HI100508"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-burnhearts-survey.jpg",
+     "alt": "Black-and-white survey photo of the two-story corner tavern at Logan and Potter, with a shingled awning and bare trees",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://wisconsinhistory.org/Records/Property/HI100508"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-burnhearts-2010s.jpg",
+      "alt": "Burnhearts today, a blue two-story corner tavern with barrels and picnic tables out front",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://wisconsinhistory.org/Records/Property/HI100508"
+     }
+    ]
+   },
+   "notes": "Free sources; single main source (Horne's Bar Exam, from city permit records), plus WHS photos. The article mentions the bar's playful claims of a brothel/gambling past and says there's no evidence; left out. Private early tenants/lessees left unnamed except owners in a business role. The archive_research then_and_now entry for 2599 S. Logan matches. CHECK current ownership (2016 info) before running; the body only says the Seidels opened it in 2007.",
+   "banked": "2026-12-20",
+   "used": "2026-12-27"
   }
  ]
 }

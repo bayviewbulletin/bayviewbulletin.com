@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yoga Fest at Beulah Brinton Community Center
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-01-yoga-fest-at-beulah-brinton-community-ce@bayviewbulletin.com
+DTSTAMP:20261227T114028Z
+DTSTART;TZID=America/Chicago:20270101T090000
+DTEND;TZID=America/Chicago:20270101T114500
+SUMMARY:Yoga Fest at Beulah Brinton Community Center
+LOCATION:Beulah Brinton Community Center\, 2555 S. Bay St.\, Milwaukee\, WI
+DESCRIPTION:Milwaukee Recreation's free New Year's Day yoga: traditional at 9\, gentle at 10 and family yoga at 11\; register online\, bring a mat. Free. https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest (via The Bay View Bulletin)
+URL:https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest
+END:VEVENT
+END:VCALENDAR
