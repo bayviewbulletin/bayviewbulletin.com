@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-27",
+ "finished_at": "3:40 a.m.",
+ "instagram": {
+  "opened": 79,
+  "of": 79,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with three saved profiles listed, none clicked; no Milwaukee Marquee account signed in. One ordinary navigate load per profile, about 2:55-3:37 a.m., roughly 20-25 seconds apart, read with one short in-page script per page (grid links and alt-text dates). No login walls, warnings or 21+ gates. --finished and --record done (77 accounts; @clubgaribaldi and @thesugarmaple were opened but not recorded because the first version of the in-page script misread dates on those two pages). @bayviewquickmart is now a private profile (0 recorded). Accounts with posts dated Dec. 26, for --fb: @cactusclubmke, @healiumhotyoga, @outpost_coop, @delaware_house, @wiggleroommke, @happydoughlucky, @acmerecords, @afterglow_mke, @arteryink, @bayviewprintingco, @bcmodernmke, @catrinacafemke, @elamariboutique, @goodkindbayview, @jaliscos_cantina, @ladiesoftheloon, @milwaukeemakersmarket, @plume_vtg, @wywopets, @bridgewatermke. @wywopets posted another dozen adoptable-pet photos on Dec. 26."
+ },
+ "events": [],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Elf pop-up at Lost Whale, Dec. 27-31",
+   "summary": "OutMKE's Bay View page lists an all-day 'Elf Pop-Up' at Lost Whale, 2151 S. Kinnickinnic Ave., Dec. 27-31, sourced from a community Google calendar. Not confirmed on a Lost Whale page: lostwhale.com is now a parked domain for sale, and the bar's Dec. 23 Instagram reel cover shows no details. Confirm before listing.",
+   "url": "https://outmke.com/neighborhood/bay-view/",
+   "date": "2026-12-27",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Christmas tree curbside collection through Jan. 31",
+   "summary": "WTMJ reported Dec. 26 that city crews collect real trees at the curb or alley from Dec. 26 through Jan. 31, 2027; trees must be bare and unbagged, and flocked trees can't be composted. Citywide practical item for the Streets & parking tile or briefing. Confirm on the city's sanitation page and cite that.",
+   "url": "https://wtmj.com/news/2026/12/26/christmas-tree-collection-begins-today/",
+   "date": "2026-12-26",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "County executive handoff Monday",
+   "summary": "Per the Wisconsin Examiner (Dec. 21), Gov.-elect David Crowley leaves the county executive office at noon Monday, Dec. 28; the County Board chair becomes acting county executive, with an interim appointment and a spring special election to follow. Citywide/countywide, not Bay View; possible citywide line on Dec. 28. Not checked on a county page.",
+   "url": "https://wisconsinexaminer.com/",
+   "date": "2026-12-21",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Ald. Dimitrijevic seeks ban on AI chatbot toys",
+   "summary": "Urban Milwaukee (Dec. 24, members-only) reports the District 14 alderwoman wants to ban AI chatbot toys. No release on the Common Council's 2026 news page and no Legistar file found tonight; needs a free primary source (Legistar file or release) before it can run. Also already 3 days old.",
+   "url": "https://urbanmilwaukee.com/2026/12/24/alderwoman-wants-to-ban-ai-chatbot-toys/",
+   "date": "2026-12-24",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "agenda",
+   "name": "No Bay View agenda items posted for the next two weeks",
+   "summary": "Legistar's calendar (checked 3:40 a.m.) shows only the Dec. 29 Administrative Review Board of Appeals; its District 14 item (file 26188) is a private homeowner's fee appeal, not news. No council, committee, Plan Commission or licensing meeting is posted through Jan. 10. A web check found no BOZA meeting until Jan. 14 (not confirmed on the BOZA page).",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-27",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new in coverage",
+   "summary": "Every in-coverage item in tonight's records file has already been reviewed: Milwaukee Bulk Terminals lease (261244) ran Dec. 18 and 21; the District 14 liquor licenses (Todd I Believe I Can Fry, Kainth Beer & Liquor, Dale Z's, RSVR) are directory businesses or renewals; the 2421 S. 5th Pl. sale was reviewed by earlier overnight files. Bad Moon Saloon (4035 S. Clement Ave.) is flagged as not in the directory but is not new: Urban Milwaukee and OnMilwaukee covered it in earlier years.",
+   "url": "https://milwaukee.legistar.com/",
+   "date": "2026-12-27",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon, 4035 S. Clement Ave.",
+   "summary": "Class B tavern license effective Dec. 10, 2026; not in the directory. An existing bar (covered by Urban Milwaukee in 2023 and May 2026), so a directory addition for the weekly upkeep, not an opening story.",
+   "url": "https://urbanmilwaukee.com/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Lost Whale website lapsed",
+   "summary": "lostwhale.com now redirects to a GoDaddy 'domain for sale' page (checked in Chrome Dec. 27). The weekly upkeep should drop or replace the directory's website link; the bar's Instagram (@lostwhalemke) is active (4 posts in the last 7 days).",
+   "url": "https://www.lostwhale.com/",
+   "date": "2026-12-27",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "The Sugar Maple website is a placeholder",
+   "summary": "thesugarmaple.com shows only a site-builder 'Launching Soon' page (checked in Chrome Dec. 27), so it can't serve as an event source. The weekly upkeep may want to note it; the venue's Instagram is active.",
+   "url": "https://thesugarmaple.com/",
+   "date": "2026-12-27",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "@bayviewquickmart is private",
+   "summary": "Instagram shows 'This profile is private' for Bay View Quick Mart; it can't be read signed out. Candidate for the skip tier in the weekly upkeep.",
+   "url": "https://www.instagram.com/bayviewquickmart/",
+   "date": "2026-12-27",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "title": "By the numbers: 3 feet, the deepest point of the Humboldt Park lagoon",
+   "dek": "State records put the park's lagoon at 4 acres, with an average depth of just 2 feet.",
+   "body": "The lagoon at the center of Humboldt Park covers 4 acres and is 3 feet deep at its deepest point, according to the Wisconsin Department of Natural Resources, which lists it as Humboldt Park Pond. Its average depth is 2 feet, and the state describes the bottom as about 90 percent muck.\n\nThe DNR's page lists panfish and largemouth bass, along with three invasive species: Chinese mystery snail, curly-leaf pondweed and Eurasian water-milfoil.\n\nShallow water freezes and thaws faster than a deep lake, so a cold snap is no guarantee of safe ice. Check posted signs before stepping onto any pond.",
+   "tag": "By the numbers",
+   "source_name": "Wisconsin DNR, Humboldt Park Pond facts",
+   "source_url": "https://apps.dnr.wi.gov/lakes/LakePages/LakeDetail.aspx?page=facts&wbic=9700",
+   "date": "2026-12-27",
+   "section": "parks",
+   "image": {
+    "src": "/photos/hist-humboldt-park-now.jpg",
+    "alt": "A paved path curving past a grassy hill and shade trees in Humboldt Park (current photo)",
+    "credit": "Rorr404 / Wikimedia Commons (CC0)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:2024_08_07_Humboldt_Park_2.jpg"
+   },
+   "repeat_ok": "Different topic from the Dec. 17 Humboldt Park history item (the lagoon's 1890s origins); last By the numbers ran Dec. 20 (MPROP assessments), seven days earlier. Verified on the DNR page at 3:40 a.m. Dec. 27. The ice-safety line is general advice, not a DNR statement; drop it if it reads as more than that."
+  }
+ ],
+ "skipped": [
+  "Events: no new events added. Cactus Club's calendar (checked in Chrome through Jan. 4), OutMKE's Bay View page (through Dec. 31) and the agent's web pass turned up only shows already in the last 7 issues, plus the unconfirmed Lost Whale elf pop-up (in leads). Lil Rev at Sugar Maple (Dec. 27) and Twisted Path's Dec. 31 farewell are already listed.",
+  "Calendars: Cactus Club and OutMKE read in Chrome; the MPL Bay View branch filter didn't apply in Chrome (the page showed Central Library), so library events weren't rechecked; Bandsintown, Eventbrite, BVNA, the Bay View Historical Society and Gallery Night were tried only from the workspace web pass, which timed out on several sites and found nothing new. The morning run may want to recheck Jan. 8-10 library listings.",
+  "Officials: the Common Council's 2026 news page has no new District 14 release (newest are the budget, data-center and We Energies releases); the web pass found no Dec. 24-27 releases from Rep. Moore, Mayor Johnson, Rep. Clancy, Rep. Sinicki or Sen. Larson; Sup. Eckblad's county releases are undated; County Executive Crowley leaves office Dec. 28 (lead). MPS board and County Board agendas were not opened in Chrome.",
+  "Fills: one drafted (By the numbers, Humboldt Park lagoon). No From the records (nothing new in coverage, see lead) and no On the agenda (no Bay View items posted; today is Sunday). Not Monday or Friday, so no City Hall this week or New on KK.",
+  "Instagram: images from 5 posts were fetched one at a time to read their text (Lost Whale, Wiggle Room x2, Healium, Bay View UMC); none were new or usable, so all were deleted.",
+  "records.py: building permits table empty on the city portal (expected). Liquor and MPROP tables loaded; no rerun needed."
+ ],
+ "alerts": []
+}
