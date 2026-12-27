@@ -42,6 +42,34 @@
    "source_name": "OnMilwaukee, March 4, 2019; Historic Milwaukee Doors Open; Milwaukee Magazine, June 8, 2017",
    "source_url": "https://onmilwaukee.com/articles/urban-spelunking-at-random",
    "added": "2026-12-20"
+  },
+  {
+   "business": "The Backyard",
+   "facts": "Opened Oct. 31, 2011 by Sam Leaf in a 1909 rusticated concrete-block store and flat (architect William J. Buscher) at 2155 S. KK. A tavern since at least 1934 (Frank Dollack; a soft drink parlor in Prohibition); Setter's Tap from 1957; Brass Keg (1981), Chasers, Slugo's, Pumps, Got-Cha (about 1988-92), Telluride (2008). Coach house out back demolished in 2022 for new outdoor space. Free sources.",
+   "source_name": "Urban Milwaukee, Oct. 20, 2017",
+   "source_url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/",
+   "added": "2026-12-27"
+  },
+  {
+   "business": "Clementines",
+   "facts": "Opened around Halloween 2021 by Robin Koutecky and Amanda Delsart in a 1929 bungalow at 3143 S. Clement Ave. that has been a tavern since 1934 (Lud & Angie's from 1963, Lud & Jerry's in the 1990s, Swig's from about 2002). Free sources.",
+   "source_name": "Urban Milwaukee, Sept. 19, 2022",
+   "source_url": "https://urbanmilwaukee.com/2022/09/19/bar-exam-clementines-evokes-the-new-bay-view/",
+   "added": "2026-12-27"
+  },
+  {
+   "business": "The Mothership",
+   "facts": "Opened April 2019 by bartender Ricky Ramirez (Palomino, Strange Town, Vanguard) in the 1897 corner tavern at 2301 S. Logan Ave., after Urban Bay View (Oct. 2016-March 2019) and Gerry's Diamond Tap (about 25 years, closed 2013). Sci-fi theme, casual cocktails. Free sources.",
+   "source_name": "Urban Milwaukee, March 21, 2019; Oct. 13, 2016",
+   "source_url": "https://urbanmilwaukee.com/2019/03/21/now-serving-the-mothership-landing-in-bay-view/",
+   "added": "2026-12-27"
+  },
+  {
+   "business": "Kelly's Tap",
+   "facts": "Proposed in July 2026 by Kelly and Angelina Brzycki for 3118 S. Chase Ave., a 1929 building with a long line of taverns: The Long Trail Bar & Grill, then Sam Leaf's Sam's Tap (opened 2016-17, closed fall 2025). Check whether it has opened and when before using. Free sources.",
+   "source_name": "Urban Milwaukee, July 24, 2026; OnMilwaukee, Dec. 14, 2018",
+   "source_url": "https://urbanmilwaukee.com/2026/07/24/new-bar-proposed-at-former-sams-tap-site/",
+   "added": "2026-12-27"
   }
  ],
  "spotlight_backstory_fields": {
@@ -175,6 +203,57 @@
    "source_url": "https://wisconsinhistory.org/Records/Property/HI27761",
    "image": "/photos/h-lake-theatre-survey.jpg",
    "added": "2026-12-20"
+  },
+  {
+   "address": "2155 S. Kinnickinnic Ave.",
+   "now": "The Backyard",
+   "then": "August Meyer's 1909 store and flat (then 889 Kinnickinnic Ave.); Frank Dollack's soft drink parlor and, from 1934, tavern; Setter's Tap (1957); Brass Keg, Chasers and others; Telluride (2008). WHS survey photo at /photos/h-backyard-survey.jpg. Free sources.",
+   "source_name": "Urban Milwaukee, Oct. 20, 2017; Wisconsin Historical Society HI107323",
+   "source_url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/",
+   "image": "/photos/h-backyard-survey.jpg",
+   "added": "2026-12-27"
+  },
+  {
+   "address": "3143 S. Clement Ave.",
+   "now": "Clementines",
+   "then": "Arnold Olson's 1929 bungalow (permit said residence only); August Kobiske's tavern from 1934; Lud & Angie's (1963), Lud & Jerry's (early 1990s), Swig's (2002). Free sources.",
+   "source_name": "Urban Milwaukee, Sept. 19, 2022",
+   "source_url": "https://urbanmilwaukee.com/2022/09/19/bar-exam-clementines-evokes-the-new-bay-view/",
+   "added": "2026-12-27"
+  },
+  {
+   "address": "2301 S. Logan Ave.",
+   "now": "The Mothership",
+   "then": "1897 tavern building (originally 99 Logan Ave.; WHS historic name Kazimir Goral); Gerry's Diamond Tap for about 25 years until 2013; Urban Bay View 2016-19. WHS survey photo at /photos/h-mothership-corner-survey.jpg. Free sources.",
+   "source_name": "Urban Milwaukee, Oct. 13, 2016; Wisconsin Historical Society HI100430",
+   "source_url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/",
+   "image": "/photos/h-mothership-corner-survey.jpg",
+   "added": "2026-12-27"
+  },
+  {
+   "address": "3118 S. Chase Ave.",
+   "now": "Kelly's Tap",
+   "then": "1929 building; The Long Trail Bar & Grill; Sam's Tap (Sam Leaf, about 2016-2025). Free sources.",
+   "source_name": "Urban Milwaukee, Jan. 20 and July 24, 2026",
+   "source_url": "https://urbanmilwaukee.com/2026/07/24/new-bar-proposed-at-former-sams-tap-site/",
+   "added": "2026-12-27"
+  },
+  {
+   "address": "2772 S. Kinnickinnic Ave.",
+   "now": "Bay View United Methodist Church",
+   "then": "Trinity Methodist Episcopal Church, built 1888-89 (dedicated March 3, 1889) for a congregation founded in January 1867 in the Milwaukee Iron Co. office; interior remodeled 1956-57 (Lillian and Willis Leenhouts); renamed Bay View United Methodist after the 1968 merger with Bethel EUB. Free sources.",
+   "source_name": "City of Milwaukee, Bay View survey Vol. I and II (1990)",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "address": "1943 E. Trowbridge St.",
+   "now": "Trowbridge Street School",
+   "then": "Built 1893-94 (W. A. Holbrook) on part of Schildknecht's picnic grove as the 17th District Primary School; 1909 west addition; Spencer Tracy attended before WWI. WHS survey photo at /photos/h-trowbridge-school-survey.jpg. Free sources.",
+   "source_name": "City of Milwaukee, Bay View survey Vol. I (1990); Wisconsin Historical Society HI27762",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "image": "/photos/h-trowbridge-school-survey.jpg",
+   "added": "2026-12-27"
   }
  ],
  "then_and_now_fields": {
@@ -338,6 +417,30 @@
    "source_name": "Wikipedia: Bay View High School (Milwaukee)",
    "source_url": "https://en.wikipedia.org/wiki/Bay_View_High_School_(Milwaukee)",
    "added": "2026-12-20"
+  },
+  {
+   "date": "01-07",
+   "year": "1943",
+   "what": "The 1907 Schlitz tied house at 2501 S. Superior St. becomes the Italian American Mutual Aid Society's clubhouse, today's Club Garibaldi (free sources; Club Garibaldi ran Nov. 26, 2026)",
+   "source_name": "Urban Milwaukee, March 25, 2015",
+   "source_url": "https://urbanmilwaukee.com/2015/03/25/bar-exam-club-garibaldis-very-italian-roots/",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "02-25",
+   "year": "1889",
+   "what": "Last service in Bay View's first church, the 1868 frame Methodist church on Wentworth Ave.; the new brick Trinity Methodist Episcopal church is dedicated March 3, 1889 (free sources; banked for Jan. 3, 2027)",
+   "source_name": "City of Milwaukee, Bay View survey Vol. I (1990)",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+   "added": "2026-12-27"
+  },
+  {
+   "date": "03-30",
+   "year": "1947",
+   "what": "Route 11 streetcar tracks on S. Howell Ave. south of Howard Ave. abandoned for buses; the rest of the Howell line followed Oct. 28, 1956, the city's second-to-last streetcar route (free sources)",
+   "source_name": "City of Milwaukee, Bay View survey Vol. II (1990)",
+   "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf",
+   "added": "2026-12-27"
   }
  ],
  "anniversaries_fields": {

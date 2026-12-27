@@ -75,6 +75,294 @@
    },
    "notes": "NEEDS A FREE PHOTO before it runs (Dec. 17 run swapped it out: the Urban Milwaukee photo fails site_check; Wikimedia was rate-limiting). Free sources; single source (Horne's Bar Exam, from city permit records). The 2015 article is the latest ownership info; CHECK the current owner and that the bar is open before running, and trim the Creed sentence if ownership has changed. PHOTO is Urban Milwaukee's (news outlet): site only with credit; use a typographic panel on social or find a free photo.",
    "banked": "2026-12-13"
+  },
+  {
+   "run_on": "2026-12-28",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached on Dec. 27). WHS lists Kazimir Goral as the building's historic name; Urban Milwaukee (2016) names him as an earlier operator of the bar, so the body calls it his corner without giving his years. Urban Milwaukee's 2019 item gives the bar's address as 939 E. Lincoln Ave.; it is the same corner building (2301 S. Logan Ave. is the address in the directory and WHS). The Mothership's later flood closure and reopening (2025) is left out; check its current status before publishing.",
+   "history": {
+    "year": 1897,
+    "date": "1897",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Mothership: a Logan and Lincoln corner tap since 1897",
+    "text": "The two-story tavern at Logan and Lincoln dates to 1897. It was Gerry's Diamond Tap for 25 years, Urban Bay View for three, and since 2019 a sci-fi cocktail bar, The Mothership.",
+    "body": "The corner of South Logan and East Lincoln avenues sits in the Milwaukee Iron Company's Addition, the grid the rolling mill laid out for its workers. The building on the southwest corner went up in 1897, replacing an earlier structure, with small additions in 1898 and 1908, according to the state's historic buildings inventory. Its address was 99 Logan Ave. before Milwaukee renumbered its streets around 1930.\n\nThe inventory files it under the name Kazimir Goral, and Urban Milwaukee's Michael Horne lists Goral among the people who ran a bar there. For a quarter century it was Gerry's Diamond Tap. The name came from a ball diamond that once filled the open land nearby, before the ramp for the lakefront parkway took its place. Gerry's closed in 2013.\n\nIn April 2015 Paul Jonas, who also owned Tonic Tavern on Kinnickinnic, bought the lot and building for $175,000. He remodeled it inside and out and opened Urban Bay View in October 2016. Horne called it very urban, with great views and interesting history.\n\nUrban Bay View served its last drinks on St. Patrick's Day 2019. Jonas kept the building, and bartender Ricky Ramirez, whose resume ran through Palomino, Strange Town and the Vanguard, leased the bar and opened The Mothership that April, with a casual cocktail list and an outer-space theme. A state survey photo from the late 20th century shows the corner with Gerry's sign and a fieldstone front on the tavern corner.",
+    "now": {
+     "name": "The Mothership",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Oct. 13, 2016 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2016): Urban Bay View is unique",
+      "url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/"
+     },
+     {
+      "label": "Urban Milwaukee (2019): The Mothership landing in Bay View",
+      "url": "https://urbanmilwaukee.com/2019/03/21/now-serving-the-mothership-landing-in-bay-view/"
+     },
+     {
+      "label": "OnMilwaukee (2019): The Mothership opens in Bay View",
+      "url": "https://onmilwaukee.com/articles/the-mothership-bay-view"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2301 S. Logan Ave. property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI100430"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-mothership-corner-survey.jpg",
+     "alt": "Black-and-white survey photo of a two-story sided corner building with a fieldstone tavern front and a Gerry's Diamond Tap sign in the window",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI100430"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-29",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). The city's 1990 Bay View survey says the school opened in fall 1894; the WHS record gives 1893 as the year built (construction began in late 1893). Spencer Tracy is mentioned in one line; a spare in the bank is about Tracy's Bay View boyhood, so don't run that spare within a few weeks of this item.",
+   "history": {
+    "year": 1894,
+    "date": "1894",
+    "match": "any date",
+    "topic": "place",
+    "title": "Trowbridge Street School: Bay View's last 19th-century schoolhouse",
+    "text": "In 1894, after a winter when cold classrooms sent pupils home, Bay View got a new cream brick school on Trowbridge Street, built on an old picnic grove.",
+    "body": "When Milwaukee annexed Bay View in 1887, the neighborhood's school on Wentworth Avenue was already worn out. Dover Street School took some of the crowd in 1890, but the old building stayed in use while the Common Council argued about money. The issue came to a head in February 1893, when pupils were sent home because the heating system couldn't keep the rooms warm. That June the council set aside $35,000 for a new school east of the railroad tracks.\n\nThe city paid $4,727 for 13 lots fronting Trowbridge Street between Delaware and Mabbett. The land had been part of a picnic grove owned by a Mr. Schildknecht, a wooded slope that turned into a pond after a heavy rain, according to the city's 1990 Bay View survey. Eight architecture firms answered the call for plans. Walter A. Holbrook, who had partnered with Edward Townsend Mix, won the job.\n\nThe school opened in the fall of 1894 with the old Wentworth school's bell installed in the new building. It had four classrooms on each main floor, an assembly room in the attic and a playroom in the basement. Holbrook mixed a Queen Anne front with a big Romanesque arched entrance and an oriel window above it, all in cream city brick.\n\nIt began as the 17th District Primary School, for grades one through six. Seventh and eighth grades came after 1905, and the first class of 22 graduated in June 1907. A 1909 addition on the west side doubled its size, and since the 1912 renaming of city schools it has carried the street's name. Its best-known pupil was Spencer Tracy, who went there before World War I.",
+    "now": {
+     "name": "Trowbridge Street School",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     },
+     {
+      "label": "Wisconsin Historical Society: Trowbridge Street School property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+     },
+     {
+      "label": "OnMilwaukee (2011): Trowbridge Street School",
+      "url": "https://onmilwaukee.com/articles/trowbridgestreetschool"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-trowbridge-school-survey.jpg",
+     "alt": "Black-and-white survey photo of a three-story cream brick school with a gabled center, an oriel window and a Romanesque arched entrance",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-trowbridge-school-2010s.jpg",
+      "alt": "Trowbridge Street School in winter sun, its cream brick walls and dormers above snowbanks",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+     }
+    ]
+   }
+  },
+  {
+   "run_on": "2026-12-30",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). The date is in both the city's 1990 Bay View survey (Vol. II) and the chicagorailfan.com Milwaukee route table (route 15 Kinnickinnic: streetcars to trolley buses 11/15/53, motor buses 12/30/62). The survey calls it the 'Route #15 Howell Avenue' trolley; the body just says Route 15. Map crop is from a 1927 transit map (public domain).",
+   "history": {
+    "year": 1962,
+    "date": "1962-12-30",
+    "match": "on this day",
+    "topic": "event",
+    "title": "Dec. 30, 1962: Bay View's last electric bus makes its final run",
+    "text": "On this day in 1962, diesel buses replaced the electric trolley buses on Kinnickinnic Avenue, ending 71 years of electric transit in Bay View.",
+    "body": "Bay View rode on electricity for 71 years. The Cream City line, which had brought horsecars to the neighborhood, switched to electric streetcars in 1891. By the early 1900s the Kinnickinnic Avenue car was part of the crosstown Oakland-Delaware Route 15, running down KK, over Pryor Avenue and along Delaware to Oklahoma Avenue, with branches continuing south toward St. Francis and South Milwaukee.\n\nThe line was busy. In 1927, the city's 1990 Bay View survey reports, an average of 1,716 riders a day boarded at Kinnickinnic and Lincoln alone, one of the busiest stops in Milwaukee.\n\nAfter new owners bought the transit system in 1952, streetcars disappeared quickly. Route 15 lost its east side leg in June 1953, and on Nov. 15, 1953, the Kinnickinnic cars gave way to trackless trolleys, rubber-tired buses that still drew power from overhead wires.\n\nThey lasted nine years. On Dec. 30, 1962, diesel buses took over Route 15, and the survey records it as the last electric-powered transit vehicle in Bay View. The rest of the city followed on June 20, 1965, when the last trolley buses made their final trips. Many of the coaches were sold to Mexico City, where they reportedly ran for years. A 1927 transit map shows the old Route 15 streetcar line snaking down KK past Humboldt Park and the South Shore.",
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II (1990)",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Chicago Railfan: Milwaukee transit routes and conversion dates",
+      "url": "https://chicagorailfan.com/bcmkerte.html"
+     },
+     {
+      "label": "Wisconsin Historical Society: 1927 Street Railway and Motor Bus Guide of Milwaukee",
+      "url": "https://www.wisconsinhistory.org/Records/Image/IM99162"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-kk-route-15-map-1927.jpg",
+     "alt": "Detail of a 1927 Milwaukee transit map showing red streetcar lines, including Route 15 along Kinnickinnic Avenue past Humboldt Park and South Shore",
+     "credit": "Street Railway and Motor Bus Guide of Milwaukee, 1927 (public domain), via Wisconsin Historical Society",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Image/IM99162"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2026-12-31",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached); all from Michael Horne's 2022 Bar Exam. Horne gives the 2021 purchase as June 2021 in the text and July 9, 2021 in his fact box; the body says 2021. The Prohibition-era basement bar is Horne's suspicion, so the body hedges it. IMAGE IS NULL: no free photo found (the building isn't in the WHS inventory, and Urban Milwaukee's photos are all rights reserved). The daily run could use the bar's own photo from its website or social media with credit, or the directory photo if there is one.",
+   "history": {
+    "year": 1934,
+    "date": "1934-06-21",
+    "match": "any date",
+    "topic": "business",
+    "title": "Clementines: a 1929 bungalow that's been a Clement Avenue tavern since 1934",
+    "text": "It was built in 1929 as a house, but by 1934 the bungalow at 3143 S. Clement Ave. was a licensed tavern. It's been Lud & Angie's, Swig's and, since 2021, Clementines.",
+    "body": "On June 29, 1929, Arnold Olson took out a permit for a $4,500 frame bungalow on Clement Avenue, with a concrete block basement. The permit said the building was for residence only. Urban Milwaukee's Michael Horne suspects the basement had other uses in the last years of Prohibition.\n\nWhatever went on downstairs, it didn't take long for the house to become a bar. On June 21, 1934, months after repeal, tenant August Kobiske applied to run a tavern on the first floor, and he wrote \"tavern\" as the building's former use. By 1945 owner Clemens Van Beck was carving out an apartment in the back.\n\nAround 1960 Ludwig Babich bought the place. In 1963 he added the limestone-faced front and called it Lud & Angie's. Gerald Prausa, who married into the family, renamed it Lud & Jerry's in the early 1990s, and an inspector in 1994 noted a party room with a small bar in the basement. By late 2002 it was Swig's.\n\nRobin Koutecky and Amanda Delsart bought the building in 2021 and opened Clementines around Halloween that year. Horne wrote in 2022 that the bar honors its history while evoking the new Bay View. Nearly a century on, the house that wasn't supposed to be a bar has been a tavern for more than 90 years.",
+    "now": {
+     "name": "Clementines",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Sept. 19, 2022 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2022/09/19/bar-exam-clementines-evokes-the-new-bay-view/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2022): Clementines evokes the new Bay View",
+      "url": "https://urbanmilwaukee.com/2022/09/19/bar-exam-clementines-evokes-the-new-bay-view/"
+     }
+    ],
+    "image": null,
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2027-01-01",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). Founding date June 1, 2004 is in Port Milwaukee, CBS 58 (2018) and BizTimes (2023). The Milwaukee Clipper link, the 1970 date, the founder's name and the vessel capacity are from Wikipedia only; check before publishing or cut. The terminal's address (2330 S. Lincoln Memorial Dr.) is from the directory. Photo is CC BY-SA 4.0 (Natecation, Wikimedia Commons, July 2, 2021): it shows the bow with the Milwaukee skyline on the horizon.",
+   "history": {
+    "year": 2004,
+    "date": "2004-06-01",
+    "match": "any date",
+    "topic": "business",
+    "title": "Lake Express: the high-speed ferry that revived the run to Muskegon",
+    "text": "In 2004, a high-speed car ferry began sailing from the harbor at the north end of Bay View to Muskegon, Mich., the first service of its kind in the country.",
+    "body": "On June 1, 2004, the Lake Express made its first trips between Milwaukee and Muskegon, Mich. Port Milwaukee says it was the first high-speed auto and passenger ferry in the United States, and it re-established a historic cross-lake route. Its terminal sits on South Lincoln Memorial Drive, along the harbor just north of the South Shore.\n\nThe route itself was old. The steamer Milwaukee Clipper carried passengers and cars between the two cities until 1970, and for more than three decades no regular ferry made the trip. The Lake Express, a catamaran built for the new company in 2004, can carry about 250 passengers and 46 vehicles, according to Wikipedia, and crosses the roughly 80 miles in about two and a half hours.\n\nThe ferry runs from spring into fall, with four crossings a day and six at the height of summer. In its 20th season, in 2023, the company told BizTimes it expected about 100,000 travelers, many of them drivers who'd rather skip Chicago traffic. In 2020 the Milwaukee terminal became the eastern end of the Wisconsin stretch of U.S. Bicycle Route 30.\n\nThe ferry is a Port Milwaukee tenant, one of the harbor businesses that still give Bay View's north end a working waterfront.",
+    "now": {
+     "name": "Lake Express ferry terminal",
+     "url": "/directory.html"
+    },
+    "source_name": "Port Milwaukee: Lake Express",
+    "source_url": "https://port.milwaukee.gov/Port-Mke/Cruises--Recreation/Lake-Express",
+    "links": [
+     {
+      "label": "Port Milwaukee: Lake Express",
+      "url": "https://port.milwaukee.gov/Port-Mke/Cruises--Recreation/Lake-Express"
+     },
+     {
+      "label": "BizTimes (2023): Lake Express Ferry begins 20th season",
+      "url": "https://biztimes.com/lake-express-ferry-begins-20th-season-of-service/"
+     },
+     {
+      "label": "CBS 58 (2018): Lake Express Ferry celebrates 15 seasons",
+      "url": "https://cbs58.com/news/lake-express-ferry-celebrates-15-seasons"
+     },
+     {
+      "label": "Wikipedia: Lake Express",
+      "url": "https://en.wikipedia.org/wiki/Lake_Express"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-lake-express-approaching.jpg",
+     "alt": "View from the bow of the Lake Express ferry over dark blue Lake Michigan, with the Milwaukee skyline faint on the horizon",
+     "credit": "Natecation / Wikimedia Commons (CC BY-SA 4.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Lake_Express_Approaching_Milwaukee.jpg"
+    },
+    "gallery": []
+   }
+  },
+  {
+   "run_on": "2027-01-02",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). Building permit facts are from Michael Horne's 2017 Bar Exam; the assessor dates the building to 1908, the permit to 1909 (WHS also says 1909). Horne spells the 1950s bar both 'Setter's' and 'Settler's'; the body uses Setter's Tap, as on the 1957 sign permit. The 2022 coach house demolition is from Urban Milwaukee's building page. Check that The Backyard is still open before publishing (its owner closed Sam's Tap in 2025).",
+   "history": {
+    "year": 1909,
+    "date": "1909-08-17",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Backyard: a concrete-block corner tap on KK since 1909",
+    "text": "In 1909 August Meyer built a store and flat of rusticated concrete block on Kinnickinnic. It has poured drinks under a dozen names since, and since 2011 as The Backyard.",
+    "body": "On Aug. 17, 1909, August Meyer took out a $3,000 permit for a one-story store and flat at what was then 889 Kinnickinnic Ave. Architect William J. Buscher designed it in rusticated concrete block, the rough-faced block that was popular for a few years before World War I. Five weeks later Meyer spent $1,300 more to add a second story. An older frame cottage stayed behind it on the lot.\n\nBy the 1920s Frank Dollack owned the building. He ran it as a \"soft drink parlor\" during Prohibition, and in September 1934 he applied to run it as a tavern. After World War II Matt Scholtec owned and ran it, still heating with coal until 1966. A 1956 remodel added a stone front, and in 1957 a sign went up for Setter's Tap.\n\nThe names kept changing. Urban Milwaukee's Michael Horne traced the Brass Keg in 1981, then Chasers, Slugo's, Pumps, Got-Cha and Chasers again in quick succession around 1990, and Telluride in 2008, billed as the city's first eco-friendly bar. On Oct. 31, 2011, Sam Leaf opened The Backyard, named for the space out back where customers could grill their own steaks.\n\nIn 2022 the old coach house behind the bar came down to make room for a new outdoor area. A state survey photo from the late 20th century shows the building's block walls much as Buscher drew them.",
+    "now": {
+     "name": "The Backyard",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Oct. 20, 2017 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2017): The Backyard, a unique Bay View bar",
+      "url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/"
+     },
+     {
+      "label": "Urban Milwaukee: 2153-2155 S. Kinnickinnic Ave. building page",
+      "url": "https://urbanmilwaukee.com/building/2153-2155-s-kinnickinnic-ave"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2153-55 S. Kinnickinnic Ave. property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-backyard-survey.jpg",
+     "alt": "Black-and-white survey photo of a two-story building with a rough concrete-block upper floor and a brick tavern front",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-backyard-2010s.jpg",
+      "alt": "The Backyard today, its block walls painted blue-gray and covered with red ivy, next to a shipping container on the sidewalk",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
+     }
+    ]
+   }
+  },
+  {
+   "run_on": "2027-01-03",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). All facts from the city's 1990 Bay View survey, Vol. I (citing the 1881 History of Milwaukee and the church's 1988 centennial booklet); the 2772 S. Kinnickinnic Ave. address is from Vol. II. The survey doesn't say whether the 1889 church stands on the original Wentworth Avenue lot, so the body doesn't claim it. The survey names three founding families; they're left out (not public roles). No free photo of the church was found, so the image is the public-domain 1882 rolling mill illustration already on the site (the first services were held in the iron company's office); swap in a church photo if one turns up.",
+   "history": {
+    "year": 1867,
+    "date": "1867-01",
+    "match": "this month",
+    "topic": "place",
+    "title": "Bay View United Methodist: the congregation that began in the iron mill office",
+    "text": "In January 1867, a handful of iron workers' families held Bay View's first church services in an office at the rolling mill. Their congregation is still on KK today.",
+    "body": "Bay View United Methodist believes it is the oldest congregation in the neighborhood. Its first services were held in January 1867, in an office at the Milwaukee Iron Company's rolling mill, with the Rev. H. C. Tilton of Asbury Methodist Episcopal Church preaching. The company's secretary, J. J. Hagerman, found them the room and later joined. The first members were mill workers and their families, mostly English, Welsh, Scottish and Irish.\n\nThe mill soon needed its office back, and it gave the Methodists a lot on what is now Wentworth Avenue, between Russell and Pryor. The iron works' chief engineer, W. F. Durfee, drew plans for a simple frame Gothic church that cost about $2,200. It was dedicated on April 26, 1868. The company donated lots to several Bay View congregations in those years.\n\nThe church rose and fell with the mill. Members moved away when the works shut down temporarily in 1876, after the Panic of 1873, and came back when production resumed. By 1880 there were 130 members. In 1888 the congregation began a $32,000 cream city brick church in the High Victorian Gothic style and took the name Trinity Methodist Episcopal. The last service in the wooden church was held Feb. 25, 1889, and the new one was dedicated March 3.\n\nIts 1,000-pound bell, cast in Milwaukee in 1885, went quiet when the rope broke in 1929 and rang again in 1984. A 1956-57 remodel by architects Lillian and Willis Leenhouts modernized the interior. In 1968, after a national church merger, Trinity joined with nearby Bethel Evangelical United Brethren to become Bay View United Methodist, at 2772 S. Kinnickinnic Ave.",
+    "now": {
+     "name": "Bay View United Methodist Church",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     },
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 3 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt3.pdf"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-rolling-mills-1882.jpg",
+     "alt": "Illustration of the rolling mills at Bay View in 1882, where the congregation's first services were held",
+     "credit": "Public domain, via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:The_rolling_mills_at_bay_view_milwaukee_1882.jpg"
+    },
+    "gallery": []
+   }
   }
  ],
  "spares": [
