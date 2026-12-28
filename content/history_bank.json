@@ -77,51 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-28",
-   "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached on Dec. 27). WHS lists Kazimir Goral as the building's historic name; Urban Milwaukee (2016) names him as an earlier operator of the bar, so the body calls it his corner without giving his years. Urban Milwaukee's 2019 item gives the bar's address as 939 E. Lincoln Ave.; it is the same corner building (2301 S. Logan Ave. is the address in the directory and WHS). The Mothership's later flood closure and reopening (2025) is left out; check its current status before publishing.",
-   "history": {
-    "year": 1897,
-    "date": "1897",
-    "match": "any date",
-    "topic": "business",
-    "title": "The Mothership: a Logan and Lincoln corner tap since 1897",
-    "text": "The two-story tavern at Logan and Lincoln dates to 1897. It was Gerry's Diamond Tap for 25 years, Urban Bay View for three, and since 2019 a sci-fi cocktail bar, The Mothership.",
-    "body": "The corner of South Logan and East Lincoln avenues sits in the Milwaukee Iron Company's Addition, the grid the rolling mill laid out for its workers. The building on the southwest corner went up in 1897, replacing an earlier structure, with small additions in 1898 and 1908, according to the state's historic buildings inventory. Its address was 99 Logan Ave. before Milwaukee renumbered its streets around 1930.\n\nThe inventory files it under the name Kazimir Goral, and Urban Milwaukee's Michael Horne lists Goral among the people who ran a bar there. For a quarter century it was Gerry's Diamond Tap. The name came from a ball diamond that once filled the open land nearby, before the ramp for the lakefront parkway took its place. Gerry's closed in 2013.\n\nIn April 2015 Paul Jonas, who also owned Tonic Tavern on Kinnickinnic, bought the lot and building for $175,000. He remodeled it inside and out and opened Urban Bay View in October 2016. Horne called it very urban, with great views and interesting history.\n\nUrban Bay View served its last drinks on St. Patrick's Day 2019. Jonas kept the building, and bartender Ricky Ramirez, whose resume ran through Palomino, Strange Town and the Vanguard, leased the bar and opened The Mothership that April, with a casual cocktail list and an outer-space theme. A state survey photo from the late 20th century shows the corner with Gerry's sign and a fieldstone front on the tavern corner.",
-    "now": {
-     "name": "The Mothership",
-     "url": "/directory.html"
-    },
-    "source_name": "Urban Milwaukee, Oct. 13, 2016 (Michael Horne, Bar Exam)",
-    "source_url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/",
-    "links": [
-     {
-      "label": "Urban Milwaukee (2016): Urban Bay View is unique",
-      "url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/"
-     },
-     {
-      "label": "Urban Milwaukee (2019): The Mothership landing in Bay View",
-      "url": "https://urbanmilwaukee.com/2019/03/21/now-serving-the-mothership-landing-in-bay-view/"
-     },
-     {
-      "label": "OnMilwaukee (2019): The Mothership opens in Bay View",
-      "url": "https://onmilwaukee.com/articles/the-mothership-bay-view"
-     },
-     {
-      "label": "Wisconsin Historical Society: 2301 S. Logan Ave. property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI100430"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-mothership-corner-survey.jpg",
-     "alt": "Black-and-white survey photo of a two-story sided corner building with a fieldstone tavern front and a Gerry's Diamond Tap sign in the window",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI100430"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-29",
    "banked": "2026-12-27",
    "notes": "Free sources (MPL archive not reached). The city's 1990 Bay View survey says the school opened in fall 1894; the WHS record gives 1893 as the year built (construction began in late 1893). Spencer Tracy is mentioned in one line; a spare in the bank is about Tracy's Bay View boyhood, so don't run that spare within a few weeks of this item.",
@@ -1917,6 +1872,52 @@
    "notes": "Free sources; single main source (Horne's Bar Exam, from city permit records), plus WHS photos. The article mentions the bar's playful claims of a brothel/gambling past and says there's no evidence; left out. Private early tenants/lessees left unnamed except owners in a business role. The archive_research then_and_now entry for 2599 S. Logan matches. CHECK current ownership (2016 info) before running; the body only says the Seidels opened it in 2007.",
    "banked": "2026-12-20",
    "used": "2026-12-27"
+  },
+  {
+   "run_on": "2026-12-28",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached on Dec. 27). WHS lists Kazimir Goral as the building's historic name; Urban Milwaukee (2016) names him as an earlier operator of the bar, so the body calls it his corner without giving his years. Urban Milwaukee's 2019 item gives the bar's address as 939 E. Lincoln Ave.; it is the same corner building (2301 S. Logan Ave. is the address in the directory and WHS). The Mothership's later flood closure and reopening (2025) is left out; check its current status before publishing.",
+   "history": {
+    "year": 1897,
+    "date": "1897",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Mothership: a Logan and Lincoln corner tap since 1897",
+    "text": "The two-story tavern at Logan and Lincoln dates to 1897. It was Gerry's Diamond Tap for 25 years, Urban Bay View for three, and since 2019 a sci-fi cocktail bar, The Mothership.",
+    "body": "The corner of South Logan and East Lincoln avenues sits in the Milwaukee Iron Company's Addition, the grid the rolling mill laid out for its workers. The building on the southwest corner went up in 1897, replacing an earlier structure, with small additions in 1898 and 1908, according to the state's historic buildings inventory. Its address was 99 Logan Ave. before Milwaukee renumbered its streets around 1930.\n\nThe inventory files it under the name Kazimir Goral, and Urban Milwaukee's Michael Horne lists Goral among the people who ran a bar there. For a quarter century it was Gerry's Diamond Tap. The name came from a ball diamond that once filled the open land nearby, before the ramp for the lakefront parkway took its place. Gerry's closed in 2013.\n\nIn April 2015 Paul Jonas, who also owned Tonic Tavern on Kinnickinnic, bought the lot and building for $175,000. He remodeled it inside and out and opened Urban Bay View in October 2016. Horne called it very urban, with great views and interesting history.\n\nUrban Bay View served its last drinks on St. Patrick's Day 2019. Jonas kept the building, and bartender Ricky Ramirez, whose resume ran through Palomino, Strange Town and the Vanguard, leased the bar and opened The Mothership that April, with a casual cocktail list and an outer-space theme. A state survey photo from the late 20th century shows the corner with Gerry's sign and a fieldstone front on the tavern corner.",
+    "now": {
+     "name": "The Mothership",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Oct. 13, 2016 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2016): Urban Bay View is unique",
+      "url": "https://urbanmilwaukee.com/2016/10/13/bar-exam-urban-bay-view-is-unique/"
+     },
+     {
+      "label": "Urban Milwaukee (2019): The Mothership landing in Bay View",
+      "url": "https://urbanmilwaukee.com/2019/03/21/now-serving-the-mothership-landing-in-bay-view/"
+     },
+     {
+      "label": "OnMilwaukee (2019): The Mothership opens in Bay View",
+      "url": "https://onmilwaukee.com/articles/the-mothership-bay-view"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2301 S. Logan Ave. property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI100430"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-mothership-corner-survey.jpg",
+     "alt": "Black-and-white survey photo of a two-story sided corner building with a fieldstone tavern front and a Gerry's Diamond Tap sign in the window",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI100430"
+    },
+    "gallery": []
+   },
+   "ran": "2026-12-28"
   }
  ]
 }

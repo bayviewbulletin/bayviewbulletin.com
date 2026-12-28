@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Acting county executive swearing-in at South Shore Pavilion
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-29-acting-county-executive-swearing-in-at-s@bayviewbulletin.com
+DTSTAMP:20261228T114014Z
+DTSTART;TZID=America/Chicago:20261229T130000
+DTEND;TZID=America/Chicago:20261229T150000
+SUMMARY:Acting county executive swearing-in at South Shore Pavilion
+LOCATION:South Shore Pavilion\, 2900 S. Shore Drive\, Milwaukee\, WI
+DESCRIPTION:Public ceremony swearing in County Board Chairwoman Marcelia Nicholson-Bovell as acting Milwaukee County executive. https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A (via The Bay View Bulletin)
+URL:https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A
+END:VEVENT
+END:VCALENDAR

@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-12-31-polish-new-year-s-eve-at-component-brewi@bayviewbulletin.com
-DTSTAMP:20261227T114123Z
+DTSTAMP:20261228T114014Z
 DTSTART;TZID=America/Chicago:20261231T140000
 DTEND;TZID=America/Chicago:20261231T160000
 SUMMARY:Polish New Year's Eve at Component Brewing
 LOCATION:Component Brewing Co.\, 2018 S. 1st St.\, Milwaukee\, WI
-DESCRIPTION:Component counts down to the Polish New Year with beer deals and prizes\, the end of its daily countdown specials. https://www.facebook.com/events/1794069754996161/ (via The Bay View Bulletin)
+DESCRIPTION:Component counts down to the Polish New Year with beer deals\, prizes and a free pierogi pilsner toast at 6 p.m. https://www.facebook.com/events/1794069754996161/ (via The Bay View Bulletin)
 URL:https://www.facebook.com/events/1794069754996161/
 END:VEVENT
 END:VCALENDAR
