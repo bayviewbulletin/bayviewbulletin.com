@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-28",
+ "finished_at": "3:12 a.m.",
+ "instagram": {
+  "opened": 18,
+  "of": 77,
+  "stopped_after": "afterglow_mke",
+  "warning": "login redirect on @arteryink (19th profile); sweep stopped",
+  "notes": "Signed out (login page with saved profiles; none clicked). One navigate load per profile, read with one short in-page script (grid links and shortcode dates). Accounts with posts dated Dec. 27 (for --fb): @cactusclubmke, @healiumhotyoga, @acmerecords, @afterglow_mke. Recorded --stopped-after and --record for all 18."
+ },
+ "events": [
+  {
+   "day": "Tue. Dec. 29",
+   "when": "1 pm",
+   "title": "Acting county executive swearing-in at South Shore Pavilion",
+   "where": "South Shore Pavilion, 2900 S. Shore Drive",
+   "link": "https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A",
+   "kind": "Civic",
+   "desc": "Public ceremony swearing in County Board Chairwoman Marcelia Nicholson-Bovell as acting Milwaukee County executive."
+  },
+  {
+   "day": "Sun. Jan. 3",
+   "when": "6 pm",
+   "title": "Pinball tournament at Blackbird",
+   "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
+   "link": "https://www.blackbirdbayview.com/pinball",
+   "kind": "Social",
+   "desc": "Blackbird's first-Sunday pinball tournament on its five rotating machines; the bar says all are welcome."
+  },
+  {
+   "day": "Sun. Jan. 10",
+   "when": "5 pm",
+   "title": "Film: 'Steal This Story, Please!' at Cactus Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/steal-this-story-please/",
+   "kind": "Community",
+   "desc": "Cactus+ screens the documentary portrait of journalist Amy Goodman of Democracy Now! Sliding scale $10-25; all ages.",
+   "image": "/photos/ev-cactus-steal-this-story.jpg"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "1-3 pm",
+   "title": "Crafting Connections: book bedazzling",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013520",
+   "kind": "Community",
+   "desc": "Monthly craft program for older adults; this month, decorate a book with rhinestones. Free; limited to 15, registration required.",
+   "kids": "no"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "6-8 pm",
+   "title": "Wine Down happy hour at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/wine-down/",
+   "kind": "Food",
+   "desc": "Second-Monday wine happy hour: $20 for six samples of small-estate wines from around the world plus a full pour.",
+   "image": "/photos/ev-sugar-maple-wine-down-jan.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "7-9 pm",
+   "title": "Underground Science Society at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/underground-science-society/",
+   "kind": "Social",
+   "desc": "Monthly second-Monday gathering where curious people dig into a different science topic each time.",
+   "image": "/photos/ev-sugar-maple-underground-science-jan.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "agenda",
+   "name": "Acting county executive swearing-in, South Shore Pavilion",
+   "summary": "Milwaukee County public notice: County Board Chairwoman Marcelia Nicholson-Bovell will be sworn in as acting county executive at a public ceremony Tue. Dec. 29, 1 p.m., South Shore Pavilion, 2900 S. Shore Drive. Drafted as a fill and added to events (Civic).",
+   "url": "https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "City committees return Jan. 6",
+   "summary": "Legistar's January calendar: Public Works (Jan. 6, 9 a.m.), Community and Economic Development (Jan. 6, 1:30 p.m.), Public Safety and Health and Steering and Rules (Jan. 7), Licenses (Jan. 8, 9 a.m.), Judiciary and Legislation and Historic Preservation (Jan. 11), Common Council (Jan. 19). No agendas posted yet as of 3:05 a.m., so no Bay View items confirmed. The only city meeting this week is the Dec. 29 Administrative Review Board of Appeals (its District 14 item is outside coverage).",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Bay View Library closed Dec. 31-Jan. 3",
+   "summary": "MPL's Bay View branch hours show it open noon-8 p.m. Dec. 28-29 and 10 a.m.-6 p.m. Dec. 30, then closed Thursday through Sunday for New Year's Eve, New Year's Day and the weekend.",
+   "url": "https://mpl.libnet.info/event/18013520",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new in coverage",
+   "summary": "Tonight's records file matches last night's: the Milwaukee Bulk Terminals lease (261244) already ran Dec. 18 and 21; 26188 is west of I-43 and names private people; 261286 is a BOZA reappointment with no hearing date; the liquor licenses are renewals for open businesses or west of I-43, except Bad Moon Saloon (directory lead, already noted Dec. 27); the four MPROP sales are 1-2 unit homes, one 4-unit building at 2421 S. 5th Pl. (last reviewed Dec. 27), or west of I-43.",
+   "url": "https://milwaukee.legistar.com/Legislation.aspx",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "The Sugar Maple: working website is mysugarmaple.com",
+   "summary": "mysugarmaple.com has a working event calendar (read in Chrome Dec. 28: Wine Down and Underground Science Society on Jan. 11), so the Dec. 27 note that its website is a placeholder applies only to thesugarmaple.com. The weekly upkeep should make sure the directory links mysugarmaple.com.",
+   "url": "https://mysugarmaple.com/event/wine-down/",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon, 4035 S. Clement Ave.",
+   "summary": "Still not in the directory; Class B tavern license effective Dec. 10, 2026 (records.py). Existing bar, so a directory addition, not an opening story.",
+   "url": "https://milwaukee.legistar.com/Legislation.aspx",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [
+  {
+   "section": "development",
+   "weekly": "cityhall",
+   "title": "City Hall this week: acting county executive sworn in at South Shore",
+   "dek": "City committees return Jan. 6 after a holiday week with no council meetings on the calendar.",
+   "body": "The county's top job changes hands in Bay View this week, while City Hall stays mostly quiet until committees come back after New Year's. As of early Monday, the city's meeting calendar showed no Common Council or committee meeting with a Bay View item this week. Here's what's coming:\n\n- Tue. Dec. 29, 1 p.m.: County Board Chairwoman Marcelia Nicholson-Bovell is to be sworn in as acting Milwaukee County executive at the South Shore Pavilion, 2900 S. Shore Drive. It's a public event ([county notice](https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A)).\n- Dec. 31-Jan. 3: the Bay View Library is closed for New Year's Eve, New Year's Day and the weekend ([MPL](https://mpl.libnet.info/event/18013520)).\n- Wed. Jan. 6: the Public Works Committee (9 a.m.) and the Community and Economic Development Committee (1:30 p.m.) hold their first meetings of 2027 at City Hall, 200 E. Wells St. Agendas aren't posted yet ([calendar](https://milwaukee.legistar.com/Calendar.aspx)).\n- Still waiting: Port Milwaukee's lease change at 1201 E. Bay St. remains in the Public Works Committee ([file 261244](https://milwaukee.legistar.com/LegislationDetail.aspx?ID=75537&GUID=6B21C9F9-9EBC-46F5-8F04-BA89A24ADBCD)).\n- Fri. Jan. 8, 9 a.m.: the Licenses Committee meets; no agenda yet ([calendar](https://milwaukee.legistar.com/Calendar.aspx)).\n\nThe next Common Council meeting on the calendar is Jan. 19.",
+   "tag": "City Hall",
+   "source_name": "City of Milwaukee meeting calendar (Legistar)",
+   "source_url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-28",
+   "image": {
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Milwaukee_June_2022_19_(Milwaukee_City_Hall).jpg?width=800",
+    "alt": "Milwaukee City Hall",
+    "credit": "Michael Barera, CC BY-SA 4.0 / Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_June_2022_19_(Milwaukee_City_Hall).jpg"
+   },
+   "note_for_morning_run": "Calendar read in Chrome at about 3:05 a.m. (This Month and Next Month views). Agendas for Jan. 6-11 were 'Not available'. The Dec. 29 Administrative Review Board of Appeals item (file 26188) is a vacant-building fee appeal for an address west of I-43 that names private people, so it's left out. The swearing-in line overlaps the On the agenda fill below: use one or the other as the full story."
+  },
+  {
+   "section": "development",
+   "title": "Acting county executive to be sworn in Tuesday at South Shore Pavilion",
+   "dek": "County Board Chair Marcelia Nicholson-Bovell takes the oath at 1 p.m. Dec. 29 in South Shore Park.",
+   "body": "Milwaukee County's next acting county executive will be sworn in on Bay View's lakefront. A public notice posted on the county's legislative calendar says County Board Chairwoman Marcelia Nicholson-Bovell will take the oath as acting county executive at 1 p.m. Tuesday, Dec. 29, at the South Shore Pavilion, 2900 S. Shore Drive.\n\nThe notice calls the ceremony a public event. It also warns that enough supervisors may attend to count as a meeting of the County Board or its committees, but says no business will be taken up.\n\nThe county notice lists its accommodation contacts for anyone who needs help attending.",
+   "tag": "On the agenda",
+   "source_name": "Milwaukee County public notice (Legistar)",
+   "source_url": "https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A",
+   "date": "2026-12-28",
+   "image": {
+    "src": "/photos/news-south-shore-warm.jpg",
+    "alt": "Sailboats moored off South Shore Park, with the rocky shoreline and lakefront path in the foreground (stock photo)",
+    "credit": "Michael Barera / Wikimedia Commons (CC BY-SA 4.0)",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:South_Shore_Park_September_2026_1.jpg"
+   },
+   "note_for_morning_run": "Verified on the county's Legistar notice (agenda PDF read in Chrome). It doesn't say why the office is changing hands; the Dec. 27 overnight lead (Wisconsin Examiner, Dec. 21) says County Executive David Crowley leaves office Dec. 28 as governor-elect. Confirm that from a news source before adding it."
+  }
+ ],
+ "skipped": [
+  "Instagram: stopped after 18 of 77 profiles at a login redirect on @arteryink (see alerts). The other 59 go first next time (--stopped-after recorded). No posts were downloaded.",
+  "Events: 6 new events added (Dec. 29 swearing-in; Jan. 3 Blackbird pinball; Jan. 10 Cactus Club film; Jan. 11 Sugar Maple Wine Down and Underground Science Society; Jan. 11 library Crafting Connections). Blackbird and the library event have no flyer image (their pages have none). A ChessBar 'Chess Meetup' at Sugar Maple on Jan. 7 (Eventbrite) was left out: it's a third-party app listing that Sugar Maple's own calendar doesn't show, and it overlaps Sugar Maple's Jan. 7 mahjong night.",
+  "Calendars checked in Chrome: Cactus Club (home and events pages), Club Garibaldi (its site sends readers to Instagram for shows), OutMKE Bay View page (through mid-January), MPL Bay View branch (next week: all already listed), Eventbrite Bay View, Sugar Maple. Bandsintown not checked (venue page ID not at hand); BVNA, Bay View Historical Society and Gallery Night sites not checked tonight. site_events.py ran (186 sites); its only new in-range items were the Sugar Maple Jan. 11 events.",
+  "Officials: Ald. Dimitrijevic's District 14 page shows no new newsletter (newest October 2026). State and federal officials' pages not opened tonight. MPS board calendar not checked (winter break).",
+  "Fills: City Hall this week (Monday) and one On the agenda drafted. No From the records (nothing new in coverage) and no By the numbers (ran Dec. 27).",
+  "records.py: building permits table empty on the city portal (expected); liquor and MPROP tables loaded, no rerun needed. A Legistar file page (261244) returned 'Invalid parameters' in Chrome tonight; the status above is from records.py."
+ ],
+ "alerts": [
+  "Instagram showed a login wall: loading instagram.com/arteryink/ (the 19th profile) redirected to the login page (URL flagged is_from_rle), so the sweep stopped there as the rules require. Early in the sweep several loads were closer together than the 20-30 seconds the rules ask for (roughly 10-20 seconds) before I added pauses; that likely triggered it. No account was signed in (the login page listed saved profiles fernwood_arts_fest_mke, mkemarquee and benjamin.w.wilson; none clicked; no Milwaukee Marquee session active). The morning run should not retry Instagram today."
+ ]
+}
