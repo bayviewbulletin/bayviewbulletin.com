@@ -18,7 +18,8 @@
   "lon": -87.90944,
   "website": "https://ptplus.com/locations/bay-view/",
   "note": "In the suite A Space for Change Movement Studio used (same phone); renamed Dec. 7, 2026",
-  "facebook": "ptpluswisconsin"
+  "facebook": "ptpluswisconsin",
+  "links_checked": 1
  },
  {
   "name": "Acme Records",
@@ -476,7 +477,8 @@
   "lat": 42.99497,
   "lon": -87.90435,
   "facebook": "brewjascoffeemke",
-  "instagram": "brewjascoffeemke"
+  "instagram": "brewjascoffeemke",
+  "links_checked": 1
  },
  {
   "name": "Brickyard Gym",
@@ -485,7 +487,8 @@
   "lat": 42.99672,
   "lon": -87.89824,
   "website": "https://brickyard-gym.com",
-  "facebook": "p/Brickyard-Gym-100057527084418"
+  "facebook": "p/Brickyard-Gym-100057527084418",
+  "links_checked": 1
  },
  {
   "name": "Bridgewater Modern Grill",
@@ -665,7 +668,8 @@
   "lat": 42.988,
   "lon": -87.89782,
   "website": "https://www.uccmke.org/",
-  "facebook": "christchurchbayview"
+  "facebook": "christchurchbayview",
+  "links_checked": 1
  },
  {
   "name": "Cival",
@@ -785,7 +789,8 @@
   "lon": -87.90983,
   "website": "https://www.countrymaid.com",
   "facebook": "CountryMaidMKE",
-  "note": "Food manufacturer"
+  "note": "Food manufacturer",
+  "links_checked": 1
  },
  {
   "name": "Cozy Collective",
@@ -825,7 +830,8 @@
   "lat": 42.98142,
   "lon": -87.87954,
   "website": "https://creamcityrealestate.com/",
-  "facebook": "creamcityre"
+  "facebook": "creamcityre",
+  "links_checked": 1
  },
  {
   "name": "DC's Mad House",
@@ -843,7 +849,8 @@
   "lat": 43.00409,
   "lon": -87.90528,
   "website": "https://www.deeprootsmassage.com/",
-  "facebook": "DeepRootsLLC"
+  "facebook": "DeepRootsLLC",
+  "links_checked": 1
  },
  {
   "name": "Delaware House",
@@ -864,7 +871,8 @@
   "lon": -87.89817,
   "social_note": "No website or social accounts found (checked Nov. 13)",
   "website": "https://www.delongcompany.com",
-  "facebook": "delongcompany"
+  "facebook": "delongcompany",
+  "links_checked": 1
  },
  {
   "name": "doh'p",
@@ -883,7 +891,8 @@
   "website": "https://domandphildemarinis.com",
   "lat": 43.00067,
   "lon": -87.89336,
-  "facebook": "profile.php?id=100063623260526"
+  "facebook": "profile.php?id=100063623260526",
+  "links_checked": 1
  },
  {
   "name": "Downtown Montessori Academy",
@@ -910,7 +919,8 @@
   "lat": 43.00313,
   "lon": -87.90506,
   "instagram": "eggandflourmke",
-  "website": "https://www.greateffingpasta.com"
+  "website": "https://www.greateffingpasta.com",
+  "facebook": "EggandFlourMKE"
  },
  {
   "name": "Ela Mari Boutique",
@@ -929,7 +939,8 @@
   "lat": 42.98833,
   "lon": -87.89422,
   "website": "http://www.embarkpetspa.com/",
-  "facebook": "profile.php?id=100063643927431"
+  "facebook": "profile.php?id=100063643927431",
+  "instagram": "embarkpetspa"
  },
  {
   "name": "Erth Dispensary",
@@ -958,7 +969,8 @@
   "lat": 43.00113,
   "lon": -87.90792,
   "website": "https://www.exfabula.org",
-  "facebook": "ExFabula"
+  "facebook": "ExFabula",
+  "instagram": "exfabula"
  },
  {
   "name": "Eyes on the Lake",
@@ -985,7 +997,8 @@
   "lat": 43.00407,
   "lon": -87.90508,
   "instagram": "fiberfeverco",
-  "website": "https://fiberfeverco.com"
+  "website": "https://fiberfeverco.com",
+  "links_checked": 1
  },
  {
   "name": "Refinishing & Plating Co.",
@@ -1032,7 +1045,8 @@
   "lat": 43.00389,
   "lon": -87.90493,
   "website": "https://www.futendojo.com",
-  "facebook": "futen.dojo"
+  "facebook": "futen.dojo",
+  "instagram": "genbukanfutendojo"
  },
  {
   "name": "G. Groppi Food Market",
@@ -1041,7 +1055,8 @@
   "facebook": "GroppisMarket",
   "website": "https://groppis.com",
   "lat": 42.99835,
-  "lon": -87.89083
+  "lon": -87.89083,
+  "instagram": "groppismarket"
  },
  {
   "name": "Gamma Piercing",
@@ -1069,7 +1084,8 @@
   "facebook": "getdolledupmke2",
   "website": "https://getdolledupmke.com",
   "lat": 43.00498,
-  "lon": -87.906
+  "lon": -87.906,
+  "instagram": "getdolledupmke"
  },
  {
   "name": "Gingerz",
@@ -1089,7 +1105,8 @@
   "lat": 42.98634,
   "lon": -87.90523,
   "instagram": "theglamroom_mke",
-  "facebook": "theglamroommke"
+  "facebook": "theglamroommke",
+  "links_checked": 1
  },
  {
   "name": "Gold Rush Chicken",
@@ -1098,7 +1115,8 @@
   "lat": 42.98089,
   "lon": -87.90742,
   "website": "https://www.goldrushchicken.org/",
-  "facebook": "Gold-Rush-Chicken-107606487613909"
+  "facebook": "Gold-Rush-Chicken-107606487613909",
+  "instagram": "goldrushchicken"
  },
  {
   "name": "Golden Honey Pancakes & Cafe",
@@ -1128,7 +1146,8 @@
   "lat": 42.98297,
   "lon": -87.88076,
   "instagram": "goodlandantiques",
-  "facebook": "p/Good-Land-Antiques-LLC-100054433003552"
+  "facebook": "p/Good-Land-Antiques-LLC-100054433003552",
+  "links_checked": 1
  },
  {
   "name": "Gordo's Bubble Waffles",
@@ -1173,8 +1192,8 @@
   "address": "2215 S. Kinnickinnic Ave.",
   "lat": 43.00433,
   "lon": -87.90547,
-  "website": "https://mkehair.com",
-  "facebook": "HairExperienceBayView"
+  "facebook": "HairExperienceBayView",
+  "links_checked": 1
  },
  {
   "name": "Happy Dough Lucky",
@@ -1289,7 +1308,8 @@
   "lat": 42.99589,
   "lon": -87.89704,
   "website": "https://huebayview.com",
-  "facebook": "huemilwaukee"
+  "facebook": "huemilwaukee",
+  "instagram": "eat_at_hue"
  },
  {
   "name": "Humboldt Park K-8 School",
@@ -1317,7 +1337,7 @@
   "lon": -87.91135,
   "instagram": "ianspizzamke",
   "website": "https://ianspizza.com",
-  "note": "Location planned at River One (Urban Milwaukee, July 2026); confirm it has opened",
+  "note": "Harbor District location at River One; open Wed.-Sun. per ianspizza.com (checked Dec. 28, 2026)",
   "facebook": "IansPizzaMadison"
  },
  {
@@ -1337,7 +1357,8 @@
   "lat": 42.99911,
   "lon": -87.9049,
   "instagram": "inkspottattoo_mke",
-  "facebook": "p/The-Ink-Spot-Tattoo-Studio-100063613060095"
+  "facebook": "p/The-Ink-Spot-Tattoo-Studio-100063613060095",
+  "links_checked": 1
  },
  {
   "name": "Integrative Wellness Center for Holistic Health",
@@ -1346,7 +1367,8 @@
   "lat": 42.98642,
   "lon": -87.9052,
   "website": "https://iwbayview.app",
-  "instagram": "iwbayview"
+  "instagram": "iwbayview",
+  "facebook": "iwellnessandyoga"
  },
  {
   "name": "Iron Fist Tattoo",
@@ -1413,7 +1435,8 @@
   "lat": 43.00032,
   "lon": -87.90163,
   "website": "https://karmacafemke.square.site/",
-  "instagram": "karmacafemke"
+  "instagram": "karmacafemke",
+  "facebook": "p/Karma-Cafe-Smoothie-Bar-100066722303364"
  },
  {
   "name": "Kelly's Tap",
@@ -1538,7 +1561,9 @@
   "address": "2326 S. Kinnickinnic Ave.",
   "lat": 43.00249,
   "lon": -87.90369,
-  "facebook": "LinearSalon"
+  "facebook": "LinearSalon",
+  "verify": true,
+  "note": "No 2025-26 activity found (Dec. 28, 2026)"
  },
  {
   "name": "Lion's Tooth",
@@ -1594,7 +1619,10 @@
   "lat": 42.98768,
   "lon": -87.90489,
   "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
+  "social_note": "No website or social accounts found (checked Nov. 13)",
+  "facebook": "LutheranChurchGreatSpirit",
+  "verify": true,
+  "note": "No 2025-26 activity found (Dec. 28, 2026)"
  },
  {
   "name": "Luv 2",
@@ -1611,7 +1639,7 @@
   "address": "2197 S. Kinnickinnic Ave.",
   "lat": 43.00458,
   "lon": -87.90576,
-  "website": "https://macspetdepotbarkery.com/",
+  "website": "https://petdepot.net/macs",
   "note": "Wisconsin pet store chain",
   "instagram": "macspetdepotbarkery",
   "facebook": "macspetdepotbarkery"
@@ -1632,7 +1660,8 @@
   "lat": 42.99971,
   "lon": -87.90489,
   "website": "https://www.maprealtygroup.com",
-  "facebook": "maprealtymke"
+  "facebook": "maprealtymke",
+  "links_checked": 1
  },
  {
   "name": "McLaughlin & Hayes Hat Co.",
@@ -1698,7 +1727,8 @@
   "lat": 42.998,
   "lon": -87.89847,
   "website": "https://milwaukeemakerspace.org/",
-  "facebook": "profile.php?id=100064867022933"
+  "facebook": "mkemakerspace",
+  "instagram": "themilwaukeemakerspace"
  },
  {
   "name": "Milwaukee Parkside School for the Arts",
@@ -1706,7 +1736,7 @@
   "address": "2969 S. Howell Ave.",
   "lat": 42.99082,
   "lon": -87.90512,
-  "website": "https://k12.mps.school/parkside/"
+  "website": "https://mps.school/parkside/"
  },
  {
   "name": "Minnesota Leeches",
@@ -1803,16 +1833,6 @@
   "lat": 43.00053,
   "lon": -87.89692,
   "facebook": "TheNewportBayView"
- },
- {
-  "name": "Nicole J. Martin, DDS",
-  "type": "Dentist",
-  "address": "2855 S. Wentworth Ave.",
-  "lat": 42.99258,
-  "lon": -87.88359,
-  "verify": true,
-  "links_checked": 1,
-  "social_note": "No website or social accounts found (checked Nov. 13)"
  },
  {
   "name": "No. 1 Chinese Restaurant",
@@ -1973,7 +1993,8 @@
   "lat": 42.98508,
   "lon": -87.90591,
   "facebook": "pkfuneralhomes",
-  "website": "https://pkfuneralhomes.com"
+  "website": "https://pkfuneralhomes.com",
+  "links_checked": 1
  },
  {
   "name": "Procomp Auto Body",
@@ -2025,7 +2046,8 @@
   "lon": -87.88975,
   "instagram": "radish_mke",
   "website": "https://www.radishmke.com",
-  "note": "Opening Dec. 15, 2026 (Instagram); moved from the planned 2986 S. KK site"
+  "note": "Opening Dec. 15, 2026 (Instagram); moved from the planned 2986 S. KK site",
+  "links_checked": 1
  },
  {
   "name": "reThought Real Estate",
@@ -2092,7 +2114,8 @@
   "lon": -87.90662,
   "instagram": "rollup_mke",
   "note": "Opened Jan 2025; shares space with Mochinut",
-  "website": "https://rollupmke.com/"
+  "website": "https://rollupmke.com/",
+  "links_checked": 1
  },
  {
   "name": "Room Service",
@@ -2101,7 +2124,8 @@
   "lat": 43.00523,
   "lon": -87.90635,
   "website": "https://www.roomservicebayview.com/",
-  "instagram": "roomservice.bayview"
+  "instagram": "roomservice.bayview",
+  "links_checked": 1
  },
  {
   "name": "roxartmke studio",
@@ -2155,7 +2179,8 @@
   "lat": 42.99769,
   "lon": -87.90113,
   "website": "https://saintlucasbayview.org/",
-  "facebook": "SaintLucasLutheranSchool"
+  "facebook": "SaintLucasLutheranSchool",
+  "links_checked": 1
  },
  {
   "name": "Santino's Little Italy",
@@ -2250,7 +2275,8 @@
   "lat": 42.98821,
   "lon": -87.87808,
   "website": "https://smallpiemke.com",
-  "events_page_hint": true
+  "events_page_hint": true,
+  "facebook": "smallpiemke"
  },
  {
   "name": "Solid State Tattoo",
@@ -2338,7 +2364,8 @@
   "lat": 42.9984,
   "lon": -87.90443,
   "website": "https://www.staugies.org/",
-  "facebook": "StAugiesBayView"
+  "facebook": "StAugiesBayView",
+  "links_checked": 1
  },
  {
   "name": "St. Francis Animal Hospital",
@@ -2347,7 +2374,8 @@
   "lat": 42.97446,
   "lon": -87.90945,
   "website": "https://www.stfrancisvetmilwaukee.com/",
-  "facebook": "168236139860169"
+  "facebook": "168236139860169",
+  "links_checked": 1
  },
  {
   "name": "St. Lucas Lutheran Church",
@@ -2365,7 +2393,8 @@
   "lat": 42.98619,
   "lon": -87.89506,
   "website": "https://www.stlukeschurch.com/",
-  "facebook": "StLukesChurchBayView"
+  "facebook": "StLukesChurchBayView",
+  "links_checked": 1
  },
  {
   "name": "Stag Barbershop",
@@ -2431,7 +2460,8 @@
   "lat": 42.98726,
   "lon": -87.90492,
   "instagram": "supermoonbeerco",
-  "website": "https://www.supermoonbeer.com"
+  "website": "https://www.supermoonbeer.com",
+  "links_checked": 1
  },
  {
   "name": "Sushi Yuki",
@@ -2460,7 +2490,8 @@
   "lat": 42.99784,
   "lon": -87.89489,
   "website": "https://www.stempers.com/",
-  "facebook": "thstemper"
+  "facebook": "thstemper",
+  "links_checked": 1
  },
  {
   "name": "Tasha Rae Jewelry",
@@ -2562,7 +2593,8 @@
   "lat": 43.00191,
   "lon": -87.9031,
   "website": "https://topshelfguitarshop.com/",
-  "facebook": "TopShelfGuitars"
+  "facebook": "TopShelfGuitars",
+  "links_checked": 1
  },
  {
   "name": "Torzala Brewing Co.",
@@ -2627,7 +2659,8 @@
   "lon": -87.89616,
   "website": "https://www.unitymilwaukee.org/",
   "facebook": "unitymilwaukee",
-  "note": "Food pantry on site"
+  "note": "Food pantry on site",
+  "links_checked": 1
  },
  {
   "name": "URSA",
@@ -2682,7 +2715,8 @@
   "lat": 42.99191,
   "lon": -87.8875,
   "facebook": "venturastacos",
-  "website": "https://www.venturastacomke.com"
+  "website": "https://www.venturastacomke.com",
+  "links_checked": 1
  },
  {
   "name": "Verdant CBD",
@@ -2732,7 +2766,8 @@
   "facebook": "voyagerMKE",
   "lat": 43.00297,
   "lon": -87.90377,
-  "social_note": "Website removed Dec. 7, 2026: voyagermke.com shows Wix's 'domain isn't connected' page."
+  "social_note": "Website removed Dec. 7, 2026: voyagermke.com shows Wix's 'domain isn't connected' page.",
+  "links_checked": 1
  },
  {
   "name": "Voyageur Book Shop",
@@ -2741,7 +2776,8 @@
   "facebook": "voyageurbookshop",
   "website": "https://www.voyageurbookshop.com/",
   "lat": 43.00429,
-  "lon": -87.90525
+  "lon": -87.90525,
+  "links_checked": 1
  },
  {
   "name": "Wheel & Sprocket and Joy Ride Cafe",
@@ -2779,7 +2815,8 @@
    "alt": "The Wiggle Room's curved bar under blue neon, with record shelves behind it",
    "credit": "The Wiggle Room website",
    "credit_url": "https://wiggleroommke.com"
-  }
+  },
+  "links_checked": 1
  },
  {
   "name": "Wild Workouts and Wellness",
@@ -2799,7 +2836,8 @@
   "lon": -87.90962,
   "website": "https://wiolettaspolishmarket.com",
   "facebook": "WiolettasPolishMarket",
-  "note": "Just south of Morgan Ave.; kept in by Ben (Nov. 13)"
+  "note": "Just south of Morgan Ave.; kept in by Ben (Nov. 13)",
+  "links_checked": 1
  },
  {
   "name": "Wisconsin Bike Fed",
@@ -3088,5 +3126,100 @@
   "note": "Hide House; by appointment",
   "lat": 42.99652,
   "lon": -87.90935
+ },
+ {
+  "name": "Healium Massage and Wellness",
+  "type": "Massage therapy",
+  "address": "3457 S. Burrell St.",
+  "lat": 42.98166,
+  "lon": -87.90841,
+  "website": "https://healiumwellness.com/"
+ },
+ {
+  "name": "Copper & Sage Wellness",
+  "type": "Massage therapy",
+  "address": "2625 S. Greeley St., Ste. 251",
+  "lat": 42.99652,
+  "lon": -87.90935,
+  "website": "https://copperandsagewellness.com/",
+  "instagram": "coppersagewellness",
+  "facebook": "CopperandSageWellness",
+  "note": "Hide House"
+ },
+ {
+  "name": "A Right Path Wellness",
+  "type": "Acupuncture and holistic wellness",
+  "address": "128 E. Morgan Ave.",
+  "lat": 42.98109,
+  "lon": -87.90912,
+  "website": "https://arightpath.com/",
+  "instagram": "arightpathwellness",
+  "facebook": "arightpathwellness"
+ },
+ {
+  "name": "Xolo Tattoo Studio",
+  "type": "Tattoo studio",
+  "address": "2625 S. Greeley St.",
+  "lat": 42.99652,
+  "lon": -87.90935,
+  "website": "https://xolotattoo.com/",
+  "instagram": "xolotattoo",
+  "note": "Private, appointment-only studio in the Hide House"
+ },
+ {
+  "name": "Amity Loft",
+  "type": "Hair salon",
+  "address": "2993 S. Kinnickinnic Ave.",
+  "lat": 42.99036,
+  "lon": -87.88521,
+  "website": "https://amityloft.com/",
+  "instagram": "amityloft",
+  "facebook": "amityloft",
+  "note": "By appointment"
+ },
+ {
+  "name": "Tippecanoe Library",
+  "type": "Public library",
+  "address": "3912 S. Howell Ave.",
+  "lat": 42.97286,
+  "lon": -87.90946,
+  "website": "https://mpl.org/hours_locations/tippecanoe.php",
+  "note": "Milwaukee Public Library branch"
+ },
+ {
+  "name": "Clement Avenue School",
+  "type": "Public school (MPS, K-8)",
+  "address": "3666 S. Clement Ave.",
+  "lat": 42.97755,
+  "lon": -87.89438,
+  "links_checked": 1
+ },
+ {
+  "name": "UMOS",
+  "type": "Nonprofit social services and food pantry",
+  "address": "2701 S. Chase Ave., Ste. B",
+  "lat": 42.99564,
+  "lon": -87.91192,
+  "website": "https://www.umos.org/",
+  "instagram": "umos_inc",
+  "facebook": "umosinc",
+  "note": "Headquarters and South Side Food Pantry"
+ },
+ {
+  "name": "Souls Harbor Baptist Church",
+  "type": "Church",
+  "address": "3800 S. Howell Ave.",
+  "lat": 42.97547,
+  "lon": -87.90944,
+  "website": "https://www.shbcmilwaukee.com/",
+  "facebook": "soulsharbor"
+ },
+ {
+  "name": "Howell Dental Group",
+  "type": "Dentist",
+  "address": "3814 S. Howell Ave.",
+  "lat": 42.97523,
+  "lon": -87.90944,
+  "website": "https://www.howelldentalgroup.com/"
  }
 ]

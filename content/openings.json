@@ -18,7 +18,7 @@
   "url": "https://hivemke.com/",
   "source": "The Hive website",
   "expected": "2027-01-02",
-  "checked": "2026-12-21"
+  "checked": "2026-12-28"
  },
  {
   "date": "2026-12-05",
@@ -29,7 +29,7 @@
   "url": "https://www.facebook.com/photo/?fbid=1851425333652914",
   "source": "Twisted Path Distillery on Facebook",
   "expected": "2026-12-31",
-  "checked": "2026-12-21"
+  "checked": "2026-12-28"
  },
  {
   "date": "2026-12-03",
@@ -41,7 +41,7 @@
   "source": "Semolina on Facebook",
   "note_before": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
   "expected": "2026-12-31",
-  "checked": "2026-12-21"
+  "checked": "2026-12-28"
  },
  {
   "date": "2026-11-22",
@@ -84,10 +84,10 @@
   "status": "coming",
   "name": "The Seafood Shack Cocktail Lounge",
   "address": "3954 S. Howell Ave.",
-  "note": "The East Side seafood restaurant plans a second spot with a full bar in the former Pat's Niche. The city issued its tavern, food and entertainment licenses Dec. 15; no opening found as of Dec. 21.",
+  "note": "The East Side seafood restaurant plans a second spot with a full bar in the former Pat's Niche. The city issued its tavern, food and entertainment licenses Dec. 15; no opening found as of Dec. 28.",
   "url": "https://urbanmilwaukee.com/2026/07/30/the-crab-shack-plans-expanding-to-bay-view/",
   "source": "Urban Milwaukee and city license records",
-  "checked": "2026-12-21"
+  "checked": "2026-12-28"
  },
  {
   "date": "2026-07-20",
@@ -104,10 +104,10 @@
   "status": "coming",
   "name": "Solemn Oath Brewery taproom",
   "address": "342 E. Ward St.",
-  "note": "The Illinois brewery is taking over the former 1840 Brewing space for a taproom and production brewery; it had targeted mid-2026. No opening found as of Dec. 21.",
+  "note": "The Illinois brewery is taking over the former 1840 Brewing space for a taproom and production brewery; it had targeted mid-2026. No opening found as of Dec. 28.",
   "url": "https://urbanmilwaukee.com/2025/10/24/new-brewery-will-replace-1840/",
   "source": "Urban Milwaukee",
-  "checked": "2026-12-21"
+  "checked": "2026-12-28"
  },
  {
   "date": "2025-04-17",
@@ -117,6 +117,6 @@
   "note": "The sourdough pizza maker plans a counter-service restaurant, plus its production kitchen, a few doors from its current space.",
   "url": "https://urbanmilwaukee.com/2025/04/17/pizza-purveyor-cedar-teeth-plans-bay-view-restaurant/",
   "source": "Urban Milwaukee",
-  "checked": "2026-12-21"
+  "checked": "2026-12-28"
  }
 ]

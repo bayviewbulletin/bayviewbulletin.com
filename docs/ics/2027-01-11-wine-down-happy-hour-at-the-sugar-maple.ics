@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-11-wine-down-happy-hour-at-the-sugar-maple@bayviewbulletin.com
-DTSTAMP:20261228T114314Z
+DTSTAMP:20261228T193058Z
 DTSTART;TZID=America/Chicago:20270111T180000
 DTEND;TZID=America/Chicago:20270111T200000
 SUMMARY:Wine Down happy hour at The Sugar Maple
