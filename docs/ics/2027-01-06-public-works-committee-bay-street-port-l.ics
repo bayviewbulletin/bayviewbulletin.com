@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public Works Committee: Bay Street port lease and city projects
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-06-public-works-committee-bay-street-port-l@bayviewbulletin.com
+DTSTAMP:20261229T114033Z
+DTSTART;TZID=America/Chicago:20270106T090000
+DTEND;TZID=America/Chicago:20270106T110000
+SUMMARY:Public Works Committee: Bay Street port lease and city projects
+LOCATION:City Hall\, Room 301-B\, 200 E. Wells St.\, Milwaukee\, WI
+DESCRIPTION:The committee's first 2027 meeting takes up the Milwaukee Bulk Terminals lease change at 1201 E. Bay St.\; open to the public and webcast on Channel 25. https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D (via The Bay View Bulletin)
+URL:https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D
+END:VEVENT
+END:VCALENDAR

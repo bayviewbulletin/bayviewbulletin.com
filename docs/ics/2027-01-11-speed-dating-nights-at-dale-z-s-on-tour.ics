@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Bay View Bulletin//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Speed dating nights at Dale Z's On Tour
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-11-speed-dating-nights-at-dale-z-s-on-tour@bayviewbulletin.com
+DTSTAMP:20261229T114033Z
+DTSTART;TZID=America/Chicago:20270111T181500
+DTEND;TZID=America/Chicago:20270111T201500
+SUMMARY:Speed dating nights at Dale Z's On Tour
+LOCATION:Dale Z's On Tour\, 3585 S. Howell Ave.\, Milwaukee\, WI
+DESCRIPTION:A touring speed-dating company holds two ticketed rounds: singles in their 50s and 60s at 6:15 p.m.\, ages 27-44 at 8 p.m. https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-27-44-wisconsin-at-dale-zs-on-tour-tickets-2005098320051 (via The Bay View Bulletin)
+URL:https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-27-44-wisconsin-at-dale-zs-on-tour-tickets-2005098320051
+END:VEVENT
+END:VCALENDAR

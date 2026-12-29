@@ -1504,7 +1504,7 @@ def build():
     # checked and falls back to the schedule link once it passes. SAFETY_STATUS lines show until their "until" date.
     D6_MEETINGS = [("2026-12-21", "Mon., Dec. 21, 6-7 p.m., at MKE Urban Stables, 143 E. Lincoln Ave.",
                     "https://mkepdpio.org/mc-events/district-6-crime-and-safety-meeting-3/?mc_id=2703")]
-    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, <a href='https://mediamilwaukee.com/home/alpr-milwaukee-cameras/' rel='noopener'>Media Milwaukee reported</a>; we last checked Dec. 22.",
+    SAFETY_STATUS = [("2027-01-15", "License-plate cameras: the Fire and Police Commission put off its vote on asking police to stop using them on Nov. 19, WISN reported. As of Dec. 14, no new date had been set, <a href='https://mediamilwaukee.com/home/alpr-milwaukee-cameras/' rel='noopener'>Media Milwaukee reported</a>; we last checked Dec. 29.",
                       "https://www.wisn.com/article/milwaukee-license-plate-reader-ban-decision-delayed-after-lengthy-commission-debate/74484793")]
     def _safety_box(onpage):
         _sl = [s for s in ALL_STORIES if onpage(s)]

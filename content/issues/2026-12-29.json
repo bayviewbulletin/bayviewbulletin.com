@@ -1,0 +1,946 @@
+{
+ "date": "2026-12-29",
+ "display_date": "Tuesday, December 29, 2026",
+ "number": 46,
+ "greeting": "Good morning, Bay View. A gray, quiet day that stays mild, and MPS is still on winter break through New Year's.",
+ "updated_at": "5:40 a.m.",
+ "lead": {
+  "kind": "story",
+  "title": "City can't take parking ticket or permit payments online or by phone"
+ },
+ "lead_image": {
+  "src": "/photos/bz-parking-ticket.jpg",
+  "alt": "A parking ticket tucked under a windshield wiper (stock photo)",
+  "credit": "ThorRune, public domain, via Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
+ },
+ "sections": {
+  "top": [
+   {
+    "title": "City can't take parking ticket or permit payments online or by phone",
+    "dek": "A cybersecurity problem tied to the city's ticket vendor shut down online and phone payments Monday.",
+    "body": "If you've got a Milwaukee parking ticket to pay or a night parking permit to renew, the usual online and phone options are down. The Department of Public Works said Monday that a cybersecurity issue at a third-party partner of Duncan Solutions, the city's citation-processing vendor, knocked them offline.\n\nDPW says no extra late penalties will be added while the system is down, existing payment plans stay in effect and grace periods for expired parking permits will be extended until online service returns. It hasn't said when that will be, or whether any Milwaukee customers' data was involved, Urban Milwaukee reported.\n\nThe city's pay kiosks take cash, cards and checks for citations and night permits at City Hall, the Zeidler Municipal Building, the tow lot and police district stations, including District 6 at 3006 S. 27th St. The city's payment page didn't mention the outage as of early Tuesday, so call before making a trip.",
+    "tag": "Streets & parking",
+    "citywide": true,
+    "also": [
+     "city"
+    ],
+    "source_name": "Urban Milwaukee",
+    "source_url": "https://urbanmilwaukee.com/2026/12/28/city-cant-process-online-payments-for-parking-tickets-permits/",
+    "date": "2026-12-28",
+    "links": [
+     {
+      "label": "FOX6: Milwaukee parking payments online, by phone temporarily unavailable (2026)",
+      "url": "https://www.fox6now.com/news/milwaukee-parking-payments-online-phone-temporarily-unavailable"
+     },
+     {
+      "label": "City of Milwaukee: CityPayMKE kiosks",
+      "url": "https://city.milwaukee.gov/Parking/CityPayMKE"
+     }
+    ],
+    "image": {
+     "src": "/photos/bz-parking-ticket.jpg",
+     "alt": "A parking ticket tucked under a windshield wiper (stock photo)",
+     "credit": "ThorRune, public domain, via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
+    }
+   },
+   {
+    "title": "New Year's plans: Groppi's bar night, Gene's Supper Club, Country Maid closed",
+    "dek": "More Bay View spots posted their New Year's Eve and New Year's Day plans on Monday.",
+    "body": "A few more Bay View businesses posted their New Year's plans on Monday:\n\n- G. Groppi Food Market, 1441 E. Russell Ave.: a New Year's Eve night at the market's bar, Thursday, Dec. 31, 5-8 p.m., with a build-your-own cheese and charcuterie plate for two and a bottle of wine for $35 ([Groppi's](https://www.facebook.com/photo/?fbid=1922259586257005)).\n- Gene's Supper Club on the River, Barnacle Bud's pop-up at 1955 S. Hilbert St.: reservations Dec. 30 through Jan. 2, with only a few left for Wednesday and New Year's Eve and more on New Year's Day and Jan. 2 ([booking page](https://genes-supper-club-on-the-river.resos.com/booking)).\n- Centraal, 2306 S. Kinnickinnic Ave.: a New Year's Eve dessert special of flourless chocolate turtle cake with an espresso martini; reservations are open ([Centraal](https://www.facebook.com/photo/?fbid=1853914736741316)).\n- Ela Mari Boutique, 2483 S. Kinnickinnic Ave.: open Tuesday and Wednesday 11 a.m.-6 p.m. and New Year's Eve 10 a.m.-2 p.m. ([Ela Mari](https://www.facebook.com/profile.php?id=61567765134382)).\n- Country Maid, 1919 S. Kinnickinnic Ave.: closed Dec. 31 and Jan. 1 ([Country Maid](https://www.facebook.com/CountryMaidMKE)).\n\nThese come from each business's own Facebook posts from Monday. Saturday's list of New Year's hours and the neighborhood's New Year's Eve parties are on our Events page.",
+    "tag": "Holiday hours",
+    "also": [
+     "food"
+    ],
+    "source_name": "G. Groppi Food Market on Facebook",
+    "source_url": "https://www.facebook.com/photo/?fbid=1922259586257005",
+    "date": "2026-12-28",
+    "image": {
+     "src": "/photos/sp-groppis-outside.jpg",
+     "alt": "The painted G. Groppi Groceries and Meats sign on the brick wall of the Russell Avenue market",
+     "credit": "G. Groppi Food Market website",
+     "credit_url": "https://groppis.com/"
+    }
+   }
+  ],
+  "openings": [],
+  "development": [
+   {
+    "section": "development",
+    "title": "Bay Street port lease change gets a committee hearing Jan. 6",
+    "dek": "The Public Works Committee will take up Milwaukee Bulk Terminals' expanded lease at 1201 E. Bay St.",
+    "body": "The Port Milwaukee lease change we wrote about Dec. 18 now has a hearing date. The Public Works Committee's Jan. 6 agenda, amended Dec. 28, lists the first amendment to Milwaukee Bulk Terminals' lease at 1201 E. Bay St. as item 6.\n\nThe change would make the terminal's harbor-edge parcel slightly bigger, reset the yearly rent and add two automatic extensions. Our earlier story has the figures from the city file.\n\nThe committee meets at 9 a.m. Wednesday, Jan. 6, in Room 301-B at City Hall, 200 E. Wells St. Anyone can attend or watch on the city's Channel 25. If the committee recommends it, the lease goes to the full Common Council.",
+    "tag": "On the agenda",
+    "source_name": "City of Milwaukee Legistar, Public Works Committee agenda",
+    "source_url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+    "date": "2026-12-28",
+    "vote_on": "2027-01-06",
+    "image": {
+     "src": "/photos/port-south-harbor.jpg",
+     "alt": "Rail tracks and storage domes at the Port of Milwaukee (stock photo)",
+     "credit": "Dori, CC BY-SA 3.0, via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Port_of_Milwaukee_7593.jpg"
+    },
+    "thread": "port-lease",
+    "repeat_ok": "New: the lease amendment now has a Jan. 6 Public Works Committee hearing date (agenda amended Dec. 28).",
+    "links": [
+     {
+      "label": "Our Dec. 18 story: Port asks council to grow and extend a bulk-terminal lease on Bay Street",
+      "url": "/story/2026-12-18-port-asks-council-to-grow-and-extend-a-bulk-terminal-lease-o.html"
+     }
+    ]
+   }
+  ],
+  "streets": [],
+  "schools": [],
+  "parks": [],
+  "protests": [],
+  "safety": [],
+  "realestate": [],
+  "help": [],
+  "pets": [],
+  "sports": [],
+  "remembrances": [
+   {
+    "title": "Dan Marty, longtime Bay View barber, remembered; funeral today",
+    "dek": "The retired owner of Bay View Hair Studio, now Stag Barbershop, died Dec. 13.",
+    "body": "Stag Barbershop posted that Dan Marty, the retired barber who owned Bay View Hair Studio, the shop that is now Stag, died Dec. 13. His funeral is today at 10 a.m. at Heritage Funeral Home.",
+    "tag": "Remembrance",
+    "source_name": "Stag Barbershop via Bay View Town Hall (Facebook)",
+    "source_url": "https://www.facebook.com/groups/bayviewtownhall/posts/29677844525191714/",
+    "date": "2026-12-28",
+    "hold": true,
+    "hold_reason": "Known only from a Facebook group post; the Heritage obituary page couldn't be opened this morning, so the date, career details and which Heritage location weren't confirmed. Run as a remembrance once the obituary confirms it.",
+    "image": {
+     "src": "/photos/venues/milwaukee-january-2025-16-s-kinnickinnic-avenue.jpg",
+     "alt": "Kinnickinnic Avenue storefronts in Bay View",
+     "credit": "Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/"
+    }
+   }
+  ],
+  "spotlight": [
+   {
+    "title": "Spotlight: EsterEv",
+    "dek": "The Top Chef-led KK restaurant named for two great-grandmothers serves a holiday tasting menu this week.",
+    "body": "EsterEv sits at 2165 S. Kinnickinnic Ave., in the storefront that was once C-viche, a few doors from the busy north end of KK. It's a dinner spot built around seasonal, nostalgia-minded cooking, with a bar and a small chef's counter.\n\nThe restaurant is a project of Dan Jacobs and Dan Van Rite, who also run DanDan. The name honors their great-grandmothers, Ester and Evelyn. EsterEv began in 2016 as a weekend tasting menu tucked inside DanDan in the Third Ward, and moved to Bay View as its own restaurant in April 2024, [Urban Milwaukee reported](https://urbanmilwaukee.com/2024/04/11/esterev-opening-soon-in-bay-view/). Jacobs is known to TV viewers from Top Chef, and the pair have been James Beard Award semifinalists for Best Chef: Midwest several times.\n\nThe food leans on memory: dishes from the 2024 opening included a caviar tater tot, chicken liver toast and matzo brei, served on ceramic plates made by artist Kate Riley, Jacobs' wife, [Milwaukee Magazine wrote](https://www.milwaukeemag.com/the-ev-olution-of-milwaukees-esterev/). After closing for flood repairs in 2025, it reopened that fall with an a la carte menu and a redesigned bar, and this spring it added a six-seat chef's counter. This month the companies behind EsterEv and DanDan filed for Chapter 11 bankruptcy protection; the owners say both restaurants keep operating and gift certificates will be honored, [as we reported Dec. 19](/story/2026-12-19-esterev-s-owners-file-for-bankruptcy-the-kk-restaurant-stays.html).\n\nIn November EsterEv added an everyday menu meant for walk-ins, and in late December it began opening on Sundays. Its chef's counter, added in April 2026, seats six for a set multi-course menu, with seatings posted on OpenTable. This week the kitchen is serving a holiday tasting menu, Dec. 30 through Jan. 3: four courses for $100, with a $55 wine pairing and five- and six-course options, it posted Monday.\n\nEsterEv, 2165 S. Kinnickinnic Ave., serves dinner from 5 p.m.; check its website for current days and reservations, which are recommended, at [esterev.com](https://www.esterev.com).",
+    "tag": "Business spotlight",
+    "source_name": "EsterEv website",
+    "source_url": "https://www.esterev.com",
+    "date": "2026-12-29",
+    "image": {
+     "src": "/photos/buzz-esterev-menu.jpg",
+     "alt": "A round toast topped with shaved radish, mushrooms and herbs on a white plate",
+     "credit": "EsterEv (@esterev.mke) on Instagram",
+     "credit_url": "https://www.instagram.com/p/Df7_pApwuW8/"
+    },
+    "gallery": [
+     {
+      "src": "/photos/ig-esterev-1127.jpg",
+      "alt": "EsterEv's guest chef flyer: chef David Viana in an apron, with 'Join us Dec 15'",
+      "credit": "EsterEv (@esterev.mke) on Instagram",
+      "credit_url": "https://www.instagram.com/p/DgQ8K9vFZc4/"
+     }
+    ],
+    "links": [
+     {
+      "label": "EsterEv website",
+      "url": "https://www.esterev.com"
+     },
+     {
+      "label": "Urban Milwaukee: EsterEv Opening Soon in Bay View (2024)",
+      "url": "https://urbanmilwaukee.com/2024/04/11/esterev-opening-soon-in-bay-view/"
+     },
+     {
+      "label": "Milwaukee Magazine: The Ev-olution of Milwaukee's EsterEv (2024)",
+      "url": "https://www.milwaukeemag.com/the-ev-olution-of-milwaukees-esterev/"
+     },
+     {
+      "label": "Urban Milwaukee: DanDan, EsterEv file for bankruptcy (2026)",
+      "url": "https://urbanmilwaukee.com/2026/12/18/dandan-esterev-file-for-bankruptcy/"
+     },
+     {
+      "label": "Travel Wisconsin: EsterEv",
+      "url": "https://www.travelwisconsin.com/food-drink/restaurants/esterev"
+     },
+     {
+      "label": "EsterEv on Facebook: holiday tasting menu (2026)",
+      "url": "https://www.facebook.com/photo/?fbid=1713965967408614"
+     },
+     {
+      "label": "EsterEv on OpenTable",
+      "url": "https://www.opentable.com/r/esterev-milwaukee"
+     }
+    ]
+   }
+  ]
+ },
+ "briefing": [
+  {
+   "text": "Holiday plans: Groppi's hosts a $35 New Year's Eve cheese-and-wine night, and Country Maid closes Dec. 31 and Jan. 1.",
+   "url": "/story/2026-12-29-new-year-s-plans-groppi-s-bar-night-gene-s-supper-club-count.html"
+  },
+  {
+   "text": "A Bay Street port lease change gets a Public Works Committee hearing Jan. 6.",
+   "url": "/story/2026-12-29-bay-street-port-lease-change-gets-a-committee-hearing-jan-6.html"
+  },
+  {
+   "text": "Today: the acting county executive is sworn in at the South Shore Pavilion at 1 p.m.",
+   "url": "/events.html#today"
+  },
+  {
+   "text": "In the Buzz: Outpost says it won't use AI to promote its business.",
+   "url": "/buzz.html"
+  },
+  {
+   "text": "Spotlight: EsterEv, the KK restaurant with a holiday tasting menu Dec. 30-Jan. 3.",
+   "url": "/spotlight.html"
+  }
+ ],
+ "buzz": [
+  {
+   "kicker": "Taking a stand",
+   "headline": "Outpost says it won't use AI to promote its business",
+   "tone": "hot",
+   "body": "Outpost Natural Foods posted a short video of a handwritten note Monday saying the co-op won't use AI to market itself, and about 510 people reacted. It's a co-op-wide pledge, so it covers the Bay View store on KK along with the others.",
+   "who": "Outpost Natural Foods",
+   "where": "2826 S. Kinnickinnic Ave.",
+   "source_url": "https://www.facebook.com/outpostcoop",
+   "image": {
+    "src": "/photos/n-outpost-buy-a-slice.jpg",
+    "alt": "A slice of Outpost apple pie",
+    "credit": "Outpost Natural Foods (@outpost_coop) on Instagram",
+    "credit_url": "https://www.instagram.com/outpost_coop/p/Dft9nE6G-Sj/"
+   }
+  },
+  {
+   "kicker": "Saturday nights",
+   "headline": "Karaoke comes back to Bay View Bowl, every Saturday from Jan. 2",
+   "body": "Good news for anyone who sings into a microphone after a few frames: a karaoke host says he's back at the KK bowling alley with his first night of 2027 on Saturday, Jan. 2. His flyer promises karaoke every Saturday from 9 p.m. to 1:30 a.m.; there's no word on a cover charge.",
+   "who": "Andrew I. via Bay View Events & Other Shenanigans (Facebook)",
+   "where": "Bay View Bowl, 2416 S. Kinnickinnic Ave.",
+   "source_url": "https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/",
+   "unconfirmed": true,
+   "image": {
+    "src": "/photos/sp-bvbowl-bar.jpg",
+    "alt": "The bar at Bay View Bowl with bottles and TVs under colored lights",
+    "credit": "Bay View Bowl website",
+    "credit_url": "https://bayviewbowl.com/"
+   },
+   "repeat_ok": "False match on Bay View addresses: karaoke at Bay View Bowl hasn't run before."
+  },
+  {
+   "kicker": "Last call",
+   "headline": "Anodyne's Thimble Cortado ends Wednesday, with $1 to Street Angels",
+   "body": "Anodyne says its Thimble Cortado is on the menu only through Wednesday, Dec. 30, and $1 from each one goes to Street Angels, which helps people experiencing homelessness. The KK cafe is at 2920 S. Kinnickinnic Ave.",
+   "who": "Anodyne Coffee Roasting Co.",
+   "where": "2920 S. Kinnickinnic Ave.",
+   "source_url": "https://www.facebook.com/anodynecoffee",
+   "image": {
+    "src": "/photos/bz-latte-stock.jpg",
+    "alt": "A cortado with latte art in a white cup (stock photo)",
+    "credit": "Mortefot on Flickr, CC BY-SA 2.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Latte_art.jpg"
+   }
+  }
+ ],
+ "history": {
+  "year": 1894,
+  "date": "1894",
+  "match": "any date",
+  "topic": "place",
+  "title": "Trowbridge Street School: Bay View's last 19th-century schoolhouse",
+  "text": "In 1894, after a winter when cold classrooms sent pupils home, Bay View got a new cream brick school on Trowbridge Street, built on an old picnic grove.",
+  "body": "When Milwaukee annexed Bay View in 1887, the neighborhood's school on Wentworth Avenue was already worn out. Dover Street School took some of the crowd in 1890, but the old building stayed in use while the Common Council argued about money. The issue came to a head in February 1893, when pupils were sent home because the heating system couldn't keep the rooms warm. That June the council set aside $35,000 for a new school east of the railroad tracks.\n\nThe city paid $4,727 for 13 lots fronting Trowbridge Street between Delaware and Mabbett. The land had been part of a picnic grove owned by a Mr. Schildknecht, a wooded slope that turned into a pond after a heavy rain, according to the city's 1990 Bay View survey. Eight architecture firms answered the call for plans. Walter A. Holbrook, who had partnered with Edward Townsend Mix, won the job.\n\nThe school opened in the fall of 1894 with the old Wentworth school's bell installed in the new building. It had four classrooms on each main floor, an assembly room in the attic and a playroom in the basement. Holbrook mixed a Queen Anne front with a big Romanesque arched entrance and an oriel window above it, all in cream city brick.\n\nIt began as the 17th District Primary School, for grades one through six. Seventh and eighth grades came after 1905, and the first class of 22 graduated in June 1907. A 1909 addition on the west side doubled its size, and since the 1912 renaming of city schools it has carried the street's name. Its best-known pupil was Spencer Tracy, who went there before World War I.",
+  "now": {
+   "name": "Trowbridge Street School",
+   "url": "/directory.html"
+  },
+  "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
+  "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+  "links": [
+   {
+    "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+    "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+   },
+   {
+    "label": "Wisconsin Historical Society: Trowbridge Street School property record",
+    "url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+   },
+   {
+    "label": "OnMilwaukee (2011): Trowbridge Street School",
+    "url": "https://onmilwaukee.com/articles/trowbridgestreetschool"
+   }
+  ],
+  "image": {
+   "src": "/photos/h-trowbridge-school-survey.jpg",
+   "alt": "Black-and-white survey photo of a three-story cream brick school with a gabled center, an oriel window and a Romanesque arched entrance",
+   "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+   "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+  },
+  "gallery": [
+   {
+    "src": "/photos/h-trowbridge-school-2010s.jpg",
+    "alt": "Trowbridge Street School in winter sun, its cream brick walls and dormers above snowbanks",
+    "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+    "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+   }
+  ],
+  "social_image": {
+   "src": "/photos/h-trowbridge-school-survey.jpg",
+   "credit": "Wisconsin Historical Society website (Architecture and History Inventory)",
+   "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+  }
+ },
+ "utilities": {
+  "weather": {
+   "v": "30° · Mostly Cloudy",
+   "s": "Mostly cloudy, with a high near 41 · N wind 0-10 mph",
+   "href": "https://forecast.weather.gov/MapClick.php?lat=42.99&lon=-87.89",
+   "as_of": "4:36 a.m.",
+   "tonight": "Tonight: cloudy, low around 33."
+  },
+  "pickup": {
+   "v": "Parking tickets and permits: can't pay online or by phone",
+   "s": "Christmas trees: request a pickup through Jan. 31",
+   "href": "/story/2026-12-29-city-can-t-take-parking-ticket-or-permit-payments-online-or-.html",
+   "class": "warm"
+  },
+  "snow_emergency": {
+   "status": "none",
+   "text": "No snow emergency; winter parking regulations are in effect.",
+   "as_of": "4:58 a.m.",
+   "href": "https://city.milwaukee.gov/Snow"
+  }
+ },
+ "milwaukee": [],
+ "events": [
+  {
+   "day": "Today, Tue. Dec. 29",
+   "when": "1 pm",
+   "title": "Acting county executive swearing-in at South Shore Pavilion",
+   "where": "South Shore Pavilion, 2900 S. Shore Drive",
+   "link": "https://milwaukeecounty.legistar.com/MeetingDetail.aspx?ID=1486171&GUID=62A753FA-BA6B-447A-B22A-F7EB805C7A8A",
+   "kind": "Civic",
+   "desc": "Public ceremony swearing in County Board Chairwoman Marcelia Nicholson-Bovell as acting Milwaukee County executive.",
+   "image": "/photos/news-south-shore-warm.jpg",
+   "kids": "Kids OK"
+  },
+  {
+   "day": "Today, Tue. Dec. 29",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/16955863",
+   "kind": "Community",
+   "desc": "A guided, gentle hour of stretching for adults, focused on balance and range of motion, in the Llewellyn Community Room.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Today, Tue. Dec. 29",
+   "when": "5-7 pm",
+   "title": "Class: The Demonic Divine",
+   "where": "Strange Scene, 2681 S. Kinnickinnic Ave.",
+   "link": "https://www.strangescenemke.com/workshops",
+   "kind": "Community",
+   "desc": "A two-hour intro workshop on demonolatry with Strange Scene's resident teacher; bring paper and a pen. $25; walk-ins welcome.",
+   "image": "/photos/sp-strange-scene.jpg"
+  },
+  {
+   "day": "Today, Tue. Dec. 29",
+   "when": "7-11 pm",
+   "title": "Irving Place Records Spin",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/irving-place-records-spin/",
+   "kind": "Music",
+   "desc": "A night of vinyl DJ sets from the Irving Place Records crew at The Wiggle Room.",
+   "kids": "no"
+  },
+  {
+   "day": "Today, Tue. Dec. 29",
+   "when": "7:30-9:30 pm",
+   "title": "BROTH by Jesse Skewes",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://www.eventbrite.com/e/broth-by-jesse-skewes-registration-2006559552637",
+   "kind": "Music",
+   "desc": "A one-person show of music, poetry and musings by Jesse Skewes. Free, donations welcome; RSVP on Eventbrite.",
+   "image": "/photos/ev-sugarmaple-broth.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Wed. Dec. 30",
+   "when": "7 pm",
+   "title": "Doss, digital.maddie, mowiah + nicci",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/doss-2026-12-30-cactus-club-milwaukee-c1b977",
+   "kind": "Music",
+   "desc": "Electronic artist Doss headlines a late-December show with three openers; doors 7 pm, show 7:30 pm. $25 advance, $30 day of show, 18+."
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "11 am-3 pm",
+   "title": "Farewell gathering at Semolina",
+   "where": "Semolina, 2474 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1866993292093520",
+   "kind": "Food",
+   "desc": "The pasta shop invites customers to raise a glass on its last day in the space, after five years on KK.",
+   "image": "/photos/semolina-shop.jpg"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "12 pm",
+   "title": "New Year's Alcathon: drop-in AA support through New Year's Day",
+   "where": "Bay View United Methodist Church, 2772 S. Kinnickinnic Ave. (Clement Ave. door)",
+   "link": "https://www.facebook.com/photo/?fbid=1619040840249619",
+   "kind": "Community",
+   "desc": "Milwaukee AA groups host food, fellowship and support from noon New Year's Eve to 10 p.m. New Year's Day. Everyone welcome.",
+   "image": "/photos/vn-bvumc.jpg"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "2 pm",
+   "title": "Polish New Year's Eve at Component Brewing",
+   "where": "Component Brewing Co., 2018 S. 1st St.",
+   "link": "https://www.facebook.com/events/1794069754996161/",
+   "kind": "Social",
+   "desc": "Component counts down to the Polish New Year with beer deals, prizes and a free pierogi pilsner toast at 6 p.m.",
+   "image": "/photos/ev-component-polish-newyear.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "2 pm",
+   "title": "24-hour New Year's Eve at Happy Dough Lucky",
+   "where": "Happy Dough Lucky, 2691 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/groups/1895566320664278/posts/4555376638016553/",
+   "kind": "Social",
+   "desc": "Open 2 pm Dec. 31 to 2 pm Jan. 1, with DJ Solow from 9 pm, a midnight champagne toast, games, raffles and hot food. Free.",
+   "image": "/photos/ig-hdl-1127.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "4 pm-1:30 am",
+   "title": "New Year's Eve at Calogero's",
+   "where": "Calogero's Wine & Cocktails, 338 E. Bay St.",
+   "link": "https://www.facebook.com/photo/?fbid=122158348041181008",
+   "kind": "Social",
+   "desc": "New Year's cocktails, featured bubbly and a late kitchen at the Italian lounge; first come, first served, upscale attire, 21+.",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "5 pm-3 am",
+   "title": "Twisted Path's New Year's Eve farewell party",
+   "where": "Twisted Path Distillery, 2018 S. 1st St.",
+   "link": "https://www.facebook.com/photo/?fbid=1851425333652914",
+   "kind": "Social",
+   "desc": "The tasting room's last night before the distillery moves to San Diego, with a midnight toast; no cover and no RSVP.",
+   "image": "/photos/vn-twisted-path.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "5-10 pm",
+   "title": "New Year's Eve dinner at Goodkind",
+   "where": "Goodkind, 2457 S. Wentworth Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1822074536590285",
+   "kind": "Food",
+   "desc": "Goodkind serves New Year's Eve dinner from 5 to 10 p.m.; check its site for reservations."
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "5-8 pm",
+   "title": "New Year's Eve cheese and wine night at Groppi's",
+   "where": "G. Groppi Food Market, 1441 E. Russell Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1922259586257005",
+   "kind": "Food",
+   "desc": "Build a cheese and charcuterie plate for two with a bottle of wine for $35 at the market's bar.",
+   "kids": "no",
+   "image": "/photos/sp-groppis-outside.jpg"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "6:30-9:30 pm",
+   "title": "New Year's Sacred Compass: A Journey Through Four Directions",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.eventbrite.com/e/new-years-sacred-compass-a-journey-through-four-directions-tickets-2005031870298",
+   "kind": "Community",
+   "desc": "A New Year's Eve evening of reflection and renewal at Delaware House; tickets are $127.76 on Eventbrite."
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "7-9 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup at the historic tavern goes on as usual on New Year's Eve."
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "8 pm-2 am",
+   "title": "New Year's Eve '80s Dance Party with DJ Christreater",
+   "where": "The Wiggle Room, 2988 S. Kinnickinnic Ave.",
+   "link": "https://wiggleroommke.com/event/new-years-eve-80s-dance-party-w-dj-christreater/",
+   "kind": "Music",
+   "desc": "Ring in 2027 with an '80s dance party and DJ Christreater at The Wiggle Room.",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "8 pm-4 am",
+   "title": "Transport: Dreamscape",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/transport-dreamscape/",
+   "kind": "Music",
+   "desc": "Cactus Club's New Year's Eve dance night with Ambulante y Clandestino, Jayxz, Dataexit and Language Models after an opening DJ set. $20, 21+.",
+   "image": "/photos/ev-cactus-transport-dreamscape.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "10 pm-1 am",
+   "title": "New Year's Eve with Chris Esenberg at Patti's Power Plant",
+   "where": "Patti's Power Plant, 2800 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1814733997322964",
+   "kind": "Music",
+   "desc": "Chris Esenberg plays rock, pop and country favorites to ring in 2027, with drink specials.",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Dec. 31",
+   "when": "11 pm-2 am",
+   "title": "New Year's Eve with DJ Saebra at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://www.facebook.com/The-Sugar-Maple-156984738741",
+   "kind": "Music",
+   "desc": "DJ Saebra spins The Sugar Maple into 2027 on New Year's Eve.",
+   "image": "/photos/h-441-lincoln-sugar-maple.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "9-11:45 am",
+   "title": "Yoga Fest at Beulah Brinton Community Center",
+   "where": "Beulah Brinton Community Center, 2555 S. Bay St.",
+   "link": "https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest",
+   "kind": "Family",
+   "desc": "Milwaukee Recreation's free New Year's Day yoga: traditional at 9, gentle at 10 and family yoga at 11; register online, bring a mat. Free.",
+   "kids": "Kids OK"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "10-11:15 am",
+   "title": "New Year Gentle Flow & Meditation at Healium Restore",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://healiumhotyoga.com/happenings/newyeargentleflow27",
+   "kind": "Community",
+   "desc": "A slow-paced New Year's Day yoga class and meditation; donations support Healium's teacher-training scholarship.",
+   "image": "/photos/ev-healium-gentle-flow-0101.jpg"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "10 am-3 pm",
+   "title": "New Year's Day brunch party at Goodkind",
+   "where": "Goodkind, 2457 S. Wentworth Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1822074536590285",
+   "kind": "Food",
+   "desc": "The Wentworth Avenue restaurant starts 2027 with a brunch party from 10 a.m. to 3 p.m."
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "12-2 pm",
+   "title": "New Year's Day mala: 108 sun salutations",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://healiumhotyoga.com/happenings/newyearmala2027",
+   "kind": "Community",
+   "desc": "A two-hour New Year's yoga challenge of 108 sun salutations; donations support Healium's teacher-training scholarship.",
+   "image": "/photos/ev-healium-mala-0101.jpg"
+  },
+  {
+   "day": "Fri. Jan. 1",
+   "when": "7 pm",
+   "title": "Uranium Club, Hair & Skin + Cone Earth",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/uranium-club-%e2%88%99-hair-skin-%e2%88%99-cone-earth/",
+   "kind": "Music",
+   "desc": "A New Year's Day punk show at Cactus Club. $20, all ages.",
+   "image": "/photos/ev-cactus-uranium-club.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "9-10 am",
+   "title": "Dance Party Cardio: New Year kickoff",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.instagram.com/p/DhNsLs1vogQ/",
+   "kind": "Community",
+   "desc": "An hour of dance workout to start the year; the class meets Saturday mornings at Delaware House through January, except Jan. 16.",
+   "image": "/photos/ev-dance-party-cardio-jan.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "1-4 pm",
+   "title": "Beulah Brinton House open house",
+   "where": "Beulah Brinton House, 2590 S. Superior St.",
+   "link": "https://bayviewhistoricalsociety.org/event/beulah-brinton-house-open-house-7/",
+   "kind": "Community",
+   "desc": "The Bay View Historical Society opens the 1872 home of Bay View pioneers Beulah and Warren Brinton for its monthly first-Saturday open house.",
+   "image": "/photos/ev-bvhs-open-house-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "1-5 pm",
+   "title": "Open Decks: Digital Edition",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.facebook.com/events/1479435337739219/",
+   "kind": "Music",
+   "desc": "An open DJ session on the club's digital setup, hosted by Language Models; the listing shows five more dates."
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "2-3:45 pm",
+   "title": "Ritual Rest: restorative yoga + sound bath",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://healiumhotyoga.com/happenings/ritualrest27",
+   "kind": "Community",
+   "desc": "A 105-minute restorative yoga class and sound bath for easing into the new year.",
+   "image": "/photos/ev-healium-ritual-rest-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "2 pm",
+   "title": "N/A 358 Hop Water release party",
+   "where": "New Barons Brewing Cooperative, 2018 S. 1st St.",
+   "link": "https://www.facebook.com/events/1194405123060685/",
+   "kind": "Food",
+   "desc": "New Barons releases its nonalcoholic 358 Hop Water with a release party at the co-op taproom."
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "7 pm",
+   "title": "Primitive Broadcast Service, Or Does It Explode + Resurrectionists",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/",
+   "kind": "Music",
+   "desc": "Two Milwaukee bands and a Madison post-hardcore act; music at 7:30 p.m., $10 in advance, $15 at the door. All ages.",
+   "image": "/photos/ev-cactus-primitive-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "9 pm-1:30 am",
+   "title": "Saturday karaoke at Bay View Bowl",
+   "where": "Bay View Bowl, 2416 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/",
+   "kind": "Social",
+   "desc": "Weekly karaoke night returns to the bowling alley's bar, every Saturday starting Jan. 2.",
+   "kids": "no",
+   "image": "/photos/vn-bay-view-bowl.jpg"
+  },
+  {
+   "day": "Sun. Jan. 3",
+   "when": "6 pm",
+   "title": "Pinball tournament at Blackbird",
+   "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
+   "link": "https://www.blackbirdbayview.com/pinball",
+   "kind": "Social",
+   "desc": "Blackbird's first-Sunday pinball tournament on its five rotating machines; the bar says all are welcome."
+  },
+  {
+   "day": "Sun. Jan. 3",
+   "when": "7 pm",
+   "title": "Offtide, Gun Metal Grey, Safekeeping + Hiking Journal",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/offtide-%e2%88%99-gun-metal-grey-%e2%88%99-safekeeping-%e2%88%99-hiking-journal/",
+   "kind": "Music",
+   "desc": "A four-band bill, all ages until 10 p.m.; $15 in advance, $20 at the door.",
+   "image": "/photos/ev-cactus-offtide-0103.jpg"
+  },
+  {
+   "day": "Mon. Jan. 4",
+   "when": "6:30 pm",
+   "title": "Drag King Bingo at Sugar Maple",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/drag-king-bingo/",
+   "kind": "Community",
+   "desc": "Free bingo hosted by a drag king, with jokes and prizes; open to all ages, first Monday of every month.",
+   "image": "/photos/ev-sugar-maple-drag-king-bingo.jpg",
+   "kids": "Kids OK"
+  },
+  {
+   "day": "Mon. Jan. 4",
+   "when": "7 pm",
+   "title": "Milwaukee Record Halftime Show: TNGNT + La Totale",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Music",
+   "desc": "The Packers game on the screens, with free live music and free pizza at halftime. Free, all ages."
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013056",
+   "kind": "Community",
+   "desc": "A guided, gentle hour of stretching for adults, focused on balance and range of motion, in the Llewellyn Community Room.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "4-8 pm",
+   "title": "Blood drive at Cactus Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/blood-drive-3-2-2-2/",
+   "kind": "Give",
+   "desc": "Donate blood in the club's live room, with Jeopardy on the screens, music and free snacks. Free; sign up for a time slot through the event's ticket link.",
+   "image": "/photos/ev-cactus-blood-drive-jan.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "4-5:30 pm",
+   "title": "Teen Zone",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18006442",
+   "kind": "Family",
+   "desc": "Nintendo Switch, board games, mindfulness coloring and snacks for teens 13-18 in the Llewellyn Community Room. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "5-8 pm",
+   "title": "Paper petition signing on the former Army Reserve site",
+   "where": "New Barons Brewing Cooperative, 2018 S. 1st St.",
+   "link": "https://www.change.org/bayviewprairiefloodfix",
+   "kind": "Community",
+   "desc": "Organizers of a petition about plans for the former Army Reserve site on Logan Avenue collect paper signatures from District 14 residents."
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "6 pm",
+   "title": "Yoga + Marma at Healium Hot Yoga",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings",
+   "kind": "Community",
+   "desc": "Healium's Yoga + Marma class at its Kinnickinnic Avenue studio; details on the studio's happenings page."
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "6 pm",
+   "title": "Sky High Night!",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/sky-high-night-21-2-2-2-2-2-2-2-2-2-2-2-3/",
+   "kind": "Music",
+   "desc": "Cactus Club's monthly party with skate shop Sky High: DJs, skate videos and drink specials, plus pizza for the new year. Free, all ages.",
+   "image": "/photos/ev-cactus-sky-high-night.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "9 am",
+   "title": "Public Works Committee: Bay Street port lease and city projects",
+   "where": "City Hall, Room 301-B, 200 E. Wells St.",
+   "link": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "kind": "Civic",
+   "desc": "The committee's first 2027 meeting takes up the Milwaukee Bulk Terminals lease change at 1201 E. Bay St.; open to the public and webcast on Channel 25.",
+   "image": "/photos/port-south-harbor.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "5:30-7:30 pm",
+   "title": "Cactus Book Club: 'Minor Detail' by Adania Shibli",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/cbc-jan6-2027/",
+   "kind": "Community",
+   "desc": "The U.S. Palestinian Community Network leads a discussion of Adania Shibli's novel at Cactus Club's monthly book club. Free, 18+.",
+   "image": "/photos/ev-cactus-book-club-jan.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "7 pm",
+   "title": "Hablar Con Amigos: Spanish conversation night",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/hablar-con-amigos/",
+   "kind": "Community",
+   "desc": "Casual Spanish conversation practice for any age, background or skill level, held the first Wednesday of the month. Free, all ages.",
+   "image": "/photos/sugarmaple-hablar-con-amigos.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "7:30 pm doors, 8 pm show",
+   "title": "Claire Sundbye with Raegan Niemela",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/claire-sundbye/",
+   "kind": "Social",
+   "desc": "Comedian Claire Sundbye headlines a stand-up night with Raegan Niemela. $15 in advance, $20 at the door; 18+.",
+   "image": "/photos/ev-cactus-claire-sundbye.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "10:30-11:30 am",
+   "title": "Toddler Storytime with Play Group",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509740",
+   "kind": "Family",
+   "desc": "Stories, songs, rhymes and movement for kids 3 and under with a caregiver, then open play in the children's room. Free; siblings welcome.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "3:30-5:30 pm",
+   "title": "Read, Play, Create!",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17510754",
+   "kind": "Family",
+   "desc": "Drop-in games, new-book picks and crafts with the children's librarian, for kids 6-12. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7 pm",
+   "title": "Play Mahjong at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/play-mahjong/",
+   "kind": "Social",
+   "desc": "Monthly first-Thursday mahjong night playing Hong Kong and Taiwan style. Free and open to the public, ages 18+.",
+   "image": "/photos/sugarmaple-play-mahjong-jan.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7 pm",
+   "title": "Oh Well, Ok, Courtesy Call, Paper Valley + Nothing of Consequence",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/oh-well-ok-courtesy-call-paper-valley/",
+   "kind": "Music",
+   "desc": "A four-band all-ages bill. $15 in advance, $20 at the door.",
+   "image": "/photos/ev-cactus-oh-well-ok.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "10:30-11:30 am",
+   "title": "Baby Storytime",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509916",
+   "kind": "Family",
+   "desc": "Simple stories, songs and gentle movement, then play time, for babies up to 18 months with caregivers. Free; siblings welcome.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "5:30-6:30 pm",
+   "title": "Intuitive Reiki Meditation at Healium Hot Yoga",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings",
+   "kind": "Community",
+   "desc": "A guided reiki meditation in the studio's first-floor Cozy Studio; included in Healium packages and memberships."
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "6 pm doors, 6:30 pm show",
+   "title": "Krooked EP release with Garden Home, Yabai, Reality Control + Face Erased",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/krooked-release-show-garden-home-yabai-reality-control-face-erased/",
+   "kind": "Music",
+   "desc": "Krooked celebrates a new EP with four more heavy bands. $10 in advance, $15 at the door; all ages.",
+   "image": "/photos/ev-cactus-krooked-release.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "6-10 pm",
+   "title": "Holy Joke & Crewneck with Mattea Joy & Devanbach",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/holy-joke-crewneck-with-mattea-joy-devanbach/",
+   "kind": "Music",
+   "desc": "Four acts share a Friday night bill at The Sugar Maple. $10 in advance, $15 at the door.",
+   "image": "/photos/ev-sugar-maple-holy-joke.jpg"
+  },
+  {
+   "day": "Sat. Jan. 9",
+   "when": "8 pm",
+   "title": "TJK at Happy Dough Lucky",
+   "where": "Happy Dough Lucky, 2691 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/groups/1895566320664278/posts/4555376638016553/",
+   "kind": "Music",
+   "desc": "The first of Happy Dough Lucky's free January Saturday night shows at the KK donut shop and bar. No cover; 21+.",
+   "image": "/photos/n-hdl-mr-wings.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Sun. Jan. 10",
+   "when": "5 pm",
+   "title": "Film: 'Steal This Story, Please!' at Cactus Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/steal-this-story-please/",
+   "kind": "Community",
+   "desc": "Cactus+ screens the documentary portrait of journalist Amy Goodman of Democracy Now! Sliding scale $10-25; all ages.",
+   "image": "/photos/ev-cactus-steal-this-story.jpg"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "1-3 pm",
+   "title": "Crafting Connections: book bedazzling",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013520",
+   "kind": "Community",
+   "desc": "Monthly craft program for older adults; this month, decorate a book with rhinestones. Free; limited to 15, registration required.",
+   "kids": "no",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "6-8 pm",
+   "title": "Wine Down happy hour at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/wine-down/",
+   "kind": "Food",
+   "desc": "Second-Monday wine happy hour: $20 for six samples of small-estate wines from around the world plus a full pour.",
+   "image": "/photos/ev-sugar-maple-wine-down-jan.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "6:15 pm",
+   "title": "Speed dating nights at Dale Z's On Tour",
+   "where": "Dale Z's On Tour, 3585 S. Howell Ave.",
+   "link": "https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-27-44-wisconsin-at-dale-zs-on-tour-tickets-2005098320051",
+   "kind": "Social",
+   "desc": "A touring speed-dating company holds two ticketed rounds: singles in their 50s and 60s at 6:15 p.m., ages 27-44 at 8 p.m.",
+   "image": "/photos/ovn-dalez-speed-dating.jpg",
+   "kids": "no",
+   "note_for_morning_run": "Two Eventbrite listings by the organizer Pre-Dating: 50s/60s 6:15-8:15 pm ($35.98 with fees), https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-50s60s-wi-at-dale-zs-on-tour-tickets-2005096004124 ; 27-44 8-10 pm ($32.78). Image is the organizer's Eventbrite banner (stock-style couple), credit 'Pre-Dating on Eventbrite'. Skip if it reads too much like an ad."
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "7-9 pm",
+   "title": "Underground Science Society at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/underground-science-society/",
+   "kind": "Social",
+   "desc": "Monthly second-Monday gathering where curious people dig into a different science topic each time.",
+   "image": "/photos/ev-sugar-maple-underground-science-jan.jpg"
+  }
+ ],
+ "coming_up": [
+  {
+   "date": "2026-12-31",
+   "text": "Bay View Library closed through Jan. 3",
+   "url": "/story/2026-12-28-bay-view-library-closes-thursday-through-sunday-for-new-year.html"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Free New Year's Day Yoga Fest at Beulah Brinton Community Center, 9-11:45 a.m.",
+   "url": "https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Nomination papers due for the spring election, including Bay View's school board seat",
+   "url": "/story/2026-12-21-three-candidates-file-for-bay-view-s-open-school-board-seat.html"
+  },
+  {
+   "date": "2027-01-26",
+   "text": "Ald. Dimitrijevic's office hours at the Bay View Library, 6-7:30 p.m.",
+   "url": "https://mpl.libnet.info/event/18146220"
+  }
+ ]
+}

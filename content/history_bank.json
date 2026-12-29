@@ -77,54 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-29",
-   "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached). The city's 1990 Bay View survey says the school opened in fall 1894; the WHS record gives 1893 as the year built (construction began in late 1893). Spencer Tracy is mentioned in one line; a spare in the bank is about Tracy's Bay View boyhood, so don't run that spare within a few weeks of this item.",
-   "history": {
-    "year": 1894,
-    "date": "1894",
-    "match": "any date",
-    "topic": "place",
-    "title": "Trowbridge Street School: Bay View's last 19th-century schoolhouse",
-    "text": "In 1894, after a winter when cold classrooms sent pupils home, Bay View got a new cream brick school on Trowbridge Street, built on an old picnic grove.",
-    "body": "When Milwaukee annexed Bay View in 1887, the neighborhood's school on Wentworth Avenue was already worn out. Dover Street School took some of the crowd in 1890, but the old building stayed in use while the Common Council argued about money. The issue came to a head in February 1893, when pupils were sent home because the heating system couldn't keep the rooms warm. That June the council set aside $35,000 for a new school east of the railroad tracks.\n\nThe city paid $4,727 for 13 lots fronting Trowbridge Street between Delaware and Mabbett. The land had been part of a picnic grove owned by a Mr. Schildknecht, a wooded slope that turned into a pond after a heavy rain, according to the city's 1990 Bay View survey. Eight architecture firms answered the call for plans. Walter A. Holbrook, who had partnered with Edward Townsend Mix, won the job.\n\nThe school opened in the fall of 1894 with the old Wentworth school's bell installed in the new building. It had four classrooms on each main floor, an assembly room in the attic and a playroom in the basement. Holbrook mixed a Queen Anne front with a big Romanesque arched entrance and an oriel window above it, all in cream city brick.\n\nIt began as the 17th District Primary School, for grades one through six. Seventh and eighth grades came after 1905, and the first class of 22 graduated in June 1907. A 1909 addition on the west side doubled its size, and since the 1912 renaming of city schools it has carried the street's name. Its best-known pupil was Spencer Tracy, who went there before World War I.",
-    "now": {
-     "name": "Trowbridge Street School",
-     "url": "/directory.html"
-    },
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
-     },
-     {
-      "label": "Wisconsin Historical Society: Trowbridge Street School property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
-     },
-     {
-      "label": "OnMilwaukee (2011): Trowbridge Street School",
-      "url": "https://onmilwaukee.com/articles/trowbridgestreetschool"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-trowbridge-school-survey.jpg",
-     "alt": "Black-and-white survey photo of a three-story cream brick school with a gabled center, an oriel window and a Romanesque arched entrance",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-trowbridge-school-2010s.jpg",
-      "alt": "Trowbridge Street School in winter sun, its cream brick walls and dormers above snowbanks",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
-     }
-    ]
-   }
-  },
-  {
    "run_on": "2026-12-30",
    "banked": "2026-12-27",
    "notes": "Free sources (MPL archive not reached). The date is in both the city's 1990 Bay View survey (Vol. II) and the chicagorailfan.com Milwaukee route table (route 15 Kinnickinnic: streetcars to trolley buses 11/15/53, motor buses 12/30/62). The survey calls it the 'Route #15 Howell Avenue' trolley; the body just says Route 15. Map crop is from a 1927 transit map (public domain).",
@@ -1918,6 +1870,55 @@
     "gallery": []
    },
    "ran": "2026-12-28"
+  },
+  {
+   "run_on": "2026-12-29",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). The city's 1990 Bay View survey says the school opened in fall 1894; the WHS record gives 1893 as the year built (construction began in late 1893). Spencer Tracy is mentioned in one line; a spare in the bank is about Tracy's Bay View boyhood, so don't run that spare within a few weeks of this item.",
+   "history": {
+    "year": 1894,
+    "date": "1894",
+    "match": "any date",
+    "topic": "place",
+    "title": "Trowbridge Street School: Bay View's last 19th-century schoolhouse",
+    "text": "In 1894, after a winter when cold classrooms sent pupils home, Bay View got a new cream brick school on Trowbridge Street, built on an old picnic grove.",
+    "body": "When Milwaukee annexed Bay View in 1887, the neighborhood's school on Wentworth Avenue was already worn out. Dover Street School took some of the crowd in 1890, but the old building stayed in use while the Common Council argued about money. The issue came to a head in February 1893, when pupils were sent home because the heating system couldn't keep the rooms warm. That June the council set aside $35,000 for a new school east of the railroad tracks.\n\nThe city paid $4,727 for 13 lots fronting Trowbridge Street between Delaware and Mabbett. The land had been part of a picnic grove owned by a Mr. Schildknecht, a wooded slope that turned into a pond after a heavy rain, according to the city's 1990 Bay View survey. Eight architecture firms answered the call for plans. Walter A. Holbrook, who had partnered with Edward Townsend Mix, won the job.\n\nThe school opened in the fall of 1894 with the old Wentworth school's bell installed in the new building. It had four classrooms on each main floor, an assembly room in the attic and a playroom in the basement. Holbrook mixed a Queen Anne front with a big Romanesque arched entrance and an oriel window above it, all in cream city brick.\n\nIt began as the 17th District Primary School, for grades one through six. Seventh and eighth grades came after 1905, and the first class of 22 graduated in June 1907. A 1909 addition on the west side doubled its size, and since the 1912 renaming of city schools it has carried the street's name. Its best-known pupil was Spencer Tracy, who went there before World War I.",
+    "now": {
+     "name": "Trowbridge Street School",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     },
+     {
+      "label": "Wisconsin Historical Society: Trowbridge Street School property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+     },
+     {
+      "label": "OnMilwaukee (2011): Trowbridge Street School",
+      "url": "https://onmilwaukee.com/articles/trowbridgestreetschool"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-trowbridge-school-survey.jpg",
+     "alt": "Black-and-white survey photo of a three-story cream brick school with a gabled center, an oriel window and a Romanesque arched entrance",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-trowbridge-school-2010s.jpg",
+      "alt": "Trowbridge Street School in winter sun, its cream brick walls and dormers above snowbanks",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI27762"
+     }
+    ]
+   },
+   "used_on": "2026-12-29"
   }
  ]
 }
