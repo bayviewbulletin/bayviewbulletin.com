@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-29",
+ "finished_at": "3:34 a.m.",
+ "instagram": {
+  "opened": 80,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out (login page listed saved profiles; none clicked; no Milwaukee Marquee session). One navigate load per profile about 25-30 seconds apart, read with one short in-page script (grid links, alt text, shortcode dates). The 59 accounts carried over from the Dec. 28 stop went first; @arteryink loaded normally this time. --finished and --record run for all 80. --tiers: 66 of 195 accounts weekly or skipped. Signed-out grids show no captions, so flyers can't be read without downloading them; two Cactus Club posts downloaded were photos, not flyers, and were deleted. Accounts with posts dated about Dec. 28 (for --fb, approximate from shortcodes): @cactusclubmke, @thesugarmaple, @healiumhotyoga, @outpost_coop, @delaware_house, @wiggleroommke, @happydoughlucky, @acmerecords, @afterglow_mke, @arteryink, @barnaclebuds, @bayviewprintingco, @bcmodernmke, @brewerycreditunion, @catrinacafemke, @cozy_collective_mke, @elamariboutique, @goodkindbayview, @healiumrestore, @jaliscos_cantina, @ladiesoftheloon, @lulubayview, @milwaukeemakersmarket, @plume_vtg, @rethoughtrealestate, @wywopets, @anodynecoffee, @healiumhiit, @ianspizzamke, @landmarkcreditunion, @revelbarbayview, @wheelandsprocket, @bridgewatermke, @calogerosmke, @gordosbubblewaffles, @trailerparktavern."
+ },
+ "events": [
+  {
+   "day": "Wed. Jan. 6",
+   "when": "9 am",
+   "title": "Public Works Committee: Bay Street port lease and city projects",
+   "where": "City Hall, Room 301-B, 200 E. Wells St.",
+   "link": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "kind": "Civic",
+   "desc": "The committee's first 2027 meeting takes up the Milwaukee Bulk Terminals lease change at 1201 E. Bay St.; open to the public and webcast on Channel 25.",
+   "image": "/photos/port-south-harbor.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7-9 pm",
+   "title": "Bay View Table Tennis Club",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Social",
+   "desc": "The weekly table tennis meetup at the historic St. Clair Street tavern; bring a paddle or just show up to play.",
+   "kids": "no"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "6:15 pm",
+   "title": "Speed dating nights at Dale Z's On Tour",
+   "where": "Dale Z's On Tour, 3585 S. Howell Ave.",
+   "link": "https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-27-44-wisconsin-at-dale-zs-on-tour-tickets-2005098320051",
+   "kind": "Social",
+   "desc": "A touring speed-dating company holds two ticketed rounds: singles in their 50s and 60s at 6:15 p.m., ages 27-44 at 8 p.m.",
+   "image": "/photos/ovn-dalez-speed-dating.jpg",
+   "kids": "no",
+   "note_for_morning_run": "Two Eventbrite listings by the organizer Pre-Dating: 50s/60s 6:15-8:15 pm ($35.98 with fees), https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-50s60s-wi-at-dale-zs-on-tour-tickets-2005096004124 ; 27-44 8-10 pm ($32.78). Image is the organizer's Eventbrite banner (stock-style couple), credit 'Pre-Dating on Eventbrite'. Skip if it reads too much like an ad."
+  }
+ ],
+ "leads": [
+  {
+   "kind": "agenda",
+   "name": "Port lease at 1201 E. Bay St. now on the Jan. 6 Public Works agenda",
+   "summary": "Legistar's Jan. 6 Public Works Committee agenda (9 a.m., City Hall Room 301-B; amended Dec. 28) lists file 261244, the first amendment to Milwaukee Bulk Terminals' lease of Parcel I at 1201 E. Bay St., as item 6. The Dec. 28 City Hall roundup said it was still waiting for a date. Drafted as an On the agenda fill and added to events (Civic).",
+   "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-28",
+   "image": "/photos/port-south-harbor.jpg",
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "Council committee to take up library Sunday hours (citywide)",
+   "summary": "The Community and Economic Development Committee's Jan. 6 agenda (1:30 p.m., City Hall Room 301-B) includes file 261325, a resolution on philanthropic support for Sunday hours and programming at the Milwaukee Public Library, and 261326, urging MPL to promote seed library programs. Citywide, not Bay View-specific; the file text wasn't opened (Legistar file pages return 'Invalid parameters' in Chrome and the API refused file requests tonight).",
+   "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14170&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-28",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "No other District 14 items on posted city agendas through Jan. 13",
+   "summary": "Legistar's calendar Dec. 29-Jan. 13 lists the Administrative Review Board of Appeals (today, 9 a.m.; its District 14 appeal 26188 is a vacant-building fee appeal west of I-43 that names private owners, so skip), Bronzeville Advisory (Jan. 4), Public Works and Community & Economic Development (Jan. 6) and the Board of City Service Commissioners (Jan. 8). No Licenses Committee or ZND agenda posted yet.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Healium Hot Yoga: 20-week Yoga Lifestyle Immersion starts Jan. 7",
+   "summary": "Healium's happenings page lists a Yoga Lifestyle Immersion Program meeting Thursday evenings from Jan. 7 to May 20, 2027, at its Bay View Cozy Studio. Read from the page text by site_events.py; time and price not checked.",
+   "url": "https://www.healiumhotyoga.com/happenings",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "news",
+   "name": "Sound and breathwork ceremony at Delaware House, Jan. 10",
+   "summary": "Eventbrite lists 'Elemental Alchemy: Earth,' a Capricorn-season sound and breathwork ceremony, Sun. Jan. 10, 11:30 a.m.-2:30 p.m. at Delaware House, 2499 S. Delaware Ave., $71.21 with fees. Not added to events: the listing's only image shows identifiable participants and Delaware House has no venue photo in the directory.",
+   "url": "https://www.eventbrite.com/e/elemental-alchemy-earth-tickets-2005032883328",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Upcoming beyond the 14-day window",
+   "summary": "Sugar Maple: Frogwater, Sun. Jan. 17, 4 p.m. (mysugarmaple.com/event/frogwater/). Puddler's Hall: Milwaukee Guitar Club Jan. 13, 7-8:30 p.m., and table tennis Jan. 14 (puddlershall.com/calendar/). BVNA: Puzzle Palooza, Sun. Feb. 7, 1 p.m., South Shore Yacht Club (bayviewneighborhood.org/events/). Cactus Club: Unique Vibrationz and others, Sun. Jan. 24, 7 p.m., all ages, $15/$20.",
+   "url": "https://mysugarmaple.com/event/frogwater/",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new in coverage",
+   "summary": "Tonight's records file matches the last few nights: 261244 (now scheduled, see agenda lead), 26188 (west of I-43, private owners), 261286 (BOZA reappointment of a mayoral appointee; routine). Liquor licenses effective in the last 30 days were all listed in earlier overnight files. MPROP sales: one 4-unit sale at 2421 S. 5th Pl. (Nov. 3, about $195,000, buyer an LLC) is west of I-43 and outside coverage. Building permits table empty on the portal (expected).",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Golden Honey Pancakes & Cafe: Instagram bio lists an Oak Creek address",
+   "summary": "@goldenhoney_pancakescafe's bio now reads 7135 S. 13th St. (Oak Creek), not the S. Howell Ave. location the directory keeps. Could be a second location or a move; for the weekly upkeep to check against its website or Google listing.",
+   "url": "https://www.instagram.com/goldenhoney_pancakescafe/",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon, 4035 S. Clement Ave.",
+   "summary": "Still not in the directory (Class B tavern license effective Dec. 10). 4035 S. Clement is south of Morgan Avenue, so likely outside the coverage area; the weekly upkeep can decide.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Venue photo needed: Delaware House",
+   "summary": "Delaware House (2499 S. Delaware Ave.) hosts frequent classes and ceremonies but has no venue photo in the directory; its Instagram posts are mostly flyers and people.",
+   "url": "https://www.instagram.com/delaware_house/",
+   "date": "2026-12-29",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "section": "development",
+   "title": "Bay Street port lease change gets a committee hearing Jan. 6",
+   "dek": "The Public Works Committee will take up Milwaukee Bulk Terminals' expanded lease at 1201 E. Bay St.",
+   "body": "A proposed change to a Port Milwaukee lease on Bay View's harbor edge now has a meeting date. The Public Works Committee's Jan. 6 agenda, amended Dec. 28, lists the first amendment to Milwaukee Bulk Terminals' lease of the port's Parcel I at 1201 E. Bay St. as item 6.\n\nThe amendment, introduced Dec. 15 at the port's request, would add 0.45 acre to the 4.1-acre site, set base rent at about $88,400 a year with adjustments every five years, and add two automatic five-year extensions.\n\nThe committee meets at 9 a.m. Wednesday, Jan. 6, in Room 301-B at City Hall, 200 E. Wells St. The meeting is open to the public and webcast on the city's Channel 25. A committee recommendation would send the lease to the full Common Council.",
+   "tag": "On the agenda",
+   "source_name": "City of Milwaukee Legistar, Public Works Committee agenda",
+   "source_url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "date": "2026-12-28",
+   "vote_on": "2027-01-06",
+   "image": {
+    "src": "/photos/port-south-harbor.jpg",
+    "alt": "Rail tracks and storage domes at the Port of Milwaukee (stock photo)",
+    "credit": "Dori, CC BY-SA 3.0, via Wikimedia Commons",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Port_of_Milwaukee_7593.jpg"
+   },
+   "note_for_morning_run": "Verified tonight on the Legistar meeting page (read in Chrome): item 6 is file 261244; 'AMENDED 12/28/2026'. Lease figures come from the Dec. 18 From the records story (file attachments), not re-read tonight because Legistar file pages return 'Invalid parameters' in Chrome. The Dec. 28 City Hall roundup called it 'still waiting', so this is the new development. Not in the last 7 issues as its own item."
+  }
+ ],
+ "skipped": [
+  "Instagram: all 80 profiles opened, no warnings. Captions aren't visible signed out, so flyer details mostly couldn't be read; only Delaware House's Dance Party Cardio flyer was downloaded and read (already listed through January, so not re-added, image deleted).",
+  "Events: 3 added (Jan. 6 Public Works meeting; Jan. 7 table tennis at Puddler's Hall; Jan. 11 speed dating at Dale Z's). The table tennis event uses the Puddler's Hall venue photo. Cactus Club's calendar (checked in Chrome) has nothing new through Jan. 12; its next new show is Jan. 24.",
+  "Calendars checked in Chrome: Cactus Club, OutMKE (the Bay View page shows only the next few days and its full list didn't render; nothing new), Eventbrite Bay View (Jan. 4-12), Bay View Historical Society (Jan. 2 open house, already listed), BVNA (next event Feb. 7), Wiggle Room (nothing after Dec. 31), Sugar Maple (Frogwater Jan. 17, outside the window), Puddler's Hall, Ex Fabula (Jan. 6 StorySlam is at The Cooperage in Walker's Point, out of coverage). MPL's Bay View branch calendar: the January list (100k characters) wouldn't filter by branch tonight; last night's check had everything through Jan. 11 listed, so the morning run may want to check Tue. Jan. 12 programs. Bandsintown and Bay View Gallery Night not checked.",
+  "site_events.py ran (finished); in-range items were Healium's Jan. 7 immersion program (lead), Puddler's Hall (event added) and Ex Fabula (out of coverage). Its fetch failures were the usual 403s (Gordo's, Iron Fist, Karma Cafe, Knepper Brothers, Lion's Tooth, MKE Outdoor Indoor Exchange, Nonfiction, Omen, Rollup, Sprocket, St. Luke's, Unity Lutheran, Revive) plus Torzala (522) and SmallPie (429); not rechecked in Chrome tonight.",
+  "Officials: Ald. Dimitrijevic's District 14 page still lists October 2026 as the newest e-newsletter. Supervisor Eckblad's page: nothing newer than November. State, federal, MPS board pages not opened tonight (holiday week; MPS on winter break).",
+  "Legistar: the Web API answered the events calendar but refused file and agenda-item requests (403) tonight, and file pages show 'Invalid parameters' in Chrome; agendas were read from the meeting pages in Chrome instead.",
+  "Fills: one On the agenda drafted (Jan. 6 port lease hearing). No From the records (nothing new in coverage). No By the numbers (ran Dec. 27, so not due until next week). Tuesday: no City Hall this week or New on KK.",
+  "records.py: liquor and MPROP tables loaded; building permits table empty (expected); no rerun needed."
+ ],
+ "alerts": []
+}
