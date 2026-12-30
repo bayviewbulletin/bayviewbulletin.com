@@ -1,12 +1,12 @@
 {
  "date": "2026-12-30",
- "finished_at": "3:03 a.m.",
+ "finished_at": "3:39 a.m.",
  "instagram": {
   "opened": 0,
   "of": 80,
   "stopped_after": null,
   "warning": null,
-  "notes": "Not reached: Claude in Chrome on Ben's computer wasn't connected at repeated tries from 2:53 a.m. on, so instagram.com was never loaded and no account check was possible. All 80 of tonight's handles were written to the missed list in content/ig_rotation.json, so they go first next run. No --record counts tonight."
+  "notes": "Not reached: Claude in Chrome on Ben's computer wasn't connected at seven tries from 2:53 to 3:40 a.m., so instagram.com was never loaded and no account check was possible. All 80 of tonight's handles were written to the missed list in content/ig_rotation.json, so they go first next run. No --record counts tonight."
  },
  "events": [
   {
@@ -71,7 +71,7 @@
  ],
  "fills": [],
  "skipped": [
-  "Instagram: not reached. Claude in Chrome on Ben's computer wasn't connected (tried repeatedly from 2:53 a.m.). 0 of 80 opened; all 80 carried over in content/ig_rotation.json so they go first next run. No flyers downloaded from Instagram.",
+  "Instagram: not reached. Claude in Chrome on Ben's computer wasn't connected (seven tries, 2:53 to 3:40 a.m.). 0 of 80 opened; all 80 carried over in content/ig_rotation.json so they go first next run. No flyers downloaded from Instagram.",
   "Chrome-only checks skipped for the same reason: OutMKE, Bandsintown, Bay View Gallery Night, BVNA, Wiggle Room, Club Garibaldi and the site_events.py fetch failures (403s at Gordo's, Iron Fist, Karma Cafe, Knepper Brothers, Lion's Tooth, MKE Outdoor Indoor Exchange, Nonfiction, Omen, Rollup, Sprocket, St. Luke's, Unity Lutheran, Revive, Club Garibaldi, Chippy's, China King, Breathe; connection resets at Calogero's and Maedke; certificate errors at Bay Street Tattoo, Collector's Edge, Pink Agave; Torzala 522). The page-reading agent (WebFetch) was also blocked tonight waiting for a permission no one was awake to approve, so Sugar Maple, Healium and OutMKE weren't read that way; nothing was worked around.",
   "Read from the workspace instead (ordinary page loads by Python): site_events.py (finished; in-window items were all already in the Dec. 29 issue), Cactus Club home and event pages (one new show added, Jan. 9; nothing on Jan. 12), the Bay View library's MPL calendar Dec. 30-Jan. 12 (one new program added, Jan. 12; everything else already listed), Eventbrite Bay View (nothing new in the window; the ChessBar meetup at Sugar Maple Jan. 7 stays out as before), Bay View Historical Society (Jan. 2 open house already listed; next Feb. 6), Sugar Maple and Puddler's Hall via site_events.py (nothing new through Jan. 12).",
   "Events: 2 added (Jan. 9 Ellie Jackson vinyl release at Cactus Club, flyer saved; Jan. 12 Gentle Stretch at the library, venue photo).",
