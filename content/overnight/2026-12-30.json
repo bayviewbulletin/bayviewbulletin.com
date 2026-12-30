@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-30",
+ "finished_at": "3:03 a.m.",
+ "instagram": {
+  "opened": 0,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Not reached: Claude in Chrome on Ben's computer wasn't connected at repeated tries from 2:53 a.m. on, so instagram.com was never loaded and no account check was possible. All 80 of tonight's handles were written to the missed list in content/ig_rotation.json, so they go first next run. No --record counts tonight."
+ },
+ "events": [
+  {
+   "day": "Sat. Jan. 9",
+   "when": "7:30 pm",
+   "title": "Ellie Jackson 'Stay Soft' vinyl release show with Dialogues + Gentle Brontosaurus",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/ellie-jackson-vinyl-release-show-dialogues-gentle-brontosaurus/",
+   "kind": "Music",
+   "desc": "Milwaukee indie rocker Ellie Jackson celebrates the vinyl release of \"Stay Soft\" with two local openers; doors 7:30, music 8. 18+, $15 advance, $20 at the door.",
+   "image": "/photos/ovn-cactus-ellie-jackson-vinyl.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Tue. Jan. 12",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013057",
+   "kind": "Community",
+   "desc": "A guided, gentle hour of stretching for adults, focused on balance and range of motion, in the Llewellyn Community Room.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "agenda",
+   "name": "No new District 14 items on posted city agendas",
+   "summary": "Legistar's Web API lists only four meetings Dec. 30-Jan. 15 (Bronzeville Advisory Jan. 4, Public Works and Community & Economic Development Jan. 6, City Service Commissioners Jan. 8); no agenda was published or amended after Dec. 28. The Jan. 6 Public Works port lease item (file 261244) already ran in the Dec. 29 issue; its result is due from Jan. 6 on.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-30",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new in coverage",
+   "summary": "Same files and licenses as the last few nights: 26188 (west of I-43, names private owners), Bad Moon Saloon, RSVR, Todd I Believe I Can Fry, Kainth Beer & Liquor and Dale Z's licenses (all noted earlier), and the four MPROP sales already listed. Liquor and MPROP tables loaded; permits table empty (expected); no rerun needed.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-30",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Upcoming just beyond the 14-day window",
+   "summary": "Cactus Club: Dried Fruit, Mood Medication, OurVanity + Luke's Blanket, Wed. Jan. 13, 7 p.m., all ages, $15/$20; Mystical Zenith bill, Thu. Jan. 14, 7 p.m. Eventbrite lists 'Note to Self Live' at Cactus Club Fri. Jan. 15 (not yet on Cactus Club's own calendar). Puddler's Hall: Milwaukee Guitar Club Jan. 13, 7-8:30 p.m.; table tennis Jan. 14, 7-9 p.m. Death Cafe at the Bay View library Sat. Jan. 23 (Eventbrite).",
+   "url": "https://www.cactusclubmilwaukee.com/",
+   "date": "2026-12-30",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Bad Moon Saloon, 4035 S. Clement Ave.",
+   "summary": "Still not in the directory (Class B tavern license effective Dec. 10). The address is south of Morgan Avenue, so likely outside the coverage area; for the weekly upkeep to decide.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2026-12-30",
+   "image": null,
+   "verified": false
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "Instagram: not reached. Claude in Chrome on Ben's computer wasn't connected (tried repeatedly from 2:53 a.m.). 0 of 80 opened; all 80 carried over in content/ig_rotation.json so they go first next run. No flyers downloaded from Instagram.",
+  "Chrome-only checks skipped for the same reason: OutMKE, Bandsintown, Bay View Gallery Night, BVNA, Wiggle Room, Club Garibaldi and the site_events.py fetch failures (403s at Gordo's, Iron Fist, Karma Cafe, Knepper Brothers, Lion's Tooth, MKE Outdoor Indoor Exchange, Nonfiction, Omen, Rollup, Sprocket, St. Luke's, Unity Lutheran, Revive, Club Garibaldi, Chippy's, China King, Breathe; connection resets at Calogero's and Maedke; certificate errors at Bay Street Tattoo, Collector's Edge, Pink Agave; Torzala 522). The page-reading agent (WebFetch) was also blocked tonight waiting for a permission no one was awake to approve, so Sugar Maple, Healium and OutMKE weren't read that way; nothing was worked around.",
+  "Read from the workspace instead (ordinary page loads by Python): site_events.py (finished; in-window items were all already in the Dec. 29 issue), Cactus Club home and event pages (one new show added, Jan. 9; nothing on Jan. 12), the Bay View library's MPL calendar Dec. 30-Jan. 12 (one new program added, Jan. 12; everything else already listed), Eventbrite Bay View (nothing new in the window; the ChessBar meetup at Sugar Maple Jan. 7 stays out as before), Bay View Historical Society (Jan. 2 open house already listed; next Feb. 6), Sugar Maple and Puddler's Hall via site_events.py (nothing new through Jan. 12).",
+  "Events: 2 added (Jan. 9 Ellie Jackson vinyl release at Cactus Club, flyer saved; Jan. 12 Gentle Stretch at the library, venue photo).",
+  "Officials: Ald. Dimitrijevic's District 14 page still lists the October 2026 e-newsletter as newest; Supervisor Eckblad's page newest item is the Dec. 17 board resolution already noted Dec. 19-20. MPS board page refused the workspace (403); state and federal pages not opened (holiday week).",
+  "Legistar: Web API answered the events calendar; no agendas published or amended since Dec. 28. MPS board and County Board: nothing posted for Bay View (MPS on winter break).",
+  "Fills: none. No On the agenda (nothing newly posted; the port lease item ran Dec. 29). No From the records (nothing new in coverage). No By the numbers (ran Dec. 27; not due until next week). Wednesday: no City Hall this week or New on KK.",
+  "records.py: liquor and MPROP tables loaded; building permits table empty (expected); no rerun needed."
+ ],
+ "alerts": [
+  "Claude in Chrome on Ben's computer wasn't reachable overnight (computer asleep or off, Chrome closed, or the extension signed out), so the Instagram rotation and the Chrome calendar checks didn't run. No account check was possible and nothing was signed in or out. Ben: make sure the computer stays awake with Chrome and the Claude extension running before 1:53 a.m. (the social reading task also needs it)."
+ ]
+}
