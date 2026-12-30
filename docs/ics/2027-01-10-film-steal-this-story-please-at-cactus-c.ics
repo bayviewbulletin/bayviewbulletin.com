@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-10-film-steal-this-story-please-at-cactus-c@bayviewbulletin.com
-DTSTAMP:20261229T114125Z
+DTSTAMP:20261230T114039Z
 DTSTART;TZID=America/Chicago:20270110T170000
 DTEND;TZID=America/Chicago:20270110T190000
 SUMMARY:Film: 'Steal This Story\, Please!' at Cactus Club

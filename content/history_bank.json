@@ -77,43 +77,6 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-30",
-   "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached). The date is in both the city's 1990 Bay View survey (Vol. II) and the chicagorailfan.com Milwaukee route table (route 15 Kinnickinnic: streetcars to trolley buses 11/15/53, motor buses 12/30/62). The survey calls it the 'Route #15 Howell Avenue' trolley; the body just says Route 15. Map crop is from a 1927 transit map (public domain).",
-   "history": {
-    "year": 1962,
-    "date": "1962-12-30",
-    "match": "on this day",
-    "topic": "event",
-    "title": "Dec. 30, 1962: Bay View's last electric bus makes its final run",
-    "text": "On this day in 1962, diesel buses replaced the electric trolley buses on Kinnickinnic Avenue, ending 71 years of electric transit in Bay View.",
-    "body": "Bay View rode on electricity for 71 years. The Cream City line, which had brought horsecars to the neighborhood, switched to electric streetcars in 1891. By the early 1900s the Kinnickinnic Avenue car was part of the crosstown Oakland-Delaware Route 15, running down KK, over Pryor Avenue and along Delaware to Oklahoma Avenue, with branches continuing south toward St. Francis and South Milwaukee.\n\nThe line was busy. In 1927, the city's 1990 Bay View survey reports, an average of 1,716 riders a day boarded at Kinnickinnic and Lincoln alone, one of the busiest stops in Milwaukee.\n\nAfter new owners bought the transit system in 1952, streetcars disappeared quickly. Route 15 lost its east side leg in June 1953, and on Nov. 15, 1953, the Kinnickinnic cars gave way to trackless trolleys, rubber-tired buses that still drew power from overhead wires.\n\nThey lasted nine years. On Dec. 30, 1962, diesel buses took over Route 15, and the survey records it as the last electric-powered transit vehicle in Bay View. The rest of the city followed on June 20, 1965, when the last trolley buses made their final trips. Many of the coaches were sold to Mexico City, where they reportedly ran for years. A 1927 transit map shows the old Route 15 streetcar line snaking down KK past Humboldt Park and the South Shore.",
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II (1990)",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf"
-     },
-     {
-      "label": "Chicago Railfan: Milwaukee transit routes and conversion dates",
-      "url": "https://chicagorailfan.com/bcmkerte.html"
-     },
-     {
-      "label": "Wisconsin Historical Society: 1927 Street Railway and Motor Bus Guide of Milwaukee",
-      "url": "https://www.wisconsinhistory.org/Records/Image/IM99162"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-kk-route-15-map-1927.jpg",
-     "alt": "Detail of a 1927 Milwaukee transit map showing red streetcar lines, including Route 15 along Kinnickinnic Avenue past Humboldt Park and South Shore",
-     "credit": "Street Railway and Motor Bus Guide of Milwaukee, 1927 (public domain), via Wisconsin Historical Society",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Image/IM99162"
-    },
-    "gallery": []
-   }
-  },
-  {
    "run_on": "2026-12-31",
    "banked": "2026-12-27",
    "notes": "Free sources (MPL archive not reached); all from Michael Horne's 2022 Bar Exam. Horne gives the 2021 purchase as June 2021 in the text and July 9, 2021 in his fact box; the body says 2021. The Prohibition-era basement bar is Horne's suspicion, so the body hedges it. IMAGE IS NULL: no free photo found (the building isn't in the WHS inventory, and Urban Milwaukee's photos are all rights reserved). The daily run could use the bar's own photo from its website or social media with credit, or the directory photo if there is one.",
@@ -1919,6 +1882,44 @@
     ]
    },
    "used_on": "2026-12-29"
+  },
+  {
+   "run_on": "2026-12-30",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). The date is in both the city's 1990 Bay View survey (Vol. II) and the chicagorailfan.com Milwaukee route table (route 15 Kinnickinnic: streetcars to trolley buses 11/15/53, motor buses 12/30/62). The survey calls it the 'Route #15 Howell Avenue' trolley; the body just says Route 15. Map crop is from a 1927 transit map (public domain).",
+   "history": {
+    "year": 1962,
+    "date": "1962-12-30",
+    "match": "on this day",
+    "topic": "event",
+    "title": "Dec. 30, 1962: Bay View's last electric bus makes its final run",
+    "text": "On this day in 1962, diesel buses replaced the electric trolley buses on Kinnickinnic Avenue, ending 71 years of electric transit in Bay View.",
+    "body": "Bay View rode on electricity for 71 years. The Cream City line, which had brought horsecars to the neighborhood, switched to electric streetcars in 1891. By the early 1900s the Kinnickinnic Avenue car was part of the crosstown Oakland-Delaware Route 15, running down KK, over Pryor Avenue and along Delaware to Oklahoma Avenue, with branches continuing south toward St. Francis and South Milwaukee.\n\nThe line was busy. In 1927, the city's 1990 Bay View survey reports, an average of 1,716 riders a day boarded at Kinnickinnic and Lincoln alone, one of the busiest stops in Milwaukee.\n\nAfter new owners bought the transit system in 1952, streetcars disappeared quickly. Route 15 lost its east side leg in June 1953, and on Nov. 15, 1953, the Kinnickinnic cars gave way to trackless trolleys, rubber-tired buses that still drew power from overhead wires.\n\nThey lasted nine years. On Dec. 30, 1962, diesel buses took over Route 15, and the survey records it as the last electric-powered transit vehicle in Bay View. The rest of the city followed on June 20, 1965, when the last trolley buses made their final trips. Many of the coaches were sold to Mexico City, where they reportedly ran for years. A 1927 transit map shows the old Route 15 streetcar line snaking down KK past Humboldt Park and the South Shore.",
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. II (1990)",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt2.pdf"
+     },
+     {
+      "label": "Chicago Railfan: Milwaukee transit routes and conversion dates",
+      "url": "https://chicagorailfan.com/bcmkerte.html"
+     },
+     {
+      "label": "Wisconsin Historical Society: 1927 Street Railway and Motor Bus Guide of Milwaukee",
+      "url": "https://www.wisconsinhistory.org/Records/Image/IM99162"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-kk-route-15-map-1927.jpg",
+     "alt": "Detail of a 1927 Milwaukee transit map showing red streetcar lines, including Route 15 along Kinnickinnic Avenue past Humboldt Park and South Shore",
+     "credit": "Street Railway and Motor Bus Guide of Milwaukee, 1927 (public domain), via Wisconsin Historical Society",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Image/IM99162"
+    },
+    "gallery": []
+   },
+   "ran": "2026-12-30"
   }
  ]
 }
