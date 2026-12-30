@@ -1479,5 +1479,54 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122118596013562745",
     "done_at": "2026-12-29T11:43:54+00:00"
+  },
+  {
+    "id": "2026-12-30",
+    "kind": "feed",
+    "publish_at": "2026-12-30T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-30/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30/06.jpg"
+    ],
+    "caption": "Nicholson-Bovell takes the oath at South Shore, names parks repairs a priority\n\nBay View in 60 seconds, Wednesday (news for Milwaukee's Bay View neighborhood):\n→ Free Wednesday-night concerts start at Crafty Cow on KK Jan. 13, with eight no-cover shows through March.\n→ Closed for New Year's: no carts emptied Jan. 1, free meters, and no overnight tickets early Jan. 1 or 2.\n→ Today: Doss, digital.maddie, mowiah and nicci play the Cactus Club at 7 p.m.\n→ Spotlight: The Vanguard, the KK sausage bar reviving an old favorite dish on New Year's Day.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-30-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-30T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-30/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-30-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-30T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-30/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-30-spotlight",
+    "kind": "feed",
+    "publish_at": "2026-12-30T12:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-30-spotlight/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30-spotlight/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30-spotlight/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30-spotlight/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-30-spotlight/05.jpg"
+    ],
+    "caption": "Business spotlight: The Vanguard, Bay View.\n\nThe KK sausage bar started by two punk-band friends brings back an old favorite dish on New Year's Day.\n\nThe full spotlight is on our site. Read it at bayviewbulletin.com.",
+    "status": "queued"
   }
 ]

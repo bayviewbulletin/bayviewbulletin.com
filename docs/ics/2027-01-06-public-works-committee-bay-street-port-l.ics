@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-06-public-works-committee-bay-street-port-l@bayviewbulletin.com
-DTSTAMP:20261230T114039Z
+DTSTAMP:20261230T114134Z
 DTSTART;TZID=America/Chicago:20270106T090000
 DTEND;TZID=America/Chicago:20270106T110000
 SUMMARY:Public Works Committee: Bay Street port lease and city projects

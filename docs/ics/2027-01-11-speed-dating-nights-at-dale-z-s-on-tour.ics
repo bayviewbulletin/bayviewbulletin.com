@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-11-speed-dating-nights-at-dale-z-s-on-tour@bayviewbulletin.com
-DTSTAMP:20261230T114039Z
+DTSTAMP:20261230T114134Z
 DTSTART;TZID=America/Chicago:20270111T181500
 DTEND;TZID=America/Chicago:20270111T201500
 SUMMARY:Speed dating nights at Dale Z's On Tour
