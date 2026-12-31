@@ -77,9 +77,9 @@
    "banked": "2026-12-13"
   },
   {
-   "run_on": "2026-12-31",
+   "run_on": "2027-01-04",
    "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached); all from Michael Horne's 2022 Bar Exam. Horne gives the 2021 purchase as June 2021 in the text and July 9, 2021 in his fact box; the body says 2021. The Prohibition-era basement bar is Horne's suspicion, so the body hedges it. IMAGE IS NULL: no free photo found (the building isn't in the WHS inventory, and Urban Milwaukee's photos are all rights reserved). The daily run could use the bar's own photo from its website or social media with credit, or the directory photo if there is one.",
+   "notes": "Free sources (MPL archive not reached); all from Michael Horne's 2022 Bar Exam. Horne gives the 2021 purchase as June 2021 in the text and July 9, 2021 in his fact box; the body says 2021. The Prohibition-era basement bar is Horne's suspicion, so the body hedges it. IMAGE IS NULL: no free photo found (the building isn't in the WHS inventory, and Urban Milwaukee's photos are all rights reserved). The daily run could use the bar's own photo from its website or social media with credit, or the directory photo if there is one. Dec. 31 run: moved to Jan. 4 because no usable photo was found (Commons rate-limited; the bar's website shows only a menu graphic). Needs a photo of 3143 S. Clement Ave.",
    "history": {
     "year": 1934,
     "date": "1934-06-21",
@@ -101,51 +101,6 @@
      }
     ],
     "image": null,
-    "gallery": []
-   }
-  },
-  {
-   "run_on": "2027-01-01",
-   "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached). Founding date June 1, 2004 is in Port Milwaukee, CBS 58 (2018) and BizTimes (2023). The Milwaukee Clipper link, the 1970 date, the founder's name and the vessel capacity are from Wikipedia only; check before publishing or cut. The terminal's address (2330 S. Lincoln Memorial Dr.) is from the directory. Photo is CC BY-SA 4.0 (Natecation, Wikimedia Commons, July 2, 2021): it shows the bow with the Milwaukee skyline on the horizon.",
-   "history": {
-    "year": 2004,
-    "date": "2004-06-01",
-    "match": "any date",
-    "topic": "business",
-    "title": "Lake Express: the high-speed ferry that revived the run to Muskegon",
-    "text": "In 2004, a high-speed car ferry began sailing from the harbor at the north end of Bay View to Muskegon, Mich., the first service of its kind in the country.",
-    "body": "On June 1, 2004, the Lake Express made its first trips between Milwaukee and Muskegon, Mich. Port Milwaukee says it was the first high-speed auto and passenger ferry in the United States, and it re-established a historic cross-lake route. Its terminal sits on South Lincoln Memorial Drive, along the harbor just north of the South Shore.\n\nThe route itself was old. The steamer Milwaukee Clipper carried passengers and cars between the two cities until 1970, and for more than three decades no regular ferry made the trip. The Lake Express, a catamaran built for the new company in 2004, can carry about 250 passengers and 46 vehicles, according to Wikipedia, and crosses the roughly 80 miles in about two and a half hours.\n\nThe ferry runs from spring into fall, with four crossings a day and six at the height of summer. In its 20th season, in 2023, the company told BizTimes it expected about 100,000 travelers, many of them drivers who'd rather skip Chicago traffic. In 2020 the Milwaukee terminal became the eastern end of the Wisconsin stretch of U.S. Bicycle Route 30.\n\nThe ferry is a Port Milwaukee tenant, one of the harbor businesses that still give Bay View's north end a working waterfront.",
-    "now": {
-     "name": "Lake Express ferry terminal",
-     "url": "/directory.html"
-    },
-    "source_name": "Port Milwaukee: Lake Express",
-    "source_url": "https://port.milwaukee.gov/Port-Mke/Cruises--Recreation/Lake-Express",
-    "links": [
-     {
-      "label": "Port Milwaukee: Lake Express",
-      "url": "https://port.milwaukee.gov/Port-Mke/Cruises--Recreation/Lake-Express"
-     },
-     {
-      "label": "BizTimes (2023): Lake Express Ferry begins 20th season",
-      "url": "https://biztimes.com/lake-express-ferry-begins-20th-season-of-service/"
-     },
-     {
-      "label": "CBS 58 (2018): Lake Express Ferry celebrates 15 seasons",
-      "url": "https://cbs58.com/news/lake-express-ferry-celebrates-15-seasons"
-     },
-     {
-      "label": "Wikipedia: Lake Express",
-      "url": "https://en.wikipedia.org/wiki/Lake_Express"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-lake-express-approaching.jpg",
-     "alt": "View from the bow of the Lake Express ferry over dark blue Lake Michigan, with the Milwaukee skyline faint on the horizon",
-     "credit": "Natecation / Wikimedia Commons (CC BY-SA 4.0)",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:Lake_Express_Approaching_Milwaukee.jpg"
-    },
     "gallery": []
    }
   },
@@ -1920,6 +1875,53 @@
     "gallery": []
    },
    "ran": "2026-12-30"
+  },
+  {
+   "run_on": "2027-01-01",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). Founding date June 1, 2004 is in Port Milwaukee, CBS 58 (2018) and BizTimes (2023). The Milwaukee Clipper link, the 1970 date, the founder's name and the vessel capacity are from Wikipedia only; check before publishing or cut. The terminal's address (2330 S. Lincoln Memorial Dr.) is from the directory. Photo is CC BY-SA 4.0 (Natecation, Wikimedia Commons, July 2, 2021): it shows the bow with the Milwaukee skyline on the horizon. Dec. 31 run: Wikipedia-only facts (Milwaukee Clipper's 1970 end, founder, vessel capacity, crossing time) cut. Ran Dec. 31 in place of Clementines, which had no usable photo.",
+   "history": {
+    "year": 2004,
+    "date": "2004-06-01",
+    "match": "past",
+    "topic": "business",
+    "title": "Lake Express: the high-speed ferry that revived the run to Muskegon",
+    "text": "In June 2004, a high-speed car ferry began sailing from the harbor at the north end of Bay View to Muskegon, Mich., the first service of its kind in the country.",
+    "body": "On June 1, 2004, the Lake Express made its first trips between Milwaukee and Muskegon, Mich. Port Milwaukee says it was the first high-speed auto and passenger ferry in the United States, and it re-established a historic cross-lake route. Its terminal sits on South Lincoln Memorial Drive, along the harbor just north of the South Shore.\n\nBefore it, the cross-lake car ferry route between the two cities had gone unserved for years. The Lake Express, a catamaran built for the company, gives drivers a way across the lake instead of the long trip around through Chicago.\n\nThe ferry runs from spring into fall, with four crossings a day and six at the height of summer. In its 20th season, in 2023, the company told BizTimes it expected about 100,000 travelers, many of them drivers who'd rather skip Chicago traffic. In 2020 the Milwaukee terminal became the eastern end of the Wisconsin stretch of U.S. Bicycle Route 30.\n\nThe ferry is a Port Milwaukee tenant, one of the harbor businesses that still give Bay View's north end a working waterfront.",
+    "now": {
+     "name": "Lake Express ferry terminal",
+     "url": "/directory.html"
+    },
+    "source_name": "Port Milwaukee: Lake Express",
+    "source_url": "https://port.milwaukee.gov/Port-Mke/Cruises--Recreation/Lake-Express",
+    "links": [
+     {
+      "label": "Port Milwaukee: Lake Express",
+      "url": "https://port.milwaukee.gov/Port-Mke/Cruises--Recreation/Lake-Express"
+     },
+     {
+      "label": "BizTimes (2023): Lake Express Ferry begins 20th season",
+      "url": "https://biztimes.com/lake-express-ferry-begins-20th-season-of-service/"
+     },
+     {
+      "label": "CBS 58 (2018): Lake Express Ferry celebrates 15 seasons",
+      "url": "https://cbs58.com/news/lake-express-ferry-celebrates-15-seasons"
+     },
+     {
+      "label": "Wikipedia: Lake Express",
+      "url": "https://en.wikipedia.org/wiki/Lake_Express"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-lake-express-approaching.jpg",
+     "alt": "View from the bow of the Lake Express ferry over dark blue Lake Michigan, with the Milwaukee skyline faint on the horizon",
+     "credit": "Natecation / Wikimedia Commons (CC BY-SA 4.0)",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Lake_Express_Approaching_Milwaukee.jpg"
+    },
+    "gallery": []
+   },
+   "ran": "2026-12-31",
+   "run_on_original": "2027-01-01"
   }
  ]
 }
