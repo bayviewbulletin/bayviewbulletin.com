@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "finished_at": null,
+  "instagram": {
+    "opened": 80,
+    "of": 80,
+    "stopped_after": null,
+    "warning": null,
+    "notes": "Signed out (instagram.com showed the saved-profile login page; nothing clicked). One ordinary page load per profile, about 20-25 seconds apart, 2:55-3:27 a.m.; no login wall, no 'Try again later', no other warning. --record and --finished run. Signed-out grids give only dates and generic alt text (no captions), so post contents weren't readable; flyer posts were left for the websites below. Busiest accounts this week (7-day posts): Cactus Club 12, Jalisco's Cantina 12, WYWO Pets 12, A Right Path Wellness 12, BC Modern 11, Happy Dough Lucky 11, Healium Hot Yoga 10. Quiet (0 in 7 days): BVNA, Bona Drag, Casera, Groppi's, Honey Pie, Luna Verde, Neutral Ground, Radish, Roxane Mayeur, Amity Loft, Busby's, Copper Sage, Gamma Piercing, Goodland Antiques, Heirloom, Hungry Sumo. 70 of 195 accounts are on the weekly or skipped tiers."
+  },
+  "events": [
+    {
+      "day": "Wed. Jan. 13",
+      "when": "7 pm",
+      "title": "Dried Fruit, Mood Medication, OurVanity + Luke's Blanket",
+      "where": "Cactus Club, 2496 S. Wentworth Ave.",
+      "link": "https://tickets.venuepilot.com/e/dried-fruit-mood-medication-going-home-luke-s-blanket-2027-01-13-cactus-club-milwaukee-0fe433",
+      "kind": "Music",
+      "desc": "A four-band all-ages bill led by Dried Fruit, an indie-alternative group of Lawrence University students with violin and piano in the mix; doors 7, music 7:30. $15 advance, $20 at the door.",
+      "image": "/photos/ovn-cactus-dried-fruit-jan13.jpg",
+      "kids": "yes"
+    },
+    {
+      "day": "Wed. Jan. 13",
+      "when": "7-8:30 pm",
+      "title": "Milwaukee Guitar Club at Puddler's Hall",
+      "where": "Puddler's Hall, 2461 S. St. Clair St.",
+      "link": "https://puddlershall.com/calendar/",
+      "kind": "Music",
+      "desc": "The Milwaukee Guitar Club meets at the historic St. Clair Street tavern, which lists the session on its own calendar.",
+      "image": "/photos/ovn-puddlers-hall.jpg"
+    }
+  ],
+  "leads": [
+    {
+      "kind": "news",
+      "name": "Ald. Dimitrijevic's Winter 2027 print newsletter is posted",
+      "summary": "The District 14 page now links a Winter 2027 newsletter (new since the last check; not yet in any issue). Dated items: a virtual town hall Wed. Jan. 20, 5:30-7 p.m. (register at tinyurl.com/D14TownHall) and in-district office hours Tue. Jan. 26, 6-7:30 p.m., at the Bay View Library, 2566 S. Kinnickinnic Ave. Bay View projects it lists: S. Austin St. (E. Deer Pl. to E. Ward St.) initial design due in January with a public hearing in early spring; construction expected in 2027 on protected bikeways and pedestrian safety measures on E. Bay St. from S. Lincoln Ave. to S. KK Ave., and on part of S. Lincoln Memorial Dr. between Jones St. and S. Carferry Dr.; KK traffic calming between E. Holt Ave. and S. Fulton St. (two raised crosswalks, a speed table near Fulton, a slip lane closure at Ellen St.; engage.milwaukee.gov/kk-traffic-calming); the former Army Reserve site, where DCD's RFQ/RFP will score developers on stormwater plans and DCD has committed to a resident session on the stormwater design. It also includes a mail-back survey card and an online survey. Both events fall after the 14-day event window; add them to Events when they come into range.",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/District-14-Dimitrijevic/PDFs/Dimitrijevic_Newsletter_Winter_2027_WEB.pdf",
+      "date": "2026-12-31",
+      "image": "/photos/kk-traffic-calming-design-2026.jpg",
+      "verified": true
+    },
+    {
+      "kind": "agenda",
+      "name": "No new District 14 items on posted city agendas",
+      "summary": "Legistar lists six meetings Dec. 31-Jan. 15 (Bronzeville Advisory Jan. 4; Public Works and Community & Economic Development Jan. 6; City Service Commissioners Jan. 8; Arts Board and its Public Art Subcommittee Jan. 12). Public Works' agenda was amended Dec. 30, but its only District 14 item is still the port lease (file 261244), which ran Dec. 29; the other agendas have no Bay View items.",
+      "url": "https://milwaukee.legistar.com/Calendar.aspx",
+      "date": "2026-12-31",
+      "image": null,
+      "verified": true
+    },
+    {
+      "kind": "records",
+      "name": "records.py: nothing new in coverage",
+      "summary": "Same file, licenses and sales as recent nights: 26188 (an appeal that names private owners; not usable), Bad Moon Saloon (south of Morgan, likely outside coverage), RSVR, Todd I Believe I Can Fry, Kainth Beer & Liquor and Dale Z's licenses, and the four MPROP sales already listed. Liquor and MPROP tables loaded; permits table empty (expected); no rerun needed.",
+      "url": "https://milwaukee.legistar.com/Calendar.aspx",
+      "date": "2026-12-31",
+      "image": null,
+      "verified": true
+    },
+    {
+      "kind": "news",
+      "name": "Coming just beyond the 14-day window",
+      "summary": "Cactus Club: Mystical Zenith, Left For Dead, VLNTYN + Local Representative, Thu. Jan. 14, 7 p.m.; 'Note To Self' with Rai Hudson, Ms. Lotus Fankh + Femme Noir, Fri. Jan. 15, 6:30 p.m.; Open Decks vinyl edition Sat. Jan. 16, 1 p.m. Puddler's Hall: table tennis Jan. 14. Strange Scene: Tarot 101 Jan. 16 (its Jan. 3 sound bath is sold out). Ex Fabula's Jan. 6 StorySlam venue wasn't confirmed as Bay View, so it stays out.",
+      "url": "https://www.cactusclubmilwaukee.com/",
+      "date": "2026-12-31",
+      "image": null,
+      "verified": true
+    }
+  ],
+  "fills": [
+    {
+      "section": "development",
+      "title": "Dimitrijevic's winter newsletter sets a Jan. 20 town hall and Jan. 26 office hours",
+      "dek": "Bay View's alder also lists 2027 street work on Austin Street, Bay Street and KK.",
+      "body": "Ald. Marina Dimitrijevic, who represents Bay View's District 14, has posted her Winter 2027 print newsletter on the city's website, and it sets two chances to talk with her in January.\n\nA virtual town hall runs Wednesday, Jan. 20, from 5:30 to 7 p.m.; registration is at tinyurl.com/D14TownHall. In-district office hours follow Tuesday, Jan. 26, from 6 to 7:30 p.m. at the Bay View Library, 2566 S. Kinnickinnic Ave.\n\nThe newsletter also lists street projects for 2027. Initial design for S. Austin Street between E. Deer Place and E. Ward Street is due in January, with a public hearing in early spring. Construction is expected this year on protected bikeways and pedestrian safety work on E. Bay Street from S. Lincoln Avenue to KK. The KK traffic-calming plan between Holt Avenue and Fulton Street calls for two raised crosswalks, a speed table near Fulton and a slip-lane closure at Ellen Street.\n\nOn the former Army Reserve site, the newsletter says developers will be scored on stormwater plans and that the city will hold a session for nearby residents on the stormwater design. A survey card in the mailed copy, and an online version, ask residents for their priorities.",
+      "tag": "From the records",
+      "source_name": "City of Milwaukee, Ald. Dimitrijevic's Winter 2027 newsletter (PDF)",
+      "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/District-14-Dimitrijevic/PDFs/Dimitrijevic_Newsletter_Winter_2027_WEB.pdf",
+      "date": "2026-12-31",
+      "image": {
+        "src": "/photos/kk-traffic-calming-design-2026.jpg",
+        "alt": "City map of the revised KK traffic calming design between Fulton Street and Holt Avenue",
+        "credit": "City of Milwaukee DPW (Engage MKE)",
+        "credit_url": "https://engage.milwaukee.gov/kk-traffic-calming"
+      },
+      "note_for_morning_run": "From the newsletter's own text (checked overnight). Not run in the last 7 issues. The KK graphic is the city's own (first used Dec. 11). The two events can go in Events once they're inside the 14-day window."
+    }
+  ],
+  "skipped": [
+    "Instagram flyers: fetch_image.py got HTTP 500 from Instagram for the one post tried (a Cactus Club flyer), so no Instagram images were downloaded; event flyers came from the venues' own sites instead. Signed-out grids don't show captions, so Instagram yielded post counts, not event details.",
+    "Calendars checked: Cactus Club (one new show, Jan. 13), Puddler's Hall (one new event, Jan. 13), Strange Scene, OutMKE this-month (no new Bay View listings; the Lost Whale Elf pop-up already ran), Club Garibaldi (its site points to Instagram for shows; nothing readable), Eventbrite Bay View (nothing new: Elemental Alchemy Jan. 10, Death Cafe Jan. 23, Chess Meetup Jan. 7 and Note to Self Jan. 15 were all handled on earlier nights), Bay View Historical Society (no new dated events on its home page), BVNA (bayviewneighborhood.org; Puzzle Palooza Feb. 7 already noted; note that bvna.org is a parked domain). Not checked: Bandsintown (Cactus Club's own calendar covers it), Gallery Night (winter break), and the MPL calendar for Jan. 13 (the libnet query returned nothing; the morning run can recheck).",
+    "site_events.py finished: 215 sites read, 36 failed (403s, resets, certificate errors, Torzala 522; same set as recent nights). Dated items in the window were already in recent issues except the two events added; Vendetta's listed shows are at its Walker's Point location (out of coverage).",
+    "Officials: Dimitrijevic's Winter 2027 newsletter is new (lead and fill above); her e-newsletter list still tops out at October 2026. Eckblad's newest press release is Dec. 17 (already noted). Rep. Moore's newest releases are Dec. 14 and 17, nothing Bay View-specific seen. The state legislators' pages returned no dated items from the workspace. MPS board not checked (winter break).",
+    "Fills: one drafted (From the records: the District 14 newsletter). No On the agenda (nothing new posted). No By the numbers (ran Dec. 27; not due until Jan. 3). Thursday: no City Hall this week or New on KK."
+  ],
+  "alerts": []
+}
