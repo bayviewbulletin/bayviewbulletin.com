@@ -1536,5 +1536,57 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122118901857562745",
     "done_at": "2026-12-30T11:43:48+00:00"
+  },
+  {
+    "id": "2026-12-31",
+    "kind": "feed",
+    "publish_at": "2026-12-31T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-31/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/06.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/07.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31/08.jpg"
+    ],
+    "caption": "New Barons stays up past 12 tonight; The Mothership shuts for a week\n\nBay View in 60 seconds, Thursday (news for Milwaukee's Bay View neighborhood):\n→ MCTS buses are free from 8 p.m. tonight, and the GreenLine runs until 4 a.m.\n→ The Clarence Street Cabinet pantry is restocked and needs protein, soup, milk and warm socks.\n→ Today: Semolina's last hours 11-3, then parties at Cactus Club, Happy Dough Lucky and more.\n→ Ald. Dimitrijevic sets a Jan. 20 virtual town hall and Jan. 26 office hours at the library.\n→ Buzz: one neighbor's hunt for chicken soup drew 77 answers and ended at Wioletta's.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-31-story-01",
+    "kind": "story",
+    "publish_at": "2026-12-31T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-31/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-31-story-02",
+    "kind": "story",
+    "publish_at": "2026-12-31T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-31/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2026-12-31-weekend",
+    "kind": "feed",
+    "publish_at": "2026-12-31T11:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2026-12-31-weekend/01.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31-weekend/02.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31-weekend/03.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31-weekend/04.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31-weekend/05.jpg",
+      "https://bayviewbulletin.com/fb/2026-12-31-weekend/06.jpg"
+    ],
+    "caption": "The first weekend of 2027 starts with free New Year's Day yoga and a punk show, then an open house in a pioneer home and karaoke at the lanes. Here are a few picks.\n\n1. Fri. Jan. 1, 9-11:45 am: Yoga Fest at Beulah Brinton Community Center (Beulah Brinton Community Center)\n2. Fri. Jan. 1, 7 pm: Uranium Club, Hair & Skin + Cone Earth (Cactus Club)\n3. Sat. Jan. 2, 1-4 pm: Beulah Brinton House open house (Beulah Brinton House)\n4. Sat. Jan. 2, 9 pm-1:30 am: Saturday karaoke at Bay View Bowl (Bay View Bowl)\n\nEvery event this weekend is on our site. Read it at bayviewbulletin.com.",
+    "status": "queued"
   }
 ]
