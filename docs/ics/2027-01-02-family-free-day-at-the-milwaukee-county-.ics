@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-02-family-free-day-at-the-milwaukee-county-@bayviewbulletin.com
-DTSTAMP:20270101T200958Z
+DTSTAMP:20270101T201619Z
 DTSTART;TZID=America/Chicago:20270102T093000
 DTEND;TZID=America/Chicago:20270102T163000
 SUMMARY:Family Free Day at the Milwaukee County Zoo

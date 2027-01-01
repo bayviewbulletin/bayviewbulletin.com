@@ -70,7 +70,8 @@
      "credit": "City of Milwaukee DPW",
      "credit_url": "https://city.milwaukee.gov/mpw/operations/sanitationoperations/GarbageRecyclingSchedules"
     },
-    "repeat_ok": "New Year's holiday schedule (Jan. 1 closures, drop-off and parking dates); the Dec. 24 item covered Christmas."
+    "repeat_ok": "New Year's holiday schedule (Jan. 1 closures, drop-off and parking dates); the Dec. 24 item covered Christmas.",
+    "until": "2026-12-31"
    }
   ],
   "spotlight": [

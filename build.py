@@ -1368,7 +1368,8 @@ def build_one(d, newest):
                         + "".join(f'<a class="row noimg" href="{(x.get("update_url") if x.get("correction_type") == "update" else None) or x["url"]}"><div><span class="kicker">{e(x["section"])} · {e(x["display_date"].split(",")[0])}</span><h3>{e(x["title"])}</h3><p>{("<b>Update:</b> " + e(x["correction"])) if x.get("correction_type") == "update" and x.get("correction") else e(dek(x))}</p></div></a>' for x in _pl) + "</section>")
     if len(news) < 6 and not earlier_html:
         prev = [x for x in reversed(ALL_STORIES) if x["issue_date"] < d["date"] and x["issue_date"] >= (day - dt.timedelta(days=3)).isoformat() and x["key"] != "spotlight"
-                and not re.search(r"\b(?:tonight|today|tomorrow|this (?:morning|afternoon|evening))\b", x["title"], re.I)]  # Jan. 1, 2027: an old "tonight" headline misleads
+                and not re.search(r"\b(?:tonight|today|tomorrow|this (?:morning|afternoon|evening))\b", x["title"], re.I)
+                and not x.get("until", "9999") < d["date"]]  # Jan. 1, 2027: an old "tonight" headline misleads, and so does a holiday story once its "until" date has passed
         prev = sorted(prev, key=lambda x: (bool(x.get("citywide")), x["key"] != "top"))  # Nov. 26: local first (stable: newest first within each group)
         if prev:
             earlier_html = ('<section class="topic"><h2>Earlier this week<a href="/archive.html">Archive →</a></h2>'

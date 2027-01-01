@@ -166,7 +166,7 @@ def test_pass3_openings_strip_marks_new_or_says_no_changes(any_site):
     home = _page(any_site, "index.html")
     strip = home[home.index('class="ocstrip"'):]
     strip = strip[:strip.index("</section>")]
-    assert 'class="newtag"' in strip or "no changes since" in strip
+    assert 'class="newtag"' in strip or "last change" in strip
 
 
 def test_pass3_later_in_the_day_script_and_chip_end_times(any_site):
