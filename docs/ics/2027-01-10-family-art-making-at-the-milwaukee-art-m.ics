@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-10-family-art-making-at-the-milwaukee-art-m@bayviewbulletin.com
-DTSTAMP:20270101T202052Z
+DTSTAMP:20270101T202434Z
 DTSTART;TZID=America/Chicago:20270110T100000
 DTEND;TZID=America/Chicago:20270110T160000
 SUMMARY:Family art making at the Milwaukee Art Museum
