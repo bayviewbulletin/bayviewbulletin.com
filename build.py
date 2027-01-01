@@ -2019,14 +2019,14 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     # Dec. 16, 2026 (persona pass 2): list the weekend by day, then start time, so Saturday morning comes before Saturday night.
     wk_ev.sort(key=lambda ev: (ev_date(ev, today_), ev_start(ev, ev_date(ev, today_))))
     wk_meta = next((x.get("weekend") for x in reversed(issues) if x.get("weekend") and (today_ - dt.date.fromisoformat(x["date"])).days <= 3), None) or {}
+    _wend = lambda ev: f' data-end="{ev_end_min(ev)}"' if ev_date(ev, today_) == today_ and ev_end_min(ev) else ""
     picks_html = ""
     for pk in wk_meta.get("picks", []):
         ev = next((v for v in wk_ev if v["title"].lower() == pk.get("title", "").lower()), None)
         if not ev:
             continue
-        picks_html += (f'<a class="pick" href="{e(ev.get("link") or "/events.html")}">{ev_thumb(ev, today_)}<div><span class="t">{e(ev["day"].replace("Today, ", ""))} · {e(ev["when"])}</span>'
+        picks_html += (f'<a class="pick"{_wend(ev)} href="{e(ev.get("link") or "/events.html")}">{ev_thumb(ev, today_)}<div><span class="t">{e(ev["day"].replace("Today, ", ""))} · {e(ev["when"])}</span>'
                        f'<h3>{e(ev["title"])}</h3><p><b>{e(ev["where"].split(" · ")[0].rstrip("."))}.</b> {e(pk.get("why") or ev.get("desc", ""))}</p></div></a>')
-    _wend = lambda ev: f' data-end="{ev_end_min(ev)}"' if ev_date(ev, today_) == today_ and ev_end_min(ev) else ""
     by_day, cur_ = [], None
     for ev in wk_ev:
         if ev["day"] != cur_:
