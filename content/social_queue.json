@@ -1622,7 +1622,9 @@
       "https://bayviewbulletin.com/fb/2027-01-01/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "2976231812746218",
+    "done_at": "2027-01-01T13:00:05+00:00"
   },
   {
     "id": "2027-01-01-story-02",
@@ -1632,7 +1634,9 @@
       "https://bayviewbulletin.com/fb/2027-01-01/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "1840980157157902",
+    "done_at": "2027-01-01T13:00:05+00:00"
   },
   {
     "id": "2027-01-01-realestate",
