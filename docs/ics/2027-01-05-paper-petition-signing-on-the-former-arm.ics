@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-05-paper-petition-signing-on-the-former-arm@bayviewbulletin.com
-DTSTAMP:20261231T114551Z
+DTSTAMP:20270101T114049Z
 DTSTART;TZID=America/Chicago:20270105T170000
 DTEND;TZID=America/Chicago:20270105T200000
 SUMMARY:Paper petition signing on the former Army Reserve site

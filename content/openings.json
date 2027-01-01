@@ -14,34 +14,34 @@
   "status": "coming",
   "name": "The Hive Wellness & Social",
   "address": "2160 S. Kinnickinnic Ave.",
-  "note": "The sauna and cold-plunge club in the KinetiK building held its ribbon cutting Dec. 14 and opens Jan. 2, 2027. Members who sign up by Dec. 31 get 15% off.",
+  "note": "The sauna and cold-plunge club in the KinetiK building opens Saturday, Jan. 2, 2027, with 90-minute communal sessions for members and non-members.",
   "url": "https://hivemke.com/",
   "source": "The Hive website",
   "expected": "2027-01-02",
-  "checked": "2026-12-28"
+  "checked": "2027-01-01"
  },
  {
-  "date": "2026-12-05",
-  "status": "closing",
+  "date": "2026-12-31",
+  "status": "closed",
   "name": "Twisted Path Distillery",
   "address": "2018 S. 1st St.",
-  "note": "The tasting room's last night is New Year's Eve, 5 p.m. to 3 a.m., with a midnight toast and no cover; the distillery then moves to San Diego as a private-event space.",
+  "note": "The tasting room closed after its New Year's Eve farewell party; the distillery is moving to San Diego as a private-event space.",
   "url": "https://www.facebook.com/photo/?fbid=1851425333652914",
   "source": "Twisted Path Distillery on Facebook",
   "expected": "2026-12-31",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  {
-  "date": "2026-12-03",
-  "status": "closing",
+  "date": "2026-12-31",
+  "status": "closed",
   "name": "Semolina",
   "address": "2474 S. Kinnickinnic Ave.",
-  "note": "The pasta shop lost its lease when the building sold. Its last day in the shop is New Year's Eve, 11 a.m. to 3 p.m.; its owners hope to reopen nearby.",
+  "note": "The pasta shop closed after its last day on New Year's Eve, having lost its lease when the building sold; its owners hope to reopen nearby.",
   "url": "https://www.facebook.com/photo/?fbid=1870788951713954",
   "source": "Semolina on Facebook",
   "note_before": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
   "expected": "2026-12-31",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  {
   "date": "2026-11-22",

@@ -151,43 +151,6 @@
      }
     ]
    }
-  },
-  {
-   "run_on": "2027-01-03",
-   "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached). All facts from the city's 1990 Bay View survey, Vol. I (citing the 1881 History of Milwaukee and the church's 1988 centennial booklet); the 2772 S. Kinnickinnic Ave. address is from Vol. II. The survey doesn't say whether the 1889 church stands on the original Wentworth Avenue lot, so the body doesn't claim it. The survey names three founding families; they're left out (not public roles). No free photo of the church was found, so the image is the public-domain 1882 rolling mill illustration already on the site (the first services were held in the iron company's office); swap in a church photo if one turns up.",
-   "history": {
-    "year": 1867,
-    "date": "1867-01",
-    "match": "this month",
-    "topic": "place",
-    "title": "Bay View United Methodist: the congregation that began in the iron mill office",
-    "text": "In January 1867, a handful of iron workers' families held Bay View's first church services in an office at the rolling mill. Their congregation is still on KK today.",
-    "body": "Bay View United Methodist believes it is the oldest congregation in the neighborhood. Its first services were held in January 1867, in an office at the Milwaukee Iron Company's rolling mill, with the Rev. H. C. Tilton of Asbury Methodist Episcopal Church preaching. The company's secretary, J. J. Hagerman, found them the room and later joined. The first members were mill workers and their families, mostly English, Welsh, Scottish and Irish.\n\nThe mill soon needed its office back, and it gave the Methodists a lot on what is now Wentworth Avenue, between Russell and Pryor. The iron works' chief engineer, W. F. Durfee, drew plans for a simple frame Gothic church that cost about $2,200. It was dedicated on April 26, 1868. The company donated lots to several Bay View congregations in those years.\n\nThe church rose and fell with the mill. Members moved away when the works shut down temporarily in 1876, after the Panic of 1873, and came back when production resumed. By 1880 there were 130 members. In 1888 the congregation began a $32,000 cream city brick church in the High Victorian Gothic style and took the name Trinity Methodist Episcopal. The last service in the wooden church was held Feb. 25, 1889, and the new one was dedicated March 3.\n\nIts 1,000-pound bell, cast in Milwaukee in 1885, went quiet when the rope broke in 1929 and rang again in 1984. A 1956-57 remodel by architects Lillian and Willis Leenhouts modernized the interior. In 1968, after a national church merger, Trinity joined with nearby Bethel Evangelical United Brethren to become Bay View United Methodist, at 2772 S. Kinnickinnic Ave.",
-    "now": {
-     "name": "Bay View United Methodist Church",
-     "url": "/directory.html"
-    },
-    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
-    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
-    "links": [
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
-     },
-     {
-      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 3 (PDF)",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt3.pdf"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-rolling-mills-1882.jpg",
-     "alt": "Illustration of the rolling mills at Bay View in 1882, where the congregation's first services were held",
-     "credit": "Public domain, via Wikimedia Commons",
-     "credit_url": "https://commons.wikimedia.org/wiki/File:The_rolling_mills_at_bay_view_milwaukee_1882.jpg"
-    },
-    "gallery": []
-   }
   }
  ],
  "spares": [
@@ -1922,6 +1885,44 @@
    },
    "ran": "2026-12-31",
    "run_on_original": "2027-01-01"
+  },
+  {
+   "run_on": "2027-01-03",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). All facts from the city's 1990 Bay View survey, Vol. I (citing the 1881 History of Milwaukee and the church's 1988 centennial booklet); the 2772 S. Kinnickinnic Ave. address is from Vol. II. The survey doesn't say whether the 1889 church stands on the original Wentworth Avenue lot, so the body doesn't claim it. The survey names three founding families; they're left out (not public roles). No free photo of the church was found, so the image is the public-domain 1882 rolling mill illustration already on the site (the first services were held in the iron company's office); swap in a church photo if one turns up. Jan. 1 daily run: ran two days early (no bank item was left for Jan. 1; its 'this month' match fits any January day).",
+   "history": {
+    "year": 1867,
+    "date": "1867-01",
+    "match": "this month",
+    "topic": "place",
+    "title": "Bay View United Methodist: the congregation that began in the iron mill office",
+    "text": "In January 1867, a handful of iron workers' families held Bay View's first church services in an office at the rolling mill. Their congregation is still on KK today.",
+    "body": "Bay View United Methodist believes it is the oldest congregation in the neighborhood. Its first services were held in January 1867, in an office at the Milwaukee Iron Company's rolling mill, with the Rev. H. C. Tilton of Asbury Methodist Episcopal Church preaching. The company's secretary, J. J. Hagerman, found them the room and later joined. The first members were mill workers and their families, mostly English, Welsh, Scottish and Irish.\n\nThe mill soon needed its office back, and it gave the Methodists a lot on what is now Wentworth Avenue, between Russell and Pryor. The iron works' chief engineer, W. F. Durfee, drew plans for a simple frame Gothic church that cost about $2,200. It was dedicated on April 26, 1868. The company donated lots to several Bay View congregations in those years.\n\nThe church rose and fell with the mill. Members moved away when the works shut down temporarily in 1876, after the Panic of 1873, and came back when production resumed. By 1880 there were 130 members. In 1888 the congregation began a $32,000 cream city brick church in the High Victorian Gothic style and took the name Trinity Methodist Episcopal. The last service in the wooden church was held Feb. 25, 1889, and the new one was dedicated March 3.\n\nIts 1,000-pound bell, cast in Milwaukee in 1885, went quiet when the rope broke in 1929 and rang again in 1984. A 1956-57 remodel by architects Lillian and Willis Leenhouts modernized the interior. In 1968, after a national church merger, Trinity joined with nearby Bethel Evangelical United Brethren to become Bay View United Methodist, at 2772 S. Kinnickinnic Ave.",
+    "now": {
+     "name": "Bay View United Methodist Church",
+     "url": "/directory.html"
+    },
+    "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
+    "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+    "links": [
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+     },
+     {
+      "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 3 (PDF)",
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt3.pdf"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-rolling-mills-1882.jpg",
+     "alt": "Illustration of the rolling mills at Bay View in 1882, where the congregation's first services were held",
+     "credit": "Public domain, via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:The_rolling_mills_at_bay_view_milwaukee_1882.jpg"
+    },
+    "gallery": []
+   },
+   "ran": "2027-01-01"
   }
  ]
 }

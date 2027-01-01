@@ -1,0 +1,758 @@
+{
+ "date": "2027-01-01",
+ "display_date": "Friday, January 1, 2027",
+ "number": 49,
+ "greeting": "Happy New Year, Bay View. A gray, quiet start to 2027, with clouds hanging on all day and a mild afternoon. MPS is on winter break through today.",
+ "updated_at": "5:40 a.m.",
+ "lead": {
+  "kind": "story",
+  "title": "New on KK this week: two farewells, a sauna club and Saturday karaoke"
+ },
+ "lead_image": {
+  "src": "/photos/semolina-2.jpg",
+  "alt": "Coils and shells of Semolina's fresh handmade pasta in a basket",
+  "credit": "Semolina website",
+  "credit_url": "https://semolinamke.com"
+ },
+ "sections": {
+  "top": [
+   {
+    "title": "Overnight parking permit fee hike pushed to Jan. 17 after payment outage",
+    "dek": "Online and phone payments are still down, so the city is extending grace periods for expired permits.",
+    "body": "Milwaukee's higher overnight parking permit fees were supposed to start today. The Department of Public Works has pushed the increase back to Jan. 17 because the city still can't take permit or ticket payments online or by phone, the city's [night parking page](https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits) says.\n\nThe outage traces to a network problem at Duncan Solutions, the vendor that processes the city's citations and permits. Until service is back, DPW says no new late penalties will be added, existing payment plans stay in effect and grace periods for expired permits are extended, so residents won't be ticketed for an expired permit in the meantime. DPW told [CBS 58](https://www.cbs58.com/news/r57W5LbZd6R1yWvN) it will share updates as it learns more.\n\nUntil Jan. 17, the current prices apply: $55 for a year, $20 for a trimester, $10 a month, $5 a week or $1 a night, plus three free night permissions every 30 days. The Common Council's Public Works Committee has a report from DPW's Parking Services on the outage on its [Jan. 6 agenda](https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D), 9 a.m. at City Hall.",
+    "tag": "Parking",
+    "citywide": true,
+    "source_name": "City of Milwaukee, Night Parking Permits",
+    "source_url": "https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits",
+    "date": "2027-01-01",
+    "image": {
+     "src": "/photos/bz-parking-ticket.jpg",
+     "alt": "A parking ticket tucked under a windshield wiper (stock photo)",
+     "credit": "ThorRune, public domain, via Wikimedia Commons",
+     "credit_url": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
+    }
+   }
+  ],
+  "openings": [
+   {
+    "section": "openings",
+    "title": "New on KK this week: two farewells, a sauna club and Saturday karaoke",
+    "dek": "Two longtime spots said goodbye on New Year's Eve, while a sauna club opens and karaoke returns Saturday.",
+    "body": "Here's what changed around Bay View's shops, bars and kitchens this week, as New Year's brought two goodbyes and a few fresh starts.\n\n- Twisted Path Distillery said New Year's Eve was the last night for its tasting room at 2018 S. 1st St.; the distillery is moving to San Diego ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Semolina said New Year's Eve was its last day in the pasta shop at 2474 S. Kinnickinnic Ave.; its owners hope to reopen nearby ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Mothership is closed Jan. 1-7 for a break and repairs ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Hive Wellness & Social, the sauna and cold-plunge club in the KinetiK building, opens Saturday, Jan. 2, its website confirms, with 90-minute sauna and cold-tub sessions open to members and non-members ([The Hive](https://hivemke.com/)).\n- Acme Records & Music Emporium reopens Saturday, Jan. 2 ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Bay View Bowl brings back Saturday karaoke, 9 p.m. to 1:30 a.m., starting Jan. 2 ([Buzz](/buzz/2026-12-29.html)).\n- EsterEv is now open on Sundays ([Buzz](/buzz/2026-12-28.html)).\n- Crafty Cow hosts Milwaukee Record's free Midweek Music series on Wednesdays, 7 to 8:30 p.m., starting Jan. 13 ([Milwaukee Record](https://milwaukeerecord.com/music/warm-up-this-winter-with-our-midweek-music-series-at-crafty-cow-in-bay-view/)).",
+    "tag": "Weekly roundup",
+    "weekly": "newonkk",
+    "source_name": "Semolina on Facebook",
+    "source_url": "https://www.facebook.com/photo/?fbid=1870788951713954",
+    "date": "2027-01-01",
+    "image": {
+     "src": "/photos/semolina-2.jpg",
+     "alt": "Coils and shells of Semolina's fresh handmade pasta in a basket",
+     "credit": "Semolina website",
+     "credit_url": "https://semolinamke.com"
+    },
+    "repeat_ok": "Friday's New on KK roundup recaps the week in one line each, as the format calls for."
+   }
+  ],
+  "development": [],
+  "streets": [],
+  "schools": [],
+  "parks": [],
+  "protests": [],
+  "safety": [],
+  "realestate": [],
+  "help": [],
+  "fishfry": [],
+  "pets": [],
+  "sports": [],
+  "remembrances": [],
+  "spotlight": [
+   {
+    "title": "Spotlight: Room Service",
+    "dek": "A Bangkok-born chef pairs lesser-known Thai dishes with a sushi bar in a glassy new KK building.",
+    "body": "Room Service is a Thai and Japanese restaurant at 2159 S. Kinnickinnic Ave., in the modern Ground 59 building set among the old storefronts on KK's busiest stretch. It opened in April 2024, and despite the name, there are no hotel rooms and no silver domes: it's a dinner spot with two bars, one for sushi and one for cocktails.\n\nOwner and executive chef Kanokporn \"Joey\" Phadungsil grew up around her family's restaurant in Bangkok and later cooked in Thai and Japanese kitchens in New York, the restaurant says. She runs the kitchen with head chef Martin Baxin, who leads the sushi bar. Their stated aim is a place where people come together to share food, drinks and stories.\n\nThe menu is sorted by region, with sections inspired by Chiang Mai, Phuket, Isan and Bangkok street food, so familiar pad Thai and drunken noodles sit next to dishes many diners haven't tried. [Urban Milwaukee's opening-week review](https://urbanmilwaukee.com/2024/04/12/thai-and-japanese-restaurant-opens-in-bay-view/) singled out the purple flower-shaped chor muang dumplings, a northern Thai short rib curry and a papaya salad served on a tiered bamboo stand. The Japanese side runs to sashimi, bao and the house's signature temaki hand rolls.\n\nThe room draws as much attention as the food, with vaulted ceilings, a large mural, deep green upholstery and gold accents. [Milwaukee Magazine](https://www.milwaukeemag.com/bay-views-room-service-is-thriving-in-the-space-between-two-cultures/) called it elegant in a 2024 review and noted that reservations were hard to get.\n\nRoom Service is currently open for dinner only, with the last seating an hour before close, and it takes reservations and takeout orders online.\n\nRoom Service, 2159 S. Kinnickinnic Ave., Unit A2. Tuesday through Sunday, 4:30-10:30 p.m. (414) 414-9789. [roomservicebayview.com](https://www.roomservicebayview.com/)",
+    "tag": "Business spotlight",
+    "source_name": "Room Service",
+    "source_url": "https://www.roomservicebayview.com/",
+    "date": "2027-01-01",
+    "image": {
+     "src": "/photos/sp-room-service-ud4.jpg",
+     "alt": "Room Service's lighted sign and glass front on Kinnickinnic Avenue at dusk, on a wet street",
+     "credit": "Room Service website",
+     "credit_url": "https://www.roomservicebayview.com/"
+    },
+    "gallery": [
+     {
+      "src": "/photos/sp-room-service-021.jpg",
+      "alt": "A braised short rib on the bone in a dark curry sauce, topped with crispy shallots and herbs",
+      "credit": "Room Service website",
+      "credit_url": "https://www.roomservicebayview.com/"
+     },
+     {
+      "src": "/photos/sp-room-service-004.jpg",
+      "alt": "A sashimi platter with prawns, salmon, tuna and edible flowers over a cloud of dry-ice fog",
+      "credit": "Room Service website",
+      "credit_url": "https://www.roomservicebayview.com/"
+     },
+     {
+      "src": "/photos/sp-room-service-083.jpg",
+      "alt": "Chef-owner Joey Phadungsil and head chef Martin Baxin in chef's coats",
+      "credit": "Room Service website",
+      "credit_url": "https://www.roomservicebayview.com/"
+     }
+    ],
+    "links": [
+     {
+      "label": "Room Service website",
+      "url": "https://www.roomservicebayview.com/"
+     },
+     {
+      "label": "Its menus",
+      "url": "https://www.roomservicebayview.com/menus"
+     },
+     {
+      "label": "Reservations",
+      "url": "https://www.roomservicebayview.com/reservations"
+     },
+     {
+      "label": "Urban Milwaukee: Thai and Japanese Restaurant Opens in Bay View (2024)",
+      "url": "https://urbanmilwaukee.com/2024/04/12/thai-and-japanese-restaurant-opens-in-bay-view/"
+     },
+     {
+      "label": "Milwaukee Magazine: Bay View's Room Service is Thriving in the Space Between Two Cultures (2024)",
+      "url": "https://www.milwaukeemag.com/bay-views-room-service-is-thriving-in-the-space-between-two-cultures/"
+     },
+     {
+      "label": "OnMilwaukee: Room Service to open in Bay View (2024)",
+      "url": "https://onmilwaukee.com/articles/room-service-to-open-in-bay-view"
+     }
+    ]
+   }
+  ]
+ },
+ "short_reason": "A quiet holiday news day: only one fresh Bay View news story; New on KK ran as the fill, no new records.py leads, no new Bay View agenda items (the Jan. 6 Bay Street lease was already previewed), and By the numbers ran Dec. 27.",
+ "briefing": [
+  {
+   "text": "The overnight parking permit fee increase is delayed to Jan. 17 while city payments are down.",
+   "url": "/story/2027-01-01-overnight-parking-permit-fee-hike-pushed-to-jan-17-after-pay.html"
+  },
+  {
+   "text": "No garbage or recycling pickup today; this week's collection shifts a day later.",
+   "url": "/story/2026-12-30-closed-for-new-year-s-carts-meters-and-overnight-tickets-dec.html"
+  },
+  {
+   "text": "Today: free Yoga Fest at Beulah Brinton, New Year's brunch at LuLu and Goodkind, and a 7 pm show at Cactus Club.",
+   "url": "/events.html#today"
+  },
+  {
+   "text": "Spotlight: Room Service, the Thai and Japanese restaurant in KK's glassy Ground 59 building.",
+   "url": "/spotlight.html"
+  }
+ ],
+ "buzz": [],
+ "utilities": {
+  "weather": {
+   "v": "34° · Cloudy",
+   "s": "Mostly cloudy, with a high near 40 · N wind 5-10 mph",
+   "href": "https://forecast.weather.gov/MapClick.php?lat=42.99&lon=-87.89",
+   "as_of": "5:40 a.m.",
+   "tonight": "Tonight: mostly cloudy, with a low around 31."
+  },
+  "pickup": {
+   "v": "New Year's Day: no garbage pickup; routes shift a day",
+   "s": "Night parking fee increase delayed to Jan. 17",
+   "href": "/story/2026-12-30-closed-for-new-year-s-carts-meters-and-overnight-tickets-dec.html",
+   "class": "warm"
+  },
+  "snow_emergency": {
+   "status": "none",
+   "text": "No snow emergency; winter parking regulations are in effect.",
+   "as_of": "4:40 a.m.",
+   "href": "https://city.milwaukee.gov/Snow"
+  }
+ },
+ "milwaukee": [],
+ "events": [
+  {
+   "day": "Today, Fri. Jan. 1",
+   "when": "9-11:45 am",
+   "title": "Yoga Fest at Beulah Brinton Community Center",
+   "where": "Beulah Brinton Community Center, 2555 S. Bay St.",
+   "link": "https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest",
+   "kind": "Family",
+   "desc": "Milwaukee Recreation's free New Year's Day yoga: traditional at 9, gentle at 10 and family yoga at 11; register online, bring a mat. Free.",
+   "kids": "Kids OK",
+   "social_image": false
+  },
+  {
+   "day": "Today, Fri. Jan. 1",
+   "when": "10-11:15 am",
+   "title": "New Year Gentle Flow & Meditation at Healium Restore",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://healiumhotyoga.com/happenings/newyeargentleflow27",
+   "kind": "Community",
+   "desc": "A slow-paced New Year's Day yoga class and meditation; donations support Healium's teacher-training scholarship.",
+   "image": "/photos/ev-healium-gentle-flow-0101.jpg"
+  },
+  {
+   "day": "Today, Fri. Jan. 1",
+   "when": "10 am-3 pm",
+   "title": "New Year's Day brunch party at Goodkind",
+   "where": "Goodkind, 2457 S. Wentworth Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1822074536590285",
+   "kind": "Food",
+   "desc": "The Wentworth Avenue restaurant starts 2027 with a brunch party from 10 a.m. to 3 p.m."
+  },
+  {
+   "day": "Today, Fri. Jan. 1",
+   "when": "10 am-3 pm",
+   "title": "New Year's Day brunch at LuLu",
+   "where": "LuLu Cafe & Bar, 2265 S. Howell Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=1814907627306752",
+   "kind": "Food",
+   "desc": "Holiday brunch with steak and eggs, crab cake Benedict and French toast; reservations at 414-294-5858.",
+   "image": "/photos/bz-lulu-bar.jpg"
+  },
+  {
+   "day": "Today, Fri. Jan. 1",
+   "when": "12-2 pm",
+   "title": "New Year's Day mala: 108 sun salutations",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://healiumhotyoga.com/happenings/newyearmala2027",
+   "kind": "Community",
+   "desc": "A two-hour New Year's yoga challenge of 108 sun salutations; donations support Healium's teacher-training scholarship.",
+   "image": "/photos/ev-healium-mala-0101.jpg"
+  },
+  {
+   "day": "Today, Fri. Jan. 1",
+   "when": "7 pm",
+   "title": "Uranium Club, Hair & Skin + Cone Earth",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/uranium-club-%e2%88%99-hair-skin-%e2%88%99-cone-earth/",
+   "kind": "Music",
+   "desc": "A New Year's Day punk show at Cactus Club. $20, all ages.",
+   "image": "/photos/ev-cactus-uranium-club.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "All day",
+   "title": "Grand opening of The Hive Wellness & Social",
+   "where": "The Hive, 2160 S. Kinnickinnic Ave.",
+   "link": "https://hivemke.com/",
+   "kind": "Community",
+   "desc": "The new sauna and cold-plunge club opens with 90-minute communal sessions for members and non-members; book on its website.",
+   "image": "/photos/hive-mke-1211.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "9-10 am",
+   "title": "Dance Party Cardio: New Year kickoff",
+   "where": "Delaware House, 2499 S. Delaware Ave.",
+   "link": "https://www.instagram.com/p/DhNsLs1vogQ/",
+   "kind": "Community",
+   "desc": "An hour of dance workout to start the year; the class meets Saturday mornings at Delaware House through January, except Jan. 16.",
+   "image": "/photos/ev-dance-party-cardio-jan.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "1-4 pm",
+   "title": "Beulah Brinton House open house",
+   "where": "Beulah Brinton House, 2590 S. Superior St.",
+   "link": "https://bayviewhistoricalsociety.org/event/beulah-brinton-house-open-house-7/",
+   "kind": "Community",
+   "desc": "The Bay View Historical Society opens the 1872 home of Bay View pioneers Beulah and Warren Brinton for its monthly first-Saturday open house.",
+   "image": "/photos/ev-bvhs-open-house-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "1-5 pm",
+   "title": "Open Decks: Digital Edition",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.facebook.com/events/1479435337739219/",
+   "kind": "Music",
+   "desc": "An open DJ session on the club's digital setup, hosted by Language Models; the listing shows five more dates."
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "2-3:45 pm",
+   "title": "Ritual Rest: restorative yoga + sound bath",
+   "where": "Healium Restore, 435 E. Lincoln Ave.",
+   "link": "https://healiumhotyoga.com/happenings/ritualrest27",
+   "kind": "Community",
+   "desc": "A 105-minute restorative yoga class and sound bath for easing into the new year.",
+   "image": "/photos/ev-healium-ritual-rest-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "2 pm",
+   "title": "N/A 358 Hop Water release party",
+   "where": "New Barons Brewing Cooperative, 2018 S. 1st St.",
+   "link": "https://www.facebook.com/events/1194405123060685/",
+   "kind": "Food",
+   "desc": "New Barons releases its nonalcoholic 358 Hop Water with a release party at the co-op taproom."
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "7 pm",
+   "title": "Primitive Broadcast Service, Or Does It Explode + Resurrectionists",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/",
+   "kind": "Music",
+   "desc": "Two Milwaukee bands and a Madison post-hardcore act; music at 7:30 p.m., $10 in advance, $15 at the door. All ages.",
+   "image": "/photos/ev-cactus-primitive-0102.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "9 pm-1:30 am",
+   "title": "Saturday karaoke at Bay View Bowl",
+   "where": "Bay View Bowl, 2416 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/",
+   "kind": "Social",
+   "desc": "Weekly karaoke night returns to the bowling alley's bar, every Saturday starting Jan. 2.",
+   "kids": "no",
+   "image": "/photos/vn-bay-view-bowl.jpg",
+   "social_image": {
+    "src": "/photos/sp-bvbowl-lanes-glow.jpg",
+    "credit": "Bay View Bowl website",
+    "credit_url": "https://bayviewbowl.com/"
+   }
+  },
+  {
+   "day": "Sun. Jan. 3",
+   "when": "6 pm",
+   "title": "Pinball tournament at Blackbird",
+   "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
+   "link": "https://www.blackbirdbayview.com/pinball",
+   "kind": "Social",
+   "desc": "Blackbird's first-Sunday pinball tournament on its five rotating machines; the bar says all are welcome."
+  },
+  {
+   "day": "Sun. Jan. 3",
+   "when": "7 pm",
+   "title": "Offtide, Gun Metal Grey, Safekeeping + Hiking Journal",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/offtide-%e2%88%99-gun-metal-grey-%e2%88%99-safekeeping-%e2%88%99-hiking-journal/",
+   "kind": "Music",
+   "desc": "A four-band bill, all ages until 10 p.m.; $15 in advance, $20 at the door.",
+   "image": "/photos/ev-cactus-offtide-0103.jpg"
+  },
+  {
+   "day": "Mon. Jan. 4",
+   "when": "6:30 pm",
+   "title": "Drag King Bingo at Sugar Maple",
+   "where": "Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/drag-king-bingo/",
+   "kind": "Community",
+   "desc": "Free bingo hosted by a drag king, with jokes and prizes; open to all ages, first Monday of every month.",
+   "image": "/photos/ev-sugar-maple-drag-king-bingo.jpg",
+   "kids": "Kids OK"
+  },
+  {
+   "day": "Mon. Jan. 4",
+   "when": "7 pm",
+   "title": "Milwaukee Record Halftime Show: TNGNT + La Totale",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/milwaukee-record-halftime-show-lack-of-reason-2-2-2-2-2-2-2-2-2-2-2-2/",
+   "kind": "Music",
+   "desc": "The Packers game on the screens, with free live music and free pizza at halftime. Free, all ages."
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013056",
+   "kind": "Community",
+   "desc": "A guided, gentle hour of stretching for adults, focused on balance and range of motion, in the Llewellyn Community Room.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "4-8 pm",
+   "title": "Blood drive at Cactus Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/blood-drive-3-2-2-2/",
+   "kind": "Give",
+   "desc": "Donate blood in the club's live room, with Jeopardy on the screens, music and free snacks. Free; sign up for a time slot through the event's ticket link.",
+   "image": "/photos/ev-cactus-blood-drive-jan.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "4-5:30 pm",
+   "title": "Teen Zone",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18006442",
+   "kind": "Family",
+   "desc": "Nintendo Switch, board games, mindfulness coloring and snacks for teens 13-18 in the Llewellyn Community Room. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "5-8 pm",
+   "title": "Paper petition signing on the former Army Reserve site",
+   "where": "New Barons Brewing Cooperative, 2018 S. 1st St.",
+   "link": "https://www.change.org/bayviewprairiefloodfix",
+   "kind": "Community",
+   "desc": "Organizers of a petition about plans for the former Army Reserve site on Logan Avenue collect paper signatures from District 14 residents."
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "6 pm",
+   "title": "Yoga + Marma at Healium Hot Yoga",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings",
+   "kind": "Community",
+   "desc": "Healium's Yoga + Marma class at its Kinnickinnic Avenue studio; details on the studio's happenings page."
+  },
+  {
+   "day": "Tue. Jan. 5",
+   "when": "6 pm",
+   "title": "Sky High Night!",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/sky-high-night-21-2-2-2-2-2-2-2-2-2-2-2-3/",
+   "kind": "Music",
+   "desc": "Cactus Club's monthly party with skate shop Sky High: DJs, skate videos and drink specials, plus pizza for the new year. Free, all ages.",
+   "image": "/photos/ev-cactus-sky-high-night.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "9 am",
+   "title": "Public Works Committee: Bay Street port lease and city projects",
+   "where": "City Hall, Room 301-B, 200 E. Wells St.",
+   "link": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D",
+   "kind": "Civic",
+   "desc": "The committee's first 2027 meeting takes up the Milwaukee Bulk Terminals lease change at 1201 E. Bay St.; open to the public and webcast on Channel 25.",
+   "image": "/photos/port-south-harbor.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "5:30-7:30 pm",
+   "title": "Cactus Book Club: 'Minor Detail' by Adania Shibli",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/cbc-jan6-2027/",
+   "kind": "Community",
+   "desc": "The U.S. Palestinian Community Network leads a discussion of Adania Shibli's novel at Cactus Club's monthly book club. Free, 18+.",
+   "image": "/photos/ev-cactus-book-club-jan.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "7 pm",
+   "title": "Hablar Con Amigos: Spanish conversation night",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/hablar-con-amigos/",
+   "kind": "Community",
+   "desc": "Casual Spanish conversation practice for any age, background or skill level, held the first Wednesday of the month. Free, all ages.",
+   "image": "/photos/sugarmaple-hablar-con-amigos.jpg"
+  },
+  {
+   "day": "Wed. Jan. 6",
+   "when": "7:30 pm doors, 8 pm show",
+   "title": "Claire Sundbye with Raegan Niemela",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/claire-sundbye/",
+   "kind": "Social",
+   "desc": "Comedian Claire Sundbye headlines a stand-up night with Raegan Niemela. $15 in advance, $20 at the door; 18+.",
+   "image": "/photos/ev-cactus-claire-sundbye.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "10:30-11:30 am",
+   "title": "Toddler Storytime with Play Group",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509740",
+   "kind": "Family",
+   "desc": "Stories, songs, rhymes and movement for kids 3 and under with a caregiver, then open play in the children's room. Free; siblings welcome.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "3:30-5:30 pm",
+   "title": "Read, Play, Create!",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17510754",
+   "kind": "Family",
+   "desc": "Drop-in games, new-book picks and crafts with the children's librarian, for kids 6-12. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7 pm",
+   "title": "Play Mahjong at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/play-mahjong/",
+   "kind": "Social",
+   "desc": "Monthly first-Thursday mahjong night playing Hong Kong and Taiwan style. Free and open to the public, ages 18+.",
+   "image": "/photos/sugarmaple-play-mahjong-jan.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Thu. Jan. 7",
+   "when": "7 pm",
+   "title": "Oh Well, Ok, Courtesy Call, Paper Valley + Nothing of Consequence",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/oh-well-ok-courtesy-call-paper-valley/",
+   "kind": "Music",
+   "desc": "A four-band all-ages bill. $15 in advance, $20 at the door.",
+   "image": "/photos/ev-cactus-oh-well-ok.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "10:30-11:30 am",
+   "title": "Baby Storytime",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509916",
+   "kind": "Family",
+   "desc": "Simple stories, songs and gentle movement, then play time, for babies up to 18 months with caregivers. Free; siblings welcome.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "5:30-6:30 pm",
+   "title": "Intuitive Reiki Meditation at Healium Hot Yoga",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.healiumhotyoga.com/happenings",
+   "kind": "Community",
+   "desc": "A guided reiki meditation in the studio's first-floor Cozy Studio; included in Healium packages and memberships."
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "6 pm doors, 6:30 pm show",
+   "title": "Krooked EP release with Garden Home, Yabai, Reality Control + Face Erased",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/krooked-release-show-garden-home-yabai-reality-control-face-erased/",
+   "kind": "Music",
+   "desc": "Krooked celebrates a new EP with four more heavy bands. $10 in advance, $15 at the door; all ages.",
+   "image": "/photos/ev-cactus-krooked-release.jpg"
+  },
+  {
+   "day": "Fri. Jan. 8",
+   "when": "6-10 pm",
+   "title": "Holy Joke & Crewneck with Mattea Joy & Devanbach",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/holy-joke-crewneck-with-mattea-joy-devanbach/",
+   "kind": "Music",
+   "desc": "Four acts share a Friday night bill at The Sugar Maple. $10 in advance, $15 at the door.",
+   "image": "/photos/ev-sugar-maple-holy-joke.jpg"
+  },
+  {
+   "day": "Sat. Jan. 9",
+   "when": "7:30 pm",
+   "title": "Ellie Jackson 'Stay Soft' vinyl release show with Dialogues + Gentle Brontosaurus",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/ellie-jackson-vinyl-release-show-dialogues-gentle-brontosaurus/",
+   "kind": "Music",
+   "desc": "Milwaukee indie rocker Ellie Jackson celebrates the vinyl release of \"Stay Soft\" with two local openers; doors 7:30, music 8. 18+, $15 advance, $20 at the door.",
+   "image": "/photos/ovn-cactus-ellie-jackson-vinyl.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Sat. Jan. 9",
+   "when": "8 pm",
+   "title": "TJK at Happy Dough Lucky",
+   "where": "Happy Dough Lucky, 2691 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/groups/1895566320664278/posts/4555376638016553/",
+   "kind": "Music",
+   "desc": "The first of Happy Dough Lucky's free January Saturday night shows at the KK donut shop and bar. No cover; 21+.",
+   "image": "/photos/n-hdl-mr-wings.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Sun. Jan. 10",
+   "when": "5 pm",
+   "title": "Film: 'Steal This Story, Please!' at Cactus Club",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://www.cactusclubmilwaukee.com/events/steal-this-story-please/",
+   "kind": "Community",
+   "desc": "Cactus+ screens the documentary portrait of journalist Amy Goodman of Democracy Now! Sliding scale $10-25; all ages.",
+   "image": "/photos/ev-cactus-steal-this-story.jpg"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "1-3 pm",
+   "title": "Crafting Connections: book bedazzling",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013520",
+   "kind": "Community",
+   "desc": "Monthly craft program for older adults; this month, decorate a book with rhinestones. Free; limited to 15, registration required.",
+   "kids": "no",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "6-8 pm",
+   "title": "Wine Down happy hour at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/wine-down/",
+   "kind": "Food",
+   "desc": "Second-Monday wine happy hour: $20 for six samples of small-estate wines from around the world plus a full pour.",
+   "image": "/photos/ev-sugar-maple-wine-down-jan.jpg",
+   "kids": "no"
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "6:15 pm",
+   "title": "Speed dating nights at Dale Z's On Tour",
+   "where": "Dale Z's On Tour, 3585 S. Howell Ave.",
+   "link": "https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-27-44-wisconsin-at-dale-zs-on-tour-tickets-2005098320051",
+   "kind": "Social",
+   "desc": "A touring speed-dating company holds two ticketed rounds: singles in their 50s and 60s at 6:15 p.m., ages 27-44 at 8 p.m.",
+   "image": "/photos/ovn-dalez-speed-dating.jpg",
+   "kids": "no",
+   "note_for_morning_run": "Two Eventbrite listings by the organizer Pre-Dating: 50s/60s 6:15-8:15 pm ($35.98 with fees), https://www.eventbrite.com/e/milwaukee-speed-dating-for-singles-age-50s60s-wi-at-dale-zs-on-tour-tickets-2005096004124 ; 27-44 8-10 pm ($32.78). Image is the organizer's Eventbrite banner (stock-style couple), credit 'Pre-Dating on Eventbrite'. Skip if it reads too much like an ad."
+  },
+  {
+   "day": "Mon. Jan. 11",
+   "when": "7-9 pm",
+   "title": "Underground Science Society at The Sugar Maple",
+   "where": "The Sugar Maple, 441 E. Lincoln Ave.",
+   "link": "https://mysugarmaple.com/event/underground-science-society/",
+   "kind": "Social",
+   "desc": "Monthly second-Monday gathering where curious people dig into a different science topic each time.",
+   "image": "/photos/ev-sugar-maple-underground-science-jan.jpg"
+  },
+  {
+   "day": "Tue. Jan. 12",
+   "when": "2-3 pm",
+   "title": "Gentle Stretch and Movement",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/18013057",
+   "kind": "Community",
+   "desc": "A guided, gentle hour of stretching for adults, focused on balance and range of motion, in the Llewellyn Community Room.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Wed. Jan. 13",
+   "when": "6-9 pm",
+   "title": "Ayurvedic rituals evening at Healium",
+   "where": "Healium Hot Yoga, 2534 S. Kinnickinnic Ave.",
+   "link": "https://www.facebook.com/photo/?fbid=2072114500760245",
+   "kind": "Community",
+   "desc": "An evening of Ayurvedic rituals with Heather Burkart at Healium Bay View, open to everyone; no price listed."
+  },
+  {
+   "day": "Wed. Jan. 13",
+   "when": "7-8:30 pm",
+   "title": "Midweek Music: Ethan Keller",
+   "where": "Crafty Cow, 2675 S. Kinnickinnic Ave.",
+   "link": "https://milwaukeerecord.com/music/warm-up-this-winter-with-our-midweek-music-series-at-crafty-cow-in-bay-view/",
+   "kind": "Music",
+   "desc": "First of eight free Wednesday shows in Milwaukee Record's winter series at Crafty Cow. No cover; all ages.",
+   "image": "/photos/crafty-cow-1.jpg"
+  },
+  {
+   "day": "Wed. Jan. 13",
+   "when": "7 pm",
+   "title": "Dried Fruit, Mood Medication, OurVanity + Luke's Blanket",
+   "where": "Cactus Club, 2496 S. Wentworth Ave.",
+   "link": "https://tickets.venuepilot.com/e/dried-fruit-mood-medication-going-home-luke-s-blanket-2027-01-13-cactus-club-milwaukee-0fe433",
+   "kind": "Music",
+   "desc": "An all-ages four-band bill led by Dried Fruit, a Lawrence University indie group with violin and piano; music at 7:30. $15 advance, $20 door.",
+   "image": "/photos/ovn-cactus-dried-fruit-jan13.jpg",
+   "kids": "yes"
+  },
+  {
+   "day": "Wed. Jan. 13",
+   "when": "7-8:30 pm",
+   "title": "Milwaukee Guitar Club at Puddler's Hall",
+   "where": "Puddler's Hall, 2461 S. St. Clair St.",
+   "link": "https://puddlershall.com/calendar/",
+   "kind": "Music",
+   "desc": "The Milwaukee Guitar Club meets at the historic St. Clair Street tavern, which lists the session on its own calendar.",
+   "image": "/photos/ovn-puddlers-hall.jpg"
+  }
+ ],
+ "weekend": {
+  "intro": "The first weekend of 2027 starts with free New Year's Day yoga and a punk show, then an open house in a pioneer home and karaoke at the lanes. Here are a few picks.",
+  "picks": [
+   {
+    "title": "Yoga Fest at Beulah Brinton Community Center",
+    "why": "Free New Year's Day yoga, with a family class at 11 a.m."
+   },
+   {
+    "title": "Uranium Club, Hair & Skin + Cone Earth",
+    "why": "An all-ages New Year's Day punk show at Cactus Club."
+   },
+   {
+    "title": "Beulah Brinton House open house",
+    "why": "Step inside the 1872 home of Bay View pioneers Saturday afternoon."
+   },
+   {
+    "title": "Saturday karaoke at Bay View Bowl",
+    "why": "Karaoke night returns to the lanes starting this Saturday."
+   }
+  ]
+ },
+ "coming_up": [
+  {
+   "date": "2027-01-01",
+   "text": "Free New Year's Day Yoga Fest at Beulah Brinton Community Center, 9-11:45 a.m.",
+   "url": "https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Nomination papers due for the spring election, including Bay View's school board seat",
+   "url": "/story/2026-12-21-three-candidates-file-for-bay-view-s-open-school-board-seat.html"
+  },
+  {
+   "date": "2027-01-06",
+   "text": "Public Works Committee hears DPW's report on the parking payment outage, 9 a.m.",
+   "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D"
+  },
+  {
+   "date": "2027-01-12",
+   "text": "Signatures due for candidates in the county executive special election",
+   "url": "https://www.fox6now.com/news/milwaukee-county-executive-special-election-122826"
+  },
+  {
+   "date": "2027-01-13",
+   "text": "Free Midweek Music series opens at Crafty Cow, 7 p.m.",
+   "url": "/story/2026-12-30-free-wednesday-concerts-come-to-crafty-cow-on-kk-starting-ja.html"
+  },
+  {
+   "date": "2027-01-17",
+   "text": "Higher overnight parking permit fees take effect",
+   "url": "https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits"
+  },
+  {
+   "date": "2027-01-20",
+   "text": "Ald. Dimitrijevic's virtual town hall, 5:30-7 p.m. (register at tinyurl.com/D14TownHall)",
+   "url": "/story/2026-12-31-dimitrijevic-sets-a-jan-20-virtual-town-hall-and-jan-26-offi.html"
+  },
+  {
+   "date": "2027-01-26",
+   "text": "Ald. Dimitrijevic's office hours at the Bay View Library, 6-7:30 p.m.",
+   "url": "https://mpl.libnet.info/event/18146220"
+  }
+ ],
+ "history": {
+  "year": 1867,
+  "date": "1867-01",
+  "match": "this month",
+  "topic": "place",
+  "title": "Bay View United Methodist: the congregation that began in the iron mill office",
+  "text": "In January 1867, a handful of iron workers' families held Bay View's first church services in an office at the rolling mill. Their congregation is still on KK today.",
+  "body": "Bay View United Methodist believes it is the oldest congregation in the neighborhood. Its first services were held in January 1867, in an office at the Milwaukee Iron Company's rolling mill, with the Rev. H. C. Tilton of Asbury Methodist Episcopal Church preaching. The company's secretary, J. J. Hagerman, found them the room and later joined. The first members were mill workers and their families, mostly English, Welsh, Scottish and Irish.\n\nThe mill soon needed its office back, and it gave the Methodists a lot on what is now Wentworth Avenue, between Russell and Pryor. The iron works' chief engineer, W. F. Durfee, drew plans for a simple frame Gothic church that cost about $2,200. It was dedicated on April 26, 1868. The company donated lots to several Bay View congregations in those years.\n\nThe church rose and fell with the mill. Members moved away when the works shut down temporarily in 1876, after the Panic of 1873, and came back when production resumed. By 1880 there were 130 members. In 1888 the congregation began a $32,000 cream city brick church in the High Victorian Gothic style and took the name Trinity Methodist Episcopal. The last service in the wooden church was held Feb. 25, 1889, and the new one was dedicated March 3.\n\nIts 1,000-pound bell, cast in Milwaukee in 1885, went quiet when the rope broke in 1929 and rang again in 1984. A 1956-57 remodel by architects Lillian and Willis Leenhouts modernized the interior. In 1968, after a national church merger, Trinity joined with nearby Bethel Evangelical United Brethren to become Bay View United Methodist, at 2772 S. Kinnickinnic Ave.",
+  "now": {
+   "name": "Bay View United Methodist Church",
+   "url": "/directory.html"
+  },
+  "source_name": "City of Milwaukee, Bay View Neighborhood Historic Resources Survey, Vol. I (1990)",
+  "source_url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf",
+  "links": [
+   {
+    "label": "City of Milwaukee: Bay View historic resources survey, Vol. I, part 2 (PDF)",
+    "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/DOCs/BayViewVol1Pt2.pdf"
+   },
+   {
+    "label": "City of Milwaukee: Bay View historic resources survey, Vol. II, part 3 (PDF)",
+    "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/HPC/Docs/BayviewVol2Pt3.pdf"
+   }
+  ],
+  "image": {
+   "src": "/photos/h-rolling-mills-1882.jpg",
+   "alt": "Illustration of the rolling mills at Bay View in 1882, where the congregation's first services were held",
+   "credit": "Public domain, via Wikimedia Commons",
+   "credit_url": "https://commons.wikimedia.org/wiki/File:The_rolling_mills_at_bay_view_milwaukee_1882.jpg"
+  },
+  "gallery": []
+ }
+}
