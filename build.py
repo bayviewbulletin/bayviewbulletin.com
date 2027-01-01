@@ -276,7 +276,7 @@ ADULT_RE = re.compile(r"(\b21\+|\b18\+|21 and (over|up)|18 and (over|up)|adults?
 def ev_kids(ev):
     k = (ev.get("kids") or "").strip()
     if k:
-        return "" if k.lower() == "no" else k
+        return "" if k.lower() == "no" else "Kids OK" if k.lower() in ("yes", "true", "kids") else k  # Jan. 1, 2027: a day file's "yes" showed as a tag reading "yes"
     t = " ".join([ev.get("title", ""), ev.get("desc", ""), ev.get("kind", "")])
     if ADULT_RE.search(t):
         return ""
@@ -296,6 +296,13 @@ def ev_kids(ev):
 # Dec. 16, 2026 (persona pass 6): days with no edition say why when we know.
 NO_EDITION_WHY = {"2026-12-12": "a technical problem stopped our publishing",
                   "2026-12-15": "a technical problem stopped our publishing"}
+
+
+def ev_credit(ev):
+    """Jan. 1, 2027: an event photo that needs a credit (a Creative Commons photo) carries "image_credit" and "image_credit_url"."""
+    if not ev.get("image_credit"):
+        return ""
+    return f'<div class="w" style="font-size:12px">Photo: <a href="{e(ev.get("image_credit_url") or "#")}" rel="noopener">{e(ev["image_credit"])}</a></div>'
 
 
 def ev_free(ev):
@@ -818,7 +825,8 @@ def feature_html(url, img, kicker, title, dk, meta, internal=True):
 def paras(text):
     # Dec. 22, 2026: story bodies write links as [label](https://...); they showed as raw text, so turn them into links
     import html as _h, re as _re
-    _md = _re.compile(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)")
+    # Jan. 1, 2027: links to our own pages ([label](/story/...)) count too; they printed as raw code in six stories.
+    _md = _re.compile(r"\[([^\]\n]+)\]\(((?:https?://|/(?!/))[^)\s]+)\)")
     e = lambda t: _md.sub(lambda m: f'<a href="{m.group(2)}" rel="noopener">{m.group(1)}</a>', _h.escape(str(t or ""), quote=True))
     out = []
     for p in (text or "").split("\n\n"):
@@ -1319,7 +1327,7 @@ def build_one(d, newest):
     for a_, b_, lab_ in (_mps or {}).get("off", []):
         if d["date"] < a_ <= _end:
             A_, B_ = dt.date.fromisoformat(a_), dt.date.fromisoformat(b_)
-            _cu.append((a_, f'No MPS classes: {lab_[:1] + lab_[1:].lower()}' + (f' through {short_date(B_)}' if B_ > A_ else ""), "/schools.html"))
+            _cu.append((a_, f'No MPS classes: {lab_}' + (f' through {short_date(B_)}' if B_ > A_ else ""), "/schools.html"))
     for g_ in GUIDES:
         if g_.get("status") != "planned" and g_.get("season") and d["date"] < g_["season"]["start"] <= _end:
             _cu.append((g_["season"]["start"], f'Our guide starts: {g_["title"]}', f'/guide/{g_["slug"]}.html'))
@@ -1376,7 +1384,7 @@ def build_one(d, newest):
             cal.append(f'<div class="cal-day" data-day="{e(cur)}">{e(cur)}</div>')
         _dd = ev_date(ev, day)
         _kid = ev_kids(ev)
-        cal.append(f'<div class="ev" data-day="{e(ev["day"])}" data-kind="{e(ev["kind"])}" data-when="{ev_when_tags(_dd, day)}"{(" data-end=" + chr(34) + str(ev_end_min(ev)) + chr(34)) if _dd == day and ev_end_min(ev) else ""} data-free="{1 if ev_free(ev) else 0}" data-kids="{1 if _kid else 0}">{ev_thumb(ev, day)}<span class="t">{e(ev["when"])}</span><div><a href="{e(ev["link"])}" class="n">{e(ev["title"])}</a>{(" <span class=" + chr(34) + "kid" + chr(34) + ">" + e(_kid) + "</span>") if _kid else ""}<div class="w">{e(ev["where"])}</div>{('<div class="d">' + e(ev["desc"]) + '</div>') if ev.get("desc") else ""}<div class="evcal">Add to calendar: <a href="{ev["_ics"]}" download>Apple / Outlook</a> · <a href="{e(ev["_g"])}">Google</a></div></div><span class="pill">{e(ev["kind"])}</span></div>')
+        cal.append(f'<div class="ev" data-day="{e(ev["day"])}" data-kind="{e(ev["kind"])}" data-when="{ev_when_tags(_dd, day)}"{(" data-end=" + chr(34) + str(ev_end_min(ev)) + chr(34)) if _dd == day and ev_end_min(ev) else ""} data-free="{1 if ev_free(ev) else 0}" data-kids="{1 if _kid else 0}">{ev_thumb(ev, day)}<span class="t">{e(ev["when"])}</span><div><a href="{e(ev["link"])}" class="n">{e(ev["title"])}</a>{(" <span class=" + chr(34) + "kid" + chr(34) + ">" + e(_kid) + "</span>") if _kid else ""}<div class="w">{e(ev["where"])}</div>{('<div class="d">' + e(ev["desc"]) + '</div>') if ev.get("desc") else ""}{ev_credit(ev)}<div class="evcal">Add to calendar: <a href="{ev["_ics"]}" download>Apple / Outlook</a> · <a href="{e(ev["_g"])}">Google</a></div></div><span class="pill">{e(ev["kind"])}</span></div>')
     (OUT / "events.ics").write_text(ics_wrap("".join(all_vevents)))
     # Dec. 16, 2026 (persona pass 4): "Family" listings are covered by the "With kids" button, so there's no second Family button.
     kinds = sorted({ev["kind"] for ev in d["events"]} - {"Family"})
@@ -1840,7 +1848,7 @@ q.addEventListener('input',go);const p=new URLSearchParams(location.search).get(
     for ev in wk_ev:
         if ev["day"] != cur_:
             cur_ = ev["day"]; by_day.append(f'<div class="cal-day">{e(cur_)}</div>')
-        by_day.append(f'<div class="ev" data-kind="{e(ev["kind"])}">{ev_thumb(ev, today_)}<span class="t">{e(ev["when"])}</span><div><a href="{e(ev.get("link") or "#")}" class="n">{e(ev["title"])}</a><div class="w">{e(ev["where"])}</div>{("<div class=" + chr(34) + "d" + chr(34) + ">" + e(ev["desc"]) + "</div>") if ev.get("desc") else ""}</div><span class="pill">{e(ev["kind"])}</span></div>')
+        by_day.append(f'<div class="ev" data-kind="{e(ev["kind"])}">{ev_thumb(ev, today_)}<span class="t">{e(ev["when"])}</span><div><a href="{e(ev.get("link") or "#")}" class="n">{e(ev["title"])}</a><div class="w">{e(ev["where"])}</div>{("<div class=" + chr(34) + "d" + chr(34) + ">" + e(ev["desc"]) + "</div>") if ev.get("desc") else ""}{ev_credit(ev)}</div><span class="pill">{e(ev["kind"])}</span></div>')
     # Dec. 16, 2026 (persona audit): a "With kids" row of weekend listings that say they take kids or all ages.
     _wk_kids = [ev for ev in wk_ev if ev_kids(ev)]
     # Dec. 16, 2026 (persona pass 7): keep the row in day-and-time order; each pick already shows its own label.

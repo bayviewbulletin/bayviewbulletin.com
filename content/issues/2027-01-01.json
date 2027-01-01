@@ -3,7 +3,7 @@
  "display_date": "Friday, January 1, 2027",
  "number": 49,
  "greeting": "Happy New Year, Bay View. A gray, quiet start to 2027, with clouds hanging on all day and a mild afternoon. MPS is on winter break through today.",
- "updated_at": "5:40 a.m.",
+ "updated_at": "1:32 p.m.",
  "lead": {
   "kind": "story",
   "title": "New on KK this week: two farewells, a sauna club and Saturday karaoke"
@@ -69,7 +69,7 @@
    {
     "title": "Spotlight: Room Service",
     "dek": "A Bangkok-born chef pairs lesser-known Thai dishes with a sushi bar in a glassy new KK building.",
-    "body": "Room Service is a Thai and Japanese restaurant at 2159 S. Kinnickinnic Ave., in the modern Ground 59 building set among the old storefronts on KK's busiest stretch. It opened in April 2024, and despite the name, there are no hotel rooms and no silver domes: it's a dinner spot with two bars, one for sushi and one for cocktails.\n\nOwner and executive chef Kanokporn \"Joey\" Phadungsil grew up around her family's restaurant in Bangkok and later cooked in Thai and Japanese kitchens in New York, the restaurant says. She runs the kitchen with head chef Martin Baxin, who leads the sushi bar. Their stated aim is a place where people come together to share food, drinks and stories.\n\nThe menu is sorted by region, with sections inspired by Chiang Mai, Phuket, Isan and Bangkok street food, so familiar pad Thai and drunken noodles sit next to dishes many diners haven't tried. [Urban Milwaukee's opening-week review](https://urbanmilwaukee.com/2024/04/12/thai-and-japanese-restaurant-opens-in-bay-view/) singled out the purple flower-shaped chor muang dumplings, a northern Thai short rib curry and a papaya salad served on a tiered bamboo stand. The Japanese side runs to sashimi, bao and the house's signature temaki hand rolls.\n\nThe room draws as much attention as the food, with vaulted ceilings, a large mural, deep green upholstery and gold accents. [Milwaukee Magazine](https://www.milwaukeemag.com/bay-views-room-service-is-thriving-in-the-space-between-two-cultures/) called it elegant in a 2024 review and noted that reservations were hard to get.\n\nRoom Service is currently open for dinner only, with the last seating an hour before close, and it takes reservations and takeout orders online.\n\nRoom Service, 2159 S. Kinnickinnic Ave., Unit A2. Tuesday through Sunday, 4:30-10:30 p.m. (414) 414-9789. [roomservicebayview.com](https://www.roomservicebayview.com/)",
+    "body": "Room Service is a Thai and Japanese restaurant at 2159 S. Kinnickinnic Ave., in the modern Ground 59 building set among the old storefronts on KK's busiest stretch. It opened in April 2024, and despite the name, there are no hotel rooms and no silver domes: it's a dinner spot with two bars, one for sushi and one for cocktails.\n\nOwner and executive chef Kanokporn \"Joey\" Phadungsil grew up around her family's restaurant in Bangkok and later cooked in Thai and Japanese kitchens in New York, the restaurant says. She runs the kitchen with head chef Martin Baxin, who leads the sushi bar. Their stated aim is a place where people come together to share food, drinks and stories.\n\nThe menu is sorted by region, with sections inspired by Chiang Mai, Phuket, Isan and Bangkok street food, so familiar pad Thai and drunken noodles sit next to dishes many diners haven't tried. [Urban Milwaukee's opening-week review](https://urbanmilwaukee.com/2024/04/12/thai-and-japanese-restaurant-opens-in-bay-view/) singled out the purple flower-shaped chor muang dumplings, a northern Thai short rib curry and a papaya salad served on a tiered bamboo stand. The Japanese side runs to sashimi, bao and the house's signature temaki hand rolls.\n\nThe room draws as much attention as the food, with vaulted ceilings, a large mural, deep green upholstery and gold accents. [Milwaukee Magazine](https://www.milwaukeemag.com/bay-views-room-service-is-thriving-in-the-space-between-two-cultures/) called it elegant in a 2024 review and noted that reservations were hard to get.\n\nRoom Service is taking a New Year's break from Sunday, Jan. 3, through Thursday, Jan. 7, and reopens Friday, Jan. 8, its [reservations page](https://www.roomservicebayview.com/reservations) says. It's currently open for dinner only, with the last seating an hour before close, and it takes reservations and takeout orders online.\n\nRoom Service, 2159 S. Kinnickinnic Ave., Unit A2. Tuesday through Sunday, 4:30-10:30 p.m. (closed Jan. 3-7). (414) 414-9789. [roomservicebayview.com](https://www.roomservicebayview.com/)",
     "tag": "Business spotlight",
     "source_name": "Room Service",
     "source_url": "https://www.roomservicebayview.com/",
@@ -125,7 +125,10 @@
       "label": "OnMilwaukee: Room Service to open in Bay View (2024)",
       "url": "https://onmilwaukee.com/articles/room-service-to-open-in-bay-view"
      }
-    ]
+    ],
+    "updated": "2027-01-01",
+    "correction_type": "update",
+    "correction": "On Jan. 1 we added the restaurant's New Year's break. It's closed Jan. 3-7 and reopens Jan. 8."
    }
   ]
  },
@@ -136,7 +139,7 @@
    "url": "/story/2027-01-01-overnight-parking-permit-fee-hike-pushed-to-jan-17-after-pay.html"
   },
   {
-   "text": "No garbage or recycling pickup today; this week's collection shifts a day later.",
+   "text": "No garbage or recycling pickup today; collection shifts a day later. Meters are free today, and the city won't ticket for overnight parking from 2 to 6 a.m. Saturday.",
    "url": "/story/2026-12-30-closed-for-new-year-s-carts-meters-and-overnight-tickets-dec.html"
   },
   {
@@ -144,7 +147,7 @@
    "url": "/events.html#today"
   },
   {
-   "text": "Spotlight: Room Service, the Thai and Japanese restaurant in KK's glassy Ground 59 building.",
+   "text": "Spotlight: Room Service, the Thai and Japanese restaurant in KK's glassy Ground 59 building (closed Jan. 3-7 for a break).",
    "url": "/spotlight.html"
   }
  ],
@@ -231,6 +234,19 @@
    "kind": "Music",
    "desc": "A New Year's Day punk show at Cactus Club. $20, all ages.",
    "image": "/photos/ev-cactus-uranium-club.jpg"
+  },
+  {
+   "day": "Sat. Jan. 2",
+   "when": "9:30 am-4:30 pm",
+   "title": "Family Free Day at the Milwaukee County Zoo",
+   "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
+   "link": "https://milwaukeezoo.org/visit/upcoming-events/family-free-day-january/",
+   "kind": "Family",
+   "desc": "Free admission for everyone at the zoo, off Bluemound Road. Parking and attractions like rides still cost extra.",
+   "kids": "Kids OK",
+   "image": "/photos/ev-zoo-barnyard.jpg",
+   "image_credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_County_Zoo_August_2022_004_(Barnyard).jpg"
   },
   {
    "day": "Sat. Jan. 2",
@@ -661,7 +677,7 @@
   }
  ],
  "weekend": {
-  "intro": "The first weekend of 2027 starts with free New Year's Day yoga and a punk show, then an open house in a pioneer home and karaoke at the lanes. Here are a few picks.",
+  "intro": "The first weekend of 2027 starts with free New Year's Day yoga and a punk show, then a free day at the zoo, an open house in a pioneer home and karaoke at the lanes. Here are a few picks.",
   "picks": [
    {
     "title": "Yoga Fest at Beulah Brinton Community Center",
@@ -670,6 +686,10 @@
    {
     "title": "Uranium Club, Hair & Skin + Cone Earth",
     "why": "An all-ages New Year's Day punk show at Cactus Club."
+   },
+   {
+    "title": "Family Free Day at the Milwaukee County Zoo",
+    "why": "Everyone gets in free Saturday. Parking is extra."
    },
    {
     "title": "Beulah Brinton House open house",

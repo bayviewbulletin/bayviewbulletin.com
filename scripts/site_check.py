@@ -1,6 +1,7 @@
 """Checks the built site in docs/ (run by GitHub Actions after every push, or locally after build.py).
 
 Fails (exit 1) on: missing CNAME or a wrong domain in it, broken internal links or images, a story page without a photo,
+raw link code such as "[label](/story/...)" showing on any page (Jan. 1, 2027),
 an unreadable feed.xml/sitemap.xml/events.ics, and (from the Nov. 29, 2026 issue on) a story or Buzz item whose photo is a
 news outlet's (Ben, Nov. 28: never re-host news outlets' photos). Warns on photos over 600 KB and on Buzz photos taken from
 neighbors' Facebook posts (allowed only when the photo itself is the story).
@@ -51,6 +52,11 @@ for p in pages:
             t = t / "index.html"
         if not t.exists():
             missing.setdefault(path, set()).add(str(p.relative_to(D)))
+    # Jan. 1, 2027: a link that didn't render prints as "[label](/story/...)". Readers saw that in six stories, so it fails the check.
+    _text = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", "", h, flags=re.S)
+    _raw = re.search(r"[^<>\n]{0,60}\]\((?:https?:|/|#|mailto:)[^<>\n]{0,60}", _text)
+    if _raw:
+        errors.append(f"raw link code shows on {p.relative_to(D)}: ...{_raw.group(0).strip()}...")
     if p.parent.name == "story" and "<figure>" not in h:
         errors.append(f"story without a photo: {p.relative_to(D)}")
 for path, where in sorted(missing.items()):

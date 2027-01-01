@@ -260,7 +260,7 @@
   "title": "Winter break with kids: Bay View and nearby, Dec. 19 to Jan. 3",
   "dek": "Library days, skating, sledding, the Domes, the Public Museum's last weeks in its building, and kid-friendly New Year's Eve, with holiday hours and closures.",
   "tease": "Skating, sledding, museums and holiday hours, Dec. 19 to Jan. 3",
-  "updated": "2026-12-16",
+  "updated": "2027-01-01",
   "season": {
    "start": "2026-12-19",
    "end": "2027-01-03"
@@ -310,8 +310,18 @@
     ]
    },
    {
-    "heading": "Indoors, a short drive away",
+    "heading": "A short drive away",
     "items": [
+     {
+      "name": "Family Free Day at the zoo",
+      "when": "Sat. Jan. 2, 9:30 a.m.-4:30 p.m.",
+      "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
+      "text": "Everyone gets in free. Parking and attractions like rides still cost extra. The zoo is closed Jan. 1.",
+      "url": "https://milwaukeezoo.org/visit/upcoming-events/family-free-day-january/",
+      "source": "Milwaukee County Zoo",
+      "until": "2027-01-02",
+      "tease": false
+     },
      {
       "name": "Holiday show at the Domes",
       "when": "Through Jan. 3; weekdays 9-5, weekends and holidays 9-4",
