@@ -12,6 +12,9 @@ publishing earlier made thin editions) unless the day file has "early_reason"; w
 no Reel is queued for that day (or recorded as skipped).
 Dec. 16, 2026 (persona audit): warns when a story's "vote_on" date has passed and no later story in its "thread" ran
 (unless the newest day file lists the thread in "results_pending").
+Jan. 1, 2027 (January audit, Ben: "Fix everything, please"), newest issue only: warns when the lead is a weekly recap, when
+an open item in content/civic.json is past its "recheck" date, when a Thursday-Sunday issue has fewer than 3 kids listings
+for the weekend, when weekend listings don't say what they cost, and when a story links an explainer last updated before it.
 Set SITE_CHECK_NOW (ISO, Central) to test the time checks.
 Usage: python3 scripts/site_check.py [docs]
 """
@@ -163,6 +166,39 @@ if _issues:
                     warnings.append(f"no result story yet for thread '{_t}': '{_it.get('title')}' ({_stem}) previewed a {_v} vote. "
                                     f"Report the result in today's issue with \"thread\": \"{_t}\", or add \"results_pending\": "
                                     f"{{\"{_t}\": \"why\"}} to the day file")
+
+    # Jan. 1, 2027 (January audit, Ben: "Fix everything, please"). All of these are warnings: the edition still publishes.
+    def _load(name, default):
+        try:
+            return json.loads((ROOT / "content" / name).read_text())
+        except Exception:  # noqa: BLE001
+            return default
+    if _last and _issues[-1].stem >= "2027-01-01":
+        _stories = [_it for _items in (_d.get("sections") or {}).values() for _it in (_items or []) if isinstance(_it, dict) and not _it.get("hold")]
+        # Item 2: a recap never leads. build.py picks the next story on its own; the day file should name it too.
+        _lt = (_d.get("lead") or {}).get("title")
+        if any(_it.get("title") == _lt and (_it.get("weekly") or _it.get("recap") or re.search(r"roundup|recap", _it.get("tag") or "", re.I)) for _it in _stories):
+            warnings.append(f"{_issues[-1].stem} lead '{_lt}' is a weekly recap; the site led with a newer story instead. Name the day's newest story as the lead")
+        # Item 5: votes and plans we previewed keep a dated status line until they're decided.
+        for _u, _c in (_load("civic.json", {}).get("status") or {}).items():
+            if _c.get("state") == "open" and _c.get("recheck") and _c["recheck"] <= _last.isoformat():
+                warnings.append(f"civic status '{_c.get('name')}' was due a recheck {_c['recheck']} (content/civic.json {_u}): look up where it stands, then update text, as_of and recheck")
+        # Item 3: the weekend, as readers see it on the Events page (day-file events plus content/family_outings.json).
+        if _last.weekday() >= 3 and (D / "events.html").exists():
+            _rows = re.findall(r'<div class="ev[^>]*>', (D / "events.html").read_text())
+            _kids = [_r for _r in _rows if 'data-kids="1"' in _r and re.search(r'data-when="[^"]*\bweekend\b', _r)]
+            if len(_kids) < (3 if _last.weekday() < 6 else 1):
+                warnings.append(f"only {len(_kids)} kids listings left for this weekend; add dated ones to content/family_outings.json (museums, zoo, rinks, libraries nearby)")
+        _noprice = [_e["title"] for _e in _d.get("events") or [] if re.search(r"Fri|Sat|Sun", _e.get("day", "")) and not _e.get("price")
+                    and not re.search(r"\$\s?\d|\bfree\b|no cover|donation|sliding scale|included", f"{_e.get('title', '')} {_e.get('desc', '')}", re.I)]
+        if _noprice:
+            warnings.append(f"{len(_noprice)} weekend listing(s) with no price: set \"price\" (\"$12\", \"Free\" or \"not posted\") on " + "; ".join(_noprice[:8]))
+        # Item 4: when a story changes what an explainer says, the explainer changes the same day.
+        _ex = {_x["slug"]: _x for _x in _load("explainers.json", [])}
+        for _it in _stories:
+            _x = _ex.get(_it.get("explainer") or "")
+            if _x and (_x.get("updated") or "") < _issues[-1].stem:
+                warnings.append(f"'{_it.get('title')}' links the explainer '{_x['slug']}', last updated {_x.get('updated')}: check it still holds, then set \"updated\" (and add a line to \"updates\" if something changed)")
 
     # Dec. 5, 2026 (Ben): at least 4 Bay View news items a day (the spotlight counts; held items don't). The daily run
     # fills a short day with From the records, On the agenda, By the numbers or (Fridays) New on KK before the push.

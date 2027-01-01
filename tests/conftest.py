@@ -4,6 +4,7 @@ Everything here runs offline: tests never touch the network, never post to Faceb
 real content/ or docs/ folders. Scripts that write files are run inside temporary copies of the repo.
 """
 import importlib.util
+import os
 import shutil
 import subprocess
 import sys
@@ -32,8 +33,9 @@ def load_script(name):
     return mod
 
 
-def run(args, cwd, timeout=300):
-    return subprocess.run([PY, *map(str, args)], cwd=cwd, capture_output=True, text=True, timeout=timeout)
+def run(args, cwd, timeout=300, env=None):
+    return subprocess.run([PY, *map(str, args)], cwd=cwd, capture_output=True, text=True, timeout=timeout,
+                          env={**os.environ, **env} if env else None)
 
 
 @pytest.fixture(scope="session")
@@ -46,3 +48,31 @@ def built_site(tmp_path_factory):
         shutil.copytree(ROOT / d, tmp / d, ignore=ignore)
     r = run([tmp / "build.py"], cwd=tmp)
     return tmp, r
+
+
+SAMPLE = ROOT / "tests" / "sample_content"
+
+
+def copy_sample(to):
+    """The repo's own code and static files with the frozen Dec. 16, 2026 content (tests/sample_content) in place of content/."""
+    shutil.copy(ROOT / "build.py", to / "build.py")
+    for d in ("scripts", "static"):
+        shutil.copytree(ROOT / d, to / d, ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copytree(SAMPLE, to / "content")
+    return to
+
+
+@pytest.fixture(scope="session")
+def sample_site(tmp_path_factory):
+    """Jan. 1, 2027: the site built from a fixed edition (Dec. 16, 2026), so a test of how a page behaves doesn't depend on
+    what's in today's news. Use built_site for checks that must hold on whatever is live now."""
+    tmp = copy_sample(tmp_path_factory.mktemp("sample"))
+    r = run([tmp / "build.py"], cwd=tmp)
+    assert r.returncode == 0, r.stderr
+    return tmp, r
+
+
+@pytest.fixture(params=["today", "sample"])
+def any_site(request):
+    """Both sites: for behavior that has to hold on any date."""
+    return request.getfixturevalue("built_site" if request.param == "today" else "sample_site")

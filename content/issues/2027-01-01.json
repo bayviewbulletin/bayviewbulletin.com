@@ -3,16 +3,16 @@
  "display_date": "Friday, January 1, 2027",
  "number": 49,
  "greeting": "Happy New Year, Bay View. A gray, quiet start to 2027, with clouds hanging on all day and a mild afternoon. MPS is on winter break through today.",
- "updated_at": "1:32 p.m.",
+ "updated_at": "1:54 p.m.",
  "lead": {
   "kind": "story",
-  "title": "New on KK this week: two farewells, a sauna club and Saturday karaoke"
+  "title": "Overnight parking permit fee hike pushed to Jan. 17 after payment outage"
  },
  "lead_image": {
-  "src": "/photos/semolina-2.jpg",
-  "alt": "Coils and shells of Semolina's fresh handmade pasta in a basket",
-  "credit": "Semolina website",
-  "credit_url": "https://semolinamke.com"
+  "src": "/photos/bz-parking-ticket.jpg",
+  "alt": "A parking ticket tucked under a windshield wiper (stock photo)",
+  "credit": "ThorRune, public domain, via Wikimedia Commons",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
  },
  "sections": {
   "top": [
@@ -30,7 +30,8 @@
      "alt": "A parking ticket tucked under a windshield wiper (stock photo)",
      "credit": "ThorRune, public domain, via Wikimedia Commons",
      "credit_url": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
-    }
+    },
+    "explainer": "winter-parking-and-snow"
    }
   ],
   "openings": [
@@ -135,8 +136,8 @@
  "short_reason": "A quiet holiday news day: only one fresh Bay View news story; New on KK ran as the fill, no new records.py leads, no new Bay View agenda items (the Jan. 6 Bay Street lease was already previewed), and By the numbers ran Dec. 27.",
  "briefing": [
   {
-   "text": "The overnight parking permit fee increase is delayed to Jan. 17 while city payments are down.",
-   "url": "/story/2027-01-01-overnight-parking-permit-fee-hike-pushed-to-jan-17-after-pay.html"
+   "text": "New on KK: Semolina and Twisted Path said goodbye on New Year's Eve, and a sauna club opens Saturday.",
+   "url": "/story/2027-01-01-new-on-kk-this-week-two-farewells-a-sauna-club-and-saturday-.html"
   },
   {
    "text": "No garbage or recycling pickup today; collection shifts a day later. Meters are free today, and the city won't ticket for overnight parking from 2 to 6 a.m. Saturday.",
@@ -227,7 +228,7 @@
   },
   {
    "day": "Today, Fri. Jan. 1",
-   "when": "7 pm",
+   "when": "7 pm doors, 8 pm show",
    "title": "Uranium Club, Hair & Skin + Cone Earth",
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/uranium-club-%e2%88%99-hair-skin-%e2%88%99-cone-earth/",
@@ -237,26 +238,14 @@
   },
   {
    "day": "Sat. Jan. 2",
-   "when": "9:30 am-4:30 pm",
-   "title": "Family Free Day at the Milwaukee County Zoo",
-   "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
-   "link": "https://milwaukeezoo.org/visit/upcoming-events/family-free-day-january/",
-   "kind": "Family",
-   "desc": "Free admission for everyone at the zoo, off Bluemound Road. Parking and attractions like rides still cost extra.",
-   "kids": "Kids OK",
-   "image": "/photos/ev-zoo-barnyard.jpg",
-   "image_credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
-   "image_credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_County_Zoo_August_2022_004_(Barnyard).jpg"
-  },
-  {
-   "day": "Sat. Jan. 2",
    "when": "All day",
    "title": "Grand opening of The Hive Wellness & Social",
    "where": "The Hive, 2160 S. Kinnickinnic Ave.",
    "link": "https://hivemke.com/",
    "kind": "Community",
    "desc": "The new sauna and cold-plunge club opens with 90-minute communal sessions for members and non-members; book on its website.",
-   "image": "/photos/hive-mke-1211.jpg"
+   "image": "/photos/hive-mke-1211.jpg",
+   "price": "$40 a drop-in session"
   },
   {
    "day": "Sat. Jan. 2",
@@ -276,16 +265,18 @@
    "link": "https://bayviewhistoricalsociety.org/event/beulah-brinton-house-open-house-7/",
    "kind": "Community",
    "desc": "The Bay View Historical Society opens the 1872 home of Bay View pioneers Beulah and Warren Brinton for its monthly first-Saturday open house.",
-   "image": "/photos/ev-bvhs-open-house-0102.jpg"
+   "image": "/photos/ev-bvhs-open-house-0102.jpg",
+   "price": "not posted"
   },
   {
    "day": "Sat. Jan. 2",
-   "when": "1-5 pm",
+   "when": "1 pm",
    "title": "Open Decks: Digital Edition",
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
-   "link": "https://www.facebook.com/events/1479435337739219/",
+   "link": "https://www.cactusclubmilwaukee.com/events/open-decks-digital-edition/",
    "kind": "Music",
-   "desc": "An open DJ session on the club's digital setup, hosted by Language Models; the listing shows five more dates."
+   "desc": "An open DJ session on the club's digital setup, hosted by Language Models. Free, all ages.",
+   "kids": "no"
   },
   {
    "day": "Sat. Jan. 2",
@@ -308,12 +299,12 @@
   },
   {
    "day": "Sat. Jan. 2",
-   "when": "7 pm",
+   "when": "6:30 pm doors, 7 pm show",
    "title": "Primitive Broadcast Service, Or Does It Explode + Resurrectionists",
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/",
    "kind": "Music",
-   "desc": "Two Milwaukee bands and a Madison post-hardcore act; music at 7:30 p.m., $10 in advance, $15 at the door. All ages.",
+   "desc": "Two Milwaukee bands and a Madison post-hardcore act. $10 in advance, $15 at the door. All ages.",
    "image": "/photos/ev-cactus-primitive-0102.jpg"
   },
   {
@@ -339,16 +330,17 @@
    "where": "Blackbird Bar, 3007 S. Kinnickinnic Ave.",
    "link": "https://www.blackbirdbayview.com/pinball",
    "kind": "Social",
-   "desc": "Blackbird's first-Sunday pinball tournament on its five rotating machines; the bar says all are welcome."
+   "desc": "Blackbird's first-Sunday pinball tournament on its five rotating machines; the bar says all are welcome.",
+   "price": "not posted"
   },
   {
    "day": "Sun. Jan. 3",
-   "when": "7 pm",
+   "when": "6:30 pm doors, 7 pm show",
    "title": "Offtide, Gun Metal Grey, Safekeeping + Hiking Journal",
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/offtide-%e2%88%99-gun-metal-grey-%e2%88%99-safekeeping-%e2%88%99-hiking-journal/",
    "kind": "Music",
-   "desc": "A four-band bill, all ages until 10 p.m.; $15 in advance, $20 at the door.",
+   "desc": "A four-band bill, all ages; $15 in advance, $20 at the door.",
    "image": "/photos/ev-cactus-offtide-0103.jpg"
   },
   {
@@ -531,7 +523,7 @@
   },
   {
    "day": "Fri. Jan. 8",
-   "when": "6 pm doors, 6:30 pm show",
+   "when": "6 pm",
    "title": "Krooked EP release with Garden Home, Yabai, Reality Control + Face Erased",
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/krooked-release-show-garden-home-yabai-reality-control-face-erased/",
@@ -708,39 +700,14 @@
    "url": "https://www.milwaukeerecreation.net/enrichment-programs/special-events/yoga-fest"
   },
   {
-   "date": "2027-01-05",
-   "text": "Nomination papers due for the spring election, including Bay View's school board seat",
-   "url": "/story/2026-12-21-three-candidates-file-for-bay-view-s-open-school-board-seat.html"
-  },
-  {
    "date": "2027-01-06",
    "text": "Public Works Committee hears DPW's report on the parking payment outage, 9 a.m.",
    "url": "https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D"
   },
   {
-   "date": "2027-01-12",
-   "text": "Signatures due for candidates in the county executive special election",
-   "url": "https://www.fox6now.com/news/milwaukee-county-executive-special-election-122826"
-  },
-  {
    "date": "2027-01-13",
    "text": "Free Midweek Music series opens at Crafty Cow, 7 p.m.",
    "url": "/story/2026-12-30-free-wednesday-concerts-come-to-crafty-cow-on-kk-starting-ja.html"
-  },
-  {
-   "date": "2027-01-17",
-   "text": "Higher overnight parking permit fees take effect",
-   "url": "https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits"
-  },
-  {
-   "date": "2027-01-20",
-   "text": "Ald. Dimitrijevic's virtual town hall, 5:30-7 p.m. (register at tinyurl.com/D14TownHall)",
-   "url": "/story/2026-12-31-dimitrijevic-sets-a-jan-20-virtual-town-hall-and-jan-26-offi.html"
-  },
-  {
-   "date": "2027-01-26",
-   "text": "Ald. Dimitrijevic's office hours at the Bay View Library, 6-7:30 p.m.",
-   "url": "https://mpl.libnet.info/event/18146220"
   }
  ],
  "history": {

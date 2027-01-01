@@ -1,0 +1,127 @@
+[
+ {
+  "title": "Family Free Day at the Milwaukee County Zoo",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-02": "9:30 am-4:30 pm"
+  },
+  "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
+  "link": "https://milwaukeezoo.org/visit/upcoming-events/family-free-day-january/",
+  "desc": "Free admission for everyone. Parking and attractions like rides still cost extra.",
+  "image": "/photos/ev-zoo-barnyard.jpg",
+  "image_credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_County_Zoo_August_2022_004_(Barnyard).jpg"
+ },
+ {
+  "title": "Season of the Bells at the Mitchell Park Domes",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-02": "9 am-8 pm",
+   "2027-01-03": "9 am-4 pm"
+  },
+  "where": "Mitchell Park Domes, 524 S. Layton Blvd.",
+  "link": "https://county.milwaukee.gov/County-Events/Mitchell-Park-Domes-Holiday-Show",
+  "desc": "The last weekend of the holiday floral show, a warm walk on a cold day. Last entry is an hour before closing; Saturday stays open late with live music at 6:30 p.m.",
+  "price": "$10 adults ($9 county residents), $7 ages 3-12, free 2 and under",
+  "image": "/photos/out-domes.jpg",
+  "image_credit": "DiscoA340, CC BY-SA 4.0, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Mitchell_Park_Horticultural_Conservatory_(20_October_2023)_01.jpg"
+ },
+ {
+  "title": "Last weekend at the Milwaukee Public Museum's old building",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-02": "10 am-5 pm",
+   "2027-01-03": "10 am-5 pm"
+  },
+  "where": "Milwaukee Public Museum, 800 W. Wells St.",
+  "link": "https://www.mpm.edu/plan-your-last-visit",
+  "desc": "Sunday is the last day before the move. Advance tickets are sold out, so it's walk-up only: expect a line, and be in it by 3:30 p.m. to be sure of getting in.",
+  "price": "$25 adults, $24 ages 14-17, $19 ages 4-13, free 3 and under",
+  "image": "/photos/out-mpm.jpg",
+  "image_credit": "Sulfur, CC BY-SA 3.0, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum.jpg"
+ },
+ {
+  "title": "Discovery World holiday hours",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-02": "9 am-4 pm",
+   "2027-01-03": "9 am-4 pm"
+  },
+  "where": "Discovery World, 500 N. Harbor Dr.",
+  "link": "https://discoveryworld.org/visit",
+  "desc": "Hands-on science and the aquarium, open both days this weekend.",
+  "price": "Ticket prices vary by date; see its site",
+  "image": "/photos/out-discovery.jpg",
+  "image_credit": "Dori, CC BY-SA 3.0 US, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Discovery_World_Milwaukee_Wisconsin_5598.jpg"
+ },
+ {
+  "title": "Betty Brinn Children's Museum reopens for the weekend",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-02": "9 am-4:30 pm",
+   "2027-01-03": "9 am-4:30 pm"
+  },
+  "where": "Betty Brinn Children's Museum, 929 E. Wisconsin Ave.",
+  "link": "https://bbcmkids.org/plan-your-visit/",
+  "desc": "Play space for younger kids, back open Saturday after the New Year's Day closing.",
+  "price": "$14 online or $15 at the door, more on busy days; free under 1",
+  "image": "/photos/out-bettybrinn.jpg",
+  "image_credit": "Michael Barera, CC BY-SA 4.0, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_August_2022_057_(Betty_Brinn_Children%27s_Museum).jpg"
+ },
+ {
+  "title": "Public skating at Wilson Ice Arena",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-01": "3:30-6:30 pm",
+   "2027-01-02": "2:30-4:30 pm",
+   "2027-01-09": "2:30-4:30 pm"
+  },
+  "where": "Wilson Ice Arena, 4001 S. 20th St.",
+  "link": "https://county.milwaukee.gov/EN/Parks/Explore/CommunityCenters/Wilson-Ice-Arena",
+  "desc": "Indoor public skate at the county rink.",
+  "price": "$6.75 adults, $5 ages 17 and under; skates $3.75"
+ },
+ {
+  "title": "Family art making at the Milwaukee Art Museum",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-02": "10 am-4 pm",
+   "2027-01-03": "10 am-4 pm",
+   "2027-01-09": "10 am-4 pm",
+   "2027-01-10": "10 am-4 pm"
+  },
+  "where": "Milwaukee Art Museum, 700 N. Art Museum Dr.",
+  "link": "https://mam.org/learn/art-studio/",
+  "desc": "Drop-in art projects, included with admission.",
+  "price": "Free 12 and under; $27 adults",
+  "image": "/photos/out-mam.jpg",
+  "image_credit": "Sulfur, CC BY-SA 3.0, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Milwaukee_Art_Museum.jpg"
+ },
+ {
+  "title": "Gross Out Day at Discovery World",
+  "added": "2027-01-01",
+  "checked": "2027-01-01",
+  "dates": {
+   "2027-01-10": "10 am-3 pm"
+  },
+  "where": "Discovery World, 500 N. Harbor Dr.",
+  "link": "https://discoveryworld.org/calendar-of-events/gross-out-day-3/",
+  "desc": "Slime, dissections and edible insects, at the science museum on the lakefront.",
+  "price": "Ticket prices vary by date; see its site",
+  "image": "/photos/out-discovery.jpg",
+  "image_credit": "Dori, CC BY-SA 3.0 US, via Wikimedia Commons",
+  "image_credit_url": "https://commons.wikimedia.org/wiki/File:Discovery_World_Milwaukee_Wisconsin_5598.jpg"
+ }
+]

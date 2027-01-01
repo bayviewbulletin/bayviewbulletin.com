@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-02-primitive-broadcast-service-or-does-it-e@bayviewbulletin.com
-DTSTAMP:20270101T193156Z
-DTSTART;TZID=America/Chicago:20270102T190000
-DTEND;TZID=America/Chicago:20270102T210000
+DTSTAMP:20270101T195433Z
+DTSTART;TZID=America/Chicago:20270102T183000
+DTEND;TZID=America/Chicago:20270102T203000
 SUMMARY:Primitive Broadcast Service\, Or Does It Explode + Resurrectionists
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
-DESCRIPTION:Two Milwaukee bands and a Madison post-hardcore act\; music at 7:30 p.m.\, $10 in advance\, $15 at the door. All ages. https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/ (via The Bay View Bulletin)
+DESCRIPTION:Two Milwaukee bands and a Madison post-hardcore act. $10 in advance\, $15 at the door. All ages. https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/ (via The Bay View Bulletin)
 URL:https://www.cactusclubmilwaukee.com/events/primitive-broadcast-service-resurrectionists/
 END:VEVENT
 END:VCALENDAR

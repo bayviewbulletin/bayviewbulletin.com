@@ -26,8 +26,8 @@
   "name": "Twisted Path Distillery",
   "address": "2018 S. 1st St.",
   "note": "The tasting room closed after its New Year's Eve farewell party; the distillery is moving to San Diego as a private-event space.",
-  "url": "https://www.facebook.com/photo/?fbid=1851425333652914",
-  "source": "Twisted Path Distillery on Facebook",
+  "url": "https://urbanmilwaukee.com/2026/11/20/twisted-path-distillery-leaving-milwaukee-after-13-years/",
+  "source": "Urban Milwaukee and the distillery's Facebook page",
   "expected": "2026-12-31",
   "checked": "2027-01-01"
  },
@@ -37,8 +37,8 @@
   "name": "Semolina",
   "address": "2474 S. Kinnickinnic Ave.",
   "note": "The pasta shop closed after its last day on New Year's Eve, having lost its lease when the building sold; its owners hope to reopen nearby.",
-  "url": "https://www.facebook.com/photo/?fbid=1870788951713954",
-  "source": "Semolina on Facebook",
+  "url": "https://milwaukeerecord.com/food-drink/its-sad-and-im-upset-semolina-to-leave-current-site-by-end-of-year-seeks-new-location/",
+  "source": "Milwaukee Record and Semolina's Facebook page",
   "note_before": "The pasta shop lost its lease when the building sold and is saying goodbye to the space; it hopes to reopen nearby.",
   "expected": "2026-12-31",
   "checked": "2027-01-01"
@@ -77,7 +77,9 @@
   "address": "3145 S. Howell Ave.",
   "note": "The taproom closed; the brewery says it will keep making beer for bars, restaurants and stores.",
   "url": "https://urbanmilwaukee.com/2026/08/17/bay-view-brewery-closes-taproom/",
-  "source": "Urban Milwaukee"
+  "source": "Urban Milwaukee",
+  "directory": "Supermoon Beer",
+  "directory_label": "Taproom closed"
  },
  {
   "date": "2026-07-30",
