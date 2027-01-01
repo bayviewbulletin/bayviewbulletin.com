@@ -268,6 +268,65 @@
   "intro": "Two weeks off school, and a lot of places keep holiday hours. Here's what's open close to home, and a few worth the drive, with the closures you'll want to know before you load up the car.\n\nHours and prices come from each place's own site, linked below, as of Dec. 16, with this last weekend rechecked Jan. 1. Plans change, so check the link before you head out. Kid-friendly events also land on our Events page every morning, and the \"With kids\" button there shows only those.",
   "sections": [
    {
+    "heading": "A short drive away",
+    "items": [
+     {
+      "name": "Family Free Day at the zoo",
+      "when": "Sat. Jan. 2, 9:30 a.m.-4:30 p.m.",
+      "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
+      "text": "Everyone gets in free. Parking and attractions like rides still cost extra. The zoo is closed Jan. 1.",
+      "url": "https://milwaukeezoo.org/visit/upcoming-events/family-free-day-january/",
+      "source": "Milwaukee County Zoo",
+      "until": "2027-01-02",
+      "tease": false
+     },
+     {
+      "name": "Holiday show at the Domes",
+      "when": "Through Jan. 3; weekdays 9-5, weekends and holidays 9-4",
+      "where": "Mitchell Park Domes, 524 S. Layton Blvd.",
+      "text": "\"Season of the Bells\" fills the floral dome. Last entry is an hour before closing. Dec. 24 hours are 9 a.m. to 2 p.m., and it's closed Dec. 25. Admission is $9 for county adults, $10 for non-residents and $7 for ages 3 to 12, at the door only. On Saturdays Dec. 19, Dec. 26 and Jan. 2 the Domes stay open until 8 p.m. (last entry 7) for Domes After Dark (the county's page calls it Late Nights at the Domes), included with admission.",
+      "url": "https://county.milwaukee.gov/County-Events/Mitchell-Park-Domes-Holiday-Show",
+      "source": "Milwaukee County Parks"
+     },
+     {
+      "name": "Winter in the Tropics family fest",
+      "when": "Tue. Dec. 29, 9 a.m.-noon",
+      "where": "Mitchell Park Domes",
+      "text": "A morning of kids' activities aimed at ages 3 to 8. The Domes' calendar lists it at $10.",
+      "url": "https://milwaukeedomes.org/event-calendar/category/holiday",
+      "source": "Mitchell Park Domes",
+      "until": "2026-12-29"
+     },
+     {
+      "name": "Last days at the Milwaukee Public Museum",
+      "when": "Through Sun. Jan. 3; Wed-Mon 10-5",
+      "where": "800 W. Wells St.",
+      "text": "Jan. 3 is the last day in the museum's current building before the move. It's closed Tuesdays (Dec. 22 and 29), open until 3 p.m. Dec. 24 and closed Dec. 25. Planetarium Palooza runs through Jan. 3. Admission is $25 for adults, $24 for ages 14 to 17, $19 for ages 4 to 13 and free for 3 and under. Advance tickets through Jan. 3 are sold out, so it's walk-up only. The museum says people in line by 3:30 p.m. are guaranteed to get in.",
+      "url": "https://www.mpm.edu/plan-visit/hours",
+      "source": "Milwaukee Public Museum"
+     },
+     {
+      "name": "Discovery World",
+      "when": "Dec. 19-23 and Dec. 26-Jan. 3; closed Dec. 24-25",
+      "where": "500 N. Harbor Dr.",
+      "text": "Open every day of break except Dec. 24 and 25, including the Mondays and Tuesdays it's usually closed. Hours are 9 a.m. to 4 p.m. through Jan. 3. Winter break admission is $27 for adults and $23 for ages 3 to 17, and 2 and under are free; the museum says buying online costs less.",
+      "url": "https://discoveryworld.org/visit",
+      "source": "Discovery World",
+      "tease_when": "Sat. and Sun., 9 a.m.-4 p.m.",
+      "tease_until": "2026-12-20"
+     },
+     {
+      "name": "Cocoa & Claus at Betty Brinn",
+      "when": "Sat. Dec. 19, 9 a.m.-noon",
+      "where": "Betty Brinn Children's Museum, 929 E. Wisconsin Ave.",
+      "text": "A morning with Santa at the children's museum. Tickets are $20 ($15 members) online by Dec. 18, or $22 ($17) at the door. Regular admission resumes at 12:30 p.m.",
+      "url": "https://bbcmkids.org/programs-events/",
+      "source": "Betty Brinn Children's Museum",
+      "until": "2026-12-19"
+     }
+    ]
+   },
+   {
     "heading": "Close to home",
     "items": [
      {
@@ -277,7 +336,8 @@
       "text": "All Milwaukee Public Library branches are closed Dec. 20, 24, 25, 26, 27 and 31, and Jan. 1, 2 and 3. On open days Bay View keeps its usual hours: Monday and Tuesday noon to 8 p.m., Wednesday to Friday 10 a.m. to 6 p.m., Saturday 9 a.m. to 5 p.m. Phone (414) 286-3048.",
       "url": "https://mpl.org/hours",
       "source": "Milwaukee Public Library",
-      "tease": false
+      "tease": false,
+      "until": "2026-12-30"
      },
      {
       "name": "Sledding at Humboldt Park",
@@ -310,63 +370,6 @@
     ]
    },
    {
-    "heading": "A short drive away",
-    "items": [
-     {
-      "name": "Family Free Day at the zoo",
-      "when": "Sat. Jan. 2, 9:30 a.m.-4:30 p.m.",
-      "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
-      "text": "Everyone gets in free. Parking and attractions like rides still cost extra. The zoo is closed Jan. 1.",
-      "url": "https://milwaukeezoo.org/visit/upcoming-events/family-free-day-january/",
-      "source": "Milwaukee County Zoo",
-      "until": "2027-01-02",
-      "tease": false
-     },
-     {
-      "name": "Holiday show at the Domes",
-      "when": "Through Jan. 3; weekdays 9-5, weekends and holidays 9-4",
-      "where": "Mitchell Park Domes, 524 S. Layton Blvd.",
-      "text": "\"Season of the Bells\" fills the floral dome. Last entry is an hour before closing. Dec. 24 hours are 9 a.m. to 2 p.m., and it's closed Dec. 25. Admission is $9 for county adults, $10 for non-residents and $7 for ages 3 to 12, at the door only. On Saturdays Dec. 19, Dec. 26 and Jan. 2 the Domes stay open until 8 p.m. (last entry 7) for Domes After Dark (the county's page calls it Late Nights at the Domes), included with admission.",
-      "url": "https://county.milwaukee.gov/County-Events/Mitchell-Park-Domes-Holiday-Show",
-      "source": "Milwaukee County Parks"
-     },
-     {
-      "name": "Winter in the Tropics family fest",
-      "when": "Tue. Dec. 29, 9 a.m.-noon",
-      "where": "Mitchell Park Domes",
-      "text": "A morning of kids' activities aimed at ages 3 to 8. The Domes' calendar lists it at $10.",
-      "url": "https://milwaukeedomes.org/event-calendar/category/holiday",
-      "source": "Mitchell Park Domes"
-     },
-     {
-      "name": "Last days at the Milwaukee Public Museum",
-      "when": "Through Sun. Jan. 3; Wed-Mon 10-5",
-      "where": "800 W. Wells St.",
-      "text": "Jan. 3 is the last day in the museum's current building before the move. It's closed Tuesdays (Dec. 22 and 29), open until 3 p.m. Dec. 24 and closed Dec. 25. Planetarium Palooza runs through Jan. 3. Admission is $25 for adults, $24 for ages 14 to 17, $19 for ages 4 to 13 and free for 3 and under. Advance tickets through Jan. 3 are sold out, so it's walk-up only. The museum says people in line by 3:30 p.m. are guaranteed to get in.",
-      "url": "https://www.mpm.edu/plan-visit/hours",
-      "source": "Milwaukee Public Museum"
-     },
-     {
-      "name": "Discovery World",
-      "when": "Dec. 19-23 and Dec. 26-Jan. 3; closed Dec. 24-25",
-      "where": "500 N. Harbor Dr.",
-      "text": "Open every day of break except Dec. 24 and 25, including the Mondays and Tuesdays it's usually closed. Hours are 9 a.m. to 4 p.m. through Jan. 3. Winter break admission is $27 for adults and $23 for ages 3 to 17, and 2 and under are free; the museum says buying online costs less.",
-      "url": "https://discoveryworld.org/visit",
-      "source": "Discovery World",
-      "tease_when": "Sat. and Sun., 9 a.m.-4 p.m.",
-      "tease_until": "2026-12-20"
-     },
-     {
-      "name": "Cocoa & Claus at Betty Brinn",
-      "when": "Sat. Dec. 19, 9 a.m.-noon",
-      "where": "Betty Brinn Children's Museum, 929 E. Wisconsin Ave.",
-      "text": "A morning with Santa at the children's museum. Tickets are $20 ($15 members) online by Dec. 18, or $22 ($17) at the door. Regular admission resumes at 12:30 p.m.",
-      "url": "https://bbcmkids.org/programs-events/",
-      "source": "Betty Brinn Children's Museum"
-     }
-    ]
-   },
-   {
     "heading": "New Year's Eve for kids",
     "items": [
      {
@@ -375,7 +378,8 @@
       "where": "Betty Brinn Children's Museum",
       "text": "A ball drop and juice toast at noon. Event tickets are required that day: $20, or $15 for members and Museums for All. The museum says it will sell out. It's closed Jan. 1.",
       "url": "https://bbcmkids.org/programs-events/",
-      "source": "Betty Brinn Children's Museum"
+      "source": "Betty Brinn Children's Museum",
+      "until": "2026-12-31"
      },
      {
       "name": "Zoo Year's Eve",
@@ -383,7 +387,8 @@
       "where": "Milwaukee County Zoo, 10001 W. Bluemound Rd.",
       "text": "An early New Year's celebration during Wild Lights. A family four-pack is $60 with parking. Last entry is 8:15 p.m.",
       "url": "https://milwaukeezoo.org/visit/upcoming-events/wild-lights-zye/",
-      "source": "Milwaukee County Zoo"
+      "source": "Milwaukee County Zoo",
+      "until": "2026-12-31"
      }
     ]
    }

@@ -3221,5 +3221,14 @@
   "lat": 42.97523,
   "lon": -87.90944,
   "website": "https://www.howelldentalgroup.com/"
+ },
+ {
+  "name": "The Hive Wellness & Social",
+  "type": "Sauna & wellness club",
+  "address": "2160 S. Kinnickinnic Ave.",
+  "website": "https://hivemke.com/",
+  "note": "KinetiK building; opens Jan 2, 2027",
+  "lat": 43.00591,
+  "lon": -87.90657
  }
 ]

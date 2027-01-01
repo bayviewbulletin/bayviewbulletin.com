@@ -6,7 +6,7 @@ import re
 
 import pytest
 
-from conftest import copy_sample, run
+from conftest import ROOT, copy_sample, run
 
 IMG = {"src": "/photos/radish-dining-room.jpg", "alt": "A dining room", "credit": "Radish", "credit_url": "https://example.com/radish"}
 
@@ -130,3 +130,30 @@ def test_newest_live_edition_is_not_led_by_a_recap(built_site):
     lead = re.search(r'<a class="lead\b.*?</h2>', (tmp / "docs/index.html").read_text(), re.S)
     if lead and len(recaps) < len(stories):
         assert not any(t in lead.group(0) for t in recaps)
+
+
+def test_recaps_say_so(friday):
+    s = _p(friday, "story/2027-01-08-new-on-kk-this-week.html")
+    assert "Weekly recap" in s and "Read the full story at" not in s
+
+
+def test_directory_search_knows_kk(friday):
+    assert re.search(r'data-s="[^"]*kinnickinnic[^"]* kk', _p(friday, "directory.html"))
+
+
+def test_just_decided_list(sample_site, tmp_path):
+    tmp = copy_sample(tmp_path)
+    (tmp / "content/civic.json").write_text(json.dumps({"status": {}, "dates": [], "decided": [
+        {"date": "2026-12-15", "text": "Council OKs the library sale, 15-0", "url": "/story/x.html"},
+        {"date": "2026-09-01", "text": "An old decision", "url": "/story/y.html"}]}))
+    assert run([tmp / "build.py"], cwd=tmp).returncode == 0
+    c = (tmp / "docs/section/city.html").read_text()
+    assert "Council OKs the library sale, 15-0" in c and "An old decision" not in c
+
+
+def test_free_only_means_free_for_everyone():
+    src = (ROOT / "build.py").read_text()
+    ns = {"re": re}
+    exec(src[src.index("def ev_free"):src.index("def ctoff")], ns)
+    assert ns["ev_free"]({"price": "Free"}) and ns["ev_free"]({"title": "Free yoga"})
+    assert not ns["ev_free"]({"price": "Free 12 and under; $27 adults"}) and not ns["ev_free"]({"price": "$10; kids free"})

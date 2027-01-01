@@ -3,7 +3,7 @@
  "display_date": "Friday, January 1, 2027",
  "number": 49,
  "greeting": "Happy New Year, Bay View. A gray, quiet start to 2027, with clouds hanging on all day and a mild afternoon. MPS is on winter break through today.",
- "updated_at": "1:54 p.m.",
+ "updated_at": "2:09 p.m.",
  "lead": {
   "kind": "story",
   "title": "Overnight parking permit fee hike pushed to Jan. 17 after payment outage"
@@ -19,7 +19,7 @@
    {
     "title": "Overnight parking permit fee hike pushed to Jan. 17 after payment outage",
     "dek": "Online and phone payments are still down, so the city is extending grace periods for expired permits.",
-    "body": "Milwaukee's higher overnight parking permit fees were supposed to start today. The Department of Public Works has pushed the increase back to Jan. 17 because the city still can't take permit or ticket payments online or by phone, the city's [night parking page](https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits) says.\n\nThe outage traces to a network problem at Duncan Solutions, the vendor that processes the city's citations and permits. Until service is back, DPW says no new late penalties will be added, existing payment plans stay in effect and grace periods for expired permits are extended, so residents won't be ticketed for an expired permit in the meantime. DPW told [CBS 58](https://www.cbs58.com/news/r57W5LbZd6R1yWvN) it will share updates as it learns more.\n\nUntil Jan. 17, the current prices apply: $55 for a year, $20 for a trimester, $10 a month, $5 a week or $1 a night, plus three free night permissions every 30 days. The Common Council's Public Works Committee has a report from DPW's Parking Services on the outage on its [Jan. 6 agenda](https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D), 9 a.m. at City Hall.",
+    "body": "Milwaukee's higher overnight parking permit fees were supposed to start today. The Department of Public Works has pushed the increase back to Jan. 17 because the city still can't take permit or ticket payments online or by phone, the city's [night parking page](https://city.milwaukee.gov/Parking/ParkingPermits/NightParkingPermits) says.\n\nThe outage traces to a network problem at Duncan Solutions, the vendor that processes the city's citations and permits. Until service is back, DPW says no new late penalties will be added, existing payment plans stay in effect and grace periods for expired permits are extended, so residents won't be ticketed for an expired permit in the meantime. DPW told [CBS 58](https://www.cbs58.com/news/r57W5LbZd6R1yWvN) it will share updates as it learns more.\n\nUntil Jan. 17, the current prices apply: $55 for a year, $20 for a trimester, $10 a month, $5 a week or $1 a night, plus three free night permissions every 30 days. After that, a permit is $75 for a year, $40 for a trimester, $20 a month, $10 a week or $2 a night, under the [city code](https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Volume-1/CH81.pdf) (section 81-85).\n\nYou can still buy one in person. The closest city counter to Bay View is the South parking office at 2980 S. Chase Ave., open 9 a.m. to 6 p.m. weekdays and 8 a.m. to noon Saturdays, the city says; it takes cash or credit.\n\nThe Common Council's Public Works Committee has a report from DPW's Parking Services on the outage on its [Jan. 6 agenda](https://milwaukee.legistar.com/MeetingDetail.aspx?LEGID=14171&GID=5&G=08FEFB22-B33A-4882-9C5A-6D37E84EF01D), 9 a.m. at City Hall.",
     "tag": "Parking",
     "citywide": true,
     "source_name": "City of Milwaukee, Night Parking Permits",
@@ -31,15 +31,18 @@
      "credit": "ThorRune, public domain, via Wikimedia Commons",
      "credit_url": "https://commons.wikimedia.org/wiki/File:Parking_ticket.JPG"
     },
-    "explainer": "winter-parking-and-snow"
+    "explainer": "winter-parking-and-snow",
+    "thread": [
+     "parking-payments"
+    ]
    }
   ],
   "openings": [
    {
     "section": "openings",
     "title": "New on KK this week: two farewells, a sauna club and Saturday karaoke",
-    "dek": "Two longtime spots said goodbye on New Year's Eve, while a sauna club opens and karaoke returns Saturday.",
-    "body": "Here's what changed around Bay View's shops, bars and kitchens this week, as New Year's brought two goodbyes and a few fresh starts.\n\n- Twisted Path Distillery said New Year's Eve was the last night for its tasting room at 2018 S. 1st St.; the distillery is moving to San Diego ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Semolina said New Year's Eve was its last day in the pasta shop at 2474 S. Kinnickinnic Ave.; its owners hope to reopen nearby ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Mothership is closed Jan. 1-7 for a break and repairs ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Hive Wellness & Social, the sauna and cold-plunge club in the KinetiK building, opens Saturday, Jan. 2, its website confirms, with 90-minute sauna and cold-tub sessions open to members and non-members ([The Hive](https://hivemke.com/)).\n- Acme Records & Music Emporium reopens Saturday, Jan. 2 ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Bay View Bowl brings back Saturday karaoke, 9 p.m. to 1:30 a.m., starting Jan. 2 ([Buzz](/buzz/2026-12-29.html)).\n- EsterEv is now open on Sundays ([Buzz](/buzz/2026-12-28.html)).\n- Crafty Cow hosts Milwaukee Record's free Midweek Music series on Wednesdays, 7 to 8:30 p.m., starting Jan. 13 ([Milwaukee Record](https://milwaukeerecord.com/music/warm-up-this-winter-with-our-midweek-music-series-at-crafty-cow-in-bay-view/)).",
+    "dek": "Two longtime spots said goodbye on New Year's Eve, a sauna club opens Saturday and a karaoke host says he's back at Bay View Bowl.",
+    "body": "Here's what changed around Bay View's shops, bars and kitchens this week, as New Year's brought two goodbyes and a few fresh starts.\n\n- Twisted Path Distillery said New Year's Eve was the last night for its tasting room at 2018 S. 1st St.; the distillery is moving to San Diego ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Semolina said New Year's Eve was its last day in the pasta shop at 2474 S. Kinnickinnic Ave.; its owners hope to reopen nearby ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Mothership is closed Jan. 1-7 for a break and repairs ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Hive Wellness & Social, the sauna and cold-plunge club in the KinetiK building, opens Saturday, Jan. 2, its website confirms, with 90-minute sauna and cold-tub sessions open to members and non-members ([The Hive](https://hivemke.com/)).\n- Acme Records & Music Emporium reopens Saturday, Jan. 2 ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Saturday karaoke is due back at Bay View Bowl, 9 p.m. to 1:30 a.m. from Jan. 2, its host says; the bowling alley hasn't posted it, so call first ([Buzz](/buzz/2026-12-29.html)).\n- EsterEv is now open on Sundays ([Buzz](/buzz/2026-12-28.html)).\n- Crafty Cow hosts Milwaukee Record's free Midweek Music series on Wednesdays, 7 to 8:30 p.m., starting Jan. 13 ([Milwaukee Record](https://milwaukeerecord.com/music/warm-up-this-winter-with-our-midweek-music-series-at-crafty-cow-in-bay-view/)).",
     "tag": "Weekly roundup",
     "weekly": "newonkk",
     "source_name": "Semolina on Facebook",
@@ -136,16 +139,16 @@
  "short_reason": "A quiet holiday news day: only one fresh Bay View news story; New on KK ran as the fill, no new records.py leads, no new Bay View agenda items (the Jan. 6 Bay Street lease was already previewed), and By the numbers ran Dec. 27.",
  "briefing": [
   {
-   "text": "New on KK: Semolina and Twisted Path said goodbye on New Year's Eve, and a sauna club opens Saturday.",
-   "url": "/story/2027-01-01-new-on-kk-this-week-two-farewells-a-sauna-club-and-saturday-.html"
-  },
-  {
    "text": "No garbage or recycling pickup today; collection shifts a day later. Meters are free today, and the city won't ticket for overnight parking from 2 to 6 a.m. Saturday.",
    "url": "/story/2026-12-30-closed-for-new-year-s-carts-meters-and-overnight-tickets-dec.html"
   },
   {
-   "text": "Today: free Yoga Fest at Beulah Brinton, New Year's brunch at LuLu and Goodkind, and a 7 pm show at Cactus Club.",
+   "text": "Still ahead today: New Year's brunch at LuLu and Goodkind until 3 p.m., public skating at Wilson Ice Arena until 6:30 and a punk show at Cactus Club (doors at 7).",
    "url": "/events.html#today"
+  },
+  {
+   "text": "Recap, New on KK: Semolina and Twisted Path said goodbye on New Year's Eve, and a sauna club opens Saturday.",
+   "url": "/story/2027-01-01-new-on-kk-this-week-two-farewells-a-sauna-club-and-saturday-.html"
   },
   {
    "text": "Spotlight: Room Service, the Thai and Japanese restaurant in KK's glassy Ground 59 building (closed Jan. 3-7 for a break).",
@@ -275,8 +278,7 @@
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/open-decks-digital-edition/",
    "kind": "Music",
-   "desc": "An open DJ session on the club's digital setup, hosted by Language Models. Free, all ages.",
-   "kids": "no"
+   "desc": "An open DJ session on the club's digital setup, hosted by Language Models. Free, all ages."
   },
   {
    "day": "Sat. Jan. 2",
@@ -314,14 +316,15 @@
    "where": "Bay View Bowl, 2416 S. Kinnickinnic Ave.",
    "link": "https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/",
    "kind": "Social",
-   "desc": "Weekly karaoke night returns to the bowling alley's bar, every Saturday starting Jan. 2.",
+   "desc": "A karaoke host says his Saturday night is back at the bowling alley's bar from Jan. 2. We haven't confirmed it with Bay View Bowl, so call first.",
    "kids": "no",
    "image": "/photos/vn-bay-view-bowl.jpg",
    "social_image": {
     "src": "/photos/sp-bvbowl-lanes-glow.jpg",
     "credit": "Bay View Bowl website",
     "credit_url": "https://bayviewbowl.com/"
-   }
+   },
+   "price": "not posted"
   },
   {
    "day": "Sun. Jan. 3",
@@ -669,7 +672,7 @@
   }
  ],
  "weekend": {
-  "intro": "The first weekend of 2027 starts with free New Year's Day yoga and a punk show, then a free day at the zoo, an open house in a pioneer home and karaoke at the lanes. Here are a few picks.",
+  "intro": "The first weekend of 2027 starts with New Year's Day yoga and a punk show, then a free day at the zoo and an open house in a pioneer home. Here are a few picks.",
   "picks": [
    {
     "title": "Yoga Fest at Beulah Brinton Community Center",
@@ -689,7 +692,7 @@
    },
    {
     "title": "Saturday karaoke at Bay View Bowl",
-    "why": "Karaoke night returns to the lanes starting this Saturday."
+    "why": "A karaoke host says Saturday nights are back at the lanes. Bay View Bowl hasn't posted it, so call first."
    }
   ]
  },

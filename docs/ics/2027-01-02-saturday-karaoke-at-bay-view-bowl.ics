@@ -24,12 +24,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-02-saturday-karaoke-at-bay-view-bowl@bayviewbulletin.com
-DTSTAMP:20270101T195720Z
+DTSTAMP:20270101T200958Z
 DTSTART;TZID=America/Chicago:20270102T210000
 DTEND;TZID=America/Chicago:20270103T013000
 SUMMARY:Saturday karaoke at Bay View Bowl
 LOCATION:Bay View Bowl\, 2416 S. Kinnickinnic Ave.\, Milwaukee\, WI
-DESCRIPTION:Weekly karaoke night returns to the bowling alley's bar\, every Saturday starting Jan. 2. https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/ (via The Bay View Bulletin)
+DESCRIPTION:A karaoke host says his Saturday night is back at the bowling alley's bar from Jan. 2. We haven't confirmed it with Bay View Bowl\, so call first. https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/ (via The Bay View Bulletin)
 URL:https://www.facebook.com/groups/1895566320664278/posts/4559560450931505/
 END:VEVENT
 END:VCALENDAR
