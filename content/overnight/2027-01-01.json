@@ -1,0 +1,81 @@
+{
+ "date": "2027-01-01",
+ "finished_at": "3:01 a.m.",
+ "instagram": {
+  "opened": 0,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Not reached: Claude in Chrome was not connected. Nothing was opened, so no account check and no counts."
+ },
+ "events": [],
+ "leads": [
+  {
+   "kind": "records",
+   "name": "records.py: nothing new in coverage",
+   "summary": "Same council file, licenses and sales as recent nights: file 26188 (a vacant-building fee appeal that names private owners; not usable), Bad Moon Saloon (4035 S. Clement, south of Morgan, likely outside coverage; not in directory), RSVR, Todd I Believe I Can Fry, Kainth Beer & Liquor and Dale Z's licenses, plus licenses west of I-43, and the four MPROP sales already listed. Liquor and MPROP tables loaded; permits table empty (expected); no rerun needed.",
+   "url": "https://milwaukee.legistar.com/Legislation.aspx",
+   "date": "2027-01-01",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "opening",
+   "name": "The Hive Wellness & Social opens Jan. 2",
+   "summary": "content/openings.json lists the sauna and cold-plunge club in the KinetiK building as 'coming' with a Jan. 2, 2027 opening. If confirmed on hivemke.com, mark it 'opened' on Jan. 2.",
+   "url": "https://hivemke.com/",
+   "date": "2026-12-15",
+   "image": "/photos/hive-mke-1211.jpg",
+   "verified": false
+  },
+  {
+   "kind": "closing",
+   "name": "Twisted Path Distillery and Semolina: closing dates have passed",
+   "summary": "Both announced New Year's Eve as their last day (Twisted Path's tasting room at 2018 S. 1st St.; Semolina at 2474 S. Kinnickinnic Ave.). Their openings.json entries still say 'closing'; switch them to 'closed' dated 2026-12-31 once nothing says otherwise, and update the sources doc's closed/moved list.",
+   "url": "https://bayviewbulletin.com/openings.html",
+   "date": "2026-12-31",
+   "image": null,
+   "verified": false
+  },
+  {
+   "kind": "directory",
+   "name": "Liquor-license name not in the directory",
+   "summary": "Bad Moon Saloon (Bad Moon Saloon LLC), 4035 S. Clement Ave., Class B tavern license effective Dec. 10, 2026; south of Morgan, so likely outside coverage. For the weekly upkeep.",
+   "url": "https://milwaukee.legistar.com/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [
+  {
+   "section": "openings",
+   "title": "New on KK this week: two goodbyes, and The Hive opens Saturday",
+   "dek": "Twisted Path and Semolina closed after New Year's Eve, while a sauna club and Saturday karaoke start Jan. 2.",
+   "body": "Here's what changed around Bay View's shops, bars and kitchens this week, as New Year's brought two goodbyes and a few fresh starts.\n\n- Twisted Path Distillery said New Year's Eve was the last night for its tasting room at 2018 S. 1st St.; the distillery is moving to San Diego ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Semolina said New Year's Eve was its last day in the pasta shop at 2474 S. Kinnickinnic Ave.; its owners hope to reopen nearby ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Mothership is closed Jan. 1-7 for a break and repairs ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- The Hive Wellness & Social, the sauna and cold-plunge club in the KinetiK building, opens Saturday, Jan. 2 ([The Hive](https://hivemke.com/)).\n- Acme Records & Music Emporium reopens Saturday, Jan. 2 ([our story](/story/2026-12-31-new-barons-stays-up-past-12-tonight-the-mothership-shuts-for.html)).\n- Bay View Bowl brings back Saturday karaoke, 9 p.m. to 1:30 a.m., starting Jan. 2 ([Buzz](/buzz/2026-12-29.html)).\n- EsterEv is now open on Sundays ([Buzz](/buzz/2026-12-28.html)).\n- Crafty Cow hosts Milwaukee Record's free Midweek Music series on Wednesdays, 7 to 8:30 p.m., starting Jan. 13 ([Milwaukee Record](https://milwaukeerecord.com/music/warm-up-this-winter-with-our-midweek-music-series-at-crafty-cow-in-bay-view/)).",
+   "tag": "Weekly roundup",
+   "weekly": "newonkk",
+   "source_name": "The Hive website",
+   "source_url": "https://hivemke.com/",
+   "date": "2027-01-01",
+   "image": {
+    "src": "/photos/hive-mke-1211.jpg",
+    "alt": "A rendering of The Hive's sauna room and cold plunge, with a wooden sauna door and a round tub",
+    "credit": "The Hive website",
+    "credit_url": "https://hivemke.com/"
+   },
+   "repeat_ok": "Friday's New on KK roundup recaps the week in one line each, as the format calls for.",
+   "note_for_morning_run": "Drafted from this week's published issues (Dec. 26-31) and content/openings.json only: tonight's web fetches were blocked, so nothing was re-checked on the source pages. Each line links our own earlier story or Buzz page instead of the original Facebook posts (this repo is public). Before running: confirm The Hive still opens Jan. 2 on hivemke.com, swap in the original source links if you prefer, and mark Twisted Path and Semolina 'closed' in content/openings.json."
+  }
+ ],
+ "skipped": [
+  "Instagram rotation: not run. Claude in Chrome on Ben's computer was not connected (two tries, about 2:53 and 3:00 a.m.), so instagram.com was never opened and no account check was possible. The 44 non-daily accounts on tonight's list were saved as 'missed' in content/ig_rotation.json so they go first on the next run; no --record or --finished was run.",
+  "Calendars not read: the workspace web fetches for Cactus Club, OutMKE, Eventbrite Bay View, the Bay View Library (MPL), the Bay View Historical Society and BVNA were all refused with a permission prompt nobody could answer overnight. Bandsintown and Gallery Night were not tried. No new events were added; the morning run should check today's and the Jan. 14 listings (e.g. Cactus Club, and The Sugar Maple's AniMayhem pop-up, Jan. 14-16, from the Dec. 25 roundup).",
+  "Legistar and posted agendas (council, committees, BOZA, licensing, Plan Commission, MPS board, County Board) and the officials' pages were not checked: they need Chrome or the web fetch tool, and neither was available. records.py's Legistar query ran (one known file, nothing new).",
+  "site_events.py finished: 214 sites read, 38 failed (403s, resets, certificate errors, Torzala 522; the same set as recent nights), and they could not be checked in Chrome. Dated items in the window were already in the newest issue or out of coverage (Healium's N/A Day is at The Cooperage, Walker's Point). Other dated items seen: Ex Fabula StorySlam Jan. 6 and Landmark Credit Union events (not Bay View venues as listed); Heirloom's food truck at Lion's Tail Jan. 8 and 15 (out of coverage).",
+  "Fills: one drafted (New on KK, Friday), from this week's published issues only. No From the records or On the agenda (nothing new in records.py; agendas unread). No By the numbers (ran Dec. 27; not due until Jan. 3)."
+ ],
+ "alerts": [
+  "Overnight gather ran without Claude in Chrome: the extension on Ben's computer was not reachable (computer asleep, Chrome closed, or the extension signed out), so the Instagram rotation, calendar checks, agendas and officials' pages were skipped, and the workspace's web fetches were blocked by an unanswered permission prompt. Ben: please check that the computer stays awake with Chrome and the Claude extension signed in, and allow web fetches for the overnight task if you want it to read sites without Chrome."
+ ]
+}
