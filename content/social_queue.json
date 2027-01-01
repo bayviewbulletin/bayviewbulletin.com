@@ -1596,5 +1596,55 @@
     "status": "scheduled",
     "post_id": "1454123357784815_122119272177562745",
     "done_at": "2026-12-31T11:43:59+00:00"
+  },
+  {
+    "id": "2027-01-01",
+    "kind": "feed",
+    "publish_at": "2027-01-01T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2027-01-01/01.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01/02.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01/03.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01/04.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01/05.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01/06.jpg"
+    ],
+    "caption": "Overnight parking permit fee hike pushed to Jan. 17 after payment outage\n\nBay View in 60 seconds, Friday (news for Milwaukee's Bay View neighborhood):\n→ The overnight parking permit fee increase is delayed to Jan. 17 while city payments are down.\n→ No garbage or recycling pickup today; this week's collection shifts a day later.\n→ Today: free Yoga Fest at Beulah Brinton, New Year's brunch at LuLu and Goodkind, and a 7 pm show at Cactus Club.\n→ Spotlight: Room Service, the Thai and Japanese restaurant in KK's glassy Ground 59 building.\n\nThe full Bulletin is free every morning. Read it at bayviewbulletin.com.",
+    "status": "queued"
+  },
+  {
+    "id": "2027-01-01-story-01",
+    "kind": "story",
+    "publish_at": "2027-01-01T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2027-01-01/story-01.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2027-01-01-story-02",
+    "kind": "story",
+    "publish_at": "2027-01-01T07:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2027-01-01/story-02.jpg"
+    ],
+    "caption": "",
+    "status": "queued"
+  },
+  {
+    "id": "2027-01-01-realestate",
+    "kind": "feed",
+    "publish_at": "2027-01-01T12:00:00-06:00",
+    "images": [
+      "https://bayviewbulletin.com/fb/2027-01-01-realestate/01.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01-realestate/02.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01-realestate/03.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01-realestate/04.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01-realestate/05.jpg",
+      "https://bayviewbulletin.com/fb/2027-01-01-realestate/06.jpg"
+    ],
+    "caption": "On the market in Bay View this week:\n\n1. 2121 S. Kinnickinnic Ave., Unit 110 (condo): $259,900 · 2 bd · 2 ba · 1,402 sq. ft. (listing: Homestead Realty)\n2. 110 E. Clarence St.: $329,900 · 3 bd · 1 ba · 1,280 sq. ft. (listing: Homestead Realty)\n3. 1500-1502 E. Oklahoma Ave.: $475,000 · 4 bd · 2 ba · 2,306 sq. ft. (listing: @properties)\n4. 1850 E. Fernwood Ave.: $525,000 · 3 bd · 3.5 ba · 1,680 sq. ft. (listing: @properties)\n\nDetails and links to each listing agent are on our Real Estate page. Read it at bayviewbulletin.com.\nAgents: send us your Bay View listings and open houses.",
+    "status": "queued"
   }
 ]
