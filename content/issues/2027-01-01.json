@@ -3,7 +3,7 @@
  "display_date": "Friday, January 1, 2027",
  "number": 49,
  "greeting": "Happy New Year, Bay View. A gray, quiet start to 2027, with clouds hanging on all day and a mild afternoon. MPS is on winter break through today.",
- "updated_at": "2:24 p.m.",
+ "updated_at": "2:30 p.m.",
  "lead": {
   "kind": "story",
   "title": "Overnight parking permit fee hike pushed to Jan. 17 after payment outage"
@@ -672,7 +672,7 @@
   }
  ],
  "weekend": {
-  "intro": "The first weekend of 2027 starts with New Year's Day yoga and a punk show, then a free day at the zoo and an open house in a pioneer home. Here are a few picks.",
+  "intro": "A free day at the zoo and an open house in a pioneer home on Saturday, the last weekend of the holiday show at the Domes, and punk shows at Cactus Club all three nights. Here are a few picks.",
   "picks": [
    {
     "title": "Yoga Fest at Beulah Brinton Community Center",
@@ -680,7 +680,7 @@
    },
    {
     "title": "Uranium Club, Hair & Skin + Cone Earth",
-    "why": "An all-ages New Year's Day punk show at Cactus Club."
+    "why": "Tonight's punk show, all ages, $20."
    },
    {
     "title": "Family Free Day at the Milwaukee County Zoo",
