@@ -3,7 +3,7 @@
  "display_date": "Saturday, January 2, 2027",
  "number": 50,
  "greeting": "Good morning, Bay View. A mild, mostly gray Saturday, with a little sun trying to break through by afternoon.",
- "updated_at": "5:40 a.m.",
+ "updated_at": "5:43 a.m.",
  "lead": {
   "kind": "story",
   "title": "Bay View's Muse Gallery Guesthouse says 2027 will be its last year"
@@ -289,13 +289,14 @@
   },
   {
    "day": "Today, Sat. Jan. 2",
-   "when": "1 pm",
+   "when": "1-5 pm",
    "title": "Open Decks: Digital Edition",
    "where": "Cactus Club, 2496 S. Wentworth Ave.",
    "link": "https://www.cactusclubmilwaukee.com/events/open-decks-digital-edition/",
    "kind": "Music",
    "desc": "An open DJ session on the club's digital setup, hosted by Language Models. Free, all ages.",
-   "price": "Free"
+   "price": "Free",
+   "image": "/photos/ev-cactus-open-decks-digital-0102.jpg"
   },
   {
    "day": "Today, Sat. Jan. 2",

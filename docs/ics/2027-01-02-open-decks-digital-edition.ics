@@ -24,9 +24,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-02-open-decks-digital-edition@bayviewbulletin.com
-DTSTAMP:20270102T114054Z
+DTSTAMP:20270102T114348Z
 DTSTART;TZID=America/Chicago:20270102T130000
-DTEND;TZID=America/Chicago:20270102T150000
+DTEND;TZID=America/Chicago:20270102T170000
 SUMMARY:Open Decks: Digital Edition
 LOCATION:Cactus Club\, 2496 S. Wentworth Ave.\, Milwaukee\, WI
 DESCRIPTION:An open DJ session on the club's digital setup\, hosted by Language Models. Free\, all ages. https://www.cactusclubmilwaukee.com/events/open-decks-digital-edition/ (via The Bay View Bulletin)
