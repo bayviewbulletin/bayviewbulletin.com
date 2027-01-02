@@ -1682,7 +1682,9 @@
       "https://bayviewbulletin.com/fb/2027-01-02/story-01.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "1224634086607042",
+    "done_at": "2027-01-02T14:00:05+00:00"
   },
   {
     "id": "2027-01-02-story-02",
@@ -1692,6 +1694,8 @@
       "https://bayviewbulletin.com/fb/2027-01-02/story-02.jpg"
     ],
     "caption": "",
-    "status": "queued"
+    "status": "published",
+    "post_id": "941971025610755",
+    "done_at": "2027-01-02T14:00:05+00:00"
   }
 ]
