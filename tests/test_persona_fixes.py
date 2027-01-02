@@ -63,7 +63,9 @@ def test_site_check_warns_on_one_event_listed_twice(tmp_path, built_site):
         shutil.copytree(src / d, tmp_path / d)
     latest = sorted((tmp_path / "content/issues").glob("*.json"))[-1]
     d = json.loads(latest.read_text())
-    ev = dict(d["events"][0], title=d["events"][0]["title"] + " (second listing)")
+    # pick a listing with a clock time: "All day" listings are never compared (site_check skips them)
+    first = next(e for e in d["events"] if (e.get("when") or "").strip().lower() not in ("", "all day"))
+    ev = dict(first, title=first["title"] + " (second listing)")
     d["events"].append(ev)
     latest.write_text(json.dumps(d))
     r = run([tmp_path / "scripts/site_check.py"], cwd=tmp_path)
