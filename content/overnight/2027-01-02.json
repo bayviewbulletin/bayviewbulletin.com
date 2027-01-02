@@ -1,0 +1,120 @@
+{
+ "date": "2027-01-02",
+ "finished_at": "3:40 a.m.",
+ "instagram": {
+  "opened": 80,
+  "of": 80,
+  "stopped_after": null,
+  "warning": null,
+  "notes": "Signed out: instagram.com showed the login page with saved profiles only (not clicked), so no account was signed in and no Milwaukee Marquee session was found. All 80 profiles opened, one ordinary load each about 20-25 seconds apart, 2:57-3:29 a.m.; no login wall, no 'Try again later', no 21+ gates, no 'page isn't available' handles. Recorded with --finished and --record. Signed-out grids show post dates but no captions (alt text is generic), so no event details could be read from posts tonight. 78 of 195 accounts are weekly or skipped (--tiers). Busiest this week: Cactus Club, Catrina Cafe, A Right Path Wellness and WYWO Pets (12 each), BC Modern and Ladies of the Loon (11), Healium Hot Yoga and Jalisco's (10)."
+ },
+ "events": [
+  {
+   "day": "Thu. Jan. 14",
+   "when": "10:30-11:30 am",
+   "title": "Toddler Storytime with Play Group",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509741",
+   "kind": "Family",
+   "desc": "Stories, songs, rhymes and movement for toddlers with a caregiver, then open play in the children's room. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Thu. Jan. 14",
+   "when": "3:30-5:30 pm",
+   "title": "Read, Play, Create!",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17510755",
+   "kind": "Family",
+   "desc": "Drop-in games, new-book picks and crafts with the children's librarian, for kids 6-12. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Fri. Jan. 15",
+   "when": "10:30-11:30 am",
+   "title": "Baby Storytime",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17509917",
+   "kind": "Family",
+   "desc": "Simple stories, songs and gentle movement, then play time, for babies up to 18 months with caregivers. Free.",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  },
+  {
+   "day": "Sat. Jan. 16",
+   "when": "1-3 pm",
+   "title": "Family Flicks at the Bay View Library",
+   "where": "Bay View Library, 2566 S. Kinnickinnic Ave.",
+   "link": "https://mpl.libnet.info/event/17980859",
+   "kind": "Family",
+   "desc": "A free all-ages movie in the library's community room, with snacks; no ticket needed. The library hasn't posted the title.",
+   "kids": "Kids OK",
+   "image": "/photos/venues/bay-view-branch.jpg"
+  }
+ ],
+ "leads": [
+  {
+   "kind": "news",
+   "name": "Bay View Historical Society names its 2027 landmark: 2900 S. Delaware Ave.",
+   "summary": "The society's 2027 landmark will be the 1910 building at 2900 S. Delaware Ave., on the southeast corner of Delaware and Rusk, home to Korinthian Violins since 2008. It will be the society's 32nd landmark. The free dedication is set for Saturday, June 26, 2027, 1-2:30 p.m., with a souvenir booklet and refreshments. Not found in any issue so far. The event page shows no publish date (its photo was uploaded in December 2026), so treat it as a feature or 'From the records'-style item rather than 24-hour news, or add the June event to coming_up. Photo is the society's own 1940s streetcar view of the corner.",
+   "url": "https://bayviewhistoricalsociety.org/event/2027-bay-view-historical-society-landmark-dedication/",
+   "date": "2026-12",
+   "image": "/photos/bvhs-2027-landmark-2900-s-delaware.jpg",
+   "image_credit": "Bay View Historical Society website",
+   "verified": true
+  },
+  {
+   "kind": "records",
+   "name": "records.py: nothing new in coverage",
+   "summary": "Same as the last several nights: council file 26188 (a vacant-building fee appeal that names private owners; not usable), the District 14 liquor licenses already noted (RSVR, Todd I Believe I Can Fry, Kainth Beer & Liquor, Dale Z's, plus licenses west of I-43) and Bad Moon Saloon (4035 S. Clement, south of Morgan, not in directory). MPROP shows three November sales, none commercial in coverage worth a story (a 4-unit at 2421 S. 5th Pl. is west of I-43). Liquor and MPROP tables loaded; permits table empty (expected); no rerun needed.",
+   "url": "https://milwaukee.legistar.com/Legislation.aspx",
+   "date": "2027-01-02",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Calendars checked: nothing new through Jan. 16",
+   "summary": "Cactus Club's calendar (checked in Chrome) lists nothing after Jan. 7 except a sold-out Feb. 13 Riso Basics class; every show through Jan. 7 is already in Events. The Sugar Maple's Jan. 4-17 list matches what's already in Events. Bay View Library (MPL's event calendar, Bay View Branch): the Jan. 9-13 programs match Events; Jan. 14-16 added above. Puddler's Hall lists Bay View Table Tennis Club nights on Jan. 7, 14 and 21, 7-9 p.m. (no details or price posted, never listed before; add if the morning run can confirm cost). Ex Fabula lists a Jan. 6 StorySlam and a Jan. 19 workshop (venues not checked; likely outside Bay View). MPS schools resume Monday, Jan. 4 (Schools tile).",
+   "url": "https://www.cactusclubmilwaukee.com/",
+   "date": "2027-01-02",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "directory",
+   "name": "Liquor-license name not in the directory",
+   "summary": "Bad Moon Saloon (Bad Moon Saloon LLC), 4035 S. Clement Ave., Class B tavern license effective Dec. 10, 2026; south of Morgan, so likely outside coverage. For the weekly upkeep.",
+   "url": "https://milwaukee.legistar.com/",
+   "date": "2026-12-10",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "agenda",
+   "name": "Legistar Jan. 4-15: no new Bay View items",
+   "summary": "City meetings posted for Jan. 4-15 (Legistar): Bronzeville Advisory (Jan. 4), Community & Economic Development (Jan. 6; library seed-library and Sunday-hours resolutions, Schlitz Park BID termination, nothing in District 14), Public Works (Jan. 6; already in Events and coming_up), City Service Commissioners (Jan. 8), Arts Board (Jan. 12). No Licenses, ZND, Plan Commission or Council meetings are posted in that window yet.",
+   "url": "https://milwaukee.legistar.com/Calendar.aspx",
+   "date": "2027-01-02",
+   "image": null,
+   "verified": true
+  },
+  {
+   "kind": "news",
+   "name": "Officials' pages: nothing new",
+   "summary": "Ald. Dimitrijevic's District 14 page shows nothing newer than the Winter 2027 newsletter (already used). Sup. Eckblad's page: newest release Dec. 17 (board resolution on the Dawah Center attack; not Bay View-specific and already past). Other officials not read tonight.",
+   "url": "https://city.milwaukee.gov/district14",
+   "date": "2027-01-02",
+   "image": null,
+   "verified": true
+  }
+ ],
+ "fills": [],
+ "skipped": [
+  "No fills drafted: records.py turned up nothing new (same files, licenses and sales as recent nights), no Bay View item is on any agenda posted for Jan. 4-15, 'By the numbers' already ran Dec. 27 (inside the 7-issue window), and it is Saturday (no City Hall this week or New on KK). The BVHS landmark lead above can stand in as a fourth item if the morning run wants it.",
+  "A workspace fetch of the Legistar calendar was refused (permission prompt timed out); the Legistar listing was read in Chrome instead. County Board and MPS board agendas not checked.",
+  "Calendars not read tonight: OutMKE, Bandsintown, Eventbrite, BVNA and Bay View Gallery Night. Only four new events (all at the library) were found for Jan. 14-16.",
+  "Officials' pages: only Dimitrijevic and Eckblad read; O'Halloran, Clancy, Sinicki, Larson, Moore and the citywide/edge officials not read.",
+  "site_events.py ran; its pages showed nothing new inside the window beyond what is already listed. Sites failing from the workspace (403/SSL/522: Omen Alternative, Pink Agave, Rollup MKE, Sprocket Cafe, St. Luke's, Torzala, Unity Lutheran, Revive Body Day Spa and others) were not rechecked in Chrome."
+ ],
+ "alerts": []
+}
