@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-01",
+  "status": "closing",
+  "name": "The Muse Gallery Guesthouse",
+  "address": "602 E. Lincoln Ave.",
+  "note": "The owners say 2027 is the bed-and-breakfast's last year; next New Year's Eve will be its last day open.",
+  "url": "/story/2027-01-02-bay-view-s-muse-gallery-guesthouse-says-2027-will-be-its-las.html",
+  "source": "The Muse Gallery Guesthouse blog",
+  "checked": "2027-01-02",
+  "expected": "2027-12-31"
+ },
+ {
   "date": "2026-12-15",
   "status": "opened",
   "name": "Radish",

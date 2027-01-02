@@ -103,54 +103,6 @@
     "image": null,
     "gallery": []
    }
-  },
-  {
-   "run_on": "2027-01-02",
-   "banked": "2026-12-27",
-   "notes": "Free sources (MPL archive not reached). Building permit facts are from Michael Horne's 2017 Bar Exam; the assessor dates the building to 1908, the permit to 1909 (WHS also says 1909). Horne spells the 1950s bar both 'Setter's' and 'Settler's'; the body uses Setter's Tap, as on the 1957 sign permit. The 2022 coach house demolition is from Urban Milwaukee's building page. Check that The Backyard is still open before publishing (its owner closed Sam's Tap in 2025).",
-   "history": {
-    "year": 1909,
-    "date": "1909-08-17",
-    "match": "any date",
-    "topic": "business",
-    "title": "The Backyard: a concrete-block corner tap on KK since 1909",
-    "text": "In 1909 August Meyer built a store and flat of rusticated concrete block on Kinnickinnic. It has poured drinks under a dozen names since, and since 2011 as The Backyard.",
-    "body": "On Aug. 17, 1909, August Meyer took out a $3,000 permit for a one-story store and flat at what was then 889 Kinnickinnic Ave. Architect William J. Buscher designed it in rusticated concrete block, the rough-faced block that was popular for a few years before World War I. Five weeks later Meyer spent $1,300 more to add a second story. An older frame cottage stayed behind it on the lot.\n\nBy the 1920s Frank Dollack owned the building. He ran it as a \"soft drink parlor\" during Prohibition, and in September 1934 he applied to run it as a tavern. After World War II Matt Scholtec owned and ran it, still heating with coal until 1966. A 1956 remodel added a stone front, and in 1957 a sign went up for Setter's Tap.\n\nThe names kept changing. Urban Milwaukee's Michael Horne traced the Brass Keg in 1981, then Chasers, Slugo's, Pumps, Got-Cha and Chasers again in quick succession around 1990, and Telluride in 2008, billed as the city's first eco-friendly bar. On Oct. 31, 2011, Sam Leaf opened The Backyard, named for the space out back where customers could grill their own steaks.\n\nIn 2022 the old coach house behind the bar came down to make room for a new outdoor area. A state survey photo from the late 20th century shows the building's block walls much as Buscher drew them.",
-    "now": {
-     "name": "The Backyard",
-     "url": "/directory.html"
-    },
-    "source_name": "Urban Milwaukee, Oct. 20, 2017 (Michael Horne, Bar Exam)",
-    "source_url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/",
-    "links": [
-     {
-      "label": "Urban Milwaukee (2017): The Backyard, a unique Bay View bar",
-      "url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/"
-     },
-     {
-      "label": "Urban Milwaukee: 2153-2155 S. Kinnickinnic Ave. building page",
-      "url": "https://urbanmilwaukee.com/building/2153-2155-s-kinnickinnic-ave"
-     },
-     {
-      "label": "Wisconsin Historical Society: 2153-55 S. Kinnickinnic Ave. property record",
-      "url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
-     }
-    ],
-    "image": {
-     "src": "/photos/h-backyard-survey.jpg",
-     "alt": "Black-and-white survey photo of a two-story building with a rough concrete-block upper floor and a brick tavern front",
-     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
-     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
-    },
-    "gallery": [
-     {
-      "src": "/photos/h-backyard-2010s.jpg",
-      "alt": "The Backyard today, its block walls painted blue-gray and covered with red ivy, next to a shipping container on the sidewalk",
-      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
-      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
-     }
-    ]
-   }
   }
  ],
  "spares": [
@@ -1923,6 +1875,55 @@
     "gallery": []
    },
    "ran": "2027-01-01"
+  },
+  {
+   "run_on": "2027-01-02",
+   "banked": "2026-12-27",
+   "notes": "Free sources (MPL archive not reached). Building permit facts are from Michael Horne's 2017 Bar Exam; the assessor dates the building to 1908, the permit to 1909 (WHS also says 1909). Horne spells the 1950s bar both 'Setter's' and 'Settler's'; the body uses Setter's Tap, as on the 1957 sign permit. The 2022 coach house demolition is from Urban Milwaukee's building page. Check that The Backyard is still open before publishing (its owner closed Sam's Tap in 2025).",
+   "history": {
+    "year": 1909,
+    "date": "1909-08-17",
+    "match": "any date",
+    "topic": "business",
+    "title": "The Backyard: a concrete-block corner tap on KK since 1909",
+    "text": "In 1909 August Meyer built a store and flat of rusticated concrete block on Kinnickinnic. It has poured drinks under a dozen names since, and since 2011 as The Backyard.",
+    "body": "On Aug. 17, 1909, August Meyer took out a $3,000 permit for a one-story store and flat at what was then 889 Kinnickinnic Ave. Architect William J. Buscher designed it in rusticated concrete block, the rough-faced block that was popular for a few years before World War I. Five weeks later Meyer spent $1,300 more to add a second story. An older frame cottage stayed behind it on the lot.\n\nBy the 1920s Frank Dollack owned the building. He ran it as a \"soft drink parlor\" during Prohibition, and in September 1934 he applied to run it as a tavern. After World War II Matt Scholtec owned and ran it, still heating with coal until 1966. A 1956 remodel added a stone front, and in 1957 a sign went up for Setter's Tap.\n\nThe names kept changing. Urban Milwaukee's Michael Horne traced the Brass Keg in 1981, then Chasers, Slugo's, Pumps, Got-Cha and Chasers again in quick succession around 1990, and Telluride in 2008, billed as the city's first eco-friendly bar. On Oct. 31, 2011, Sam Leaf opened The Backyard, named for the space out back where customers could grill their own steaks.\n\nIn 2022 the old coach house behind the bar came down to make room for a new outdoor area. A state survey photo from the late 20th century shows the building's block walls much as Buscher drew them.",
+    "now": {
+     "name": "The Backyard",
+     "url": "/directory.html"
+    },
+    "source_name": "Urban Milwaukee, Oct. 20, 2017 (Michael Horne, Bar Exam)",
+    "source_url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/",
+    "links": [
+     {
+      "label": "Urban Milwaukee (2017): The Backyard, a unique Bay View bar",
+      "url": "https://urbanmilwaukee.com/2017/10/20/bar-exam-the-backyard-a-unique-bay-view-bar/"
+     },
+     {
+      "label": "Urban Milwaukee: 2153-2155 S. Kinnickinnic Ave. building page",
+      "url": "https://urbanmilwaukee.com/building/2153-2155-s-kinnickinnic-ave"
+     },
+     {
+      "label": "Wisconsin Historical Society: 2153-55 S. Kinnickinnic Ave. property record",
+      "url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
+     }
+    ],
+    "image": {
+     "src": "/photos/h-backyard-survey.jpg",
+     "alt": "Black-and-white survey photo of a two-story building with a rough concrete-block upper floor and a brick tavern front",
+     "credit": "Wisconsin Historical Society, Architecture and History Inventory (survey photo)",
+     "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
+    },
+    "gallery": [
+     {
+      "src": "/photos/h-backyard-2010s.jpg",
+      "alt": "The Backyard today, its block walls painted blue-gray and covered with red ivy, next to a shipping container on the sidewalk",
+      "credit": "Wisconsin Historical Society, Architecture and History Inventory (recent photo)",
+      "credit_url": "https://www.wisconsinhistory.org/Records/Property/HI107323"
+     }
+    ]
+   },
+   "ran": "2027-01-02"
   }
  ]
 }
