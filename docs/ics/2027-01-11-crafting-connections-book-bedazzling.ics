@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-11-crafting-connections-book-bedazzling@bayviewbulletin.com
-DTSTAMP:20270102T114007Z
+DTSTAMP:20270102T114054Z
 DTSTART;TZID=America/Chicago:20270111T130000
 DTEND;TZID=America/Chicago:20270111T150000
 SUMMARY:Crafting Connections: book bedazzling

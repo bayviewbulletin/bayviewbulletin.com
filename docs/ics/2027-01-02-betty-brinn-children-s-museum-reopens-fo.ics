@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2027-01-02-betty-brinn-children-s-museum-reopens-fo@bayviewbulletin.com
-DTSTAMP:20270102T114007Z
+DTSTAMP:20270102T114054Z
 DTSTART;TZID=America/Chicago:20270102T090000
 DTEND;TZID=America/Chicago:20270102T163000
 SUMMARY:Betty Brinn Children's Museum reopens for the weekend
